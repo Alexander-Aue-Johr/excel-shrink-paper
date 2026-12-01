@@ -336,6 +336,13 @@ changed saved values. It searches for paths to random/time or environment-depend
 functions. Cycles, unsupported expressions and bounded-search exhaustion remain
 explicit. The search budget limits explanation work, not capture coverage.
 
+Attribution must also distinguish direct producer edits from changes introduced
+by the renderer's subsequent save. We retain the input and saved states
+separately. Matched counterfactual copies can localize a save-normalization
+trigger without establishing that its visual consequences are absent. Our PFAS
+single-cell controls illustrate this distinction; their result does not license
+ignoring font-descent metadata~\cite{pfasfontnormalization}.
+
 A path to a volatile function establishes a dependency, not exclusive causation.
 Other changed pixels in the same region can have another cause. Source cached
 values also cannot stand in for values saved from the compared rebuilt states.

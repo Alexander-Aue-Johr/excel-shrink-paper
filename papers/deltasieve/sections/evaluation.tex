@@ -466,6 +466,28 @@ extent. Check Performance yielded no differences in its 63 regions.
 XLStylesTool selected zero regions. These observations have different
 denominators and cannot rank the tools' visual preservation.
 
+\paragraph{One empty cell triggers workbook-wide save metadata}
+Post-submission controls localized a different PFAS effect to the empty
+\texttt{B7} in \emph{Excel Table AS6}. Its format referenced
+\texttt{BlinkMacSystemFont}, 12\,pt. The original and direct SheetShrink output
+had identical style XML (38 fonts, 106 cell formats), and neither stored row
+\texttt{dyDescent}. Only after Excel saved the cleaned output did the font
+count fall to 36 and \texttt{knownFonts="1"} appear; all 124,830 saved row
+records then carried \texttt{dyDescent}. Saving the original retained 38 fonts
+and no row descent attributes.
+
+Eight native rebuild controls separated this trigger from other cleanup.
+Restoring only the original AS5 worksheet retained an additional Calibri font
+but did not prevent the metadata additions. Restoring AS6 did. A matched pair
+then restored the same original row 7, with or without the single empty B7:
+only the version containing B7 suppressed \texttt{knownFonts} and the descent
+attributes sampled on all 14 worksheets. Conversely, removing only B7 from
+the original triggered both. Thus this cell's removal is sufficient to trigger
+Excel's different normalization in these controls. This does not establish
+Excel's internal algorithm or visual harmlessness, and supplies no capture
+exemption. The counterfactual copies are not validation results for the actual
+SheetShrink output~\cite{pfasfontnormalization}.
+
 Figure~\ref{fig:atlas-stage09} shows the same \texttt{readme!A1:M22}
 reference area across all five tools. The original images agree across
 observations. Check Performance, Inquire and NXPowerLite omit the fill
