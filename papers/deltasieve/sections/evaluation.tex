@@ -647,6 +647,23 @@ an independent copy when a larger payload reached that limit. The resulting
 3,110-pair snapshot passed its link audit and sampled browser image checks;
 this validates packaging, not additional workbook comparisons~\cite{nativesessionboundaries}.
 
+The subsequent recovery-cleanup and shutdown implementation passed 25 tests;
+one desktop Check Performance integration test was intentionally not executed
+during the SheetShrink phase. Isolated registry tests checked exact ownership,
+backup failure, concurrent value changes and preservation of foreign data,
+including a matcher fixture from an actual closed-worker record. Native controls
+then rebuilt six valid originals from the three corpora, and opened a valid file
+with a replacement worker after an expected source-opening failure. All three
+worker identities had exited and acknowledged cleanup. These live controls
+created no matching recovery value, so actual deletion is supported by the
+isolated registry tests rather than an injected Office-global record.
+Ten coordinator controls included acceptance of an actual completed batch and
+rejection of missing or contradictory shutdown acknowledgements. Twelve cache
+dependency controls rejected missing or changed retry evidence while preserving
+unrelated logs. These results validate particular lifecycle and evidence paths,
+not additional paired pixel coverage or a completed 48-hour stability
+test~\cite{ownedrecoverycontrols}.
+
 \subsection{Geometry and finite background coverage}
 \paragraph{A fully overridden column default}
 In Data.gov's weighing-lysimeter workbook for the Bushland, Texas, sorghum datasets

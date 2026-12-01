@@ -1,0 +1,67 @@
+{
+  "observed": 1796129333.8717947,
+  "tests": [
+    {
+      "case": "complete dependency graph",
+      "expected_accepted": true,
+      "passed": true
+    },
+    {
+      "case": "legacy cache omitted successful state",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "legacy cache omitted aggregate",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "legacy cache omitted failed response",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "successful state changed",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "failed-attempt state changed",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "retry aggregate changed",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "failed response changed",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "failure backup changed",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "parent traversal rejected",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "absolute artifact rejected",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "unrelated file does not invalidate evidence",
+      "expected_accepted": true,
+      "passed": true
+    }
+  ],
+  "scope": "Isolated copied closing-retry artifacts only; no original validation artifact modified.",
+  "qualifier_sha256": "bc4fc99244981999a38e8de7950375dffb4b22b789ce60699cb91d153799464f"
+}

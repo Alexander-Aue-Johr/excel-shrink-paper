@@ -338,6 +338,21 @@ Resource observers likewise report exhausted metadata-read retries as missing
 observations rather than treating an unreadable status file as an idle worker.
 These are evidence and lifecycle rules, not additional visual exemptions~\cite{nativesessionboundaries}.
 
+Closed native-control workers also retire their own Office recovery records.
+Only after the recorded Excel process identity is no longer running does the
+worker inspect the Office 16 Excel recovery registry. A recognized binary record
+must contain the exact length-prefixed UTF-16 private worker-directory field;
+prefix matches, other record types and unknown encodings are preserved. Before
+removing a matching value, the worker backs up its type and bytes, verifies the
+backup, and rereads the value to reject concurrent changes. It deletes neither
+registry keys nor recovery files. Backup or access failures remain errors.
+Preparation completion requires an explicit final pool acknowledgement with
+zero remaining workers. The batch coordinator independently checks manager
+errors and worker cleanup acknowledgements before dispatching more work.
+Cached native evidence likewise requires the complete artifact dependency set,
+including successful and failed retry records; older incomplete caches undergo
+full qualification again~\cite{ownedrecoverycontrols}.
+
 \subsection{Native image qualification}
 Native images use bounded batches of Office.js \texttt{Range.getImage()}
 requests, synchronized before consumption.
