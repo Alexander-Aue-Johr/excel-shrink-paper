@@ -264,6 +264,14 @@ native object census, and matching identity and geometry. Its padded object
 envelope is still captured. Zero height alone is insufficient: overflow remains
 a visible counterexample~\cite{boundedfullgriddevelopment}.
 
+An empty column-width tail can be excluded from a mixed-fill background
+extent only when the default style is unpainted and no inherited row or column
+border is present. The extent still includes every explicit cell, finite
+conditional-formatting coverage, and the last solid-fill boundary with its
+neighbor. Unknown or unsupported paint semantics retain the conservative path.
+The report records this exclusion separately from pixel equality: it is a
+planning decision, not a rendered observation~\cite{widthtaildevelopment}.
+
 Internal boundaries retain required neighboring context for overflow, merged
 text and other supported layout effects. The final interior is cropped without
 resampling. A context region can change rendering even when its own pixels are

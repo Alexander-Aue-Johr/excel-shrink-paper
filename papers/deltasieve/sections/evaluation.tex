@@ -218,6 +218,22 @@ wide and 873--899 points high. The previous attempt failed its unbounded-plan
 guard after 292.35 seconds; that failed run is not an end-to-end speed baseline
 and supports no speedup ratio~\cite{boundedfullgriddevelopment}.
 
+A second control separates empty width changes from visible far-column
+structure. Independent native reference rectangles confirmed an unchanged
+near region and white far regions for the empty-width case; color, border,
+and text controls produced differences. The targeted selector omitted only
+the empty-width case and detected all three visible controls.
+For the Data.gov weighing-lysimeter cotton workbook
+(\texttt{03b6844f4e6a}), worksheet \emph{2010 E Cotton Lys Daily}, the old
+extent followed empty width transitions to column XFD. The guarded rule reduced
+the workbook's worksheet captures from 518 to 9 per state, while retaining all
+63 chart captures per state. Both native runs used the same original and
+SheetShrink payloads and reported no differences; elapsed time including
+retention was 531.36 and 134.54 seconds. Concurrent workloads differed, so these
+are observed case times rather than a controlled throughput benchmark.
+Machine-readable input hashes, receipts, and control outcomes are retained
+locally~\cite{widthtaildevelopment}.
+
 The FRPP workbook has 307,920 rows, including 304,140 hidden rows. Of 19,248
 original grid requests, 18,872 have zero area. A read-only geometry probe drove
 the Rust adaptive planner to 64 leaves after 710 probes in 2.815 seconds.
