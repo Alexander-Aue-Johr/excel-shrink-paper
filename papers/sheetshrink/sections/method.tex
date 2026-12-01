@@ -84,6 +84,19 @@ column borders, while an empty row's height can set their vertical extent. Colum
 widths can support visible row borders. Charts can inherit number formats from
 empty first series cells. Required records can therefore extend beyond the last
 nonempty value.
+
+A confirmed Enron regression makes the number-format dependency concrete.
+In workbook \texttt{f12f0da6\ldots b35fc.xlsx}, worksheet
+\texttt{Payoffs \& MR Analysis}, the empty cell E4 has style 20 with
+number-format ID 178. The chart references E4:E263 and has a source-linked
+\texttt{0.0000} axis format. Removing E4 changed the displayed axis precision.
+Restoring E4 alone eliminated the observed pixel difference in A1:U128.
+The reference map must decode XML entities in worksheet names before resolving
+chart formulas, so \texttt{Payoffs \&amp; MR Analysis} and the decoded formula
+name identify the same worksheet. The corrected producer retains E4, and its
+actual output matched the original in that native reference area.
+These observations establish the concrete dependency and correction, with full
+input identities in the local development evidence~\cite{posticderegressioncontrols}.
 Figure~\ref{fig:fill-override-native} shows an Enron counterexample in which
 Check Performance's smaller output exposes a different inherited fill. The
 observation concerns the pictured rebuilt region.
@@ -95,6 +108,24 @@ to the row. The row must be visible, unprotected and have no row style. A stored
 height and enabled \texttt{customHeight} flag are required. The \texttt{ht}
 attribute alone permits automatic sizing. Content, merges, gaps and inherited
 column formats must remain compatible with the row format.
+
+Fixed height also requires preserving the original row's default font.
+In \texttt{statistischer-}\allowbreak\texttt{bericht-}\allowbreak
+\texttt{pruefungen-}\allowbreak\texttt{2110420237005.xlsx}, sheet
+\texttt{21321-10}, row 605 has a fixed height of 29.1 points. Promotion of a
+dominant empty-cell format changed its implicit Calibri 11 font to Arial bold
+10 and visibly displaced the text baseline. Removing only the newly added
+row \texttt{s} and \texttt{customFormat} attributes restored equality in the
+controlled row capture. The promotion gate now requires the candidate font
+identity to equal the original default XF0 font identity. Rows with an existing
+row style remain excluded. Native checks of the actual corrected producer
+output matched A303:P605 and A605:P605. These bounded controls do not establish
+whole-corpus visual equality~\cite{posticderegressioncontrols}.
+Figure~\ref{fig:confirmed-regression-xml} shows the corresponding XML changes.
+\input{../shared/figures/regression-xml}
+Figures~\ref{fig:chart-format-regression-native} and
+\ref{fig:row-font-regression-native} retain the corresponding native details.
+\input{../shared/figures/regression-native}
 Figure~\ref{fig:row-style-promotion} illustrates the full-width
 case~\cite{rowpromotionfix}.
 \input{figures/xml-methods/row-style-promotion}

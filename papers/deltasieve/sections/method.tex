@@ -143,6 +143,32 @@ Chart sources are inspected beyond the worksheet capture envelope. Missing
 partners, ambiguous names, user-shape dependencies and unsupported references
 retain chart capture. A conservative mode exports every chart.
 
+Capture selection, pixel detection and causal explanation supply different
+evidence. Two confirmed SheetShrink regressions illustrate the distinction.
+An empty E4 in the Enron \texttt{f12f0da6\ldots b35fc.xlsx} workbook supplied
+a source-linked chart number format on \texttt{Payoffs \& MR Analysis}.
+Removing it changed axis precision. A second case on Destatis sheet
+\texttt{21321-10}, row 605, changed the row's default font through style
+promotion and displaced the text baseline despite fixed height. Source-style
+and layout dependencies require comparison when their supported identity
+checks fail. A small changed-pixel count or a location within a chart does
+not establish harmless rendering variation.
+
+For these two cases, native captures exposed the visual differences, and
+targeted counterfactuals established their causes. Restoring E4 alone, or
+removing the newly promoted row-format attributes, recovered equality in
+the respective reference areas. The actual corrected producer outputs also
+passed bounded native reference checks. These experiments do not establish
+automatic causal attribution by DeltaSieve. Unresolved findings retain the
+label \emph{Visual review required}, and the evidence records that no
+researcher review was assigned~\cite{posticderegressioncontrols}.
+Figure~\ref{fig:confirmed-regression-xml} identifies the XML changes investigated
+by those controls.
+\input{../shared/figures/regression-xml}
+Figures~\ref{fig:chart-format-regression-native} and
+\ref{fig:row-font-regression-native} show the visual details.
+\input{../shared/figures/regression-native}
+
 Graphical objects require both package identity and native geometry. Relationship
 mapping binds an object to its actual worksheet. Supported lines include their
 stroke envelope. Zero geometric height alone cannot exclude visible ink.

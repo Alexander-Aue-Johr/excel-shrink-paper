@@ -1,0 +1,39 @@
+\begin{figure*}[t]
+\centering
+\begin{minipage}[t]{0.48\textwidth}
+\textbf{Empty format source for a chart}\par\smallskip
+\begingroup\footnotesize\ttfamily
+\begin{tabular}{@{}l@{}}
+\normalfont Original and corrected worksheet record\\
+\textcolor{green!40!black}{\detokenize{<c r="E4" s="20"/>}}\\[3pt]
+\normalfont Rejected deletion in the earlier output\\
+\textcolor{red!70!black}{\detokenize{- <c r="E4" s="20"/>}}\\[3pt]
+\normalfont Retained chart dependency excerpts\\
+\detokenize{'Payoffs & MR Analysis'!$E$4:$E$263}\\
+\detokenize{<c:numFmt formatCode="0.0000"}\\
+\detokenize{          sourceLinked="1"/>}
+\end{tabular}
+\endgroup
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+\textbf{Row default font at fixed height}\par\smallskip
+\begingroup\footnotesize\ttfamily
+\begin{tabular}{@{}l@{}}
+\normalfont Original and corrected row header\\
+\detokenize{<row r="605" ht="29.1"}\\
+\detokenize{     customHeight="1">}\\[3pt]
+\normalfont Rejected promotion attributes\\
+\textcolor{red!70!black}{\detokenize{+ s="F" customFormat="1"}}\\[3pt]
+\normalfont F denotes the promoted Arial bold 10 format\\
+\normalfont Original default font is Calibri 11
+\end{tabular}
+\endgroup
+\end{minipage}
+\caption{Abbreviated XML excerpts from the confirmed regression controls.
+Red marks the earlier unsafe edit. Green marks the empty record retained by
+the corrected producer. Unrelated attributes and cells are omitted.
+F is a schematic style identifier. Native restoration controls and checks of
+the actual corrected outputs establish the pictured mechanisms in their
+recorded reference areas.}
+\label{fig:confirmed-regression-xml}
+\end{figure*}

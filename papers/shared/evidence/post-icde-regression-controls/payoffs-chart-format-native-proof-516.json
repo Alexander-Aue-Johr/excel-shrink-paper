@@ -1,0 +1,66 @@
+{
+  "created": 1794699063.7181225,
+  "status": "native_chart_number_format_cause_confirmed",
+  "workbook": "f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+  "sheet": "Payoffs & MR Analysis",
+  "region": "A1:U128",
+  "cause": "Removed blank E4 supplies the source-linked chart Y axis number format 0.0000. Restoring E4 alone removes all pixel differences.",
+  "controls": [
+    {
+      "index": 1,
+      "corpus": "enron",
+      "name": "restore-E4",
+      "historical_findings": 1,
+      "started": 1794698953.3006952,
+      "directory": "G:\\deltasieve-work\\post-icde2027\\payoffs-chart-anchor-restore-511\\case-001",
+      "binary_sha256": "cbbdc54f2608e69ec9a96a3d4bf44df35c9d0b8b0f7d6642ed16733805b61e29",
+      "source_original_sha256": "71c00d77d2872554f3f861fab56a2479a4d568a4f246b5ac1ac14c73b6d420d9",
+      "source_candidate_sha256": "24754bf158be1bf6fb12d3956265f6257436326c088dc2a637c69995a0ad4f84",
+      "native_reference": {
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 1681104896,
+          "peak_process_committed_bytes": 431857664,
+          "cpu_user_seconds": 13.171875,
+          "cpu_kernel_seconds": 9.0625,
+          "active_processes": 0
+        }
+      },
+      "status": "fixed_candidate_regions_equal",
+      "control_report": "G:\\deltasieve-work\\post-icde2027\\payoffs-chart-anchor-restore-511\\case-001\\comparison\\reference.json",
+      "compared_regions": 1,
+      "differences": 0,
+      "researcher_reviewed": false,
+      "finished": 1794698967.364832
+    },
+    {
+      "index": 2,
+      "corpus": "enron",
+      "name": "restore-E4-F4",
+      "historical_findings": 1,
+      "started": 1794698967.3659687,
+      "directory": "G:\\deltasieve-work\\post-icde2027\\payoffs-chart-anchor-restore-511\\case-002",
+      "binary_sha256": "cbbdc54f2608e69ec9a96a3d4bf44df35c9d0b8b0f7d6642ed16733805b61e29",
+      "source_original_sha256": "71c00d77d2872554f3f861fab56a2479a4d568a4f246b5ac1ac14c73b6d420d9",
+      "source_candidate_sha256": "5847f137fa62b21c0e310eca21fbda99cbca5edb944831be4e27ee1e0f8d31b6",
+      "native_reference": {
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 1767600128,
+          "peak_process_committed_bytes": 436506624,
+          "cpu_user_seconds": 13.125,
+          "cpu_kernel_seconds": 9.390625,
+          "active_processes": 0
+        }
+      },
+      "status": "fixed_candidate_regions_equal",
+      "control_report": "G:\\deltasieve-work\\post-icde2027\\payoffs-chart-anchor-restore-511\\case-002\\comparison\\reference.json",
+      "compared_regions": 1,
+      "differences": 0,
+      "researcher_reviewed": false,
+      "finished": 1794698981.3860853
+    }
+  ],
+  "suspected_pipeline_cause": "Workbook XML sheet name is not entity-decoded before reference mapping. The chart formula uses the decoded ampersand name. Regression test pending.",
+  "researcher_reviewed": false
+}
