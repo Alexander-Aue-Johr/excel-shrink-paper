@@ -486,6 +486,28 @@ regions found nonwhite full-image differences in all 33; 31 had not previously
 been reported as pixel differences. Their causes remain review questions,
 not automatically established producer regressions~\cite{exteriorinkdevelopment}.
 
+\paragraph{Native context distinguishes clipping from lost text}
+In Enron workbook \texttt{51148e9e9c96} (filename prefix), worksheet
+\emph{DEFS}, the \texttt{A1:I54} captures had widths of 632 and 607 pixels.
+The shared pixels matched, but the original's extra strip contained 128
+nonwhite text pixels. Independent \texttt{A1:K54} and \texttt{A1:N54}
+captures reproduced each old image as an exact top-left prefix. Their larger
+common rectangles contained both old images, had identical RGBA pixels, and
+left only white exterior pixels. Thus the text was present in both partners;
+the smaller capture window had clipped it (Fig.~\ref{fig:native-context-window}).
+This is a deterministic check for this retained case, not a researcher-review
+designation or permission to ignore other nonwhite extents. The raw finding
+remains retained~\cite{nativecontextcontrol}.
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/native-context-window.png}
+\caption{Crops from wider native captures on the same pixel coordinates.
+Dashed lines mark each earlier capture's right edge. The text beyond the
+shorter edge is present in both expanded captures; no alignment or resampling
+was used in the equality check.}
+\label{fig:native-context-window}
+\end{figure}
+
 A separate Data.gov biogas diagnostic illustrates the distinction. On
 \emph{Yield Effect} in \texttt{SI7. Biogas Modeling Supplementary Information}
 (\texttt{3438e419c1e9}), removal of empty row records 98--100 under
@@ -509,6 +531,14 @@ no further slots and exited with no dirty markers or owned processes. The
 focused tests also checked separate-process exclusion and 384 successive lease
 acquisitions. This establishes the tested recovery path, not recovery without
 a durable receipt or a completed 48-hour stability demonstration~\cite{profilepathrecovery}.
+
+\paragraph{Status-reader replacement race}
+One native original-only attempt failed while its opening monitor read a
+replaced status file. The corrected reader completed 2,000 concurrent atomic
+replacements with 5,398 valid reads; a persistent access-denial control still
+failed. Eight native original-only controls, including the affected input,
+then completed full rebuilds and preserved their saved sheet inventories.
+These finite controls do not establish multi-day reliability~\cite{openingmonitorcontrols}.
 
 \paragraph{Exact-input identity and original-only controls}
 The resident add-in could not initialize on workbooks containing only chart

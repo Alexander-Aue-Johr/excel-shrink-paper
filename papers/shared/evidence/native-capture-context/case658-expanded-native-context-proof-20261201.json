@@ -1,0 +1,104 @@
+{
+  "created": 1796112393.6417253,
+  "corpus": "enron",
+  "name": "51148e9e9c96c1da028e9cf28028e5679b8919e996db3a365bf7960c087b7f0b.xlsx",
+  "original_sha256": "31d05edd20029e70cb2fcd282027b2d1f4938bc27391ae7aca0c4230044884ce",
+  "candidate_sha256": "5226d6b4070aa550d10084ec8b495bcb5cea27c63ca7ca9a316c827def717571",
+  "source_native_report": "G:\\deltasieve-work\\post-icde2027\\extent-strict-case658-retry-20261201\\case-000000\\retained\\report.json",
+  "reference_report": "G:\\deltasieve-work\\post-icde2027\\case658-extended-native-contexts-20261201\\comparison\\reference.json",
+  "reference_report_sha256": "e563b8a9f697d062cd6b62e81d2bbef2cabfb0e3a9223acc368575d87e5266a4",
+  "checks": [
+    {
+      "range": "A1:I54",
+      "dimensions": [
+        [
+          632,
+          919
+        ],
+        [
+          607,
+          919
+        ]
+      ],
+      "common_pixels_equal": true,
+      "exterior_opaque_white_or_transparent": false,
+      "original_cropped_images_preserved_as_exact_prefixes": null,
+      "expanded_common_rectangle_contains_both_original_images": false,
+      "images": [
+        {
+          "bytes": 46195,
+          "file": "reference-0-O.png",
+          "sha256": "09224ce44fd4fc63691304c42f8660d2868b9e9049f4f40d69850ac4f8226d64"
+        },
+        {
+          "bytes": 45394,
+          "file": "reference-0-SD.png",
+          "sha256": "df32679526b51297081078b788222fb4b05aadb55166ada67ac1fb3d509be790"
+        }
+      ]
+    },
+    {
+      "range": "A1:K54",
+      "dimensions": [
+        [
+          760,
+          919
+        ],
+        [
+          735,
+          919
+        ]
+      ],
+      "common_pixels_equal": true,
+      "exterior_opaque_white_or_transparent": true,
+      "original_cropped_images_preserved_as_exact_prefixes": true,
+      "expanded_common_rectangle_contains_both_original_images": true,
+      "images": [
+        {
+          "bytes": 55499,
+          "file": "reference-1-O.png",
+          "sha256": "7962aa210756e4283d93f250868043bdd8989cc7488857d82a0dd09371f730a1"
+        },
+        {
+          "bytes": 55207,
+          "file": "reference-1-SD.png",
+          "sha256": "48271bd76750b34d572acacdd50676333f85f36b62f2046975653499c006fd84"
+        }
+      ]
+    },
+    {
+      "range": "A1:N54",
+      "dimensions": [
+        [
+          952,
+          919
+        ],
+        [
+          927,
+          919
+        ]
+      ],
+      "common_pixels_equal": true,
+      "exterior_opaque_white_or_transparent": true,
+      "original_cropped_images_preserved_as_exact_prefixes": true,
+      "expanded_common_rectangle_contains_both_original_images": true,
+      "images": [
+        {
+          "bytes": 60110,
+          "file": "reference-2-O.png",
+          "sha256": "51dd689bdd855b8e712aec3b117c03d5549904101bc6d420fdc622ac151f76bf"
+        },
+        {
+          "bytes": 59400,
+          "file": "reference-2-SD.png",
+          "sha256": "b0d6a15c5dc466a0111119b902b61bdf0a4259382a0fde88231e7564c33cf20a"
+        }
+      ]
+    }
+  ],
+  "finding": "Both wider native captures contain the same foreground pixels that the shorter original capture window clipped. Old raw findings remain unchanged.",
+  "researcher_reviewed": false,
+  "automatic_pipeline_rule_applied": false,
+  "scope": "Concrete native context proof only. No generic capture-rule exemption has been implemented or admitted.",
+  "original_native_finding_reproduced_exactly": true
+}

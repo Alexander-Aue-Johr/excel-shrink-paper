@@ -288,6 +288,12 @@ paths to the durable exit receipt. Windows path components normalize separator
 spelling without weakening these identity checks. Unconfirmed exits retain
 quarantine rather than admitting another session to the same profile.
 
+The original-only control worker also uses atomically replaced status files.
+Its opening monitor permits replacement while a snapshot is read and bounds
+retries of transient access denial; persistent denial remains an infrastructure
+error. This transport handling neither repairs a workbook nor relaxes a native
+comparison~\cite{openingmonitorcontrols}.
+
 \subsection{Native image qualification}
 Native images use bounded batches of Office.js \texttt{Range.getImage()}
 requests, synchronized before consumption.
@@ -312,6 +318,14 @@ is empty. The corrected comparator retains full-image and geometry differences
 when the exact white-edge proof fails. The coverage ledger keeps older
 unproved extent exclusions open rather than promoting overlap equality to
 full-capture equality~\cite{exteriorinkdevelopment}.
+
+A separate diagnostic can test a suspected capture-window boundary by exporting
+larger native contexts at the same measured origin. Such a control is stronger
+than matching overlap alone: the old images must be exact prefixes of the new
+images, the common enlarged rectangle must contain both old images, and the
+new comparison must match with only proven white exterior pixels. Our concrete
+control below satisfies these conditions; it is not yet a general production
+exemption~\cite{nativecontextcontrol}.
 
 \subsection{Attribution after a finding}
 A native difference can originate in the transformation, calculation, capture
