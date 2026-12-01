@@ -279,6 +279,15 @@ later cropped. The renderer controls therefore compare a whole region with
 contextual parts and check seam consistency. Agreement of one seam is a local
 control, not a monolithic oracle for the workbook.
 
+\subsection{Owned native sessions}
+Each native lane owns its Excel process and exclusively leases a browser
+profile under an operating-system file lock. Reuse requires confirmed whole-job
+exit; an unlocked profile or a quiet heartbeat alone is insufficient. Recovery
+binds the owner PID and creation time, unique lease token, session and profile
+paths to the durable exit receipt. Windows path components normalize separator
+spelling without weakening these identity checks. Unconfirmed exits retain
+quarantine rather than admitting another session to the same profile.
+
 \subsection{Native image qualification}
 Native images use bounded batches of Office.js \texttt{Range.getImage()}
 requests, synchronized before consumption.
