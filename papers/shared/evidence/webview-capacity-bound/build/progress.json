@@ -1,0 +1,105 @@
+{
+  "completed": [
+    {
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "regression::targeted_comparison",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 122.20146322250366,
+      "job_counters": {
+        "peak_job_committed_bytes": 2950017024,
+        "peak_process_committed_bytes": 2900619264,
+        "cpu_user_seconds": 95.5,
+        "cpu_kernel_seconds": 13.421875,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": true,
+        "exact_job_residual_processes": [
+          {
+            "pid": 34484,
+            "birth": 1796141631.198034,
+            "name": "vctip.exe",
+            "command": [
+              "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\VCTIP.EXE"
+            ]
+          }
+        ],
+        "counters_before_termination": {
+          "peak_job_committed_bytes": 2950017024,
+          "peak_process_committed_bytes": 2900619264,
+          "cpu_user_seconds": 95.5,
+          "cpu_kernel_seconds": 13.421875,
+          "active_processes": 1
+        }
+      },
+      "log_sha256": "dd1a9bf5c1aa49492a3c1dd16beadaaf290da98373519bbff8007d62ffe0b360",
+      "passed": 262,
+      "failed": 0,
+      "ignored": 40
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "validation_study::configuration",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 10.022190809249878,
+      "job_counters": {
+        "peak_job_committed_bytes": 51630080,
+        "peak_process_committed_bytes": 46665728,
+        "cpu_user_seconds": 13.125,
+        "cpu_kernel_seconds": 1.015625,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": false
+      },
+      "log_sha256": "5553151749dd228c8791bf4e5ab7e135abfa957e2d2e9b05f18b84676a8941c4",
+      "passed": 9,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "command": [
+        "cargo",
+        "build",
+        "--release",
+        "-p",
+        "excel-shrink-cli",
+        "--bin",
+        "deltasieve",
+        "--jobs",
+        "2"
+      ],
+      "returncode": 0,
+      "seconds": 392.39887523651123,
+      "job_counters": {
+        "peak_job_committed_bytes": 2577272832,
+        "peak_process_committed_bytes": 2527825920,
+        "cpu_user_seconds": 438.546875,
+        "cpu_kernel_seconds": 9.921875,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": false
+      },
+      "log_sha256": "1fe4e58794992aed1eaae2580182e2106053c38d1d9b5e48a3c6e64cd360a4c8"
+    }
+  ]
+}

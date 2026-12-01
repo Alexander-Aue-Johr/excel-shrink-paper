@@ -662,6 +662,22 @@ restart, not demonstrated warm reuse or an invented whole-job-exit receipt.
 The forced-launcher-abort recovery path remains an explicit stability limitation
 \cite{fontsparsetail}.
 
+A bounded-allocator follow-up tested a different failure boundary: after both
+owned Excel processes started, the Rust comparison process was killed while
+its outer launcher remained alive. That launcher closed its owned job and wrote
+an exit certificate bound to both lease tokens, owner birth time and paths.
+The next comparison reused exactly those two slots, completed six equal native
+image pairs and left no dirty markers. Independent pixel decoding and direct
+registry queries checked the images and restoration of all four journals across
+the fault and recovery attempts. Two further comparison processes then shared
+four slots concurrently: four distinct live leases belonged to two process
+identities, each comparison completed six equal image pairs, and both native
+and retention jobs had zero active members afterward. The capture-selection
+and comparison sources were unchanged from the qualified empty-marker validator.
+These controls establish the tested Rust-child recovery and capacity boundaries;
+they do not establish recovery after killing the outer launcher or completion
+of the ongoing 48-hour observation~\cite{webviewcapacitybound}.
+
 \paragraph{Status-reader replacement race}
 One native original-only attempt failed while its opening monitor read a
 replaced status file. The corrected reader completed 2,000 concurrent atomic

@@ -1,0 +1,53 @@
+{
+  "status": "v58_lifecycle_controls_verified",
+  "verified": 1796142309.4463167,
+  "build_manifest_sha256": "a08c0b223ea8afa7668a3c842fec653c59cae5f1f8461c0fdd9b832315692897",
+  "binary_sha256": "1fd277078c763a70a5945cfd4c795e3e2f90d1d36a8491831d4708d3ed6302bc",
+  "capture_policy": "targeted-content-grid-v56",
+  "only_changed_build_inputs": [
+    "excel-shrink-cli\\src\\regression\\targeted_comparison\\profile_pool.rs",
+    "excel-shrink-cli\\src\\validation_study\\configuration.rs"
+  ],
+  "fault_proof_sha256": "69d111dd60a9cd4e57c86fcc3297c76ae2a0f3ce89849ef81213a3b283023037",
+  "concurrency_proof_sha256": "7c4410bf21990e7f789e0fed25c17577022b1cafb5312058459df4e2d05d9655",
+  "independent_concurrent_bundle_checks": [
+    {
+      "receipt_sha256": "8ef1c13c25d9072a2c6e82fd38ea51cf0eed57c5b4724e656d759515c126ac63",
+      "bundle_sha256": "3a41542978177c6633251aa370fce7de4ccd81ec5200d822b6fb36a933c14a1a",
+      "regions": 6
+    },
+    {
+      "receipt_sha256": "0a027ff10a0e7ee46308149b6bd53a182b5b5d484c3f615ae09e31e9687751f1",
+      "bundle_sha256": "cf095148d47250f73787eab801ec374191521e767b58aab03dc5c5b03355cf83",
+      "regions": 6
+    }
+  ],
+  "registry_readback": [
+    {
+      "journal": "G:\\deltasieve-work\\post-icde2027\\profile-capacity-v58-native-fault-20261201-r3\\fault\\resident-O-f403ef79-8952-4a5a-8c4a-c81e2d8a5e72\\session\\addin-registration-8c2df10c33d047da8611d0e52d181741.json",
+      "sha256": "32f82ea5cdc9fa344bf6b7f258a183d732c2f8d13745cab9018d805383bb2bc0",
+      "restored": true
+    },
+    {
+      "journal": "G:\\deltasieve-work\\post-icde2027\\profile-capacity-v58-native-fault-20261201-r3\\fault\\resident-SD-82528350-6f86-46d7-8f23-60635b5ed83c\\session\\addin-registration-436fc368bfbb420cb4a50cc52f399c96.json",
+      "sha256": "e09068855999a4b03424460c7e82da111bdf99c04b0c6da569e4c59591cb7c7d",
+      "restored": true
+    },
+    {
+      "journal": "G:\\deltasieve-work\\post-icde2027\\profile-capacity-v58-native-fault-20261201-r3\\recovery\\resident-O-35a2990d-87c3-4ed6-87d5-95d3afc7dece\\session\\addin-registration-037d38a40e0f4584ae82ecf27282d45d.json",
+      "sha256": "49b3169a841859680e22897302933d11a94aef0961ce1375ef8f63548ef303be",
+      "restored": true
+    },
+    {
+      "journal": "G:\\deltasieve-work\\post-icde2027\\profile-capacity-v58-native-fault-20261201-r3\\recovery\\resident-SD-204bb9a2-f7fa-4fb7-9885-c29fc3a33186\\session\\addin-registration-78261d0f76f740949884f8b2ed4156b4.json",
+      "sha256": "029205f4f013b301644b3f62979d16497ac396dba2522928e22eba692c761eca",
+      "restored": true
+    }
+  ],
+  "prior_capture_qualification_sha256": "4d5097d82de62221e5a7324c5921ded197585951da68bcf80d43c420d51f6e43",
+  "limitations": [
+    "Targeted fault/recovery and two-process controls, not a 48-hour stability proof.",
+    "Killing the outer launcher without a durable exit receipt still quarantines profiles and stops at capacity.",
+    "No corpus-output replacement or human-review label."
+  ]
+}

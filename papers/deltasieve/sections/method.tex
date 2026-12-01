@@ -314,6 +314,12 @@ binds the owner PID and creation time, unique lease token, session and profile
 paths to the durable exit receipt. Windows path components normalize separator
 spelling without weakening these identity checks. Unconfirmed exits retain
 quarantine rather than admitting another session to the same profile.
+The allocator enforces its configured capacity before creating another slot:
+by default two for one paired comparison, or two per concurrently configured
+comparison group. Active and quarantined slots both consume this budget;
+unconfirmed exits cannot silently create replacement caches up to the former
+128-slot ceiling. Invalid capacity settings stop the affected queue rather than
+becoming repeated workbook failures~\cite{webviewcapacitybound}.
 
 The original-only control worker also uses atomically replaced status files.
 Its opening monitor permits replacement while a snapshot is read and bounds
