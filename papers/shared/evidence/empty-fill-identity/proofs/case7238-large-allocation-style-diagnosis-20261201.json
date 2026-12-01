@@ -1,0 +1,42 @@
+{
+  "observed": 1796147856.534507,
+  "case_index": 7238,
+  "source_sha256": "dce9e95769729aef961d3f8bf277681e97e00c18600c8f4e8ad593a642159563",
+  "candidate_sha256": "611cb478418755127e94408d725e49bc41d61ca6bbacc36ca0537ef2450577d8",
+  "failure": "5,100,273,664-byte allocation failed inside bounded native job",
+  "system_available_ram_near_failure_bytes": 57289285632,
+  "system_available_commit_near_failure_bytes": 58197819392,
+  "largest_worksheet_xml_bytes": 1006807349,
+  "raw_sample_cells_style37": 5649,
+  "saved_sample_cells_style36": 5649,
+  "sample_scope": "First 256 KiB of sheet7; not full-sheet histogram",
+  "raw_xf37": {
+    "numFmtId": "165",
+    "fontId": "22",
+    "fillId": "0",
+    "borderId": "0",
+    "xfId": "0",
+    "applyNumberFormat": "1",
+    "applyFont": "1",
+    "applyFill": "1",
+    "applyAlignment": "1"
+  },
+  "saved_xf36": {
+    "numFmtId": "165",
+    "fontId": "22",
+    "fillId": "0",
+    "borderId": "0",
+    "xfId": "0",
+    "applyNumberFormat": "1",
+    "applyFont": "1",
+    "applyAlignment": "1"
+  },
+  "raw_base": {
+    "numFmtId": "0",
+    "fontId": "0",
+    "fillId": "0",
+    "borderId": "0"
+  },
+  "hypothesis": "applyFill=1 removed although explicit and base fillId are both zero. Need fixture and native guards before any new equivalence rule. v59 root metadata rule alone may not address this.",
+  "status": "open_investigation_no_equivalence_claim"
+}

@@ -90,6 +90,20 @@ XML. The report counts qualified parsed stylesheet versions separately from
 changed cells; a cache hit does not increment the count
 \cite{stylesheeteditormetadata}.
 
+A separate current-render qualification concerns \texttt{applyFill}. Excel uses
+this flag to control propagation of later named-style edits, so removing it is
+not a claim of future editing equivalence~\cite{openxmlapplyfill}. For a supported
+cell format whose explicit fill and referenced base both explicitly select the
+same verified empty fill zero, the analyzer excludes a true \texttt{applyFill}
+flag from the comparison-local key. The base-format identity and all other
+properties remain significant. The gate requires known stylesheet namespace
+metadata, unique attributes and exactly the empty pattern shape; painted,
+extended, foreign or mismatched-base cases retain the conservative path.
+Figure~\ref{fig:empty-fill-identity} shows the observed serialization change.
+No input XML is rewritten, and the report counts qualified parsed stylesheet
+versions rather than claiming new pixel observations~\cite{emptyfillidentity}.
+\input{figures/empty-fill-identity}
+
 A format index has no cross-package meaning. Style identity resolves fonts,
 fills, borders, number formats and base-format inheritance, so a permutation
 of format tables does not create a change at every cell. Changed shared context,

@@ -1,0 +1,88 @@
+{
+  "completed": [
+    {
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "regression::targeted_comparison",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 120.1273422241211,
+      "job_counters": {
+        "peak_job_committed_bytes": 2962300928,
+        "peak_process_committed_bytes": 2916532224,
+        "cpu_user_seconds": 92.046875,
+        "cpu_kernel_seconds": 13.0625,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": false
+      },
+      "log_sha256": "d253782ff2d5c1548040cc0bcbbdd270fc20c510efaf124f822e5aa48b0ff815",
+      "passed": 270,
+      "failed": 0,
+      "ignored": 40
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "validation_report::tests",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 4.009553670883179,
+      "job_counters": {
+        "peak_job_committed_bytes": 51306496,
+        "peak_process_committed_bytes": 46714880,
+        "cpu_user_seconds": 0.671875,
+        "cpu_kernel_seconds": 0.75,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": false
+      },
+      "log_sha256": "4ca7d75d76319bbbce3a32604857aac8c133eea141024d862338b83abd1fa006",
+      "passed": 22,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "command": [
+        "cargo",
+        "build",
+        "--release",
+        "-p",
+        "excel-shrink-cli",
+        "--bin",
+        "deltasieve",
+        "--jobs",
+        "2"
+      ],
+      "returncode": 0,
+      "seconds": 430.355614900589,
+      "job_counters": {
+        "peak_job_committed_bytes": 2561449984,
+        "peak_process_committed_bytes": 2511310848,
+        "cpu_user_seconds": 444.1875,
+        "cpu_kernel_seconds": 10.265625,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": false
+      },
+      "log_sha256": "dd4cc794a18bfdec0bac28503c49ddfb72f2ef641cbf1921591d442b43c5be93"
+    }
+  ]
+}

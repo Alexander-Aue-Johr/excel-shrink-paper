@@ -1,0 +1,27 @@
+\begin{figure}[t]
+\centering
+\begingroup\footnotesize\ttfamily
+\begin{tabular}{@{}l@{}}
+\normalfont Cell XF 37 before Excel save, abbreviated\\
+\detokenize{<xf fillId="0" xfId="0"}\\
+\textcolor{blue!60!black}{\detokenize{    applyFill="1">}}\\
+\detokenize{  <alignment horizontal="center"/>}\\
+\detokenize{</xf>}\\[3pt]
+\normalfont Saved XF 36 has the same remaining properties\\
+\detokenize{<xf fillId="0" xfId="0">}\\
+\detokenize{  <alignment horizontal="center"/>}\\
+\detokenize{</xf>}\\[3pt]
+\normalfont Referenced base XF 0, abbreviated\\
+\detokenize{<xf fillId="0"/>}\\
+\normalfont Fill 0, unchanged\\
+\detokenize{<fill>}\\
+\detokenize{  <patternFill patternType="none"/>}\\
+\detokenize{</fill>}
+\end{tabular}
+\endgroup
+\caption{NFRL stylesheet excerpts. Unchanged number-format, font and border
+attributes are omitted. The blue attribute disappears on Excel save while both
+the cell and its base still use the same empty fill. The qualification affects
+only current-render identity; later named-style edits can distinguish the flag.}
+\label{fig:empty-fill-identity}
+\end{figure}

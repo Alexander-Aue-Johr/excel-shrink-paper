@@ -1,0 +1,1917 @@
+{
+  "status": "guard_controls_verified_with_additional_chart_finding_retained",
+  "verified": 1796150951.6842947,
+  "manifest_sha256": "579c273d01ce44436e25556357caf7a5bbaa708e99cfe24fc4443fe772907dad",
+  "binary_sha256": "e4978ed1c8ec7443163eb41442f1615402ba4679925aa152b258122a3f6883ad",
+  "changed_sources": [
+    "excel-shrink-cli\\src\\regression\\targeted_comparison\\conditional_formatting\\inventory_audit.rs",
+    "excel-shrink-cli\\src\\regression\\targeted_comparison\\conditional_formatting\\tests.rs",
+    "excel-shrink-cli\\src\\regression\\targeted_comparison\\content_bounds.rs",
+    "excel-shrink-cli\\src\\regression\\targeted_comparison\\heights.rs",
+    "excel-shrink-cli\\src\\regression\\targeted_comparison\\layout_candidates.rs",
+    "excel-shrink-cli\\src\\regression\\targeted_comparison\\selection_inspection.rs",
+    "excel-shrink-cli\\src\\regression\\targeted_comparison\\snapshot_cache.rs",
+    "excel-shrink-cli\\src\\regression\\targeted_comparison\\style_identity\\editor_metadata.rs",
+    "excel-shrink-cli\\src\\regression\\targeted_comparison\\style_identity\\empty_fill.rs",
+    "excel-shrink-cli\\src\\regression\\targeted_comparison\\style_identity.rs",
+    "excel-shrink-cli\\src\\regression\\targeted_comparison\\xml_changes.rs",
+    "excel-shrink-cli\\src\\regression\\targeted_comparison.rs"
+  ],
+  "native_asset_files_unchanged_from_v58": 218,
+  "native_asset_map_sha256": "bbc6d69d513646b51089a3021f1b980c8884634f36a8956241fc59398e4538f4",
+  "controls": [
+    {
+      "index": 992011,
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992011\\receipt.json",
+      "receipt_sha256": "d86674a489f2fd1dd312b508c7b4c03b7cd993a083def948ebb2efb1ee70e881",
+      "report_sha256": "4386024b6444aae4d269d166bf86c4937824f010e6943674cd1dbcf7403213fa",
+      "bundle_sha256": "78f24c04d5c3d7273bcebf136971a6c71b9e8354b982935b906938d59ac771b1",
+      "original_sha256": "3736c606891c68f4a61c5f2959a8efd3ef03546fe27b4bf7bd3327dcfb96a236",
+      "candidate_sha256": "5d217fb6bbeab217db36fe21bee6a0147e9949cf7b98cb15ae71d176511f087f",
+      "status": "completed_no_differences",
+      "observations": [
+        {
+          "sheet": "Loaded_Constant_Speed_Regulated",
+          "region": "A1:P56",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1179,
+              1121
+            ],
+            [
+              1179,
+              1121
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        }
+      ],
+      "elapsed_seconds": 112.8551344871521,
+      "native_job_counters": {
+        "peak_job_committed_bytes": 1761824768,
+        "peak_process_committed_bytes": 507314176,
+        "cpu_user_seconds": 85.78125,
+        "cpu_kernel_seconds": 26.5625,
+        "active_processes": 0
+      },
+      "transitions": [
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992011\\comparison\\original.xlsx",
+          "before_file": "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Wave_Gen_Phase 2_Test_Summary_with_Data_3736c606891c.xlsx",
+          "change_count": 1577,
+          "changes_file": "xml-changes/fe27477334bf196f1cb82abaf97eff670db4523b1dc074574b8567c0dfbeacd1.jsonl.gz",
+          "label": "original opening/saving control",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 1,
+            "differences": 15,
+            "read_snapshots": 17402,
+            "total": 17437,
+            "write_evidence": 3
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\all-corpus-escaped-sheet-name-fix-528\\datagov\\optimized\\Wave_Gen_Phase 2_Test_Summary_with_Data_3736c606891c.xlsx",
+          "before_file": "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Wave_Gen_Phase 2_Test_Summary_with_Data_3736c606891c.xlsx",
+          "change_count": 755,
+          "changes_file": "xml-changes/f1274bea2f82270475a78e80a2d51e0d2f7276a6465bc5773f921257a1499aaf.jsonl.gz",
+          "label": "default input versus original input",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 1,
+            "differences": 51,
+            "read_snapshots": 7036,
+            "total": 7112,
+            "write_evidence": 6
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992011\\comparison\\default.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\all-corpus-escaped-sheet-name-fix-528\\datagov\\optimized\\Wave_Gen_Phase 2_Test_Summary_with_Data_3736c606891c.xlsx",
+          "change_count": 835,
+          "changes_file": "xml-changes/cbcfb83fb64b67b9e25f7b6feaf6e4817b81d30b36be075d75450731a3f7f700.jsonl.gz",
+          "label": "default opening/saving control",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 23,
+            "read_snapshots": 10211,
+            "total": 10259,
+            "write_evidence": 7
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992011\\comparison\\OR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992011\\comparison\\original.xlsx",
+          "change_count": 555,
+          "changes_file": "xml-changes/b52a06374e602300bd4dcfff3ed7b9c5e9c2054ba3f423064a19b8876e309c2a.jsonl.gz",
+          "label": "O in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 22,
+            "read_snapshots": 10387,
+            "total": 10419,
+            "write_evidence": 1
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992011\\comparison\\SDR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992011\\comparison\\default.xlsx",
+          "change_count": 555,
+          "changes_file": "xml-changes/b52a06374e602300bd4dcfff3ed7b9c5e9c2054ba3f423064a19b8876e309c2a.jsonl.gz",
+          "label": "SD in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 24,
+            "read_snapshots": 6853,
+            "total": 7140,
+            "write_evidence": 2
+          }
+        }
+      ],
+      "xml_snapshot_statistics": {
+        "elapsed_ms": 51943,
+        "parsed_versions": 6,
+        "reads": 14,
+        "reused_versions": 8,
+        "stylesheet_editor_metadata_qualifications": {
+          "redundant_empty_fill_apply_flag": 2,
+          "stylesheet_xr_editor_namespace": 4,
+          "unused_stylesheet_x16r2_namespace": 4
+        }
+      }
+    },
+    {
+      "index": 992012,
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992012\\receipt.json",
+      "receipt_sha256": "d59ea12eeaf759cb144a3db3950139aebd29e1be855e83238a6bff3f7181523e",
+      "report_sha256": "fa981b711786e4c13ab76b07f53bdab2a22ef3ab872e19e5d53c91b29349ccd8",
+      "bundle_sha256": "fc7c5d9ccf84a25c6b17efaefd82178b84f2b89e48d9cbf5a46668f5409ee2e6",
+      "original_sha256": "3736c606891c68f4a61c5f2959a8efd3ef03546fe27b4bf7bd3327dcfb96a236",
+      "candidate_sha256": "2ed778ac391f819b53762b88581efbdc53bb8fcfb3e4152ce59f6e9f4ac703f4",
+      "status": "completed_with_findings",
+      "observations": [
+        {
+          "sheet": "Loaded_Constant_Speed_Regulated",
+          "region": "A1:P56",
+          "pixels_differ": true,
+          "image_dimensions": [
+            [
+              1179,
+              1121
+            ],
+            [
+              1179,
+              1121
+            ]
+          ],
+          "raw_pixels_or_extent_differ": true,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        }
+      ],
+      "elapsed_seconds": 110.66830348968506,
+      "native_job_counters": {
+        "peak_job_committed_bytes": 1861955584,
+        "peak_process_committed_bytes": 523145216,
+        "cpu_user_seconds": 85.859375,
+        "cpu_kernel_seconds": 25.53125,
+        "active_processes": 0
+      },
+      "transitions": [
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992012\\comparison\\original.xlsx",
+          "before_file": "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Wave_Gen_Phase 2_Test_Summary_with_Data_3736c606891c.xlsx",
+          "change_count": 1577,
+          "changes_file": "xml-changes/fe27477334bf196f1cb82abaf97eff670db4523b1dc074574b8567c0dfbeacd1.jsonl.gz",
+          "label": "original opening/saving control",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 2,
+            "differences": 20,
+            "read_snapshots": 15386,
+            "total": 15425,
+            "write_evidence": 4
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\style-editor-metadata-v59-negative-inputs-20261201\\wave-visible-B4-negative.xlsx",
+          "before_file": "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Wave_Gen_Phase 2_Test_Summary_with_Data_3736c606891c.xlsx",
+          "change_count": 756,
+          "changes_file": "xml-changes/3b68e85cd2532ac386f6fe7bd4ad68cfc3666a8405d530c790491649be4f0483.jsonl.gz",
+          "label": "default input versus original input",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 22,
+            "read_snapshots": 7685,
+            "total": 8008,
+            "write_evidence": 2
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992012\\comparison\\default.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\style-editor-metadata-v59-negative-inputs-20261201\\wave-visible-B4-negative.xlsx",
+          "change_count": 835,
+          "changes_file": "xml-changes/cbcfb83fb64b67b9e25f7b6feaf6e4817b81d30b36be075d75450731a3f7f700.jsonl.gz",
+          "label": "default opening/saving control",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 10,
+            "read_snapshots": 6202,
+            "total": 6323,
+            "write_evidence": 19
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992012\\comparison\\OR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992012\\comparison\\original.xlsx",
+          "change_count": 555,
+          "changes_file": "xml-changes/b52a06374e602300bd4dcfff3ed7b9c5e9c2054ba3f423064a19b8876e309c2a.jsonl.gz",
+          "label": "O in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 11,
+            "read_snapshots": 7551,
+            "total": 7570,
+            "write_evidence": 1
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992012\\comparison\\SDR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992012\\comparison\\default.xlsx",
+          "change_count": 561,
+          "changes_file": "xml-changes/7553ee1e61c5e2c5f40faffe3c0fd7b242fbd9e0761a25157b53b34258b7fe36.jsonl.gz",
+          "label": "SD in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 34,
+            "read_snapshots": 8687,
+            "total": 8736,
+            "write_evidence": 1
+          }
+        }
+      ],
+      "xml_snapshot_statistics": {
+        "elapsed_ms": 45562,
+        "parsed_versions": 6,
+        "reads": 14,
+        "reused_versions": 8,
+        "stylesheet_editor_metadata_qualifications": {
+          "redundant_empty_fill_apply_flag": 2,
+          "stylesheet_xr_editor_namespace": 4,
+          "unused_stylesheet_x16r2_namespace": 4
+        }
+      }
+    },
+    {
+      "index": 992013,
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992013\\receipt.json",
+      "receipt_sha256": "ec10675b3d1316baf1afceb5465bc42a7f07e119402336a6a8734b65ff6d9004",
+      "report_sha256": "d9329230500d0c5444b0697a2903b6c512d211927d569a7babb944a140699e11",
+      "bundle_sha256": "f7ea450275cf4235a9c17855a2fdba560ca6a7517ac0c91c987f7f0f96a08822",
+      "original_sha256": "71c00d77d2872554f3f861fab56a2479a4d568a4f246b5ac1ac14c73b6d420d9",
+      "candidate_sha256": "4e9807a5b88d69fda04be15646e4a00b71b0b419f834ad7cfa63a4010e4de843",
+      "status": "completed_with_findings",
+      "observations": [
+        {
+          "sheet": "Gas Analysis",
+          "region": "A1:AV128",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              3073,
+              2177
+            ],
+            [
+              3073,
+              2177
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Gas Analysis",
+          "region": "Q129:AV210",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              2049,
+              1395
+            ],
+            [
+              2049,
+              1395
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "JD Analysis",
+          "region": "A1:I267",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              588,
+              4540
+            ],
+            [
+              588,
+              4540
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Oil Analysis",
+          "region": "A1:AW128",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              3137,
+              2177
+            ],
+            [
+              3137,
+              2177
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Oil Analysis",
+          "region": "Q129:AV210",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              2049,
+              1395
+            ],
+            [
+              2049,
+              1395
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Payoffs & MR Analysis",
+          "region": "A129:P264",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              896,
+              2313
+            ],
+            [
+              896,
+              2313
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Payoffs & MR Analysis",
+          "region": "A1:U128",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1216,
+              2179
+            ],
+            [
+              1216,
+              2179
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Payoffs & MR Analysis",
+          "region": "Chart 2",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              650,
+              346
+            ],
+            [
+              650,
+              346
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "sigF(T) plot",
+          "region": "sigF(T) plot",
+          "pixels_differ": true,
+          "image_dimensions": [
+            [
+              966,
+              590
+            ],
+            [
+              976,
+              637
+            ]
+          ],
+          "raw_pixels_or_extent_differ": true,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        }
+      ],
+      "elapsed_seconds": 54.16892886161804,
+      "native_job_counters": {
+        "peak_job_committed_bytes": 1732009984,
+        "peak_process_committed_bytes": 457957376,
+        "cpu_user_seconds": 24.40625,
+        "cpu_kernel_seconds": 19.546875,
+        "active_processes": 0
+      },
+      "transitions": [
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992013\\comparison\\original.xlsx",
+          "before_file": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+          "change_count": 423,
+          "changes_file": "xml-changes/677fe98e42faf878627b1f69cc38ecba13e162943a92084117d258ec85d68a3a.jsonl.gz",
+          "label": "original opening/saving control",
+          "skipped_outside_content_cell_changes": {
+            "Payoffs & MR Analysis": 33
+          },
+          "timings_ms": {
+            "attribution": 1,
+            "differences": 4,
+            "read_snapshots": 203,
+            "total": 223,
+            "write_evidence": 4
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\font-usage-v55-producer-qualification-20261201\\optimized\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+          "before_file": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+          "change_count": 9621,
+          "changes_file": "xml-changes/e1a5af690ad1bc8812e60cd97753097402f45842de171b48fb18ecb5fa32986f.jsonl.gz",
+          "label": "default input versus original input",
+          "skipped_outside_content_cell_changes": {
+            "JD Analysis": 23844,
+            "Payoffs & MR Analysis": 15414
+          },
+          "timings_ms": {
+            "attribution": 9,
+            "differences": 20,
+            "read_snapshots": 57,
+            "total": 109,
+            "write_evidence": 7
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992013\\comparison\\default.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\font-usage-v55-producer-qualification-20261201\\optimized\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+          "change_count": 410,
+          "changes_file": "xml-changes/96bc7f8cb6a9683781c64a6a8975e0ab07ae0c4e5b7e0a817338a551c540e49f.jsonl.gz",
+          "label": "default opening/saving control",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 1,
+            "read_snapshots": 49,
+            "total": 70,
+            "write_evidence": 6
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992013\\comparison\\OR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992013\\comparison\\original.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "O in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 4,
+            "read_snapshots": 135,
+            "total": 154,
+            "write_evidence": 3
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992013\\comparison\\SDR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992013\\comparison\\default.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "SD in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 0,
+            "read_snapshots": 55,
+            "total": 81,
+            "write_evidence": 7
+          }
+        }
+      ],
+      "xml_snapshot_statistics": {
+        "elapsed_ms": 497,
+        "parsed_versions": 6,
+        "reads": 14,
+        "reused_versions": 8,
+        "stylesheet_editor_metadata_qualifications": {
+          "redundant_empty_fill_apply_flag": 2,
+          "stylesheet_xr_editor_namespace": 6,
+          "unused_stylesheet_x16r2_namespace": 6
+        }
+      }
+    },
+    {
+      "index": 992014,
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992014\\receipt.json",
+      "receipt_sha256": "ff42baba811f870e982dceb2e68b0e10ef8288ff1da0652a5499d0c2e4f0a1da",
+      "report_sha256": "58961aa09a78b370a0384da5eb7f504d02c9c191acebe49fdeec702376bdb124",
+      "bundle_sha256": "d6c04cab54425773d4ee19a1b62272f679e4ddd3ed9db2a620cd9e43db4b9b21",
+      "original_sha256": "71c00d77d2872554f3f861fab56a2479a4d568a4f246b5ac1ac14c73b6d420d9",
+      "candidate_sha256": "650275ef02cbd525c6ac21cf188cb295f586e5545e43d5da4ca75ca82f8bd893",
+      "status": "completed_with_findings",
+      "observations": [
+        {
+          "sheet": "Gas Analysis",
+          "region": "A1:AV128",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              3073,
+              2177
+            ],
+            [
+              3073,
+              2177
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Gas Analysis",
+          "region": "Q129:AV210",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              2049,
+              1395
+            ],
+            [
+              2049,
+              1395
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "JD Analysis",
+          "region": "A1:I267",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              588,
+              4540
+            ],
+            [
+              588,
+              4540
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Oil Analysis",
+          "region": "A1:AW128",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              3137,
+              2177
+            ],
+            [
+              3137,
+              2177
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Oil Analysis",
+          "region": "Q129:AV210",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              2049,
+              1395
+            ],
+            [
+              2049,
+              1395
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Payoffs & MR Analysis",
+          "region": "A129:P264",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              896,
+              2313
+            ],
+            [
+              896,
+              2313
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Payoffs & MR Analysis",
+          "region": "A1:U128",
+          "pixels_differ": true,
+          "image_dimensions": [
+            [
+              1216,
+              2179
+            ],
+            [
+              1216,
+              2179
+            ]
+          ],
+          "raw_pixels_or_extent_differ": true,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Payoffs & MR Analysis",
+          "region": "Chart 2",
+          "pixels_differ": true,
+          "image_dimensions": [
+            [
+              650,
+              346
+            ],
+            [
+              650,
+              346
+            ]
+          ],
+          "raw_pixels_or_extent_differ": true,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "sigF(T) plot",
+          "region": "sigF(T) plot",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              966,
+              590
+            ],
+            [
+              966,
+              590
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        }
+      ],
+      "elapsed_seconds": 50.12217140197754,
+      "native_job_counters": {
+        "peak_job_committed_bytes": 1731796992,
+        "peak_process_committed_bytes": 476446720,
+        "cpu_user_seconds": 23.546875,
+        "cpu_kernel_seconds": 20.6875,
+        "active_processes": 0
+      },
+      "transitions": [
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992014\\comparison\\original.xlsx",
+          "before_file": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+          "change_count": 423,
+          "changes_file": "xml-changes/677fe98e42faf878627b1f69cc38ecba13e162943a92084117d258ec85d68a3a.jsonl.gz",
+          "label": "original opening/saving control",
+          "skipped_outside_content_cell_changes": {
+            "Payoffs & MR Analysis": 33
+          },
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 5,
+            "read_snapshots": 208,
+            "total": 226,
+            "write_evidence": 2
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\style-editor-metadata-v59-negative-inputs-20261201\\enron-missing-E4-format-negative.xlsx",
+          "before_file": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+          "change_count": 9622,
+          "changes_file": "xml-changes/5f01e70f671bc62baf7b35e17a290b63ca0413ad2be4b66bbc53b1a7f30c779e.jsonl.gz",
+          "label": "default input versus original input",
+          "skipped_outside_content_cell_changes": {
+            "JD Analysis": 23844,
+            "Payoffs & MR Analysis": 15414
+          },
+          "timings_ms": {
+            "attribution": 12,
+            "differences": 30,
+            "read_snapshots": 45,
+            "total": 107,
+            "write_evidence": 11
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992014\\comparison\\default.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\style-editor-metadata-v59-negative-inputs-20261201\\enron-missing-E4-format-negative.xlsx",
+          "change_count": 410,
+          "changes_file": "xml-changes/96bc7f8cb6a9683781c64a6a8975e0ab07ae0c4e5b7e0a817338a551c540e49f.jsonl.gz",
+          "label": "default opening/saving control",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 3,
+            "read_snapshots": 64,
+            "total": 86,
+            "write_evidence": 2
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992014\\comparison\\OR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992014\\comparison\\original.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "O in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 4,
+            "read_snapshots": 146,
+            "total": 162,
+            "write_evidence": 3
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992014\\comparison\\SDR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992014\\comparison\\default.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "SD in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 0,
+            "read_snapshots": 46,
+            "total": 62,
+            "write_evidence": 6
+          }
+        }
+      ],
+      "xml_snapshot_statistics": {
+        "elapsed_ms": 508,
+        "parsed_versions": 6,
+        "reads": 14,
+        "reused_versions": 8,
+        "stylesheet_editor_metadata_qualifications": {
+          "redundant_empty_fill_apply_flag": 2,
+          "stylesheet_xr_editor_namespace": 6,
+          "unused_stylesheet_x16r2_namespace": 6
+        }
+      }
+    },
+    {
+      "index": 992015,
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992015\\receipt.json",
+      "receipt_sha256": "294a3204443e20e20845a46e0a264077fa0051ce846659cbd6ebfd85ada54668",
+      "report_sha256": "f465ab704d4048386a0e73bd4c147f3f04af5e5241a6e970047334f235d01f5d",
+      "bundle_sha256": "d5d690721be2dfd306e5a2c047d5bc5f4aa9c6c5c855a58b55d9b10a79a119db",
+      "original_sha256": "2ceed7b272c1ebee396c2d35cf6e65d27d1f33af6de2793da0403a4d0c70f89a",
+      "candidate_sha256": "ba07e9aec91217dcff1719606b4d42d6e17f2e49a49de420b08733c92f8c0c95",
+      "status": "completed_no_differences",
+      "observations": [
+        {
+          "sheet": "21321-08",
+          "region": "A1:P353",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1590,
+              7315
+            ],
+            [
+              1590,
+              7315
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "21321-09",
+          "region": "A385:P512",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1722,
+              2201
+            ],
+            [
+              1722,
+              2201
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "21321-10",
+          "region": "A1:P302",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1738,
+              6148
+            ],
+            [
+              1738,
+              6148
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "21321-10",
+          "region": "A303:P605",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1738,
+              6187
+            ],
+            [
+              1738,
+              6187
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "21321-13",
+          "region": "A1:P128",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1518,
+              2668
+            ],
+            [
+              1518,
+              2668
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "21321-18",
+          "region": "A1:P33",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1965,
+              819
+            ],
+            [
+              1965,
+              819
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Erl\u00c3\u00a4uterung zu CSV-Tabellen",
+          "region": "A1:M36",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1078,
+              1179
+            ],
+            [
+              1078,
+              1179
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Impressum",
+          "region": "A1:D24",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              348,
+              462
+            ],
+            [
+              348,
+              462
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Informationen zur Statistik",
+          "region": "A1:T67",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              805,
+              3069
+            ],
+            [
+              805,
+              3069
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "csv-21321-07",
+          "region": "A1:L91",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              2022,
+              1821
+            ],
+            [
+              2022,
+              1821
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "csv-21321-17",
+          "region": "A513:P557",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1948,
+              901
+            ],
+            [
+              1948,
+              901
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        }
+      ],
+      "elapsed_seconds": 62.26384449005127,
+      "native_job_counters": {
+        "peak_job_committed_bytes": 1843945472,
+        "peak_process_committed_bytes": 519098368,
+        "cpu_user_seconds": 36.421875,
+        "cpu_kernel_seconds": 22.546875,
+        "active_processes": 0
+      },
+      "transitions": [
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992015\\comparison\\original.xlsx",
+          "before_file": "\\\\?\\V:\\excel-shrink-paper\\external\\excel-shrink-rust\\.tmp\\validation-temp\\profile-study-20261109\\originals\\statistischer-bericht-pruefungen-2110420237005.xlsx",
+          "change_count": 284318,
+          "changes_file": "xml-changes/311bb325dac038627f489916816c4a34929ba3c1372be2fe05d466adda388e96.jsonl.gz",
+          "label": "original opening/saving control",
+          "skipped_outside_content_cell_changes": {
+            "21321-11": 32,
+            "21321-15": 54,
+            "21321-18": 2,
+            "Erl\u00c3\u00a4uterung zu CSV-Tabellen": 16370,
+            "Impressum": 15,
+            "Inhalts\u00c3\u00bcbersicht": 8,
+            "csv-21321-12": 1,
+            "csv-21321-14": 27
+          },
+          "timings_ms": {
+            "attribution": 413,
+            "differences": 1679,
+            "read_snapshots": 2027,
+            "total": 5859,
+            "write_evidence": 1205
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\font-usage-v55-producer-qualification-20261201\\optimized\\statistischer-bericht-pruefungen-2110420237005.xlsx",
+          "before_file": "\\\\?\\V:\\excel-shrink-paper\\external\\excel-shrink-rust\\.tmp\\validation-temp\\profile-study-20261109\\originals\\statistischer-bericht-pruefungen-2110420237005.xlsx",
+          "change_count": 953,
+          "changes_file": "xml-changes/c1ce932d883a2a439c5acfc882a1669e0e853fadb26ba327da2f2e46f48e79c8.jsonl.gz",
+          "label": "default input versus original input",
+          "skipped_outside_content_cell_changes": {
+            "21321-18": 2,
+            "Impressum": 11,
+            "Inhalts\u00c3\u00bcbersicht": 8,
+            "csv-21321-12": 1,
+            "csv-21321-14": 26
+          },
+          "timings_ms": {
+            "attribution": 1,
+            "differences": 16,
+            "read_snapshots": 600,
+            "total": 628,
+            "write_evidence": 3
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992015\\comparison\\default.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\font-usage-v55-producer-qualification-20261201\\optimized\\statistischer-bericht-pruefungen-2110420237005.xlsx",
+          "change_count": 283366,
+          "changes_file": "xml-changes/cb693a6c7d2541b95866d71fa6983d1f6ca6630e741563358dd5af08cf6c6ab0.jsonl.gz",
+          "label": "default opening/saving control",
+          "skipped_outside_content_cell_changes": {
+            "21321-11": 32,
+            "21321-15": 54,
+            "Erl\u00c3\u00a4uterung zu CSV-Tabellen": 16370,
+            "Impressum": 4,
+            "csv-21321-14": 1
+          },
+          "timings_ms": {
+            "attribution": 415,
+            "differences": 552,
+            "read_snapshots": 488,
+            "total": 2895,
+            "write_evidence": 1431
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992015\\comparison\\OR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992015\\comparison\\original.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "O in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 1,
+            "read_snapshots": 913,
+            "total": 940,
+            "write_evidence": 2
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992015\\comparison\\SDR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992015\\comparison\\default.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "SD in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 1,
+            "read_snapshots": 1526,
+            "total": 1557,
+            "write_evidence": 2
+          }
+        }
+      ],
+      "xml_snapshot_statistics": {
+        "elapsed_ms": 5555,
+        "parsed_versions": 6,
+        "reads": 14,
+        "reused_versions": 8,
+        "stylesheet_editor_metadata_qualifications": {
+          "redundant_empty_fill_apply_flag": 6,
+          "stylesheet_xr_editor_namespace": 6,
+          "unused_stylesheet_x16r2_namespace": 6
+        }
+      }
+    },
+    {
+      "index": 992016,
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992016\\receipt.json",
+      "receipt_sha256": "36fed8b38f1c58151d49567a1759760db2066ca31e660c9fbe16c2a3a0cf0f8b",
+      "report_sha256": "581006a22cba0be1c979ca48c144d8e58e0149a58653a514bf93216bffc1045d",
+      "bundle_sha256": "62d5f80a1f6acc7c70267f3ba4c880406a4dcb413fa2b5d864e78d45b42bf11d",
+      "original_sha256": "7672f17794fec594b9803dca8d7e56ad80ce621decd229c48e447f60cf8b3ec0",
+      "candidate_sha256": "f62cad1cc8aded05714dd5e4cdc9b64acd32ec3cf3f6151db1b6c4531251a31b",
+      "status": "completed_with_findings",
+      "observations": [
+        {
+          "sheet": "Data",
+          "region": "A1:B3",
+          "pixels_differ": true,
+          "image_dimensions": [
+            [
+              253,
+              61
+            ],
+            [
+              253,
+              61
+            ]
+          ],
+          "raw_pixels_or_extent_differ": true,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        }
+      ],
+      "elapsed_seconds": 32.14037871360779,
+      "native_job_counters": {
+        "peak_job_committed_bytes": 1642819584,
+        "peak_process_committed_bytes": 461520896,
+        "cpu_user_seconds": 17.28125,
+        "cpu_kernel_seconds": 13.703125,
+        "active_processes": 0
+      },
+      "transitions": [
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992016\\comparison\\original.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v60-native-fixture-inputs-20261201\\original.xlsx",
+          "change_count": 5,
+          "changes_file": "xml-changes/76d9558458fffe2b92a44e72f76d171457ec07bd227fb8dc98f9f65cbb89c093.jsonl.gz",
+          "label": "original opening/saving control",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 4,
+            "read_snapshots": 6,
+            "total": 25,
+            "write_evidence": 2
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v60-native-fixture-inputs-20261201\\paint-negative.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v60-native-fixture-inputs-20261201\\original.xlsx",
+          "change_count": 3,
+          "changes_file": "xml-changes/b89c8d666e7d1314356325432e73810cbb2fd4d261b193c6a1598a920a7ce339.jsonl.gz",
+          "label": "default input versus original input",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 5,
+            "read_snapshots": 5,
+            "total": 25,
+            "write_evidence": 2
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992016\\comparison\\default.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v60-native-fixture-inputs-20261201\\paint-negative.xlsx",
+          "change_count": 7,
+          "changes_file": "xml-changes/b5f22bd5bd7e903751afbfccea631ed9b456d93ef5dab6137e5dad40c6b0bcbf.jsonl.gz",
+          "label": "default opening/saving control",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 6,
+            "read_snapshots": 3,
+            "total": 21,
+            "write_evidence": 2
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992016\\comparison\\OR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992016\\comparison\\original.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "O in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 0,
+            "read_snapshots": 4,
+            "total": 37,
+            "write_evidence": 2
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992016\\comparison\\SDR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992016\\comparison\\default.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "SD in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 0,
+            "read_snapshots": 2,
+            "total": 9,
+            "write_evidence": 2
+          }
+        }
+      ],
+      "xml_snapshot_statistics": {
+        "elapsed_ms": 19,
+        "parsed_versions": 6,
+        "reads": 14,
+        "reused_versions": 8,
+        "stylesheet_editor_metadata_qualifications": {
+          "redundant_empty_fill_apply_flag": 1,
+          "stylesheet_xr_editor_namespace": 6,
+          "unused_stylesheet_x16r2_namespace": 6
+        }
+      }
+    },
+    {
+      "index": 992017,
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992017\\receipt.json",
+      "receipt_sha256": "9a156c1dd8099bfbea8351d3399f29224a76e8a9f9324c58980375eae8b55295",
+      "report_sha256": "0e30e3a80fce986a0fea1050899c3bac65b891847e0e68c4180b0604026f6e5e",
+      "bundle_sha256": "308ebaef306fc878eb3cbe02a6af1f576d699af9e548e25e90cf4f2c4391b251",
+      "original_sha256": "dce9e95769729aef961d3f8bf277681e97e00c18600c8f4e8ad593a642159563",
+      "candidate_sha256": "611cb478418755127e94408d725e49bc41d61ca6bbacc36ca0537ef2450577d8",
+      "status": "completed_no_differences",
+      "observations": [
+        {
+          "sheet": "Info",
+          "region": "A1:C8",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              551,
+              369
+            ],
+            [
+              551,
+              369
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Instrumentation Layout",
+          "region": "A129:P384",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1020,
+              5121
+            ],
+            [
+              1020,
+              5121
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Instrumentation Layout",
+          "region": "A1:U128",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1601,
+              2566
+            ],
+            [
+              1413,
+              2566
+            ]
+          ],
+          "raw_pixels_or_extent_differ": true,
+          "independent_blank_margin_proof": {
+            "identical_common_prefix": true,
+            "same_measured_origin_and_core": true,
+            "common_width_pixels": 1413,
+            "exterior_nonwhite_pixels": [
+              0,
+              0
+            ]
+          },
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Instrumentation Layout",
+          "region": "A513:U640",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1601,
+              2581
+            ],
+            [
+              1413,
+              2581
+            ]
+          ],
+          "raw_pixels_or_extent_differ": true,
+          "independent_blank_margin_proof": {
+            "identical_common_prefix": true,
+            "same_measured_origin_and_core": true,
+            "common_width_pixels": 1413,
+            "exterior_nonwhite_pixels": [
+              0,
+              0
+            ]
+          },
+          "native_geometry_differs": false
+        }
+      ],
+      "elapsed_seconds": 754.6189975738525,
+      "native_job_counters": {
+        "peak_job_committed_bytes": 3762114560,
+        "peak_process_committed_bytes": 1277595648,
+        "cpu_user_seconds": 587.671875,
+        "cpu_kernel_seconds": 126.078125,
+        "active_processes": 0
+      },
+      "transitions": [
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992017\\comparison\\original.xlsx",
+          "before_file": "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\NFRL_CompositeFloorTest_No2_DataSet_dce9e9576972.xlsx",
+          "change_count": 6,
+          "changes_file": "xml-changes/25414684ad89fd7645cca0c3f2159febab7fd58297079df4d15af636ae70c2ed.jsonl.gz",
+          "label": "original opening/saving control",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 70,
+            "read_snapshots": 137684,
+            "total": 137765,
+            "write_evidence": 3
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\all-corpus-escaped-sheet-name-fix-528\\datagov\\optimized\\NFRL_CompositeFloorTest_No2_DataSet_dce9e9576972.xlsx",
+          "before_file": "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\NFRL_CompositeFloorTest_No2_DataSet_dce9e9576972.xlsx",
+          "change_count": 255,
+          "changes_file": "xml-changes/7bc84db4165f934ffb5a06557442018718152c2f9133fac862fb27376effb1d4.jsonl.gz",
+          "label": "default input versus original input",
+          "skipped_outside_content_cell_changes": {
+            "TestSetup": 6,
+            "User Events": 8
+          },
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 88,
+            "read_snapshots": 57228,
+            "total": 57330,
+            "write_evidence": 7
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992017\\comparison\\default.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\all-corpus-escaped-sheet-name-fix-528\\datagov\\optimized\\NFRL_CompositeFloorTest_No2_DataSet_dce9e9576972.xlsx",
+          "change_count": 1,
+          "changes_file": "xml-changes/22d8ec25be4e8ed447b9e6f7632c3e8a4359e835eab690462f140448dc44a50f.jsonl.gz",
+          "label": "default opening/saving control",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 53,
+            "read_snapshots": 62260,
+            "total": 62852,
+            "write_evidence": 2
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992017\\comparison\\OR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992017\\comparison\\original.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "O in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 94,
+            "read_snapshots": 59508,
+            "total": 59624,
+            "write_evidence": 2
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992017\\comparison\\SDR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992017\\comparison\\default.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "SD in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 63,
+            "read_snapshots": 58447,
+            "total": 59164,
+            "write_evidence": 117
+          }
+        }
+      ],
+      "xml_snapshot_statistics": {
+        "elapsed_ms": 376136,
+        "parsed_versions": 6,
+        "reads": 14,
+        "reused_versions": 8,
+        "stylesheet_editor_metadata_qualifications": {
+          "redundant_empty_fill_apply_flag": 2,
+          "stylesheet_xr_editor_namespace": 6,
+          "unused_stylesheet_x16r2_namespace": 6
+        }
+      }
+    },
+    {
+      "index": 992021,
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992021\\receipt.json",
+      "receipt_sha256": "97047e4438a38a8ea300509df5f09891903cc033a62508d344a80a4581cf4b4d",
+      "report_sha256": "cd8ab90209cf76ac5483e402a143a07c9ed4b43190bcdf318451455b8f612529",
+      "bundle_sha256": "6261003a2934a2036ee7721cc9a0a8cb65218a3638e240620ab0109bc850eb94",
+      "original_sha256": "71c00d77d2872554f3f861fab56a2479a4d568a4f246b5ac1ac14c73b6d420d9",
+      "candidate_sha256": "34eca89a82b85381e34f60ed537e5f7072b23e7e6c561c3f4373670a7193d596",
+      "status": "completed_no_differences",
+      "observations": [
+        {
+          "sheet": "Payoffs & MR Analysis",
+          "region": "Chart 2",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              650,
+              346
+            ],
+            [
+              650,
+              346
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "sigF(T) plot",
+          "region": "sigF(T) plot",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              966,
+              590
+            ],
+            [
+              966,
+              590
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        }
+      ],
+      "elapsed_seconds": 40.14088416099548,
+      "native_job_counters": {
+        "peak_job_committed_bytes": 1750097920,
+        "peak_process_committed_bytes": 471973888,
+        "cpu_user_seconds": 20.421875,
+        "cpu_kernel_seconds": 15.59375,
+        "active_processes": 0
+      },
+      "transitions": [
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992021\\comparison\\original.xlsx",
+          "before_file": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+          "change_count": 423,
+          "changes_file": "xml-changes/677fe98e42faf878627b1f69cc38ecba13e162943a92084117d258ec85d68a3a.jsonl.gz",
+          "label": "original opening/saving control",
+          "skipped_outside_content_cell_changes": {
+            "Payoffs & MR Analysis": 33
+          },
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 7,
+            "read_snapshots": 306,
+            "total": 345,
+            "write_evidence": 11
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201-inputs\\original-container-comment.xlsx",
+          "before_file": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "default input versus original input",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 2,
+            "read_snapshots": 167,
+            "total": 218,
+            "write_evidence": 9
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992021\\comparison\\default.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201-inputs\\original-container-comment.xlsx",
+          "change_count": 423,
+          "changes_file": "xml-changes/677fe98e42faf878627b1f69cc38ecba13e162943a92084117d258ec85d68a3a.jsonl.gz",
+          "label": "default opening/saving control",
+          "skipped_outside_content_cell_changes": {
+            "Payoffs & MR Analysis": 33
+          },
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 5,
+            "read_snapshots": 227,
+            "total": 262,
+            "write_evidence": 3
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992021\\comparison\\OR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992021\\comparison\\original.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "O in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 5,
+            "read_snapshots": 201,
+            "total": 232,
+            "write_evidence": 5
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992021\\comparison\\SDR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992021\\comparison\\default.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "SD in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 5,
+            "read_snapshots": 235,
+            "total": 295,
+            "write_evidence": 14
+          }
+        }
+      ],
+      "xml_snapshot_statistics": {
+        "elapsed_ms": 1137,
+        "parsed_versions": 6,
+        "reads": 14,
+        "reused_versions": 8,
+        "stylesheet_editor_metadata_qualifications": {
+          "redundant_empty_fill_apply_flag": 2,
+          "stylesheet_xr_editor_namespace": 6,
+          "unused_stylesheet_x16r2_namespace": 6
+        }
+      }
+    },
+    {
+      "index": 992022,
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992022\\receipt.json",
+      "receipt_sha256": "48ba4b8ac71a021243f3bd087c3987d6e8ccca15acd326d94d6228a527c6348d",
+      "report_sha256": "e156b93dd51d6d86e5522ca41a75441675b976134fb903143ad9b34c29c5d6d6",
+      "bundle_sha256": "7d11ffdeb679a5d2977506e8a5a55a6f80711e84fd1fea5785788490712fb0c7",
+      "original_sha256": "71c00d77d2872554f3f861fab56a2479a4d568a4f246b5ac1ac14c73b6d420d9",
+      "candidate_sha256": "4e9807a5b88d69fda04be15646e4a00b71b0b419f834ad7cfa63a4010e4de843",
+      "status": "completed_no_differences",
+      "observations": [
+        {
+          "sheet": "Gas Analysis",
+          "region": "A1:AV128",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              3073,
+              2177
+            ],
+            [
+              3073,
+              2177
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Gas Analysis",
+          "region": "Q129:AV210",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              2049,
+              1395
+            ],
+            [
+              2049,
+              1395
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "JD Analysis",
+          "region": "A1:I267",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              588,
+              4540
+            ],
+            [
+              588,
+              4540
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Oil Analysis",
+          "region": "A1:AW128",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              3137,
+              2177
+            ],
+            [
+              3137,
+              2177
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Oil Analysis",
+          "region": "Q129:AV210",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              2049,
+              1395
+            ],
+            [
+              2049,
+              1395
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Payoffs & MR Analysis",
+          "region": "A129:P264",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              896,
+              2313
+            ],
+            [
+              896,
+              2313
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Payoffs & MR Analysis",
+          "region": "A1:U128",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              1216,
+              2179
+            ],
+            [
+              1216,
+              2179
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "Payoffs & MR Analysis",
+          "region": "Chart 2",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              650,
+              346
+            ],
+            [
+              650,
+              346
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        },
+        {
+          "sheet": "sigF(T) plot",
+          "region": "sigF(T) plot",
+          "pixels_differ": false,
+          "image_dimensions": [
+            [
+              966,
+              590
+            ],
+            [
+              966,
+              590
+            ]
+          ],
+          "raw_pixels_or_extent_differ": false,
+          "independent_blank_margin_proof": null,
+          "native_geometry_differs": false
+        }
+      ],
+      "elapsed_seconds": 54.291136741638184,
+      "native_job_counters": {
+        "peak_job_committed_bytes": 1763090432,
+        "peak_process_committed_bytes": 469061632,
+        "cpu_user_seconds": 23.90625,
+        "cpu_kernel_seconds": 19.328125,
+        "active_processes": 0
+      },
+      "transitions": [
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992022\\comparison\\original.xlsx",
+          "before_file": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+          "change_count": 423,
+          "changes_file": "xml-changes/677fe98e42faf878627b1f69cc38ecba13e162943a92084117d258ec85d68a3a.jsonl.gz",
+          "label": "original opening/saving control",
+          "skipped_outside_content_cell_changes": {
+            "Payoffs & MR Analysis": 33
+          },
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 5,
+            "read_snapshots": 400,
+            "total": 426,
+            "write_evidence": 3
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\font-usage-v55-producer-qualification-20261201\\optimized\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+          "before_file": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+          "change_count": 9621,
+          "changes_file": "xml-changes/e1a5af690ad1bc8812e60cd97753097402f45842de171b48fb18ecb5fa32986f.jsonl.gz",
+          "label": "default input versus original input",
+          "skipped_outside_content_cell_changes": {
+            "JD Analysis": 23844,
+            "Payoffs & MR Analysis": 15414
+          },
+          "timings_ms": {
+            "attribution": 7,
+            "differences": 73,
+            "read_snapshots": 79,
+            "total": 187,
+            "write_evidence": 12
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992022\\comparison\\default.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\font-usage-v55-producer-qualification-20261201\\optimized\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+          "change_count": 410,
+          "changes_file": "xml-changes/96bc7f8cb6a9683781c64a6a8975e0ab07ae0c4e5b7e0a817338a551c540e49f.jsonl.gz",
+          "label": "default opening/saving control",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 1,
+            "read_snapshots": 46,
+            "total": 64,
+            "write_evidence": 4
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992022\\comparison\\OR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992022\\comparison\\original.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "O in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 6,
+            "read_snapshots": 124,
+            "total": 150,
+            "write_evidence": 2
+          }
+        },
+        {
+          "after_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992022\\comparison\\SDR-rebuilt.xlsx",
+          "before_file": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-chart-controls-20261201\\case-992022\\comparison\\default.xlsx",
+          "change_count": 0,
+          "changes_file": "xml-changes/e083bc42166fb6fd4cdaa9a0181b03b6f6ca08e21020629029609006121d9b93.jsonl.gz",
+          "label": "SD in-place rebuild and save",
+          "skipped_outside_content_cell_changes": {},
+          "timings_ms": {
+            "attribution": 0,
+            "differences": 0,
+            "read_snapshots": 48,
+            "total": 69,
+            "write_evidence": 8
+          }
+        }
+      ],
+      "xml_snapshot_statistics": {
+        "elapsed_ms": 703,
+        "parsed_versions": 6,
+        "reads": 14,
+        "reused_versions": 8,
+        "stylesheet_editor_metadata_qualifications": {
+          "redundant_empty_fill_apply_flag": 2,
+          "stylesheet_xr_editor_namespace": 6,
+          "unused_stylesheet_x16r2_namespace": 6
+        }
+      }
+    }
+  ],
+  "independent_reference_proof_sha256": "505731ba29d35a69d3dbf1b553c96c78ad2d684d31dfd8705d2c83c4055ee840",
+  "real_table_inspection_proof_sha256": "e8a9aa01a04bd90799c641170720bcdfbbc0c7aeff305ba958f5a638105b0a0a",
+  "additional_review_finding": {
+    "case": 992013,
+    "sheet": "sigF(T) plot",
+    "status": "visual_review_required",
+    "evidence": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\v61-chart-sheet-export-frame-investigation-20261201.json",
+    "note": "One positive-control observation has different PNG extents despite equal reported native geometry. The exact-input repeat is equal. The initial finding remains unresolved and is not counted as a zero-difference comparison."
+  },
+  "limitations": [
+    "Two NFRL captures have unequal blank right margins; independently identical common prefixes and empty exteriors justify the existing scoped margin rule. Full PNG equality is not claimed for those two observations.",
+    "Current rendering equivalence only; future edits to a named style can distinguish applyFill inheritance flags.",
+    "The old NFRL allocation-failure attempt is censored, not a completed timing baseline.",
+    "These development timings do not establish a general speedup or completion of corpus validation.",
+    "No human-review labels or 48-hour stability claim were assigned."
+  ]
+}

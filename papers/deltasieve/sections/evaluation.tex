@@ -299,6 +299,25 @@ style tables retained changes to font size and \texttt{knownFonts}. All five
 successful native controls had independently verified retained artifacts and
 empty owned jobs~\cite{stylesheeteditormetadata}.
 
+Data.gov's \emph{NFRL Composite Floor Test No.\ 2}, source SHA-256 prefix
+\texttt{dce9e9576972}, exposed a different amplification on \emph{All Other Data}
+(1,006,807,349 worksheet-XML bytes). Excel removed a redundant empty-fill apply
+flag while merging duplicate formats. The earlier attempt ended after 453.4
+seconds during a rejected 5.1-GB allocation; it is not a completed timing
+baseline. With the guarded fill identity, the same input pair completed in
+754.6 seconds with four regions per partner, no reported differences and a
+3.50-GiB peak owned job. The original and transformed opening/save controls
+recorded six and one changes, respectively. Two captures used the existing
+blank-margin rule: independent decoding verified their entire common prefixes
+identical and their extra right strips free of visible nonwhite pixels. Whole-PNG
+equality is not claimed for those two observations. Fixed-area native controls
+preserved the empty-fill rendering and detected an injected red fill; real-table
+fixtures retained font-size and \texttt{knownFonts} changes. One Enron positive
+control additionally retained an unresolved chart-sheet export-size difference
+despite equal reported native geometry (966$\times$590 versus 976$\times$637
+pixels); its exact-input repeat was equal. That initial finding was not suppressed
+or counted as a zero-difference comparison~\cite{emptyfillidentity}.
+
 Among 134 retained SheetShrink comparisons against the selected originals,
 median selection and transport took 7.4 seconds on Destatis (42 pairs),
 30.4 on Data.gov (46), and 3.0 on Enron (46). Historical capture

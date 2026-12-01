@@ -1,0 +1,50 @@
+{
+  "observed": 1796150412.0562596,
+  "status": "unresolved_chart_sheet_export_frame_mismatch",
+  "case": 992013,
+  "sheet": "sigF(T) plot",
+  "report": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992013\\retained\\report.json",
+  "report_sha256": "d9329230500d0c5444b0697a2903b6c512d211927d569a7babb944a140699e11",
+  "native_geometries_equal": true,
+  "native_geometry": {
+    "height": 442.5,
+    "page_chart_size": 1,
+    "visibility": -1,
+    "width": 724.5
+  },
+  "images": [
+    {
+      "path": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992013\\retained\\evidence\\314d22e10e88d07295291170f0a34db0d81f41f6265b7d531e43524ef7d18690.png",
+      "file_sha256": "314d22e10e88d07295291170f0a34db0d81f41f6265b7d531e43524ef7d18690",
+      "dimensions": [
+        966,
+        590
+      ],
+      "rgba_sha256": "d9573b86c7f8b4f4921cae5f781c17b9bffdba977fcf965d4711a61c7871cecf"
+    },
+    {
+      "path": "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-native-20261201\\case-992013\\retained\\evidence\\9b260de9264bdd1ec861db56504e9f1f23abc1e6a7ba7927dbafb29074715ef1.png",
+      "file_sha256": "9b260de9264bdd1ec861db56504e9f1f23abc1e6a7ba7927dbafb29074715ef1",
+      "dimensions": [
+        976,
+        637
+      ],
+      "rgba_sha256": "57fe685b2dd8f9c9d80c9cb6ac516133054840eab55cec4faaa7cb9193808c02"
+    }
+  ],
+  "comparison": "Different PNG extents; this is not a small same-frame antialiasing difference. Raw finding remains preserved.",
+  "repeat_cases": [
+    {
+      "case": 992021,
+      "result": "original-only unchanged-payload control completed_no_differences"
+    },
+    {
+      "case": 992022,
+      "result": "same-input v61 repeat completed_no_differences"
+    }
+  ],
+  "hypothesis": "Native chart-sheet export can return its first nonempty frame before window/chart layout settles. Current exporter returns after the first nonempty PNG; exclusive cause is not yet demonstrated.",
+  "next": "Inspect bounded native frame-stability qualification for chart sheets; keep pixel changes detectable and fail if stable geometry cannot be established. Do not resize images or suppress this finding.",
+  "review_status": "visual_review_required",
+  "researcher_reviewed": false
+}

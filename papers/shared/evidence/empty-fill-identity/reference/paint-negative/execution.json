@@ -1,0 +1,37 @@
+{
+  "command": [
+    "powershell.exe",
+    "-STA",
+    "-NoProfile",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "D:\\DSV2\\runtime-empty-fill-identity-v61-20261201\\office-capture\\run-targeted-comparison.ps1",
+    "-Binary",
+    "D:\\DSV2\\runtime-empty-fill-identity-v61-20261201\\deltasieve.exe",
+    "-Original",
+    "G:\\deltasieve-work\\post-icde2027\\empty-fill-v60-native-fixture-inputs-20261201\\original.xlsx",
+    "-Default",
+    "G:\\deltasieve-work\\post-icde2027\\empty-fill-v60-native-fixture-inputs-20261201\\paint-negative.xlsx",
+    "-Output",
+    "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-independent-native-20261201\\paint-negative",
+    "-ObservatoryGroup",
+    "G:\\deltasieve-work\\post-icde2027\\empty-fill-v61-independent-native-20261201\\observatory",
+    "-ReferencePlan",
+    "G:\\deltasieve-work\\post-icde2027\\empty-fill-v60-native-fixture-inputs-20261201\\reference-plan.json",
+    "-OperationTimeoutSeconds",
+    "180",
+    "-CaptureIdleTimeoutSeconds",
+    "600"
+  ],
+  "started": 1796149423.3914917,
+  "finished": 1796149453.59529,
+  "returncode": 0,
+  "job_counters": {
+    "peak_job_committed_bytes": 1620942848,
+    "peak_process_committed_bytes": 448528384,
+    "cpu_user_seconds": 16.65625,
+    "cpu_kernel_seconds": 13.328125,
+    "active_processes": 0
+  }
+}
