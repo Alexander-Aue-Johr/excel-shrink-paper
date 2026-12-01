@@ -76,6 +76,20 @@ than a semantic-equivalence claim. Canonicalizing style-table references is a
 specific supported operation, not a general normalization of arbitrary formulas,
 XML extensions or renderer behavior.
 
+Stylesheet editor metadata also requires a bounded identity rule. Excel can add
+the known revision namespace used only by named-style identifiers, together with
+an unused \texttt{x16r2} namespace and their compatibility tokens, while merging
+duplicate format entries. After validating the supported style-table links, the
+analyzer excludes only these qualified root-header additions from shared style
+identity. It requires the exact known namespace bindings, no unknown root
+attributes, no use of \texttt{x16r2}, and revision attributes only at the supported
+named-style identifier location. Other compatibility tokens and all formatting
+components remain significant, including \texttt{x14ac:knownFonts}. Unknown uses
+retain the original context. This changes comparison fingerprints, not workbook
+XML. The report counts qualified parsed stylesheet versions separately from
+changed cells; a cache hit does not increment the count
+\cite{stylesheeteditormetadata}.
+
 A format index has no cross-package meaning. Style identity resolves fonts,
 fills, borders, number formats and base-format inheritance, so a permutation
 of format tables does not create a change at every cell. Changed shared context,

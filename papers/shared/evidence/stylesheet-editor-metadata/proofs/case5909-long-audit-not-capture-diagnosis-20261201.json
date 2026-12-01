@@ -1,0 +1,84 @@
+{
+  "observed": 1796141993.3890188,
+  "case": 5909,
+  "workbook": "Wave_Gen_Phase 2_Test_Summary_with_Data_3736c606891c.xlsx",
+  "result": "completed_no_differences",
+  "total_wall_seconds": 237.63629841804504,
+  "capture_counts": {
+    "OR": 1,
+    "OR:charts": 0,
+    "SDR": 1,
+    "SDR:charts": 0
+  },
+  "capture_timings_ms": {
+    "capture_selection_and_transport": 1018,
+    "image_comparisons": 35
+  },
+  "snapshot_statistics": {
+    "elapsed_ms": 61463,
+    "parsed_versions": 6,
+    "reads": 14,
+    "reused_versions": 8
+  },
+  "transitions": [
+    {
+      "label": "original opening/saving control",
+      "change_count": 3657704,
+      "timings_ms": {
+        "attribution": 14832,
+        "differences": 12101,
+        "read_snapshots": 23110,
+        "total": 73635,
+        "write_evidence": 23566
+      }
+    },
+    {
+      "label": "default input versus original input",
+      "change_count": 755,
+      "timings_ms": {
+        "attribution": 9,
+        "differences": 49,
+        "read_snapshots": 13753,
+        "total": 14144,
+        "write_evidence": 8
+      }
+    },
+    {
+      "label": "default opening/saving control",
+      "change_count": 3656949,
+      "timings_ms": {
+        "attribution": 11733,
+        "differences": 13169,
+        "read_snapshots": 8284,
+        "total": 54374,
+        "write_evidence": 21105
+      }
+    },
+    {
+      "label": "O in-place rebuild and save",
+      "change_count": 555,
+      "timings_ms": {
+        "attribution": 7,
+        "differences": 18,
+        "read_snapshots": 8945,
+        "total": 9324,
+        "write_evidence": 50
+      }
+    },
+    {
+      "label": "SD in-place rebuild and save",
+      "change_count": 555,
+      "timings_ms": {
+        "attribution": 4,
+        "differences": 18,
+        "read_snapshots": 7319,
+        "total": 7413,
+        "write_evidence": 43
+      }
+    }
+  ],
+  "receipt_sha256": "6b673409e43ba0d6cdc93dbacfb04e10e450a5637fffa641b51c00a7b2a6a0e2",
+  "report_sha256": "c5edc15d8d1e5323c0c448dec1f4ac5e9222ee269154ec6d973414ccdb74b66b",
+  "conclusion": "One region per partner; 1.018 seconds selection/transport and 35 ms comparison. The long wall time is not a full-capture fallback. Initial save-control transition audits each contain about 3.66 million XML changes; stage timings identify snapshot reading, attribution and evidence serialization as significant work. No new capture exclusion rule is justified from this timing alone.",
+  "remaining": "Detailed audit-performance optimization is not implemented; retained raw XML-change evidence preserved."
+}

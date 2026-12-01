@@ -1,0 +1,122 @@
+{
+  "completed": [
+    {
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "regression::targeted_comparison",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 148.17455434799194,
+      "job_counters": {
+        "peak_job_committed_bytes": 4162056192,
+        "peak_process_committed_bytes": 4112007168,
+        "cpu_user_seconds": 129.359375,
+        "cpu_kernel_seconds": 14.421875,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": true,
+        "exact_job_residual_processes": [
+          {
+            "pid": 37080,
+            "birth": 1796145637.193042,
+            "name": "vctip.exe",
+            "command": [
+              "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\VCTIP.EXE"
+            ]
+          }
+        ],
+        "counters_before_termination": {
+          "peak_job_committed_bytes": 4162056192,
+          "peak_process_committed_bytes": 4112007168,
+          "cpu_user_seconds": 129.359375,
+          "cpu_kernel_seconds": 14.421875,
+          "active_processes": 1
+        }
+      },
+      "log_sha256": "8e222a06fe195f271da5c1703b89932aa179cadfe36e4abbb62b052fcd5cc6da",
+      "passed": 266,
+      "failed": 0,
+      "ignored": 40
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "validation_report::tests",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 6.010053873062134,
+      "job_counters": {
+        "peak_job_committed_bytes": 51519488,
+        "peak_process_committed_bytes": 46858240,
+        "cpu_user_seconds": 0.6875,
+        "cpu_kernel_seconds": 0.65625,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": false
+      },
+      "log_sha256": "f88bebcf6cdc62c3bf1d66d6d59a5360dcfdf5ff987fae5165d9d7673d9d0b1f",
+      "passed": 22,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "command": [
+        "cargo",
+        "build",
+        "--release",
+        "-p",
+        "excel-shrink-cli",
+        "--bin",
+        "deltasieve",
+        "--jobs",
+        "2"
+      ],
+      "returncode": 0,
+      "seconds": 394.38355135917664,
+      "job_counters": {
+        "peak_job_committed_bytes": 2547064832,
+        "peak_process_committed_bytes": 2496483328,
+        "cpu_user_seconds": 436.890625,
+        "cpu_kernel_seconds": 9.859375,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": true,
+        "exact_job_residual_processes": [
+          {
+            "pid": 57404,
+            "birth": 1796146050.501194,
+            "name": "vctip.exe",
+            "command": [
+              "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\VCTIP.EXE"
+            ]
+          }
+        ],
+        "counters_before_termination": {
+          "peak_job_committed_bytes": 2547064832,
+          "peak_process_committed_bytes": 2496483328,
+          "cpu_user_seconds": 436.890625,
+          "cpu_kernel_seconds": 9.859375,
+          "active_processes": 1
+        }
+      },
+      "log_sha256": "31f405303bdb18c6cff1f8bbd7105c2f43bc9074b3cff41fdcb00fb7dc23faf1"
+    }
+  ]
+}
