@@ -586,6 +586,41 @@ controls. They remain separate from paired rendered observations and confer
 no researcher-review designation~\cite{identityoriginalcontrols}.
 
 \subsection{Geometry and finite background coverage}
+\paragraph{A fully overridden column default}
+In Data.gov's weighing-lysimeter workbook for the Bushland, Texas, sorghum datasets
+(filename suffix \texttt{7fd14fb29250}), worksheet
+\emph{2006 W Sorghum Lys 15-Min}, the two rebuilt partners had 2,032,378
+value/formula/inline-string cells ending at \texttt{BF35041}. Unchanged literal
+conditional rules nevertheless extended to row 1,048,576, including rules that
+can paint empty cells. An added \texttt{defaultColWidth="8.85546875"} triggered
+74,070 logical conditional regions and a full-height layout interval, ultimately
+partitioned into 4,743 cell captures per partner. Removing only that attribute
+from a counterfactual saved candidate removed both selector fallbacks. The
+revised selector establishes the same result on the actual, unchanged pair by
+proving complete explicit column-width coverage, rather than altering the input.
+
+Native fixtures changing the default width from 8 to 14 retained equal pixels
+and geometry with complete explicit widths, including a best-fit control with
+long numeric and text content. A gap at column C instead changed the measured
+four-column width from 199.5 to 231 points and produced a pixel difference.
+Missing explicit widths remain conservative even when one fixture happens to
+render equally. Three native actual-candidate/counterfactual contexts---at the
+top, around the last populated row, and near row 1,048,576---were also pixel-
+and geometry-identical. These local controls support the override rule; they
+are not exhaustive native reference coverage of the workbook. The full revised
+targeted comparison of the unchanged input pair subsequently completed six cell
+regions and 21 chart exports per partner with no differences, in 271.5 seconds
+including evidence retention. Both native and retention jobs confirmed complete
+process exit; retained reports, images and audit artifacts passed hash and size
+verification~\cite{shadowedcolumndefault}.
+
+The older attempt was interrupted after 36.5 minutes, with 1,876 of its 9,486
+planned cell images observed. Its last 571.4-second observation window averaged
+1.176 images/s. Continuing at that rate projects a further 107.8 minutes for
+the remaining cell images. This is a conditional constant-throughput projection
+under the observed concurrent workload, not a measured completed baseline or
+an end-to-end speedup ratio. The interrupted evidence remains retained.
+
 \paragraph{Merge order and effective row height}
 In Data.gov's \texttt{CyanoPhyto\_qPCR\_dataset\_87a55675e15a.xlsx}, the
 Original--Check Performance comparison selected the full grid

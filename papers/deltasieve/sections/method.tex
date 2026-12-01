@@ -234,6 +234,21 @@ These conditions permit less rendering without sampling the selected union.
 An unresolved outlying object can
 still force a full-grid plan and exhaust the available rendering budget.
 
+A worksheet default can also be irrelevant because explicit metadata overrides
+it everywhere. A post-submission rule omits \texttt{defaultColWidth} from the
+worksheet-default fingerprint only when resolved, nonoverlapping column records
+cover all 16,384 columns with explicit finite, nonnegative widths. Recognized
+\texttt{bestFit} flags retain the serialized current widths; best-fit columns
+have a non-default width~\cite{openxmlcolumn}. Missing widths, coverage gaps,
+unknown width flags and ambiguous records retain the dependency. All other
+worksheet-default attributes remain in the fingerprint, including row height,
+hidden-row defaults and descent metadata. Actual column-width and cell-input
+changes remain separate obligations. This removes an unused default from both
+layout and conditional-formatting context checks; it does not truncate unchanged
+conditional rules merely at the last populated row. The inspection record marks
+\texttt{default\_column\_width\_shadowed}; that planning proof is distinct from
+a pixel comparison or researcher review~\cite{shadowedcolumndefault}.
+
 \subsection{All-state adaptive geometry}
 Figure~\ref{fig:capture-partition} illustrates the coverage invariant and the
 effect of measuring the same candidate in multiple native states.

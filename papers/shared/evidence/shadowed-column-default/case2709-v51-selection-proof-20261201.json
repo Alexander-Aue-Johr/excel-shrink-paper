@@ -1,0 +1,77 @@
+{
+  "created": 1796121665.1239216,
+  "binary_sha256": "e80d54c7ca36ef612b69d81a53b838fc2d3093df030778815e4a6732a2900422",
+  "old": {
+    "capture_policy": "targeted-content-grid-v47",
+    "cell_or_layout_changes": 2016,
+    "potential_cell_input_changes": 0,
+    "conditional_logical_region_count": 74070,
+    "layout": {
+      "logical_region_count": 1,
+      "region_examples": [
+        {
+          "cell": "A1:BF1048576",
+          "sheet": "2006 W Sorghum Lys 15-Min"
+        }
+      ],
+      "selected_sheet_count": 1,
+      "shared_layout_context_changed": false,
+      "sheet_examples": [
+        {
+          "background_tail_sampling_after": false,
+          "background_tail_sampling_before": false,
+          "bounded_active_filter_after": false,
+          "bounded_active_filter_before": false,
+          "content_envelope": {
+            "bottom": 1048576,
+            "left": 1,
+            "right": 58,
+            "top": 1
+          },
+          "defaults_changed": true,
+          "inactive_stored_views_after": false,
+          "inactive_stored_views_before": false,
+          "sheet": "2006 W Sorghum Lys 15-Min",
+          "unmodeled_sheet_layout_changed": true
+        }
+      ]
+    }
+  },
+  "new": {
+    "capture_policy": "targeted-content-grid-v51",
+    "cell_or_layout_changes": 2015,
+    "potential_cell_input_changes": 0,
+    "conditional_logical_region_count": 0,
+    "layout": {
+      "logical_region_count": 0,
+      "region_examples": [],
+      "selected_sheet_count": 0,
+      "shared_layout_context_changed": false,
+      "sheet_examples": []
+    }
+  },
+  "inspection_receipt": {
+    "command": [
+      "D:\\DSV2\\runtime-default-width-v51-20261201\\deltasieve.exe",
+      "regression",
+      "inspect-candidates",
+      "--left",
+      "G:\\deltasieve-work\\post-icde2027\\production-v48-worker6-next200-20261201\\case-002709\\comparison\\OR-rebuilt.xlsx",
+      "--right",
+      "G:\\deltasieve-work\\post-icde2027\\production-v48-worker6-next200-20261201\\case-002709\\comparison\\SDR-rebuilt.xlsx",
+      "--sample-limit",
+      "30"
+    ],
+    "started": 1796121606.9149683,
+    "finished": 1796121627.57221,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 22089728,
+      "peak_process_committed_bytes": 20819968,
+      "cpu_user_seconds": 12.328125,
+      "cpu_kernel_seconds": 1.046875,
+      "active_processes": 0
+    }
+  },
+  "scope": "Actual rebuilt pair, selector only. Complete new native comparison is still running; no visual-equality or end-to-end speedup claim."
+}
