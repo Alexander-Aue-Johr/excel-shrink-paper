@@ -474,6 +474,31 @@ crop coordinates. The reference manifest records source and image
 hashes~\cite{adagefixedreference}. This localized result supplies no
 recall estimate.
 
+\subsection{Exterior ink and capture-canvas controls}
+Post-submission native controls exposed an evaluator error: identical overlapping
+pixels could hide ink present only in an unpaired exterior. Black and faint
+(RGB 254) fill controls both received the earlier no-difference verdict, while
+an all-white extension was correctly unchanged. On the same frozen inputs,
+the corrected comparator reported both ink changes and retained the white
+invariance control. The change tightens evaluation; it does not change the
+producer or capture selection. Re-examination of 33 retained overlap-only
+regions found nonwhite full-image differences in all 33; 31 had not previously
+been reported as pixel differences. Their causes remain review questions,
+not automatically established producer regressions~\cite{exteriorinkdevelopment}.
+
+A separate Data.gov biogas diagnostic illustrates the distinction. On
+\emph{Yield Effect} in \texttt{SI7. Biogas Modeling Supplementary Information}
+(\texttt{3438e419c1e9}), removal of empty row records 98--100 under
+\texttt{zeroHeight="1"} reduced the measured range height from 1576.5 to
+1529.25 points. Independent native exports of all three image objects had
+identical pixels and geometries. Restoring only those three original empty
+row records made the reference \texttt{A1:O110} pixel- and geometry-identical.
+This supports a capture-canvas explanation for this case; it is not permission
+to ignore arbitrary row deletions. The object-export diagnostic observes the
+objects independently of the range crop~\cite{excelshapeapi}; it does not
+establish cell/object interaction equivalence or confer researcher review.
+The original range finding remains retained~\cite{exteriorinkdevelopment}.
+
 \subsection{Geometry and finite background coverage}
 \paragraph{Merge order and effective row height}
 In Data.gov's \texttt{CyanoPhyto\_qPCR\_dataset\_87a55675e15a.xlsx}, the

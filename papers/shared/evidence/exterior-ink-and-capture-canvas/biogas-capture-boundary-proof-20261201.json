@@ -1,0 +1,39 @@
+{
+  "observed": 1796099549.1751263,
+  "workbook": "SI7. Biogas Modeling Supplementary Information_3438e419c1e9.xlsx",
+  "sheet": "Yield Effect",
+  "original_sha256": "3438e419c1e92f3375944c7469fee97f0d82fd92ac40a85978c1bc2a816136da",
+  "candidate_sha256": "6f485c4f8bd062e94bc092402e0e419c7432cf99e85fe36ba33d6ccdf6b649f3",
+  "object_probe": {
+    "path": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\biogas-shape-export-proof-20261201.json",
+    "sha256": "f2413cb2a9704cbe8c60e12e1f0e627807914fb13d7107179f78320bdd6f0a1c",
+    "objects_with_equal_native_geometry_and_exported_pixels": 3
+  },
+  "actual_pair_reference": {
+    "path": "G:\\deltasieve-work\\post-icde2027\\biogas-shape-probe-20261201-002\\comparison\\reference.json",
+    "sha256": "bbdc483826468f777ac8be8adb787c8d906d56260389d54ccf5e90df37aa4c3d",
+    "differences_preserved": true
+  },
+  "row_restoration_control": {
+    "manifest": "G:\\deltasieve-work\\post-icde2027\\biogas-row-restoration-input-20261201\\manifest.json",
+    "manifest_sha256": "a878c5a5c7a8d1b7cb1aa5cd56ffd25c0787f23ddaa783d328f952a6d24c5bde",
+    "reference": "G:\\deltasieve-work\\post-icde2027\\biogas-row-restoration-native-20261201\\comparison\\reference.json",
+    "reference_sha256": "6f0d80f5990d742a533112e0c8166bc5d1340901994ac39a0908a3d5e4c8b469",
+    "restored_rows": [
+      98,
+      99,
+      100
+    ],
+    "only_modified_part": "xl/worksheets/sheet8.xml",
+    "native_images_equal": true,
+    "native_geometry_equal": true
+  },
+  "inference": "Removing three empty row declarations under default zeroHeight changes the range capture extent. Restoring those records eliminates this reference difference; all three independent shape exports and geometries were equal on the actual unmodified input pair.",
+  "classification": "Visual review required",
+  "researcher_reviewed": false,
+  "limits": [
+    "Independent shape export is supplemental evidence, not worksheet rendering equivalence.",
+    "The rowHidden accessor returned false for some zero-height inherited rows; do not infer visible height from that flag alone.",
+    "No automatic harmlessness rule or producer change has been admitted from this single case."
+  ]
+}
