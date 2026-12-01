@@ -353,6 +353,15 @@ Cached native evidence likewise requires the complete artifact dependency set,
 including successful and failed retry records; older incomplete caches undergo
 full qualification again~\cite{ownedrecoverycontrols}.
 
+A suspected producer-induced chart difference can be tested with an
+untransformed control: change only the ZIP container comment, verify equality
+of every OOXML member payload, and request conservative chart captures from
+both independently opened partners. This avoids the identical-input shortcut.
+Reproducing the exact finding images in that control shows that the producer
+change is not necessary for those particular differences; it neither explains
+Excel's internal rendering behavior nor exempts other chart findings from
+review~\cite{untransformedchartcontrols}.
+
 \subsection{Native image qualification}
 Native images use bounded batches of Office.js \texttt{Range.getImage()}
 requests, synchronized before consumption.

@@ -664,6 +664,21 @@ unrelated logs. These results validate particular lifecycle and evidence paths,
 not additional paired pixel coverage or a completed 48-hour stability
 test~\cite{ownedrecoverycontrols}.
 
+In the Faribault County hydrological workbook (Data.gov filename suffix
+\texttt{81af7a85edf3}), charts \texttt{Chart\_BR1\_2022} and
+\texttt{Chart\_BR3\_2022} differed in 28,556 and 26,534 RGBA pixels despite equal
+reported geometry. Raw and native-resaved chart XML and styles were byte-identical.
+Two further controls compared the original with a copy differing only in its
+ZIP comment; every OOXML member payload was verified unchanged. Conservative
+capture produced both exact pixel variants of each finding in both controls,
+which completed in 64.3 and 56.2 seconds with verified native and retention job
+exits. Thus these particular image differences are reproducible without a
+SheetShrink transformation. An earlier exact-byte control used the identity
+shortcut and did not provide two independent renderings; it is not counted as
+that evidence. The internal rendering cause remains unproved, and no
+researcher-review label or general small-difference exemption follows from the
+controls~\cite{untransformedchartcontrols}.
+
 \subsection{Geometry and finite background coverage}
 \paragraph{A fully overridden column default}
 In Data.gov's weighing-lysimeter workbook for the Bushland, Texas, sorghum datasets
