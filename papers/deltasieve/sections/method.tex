@@ -270,6 +270,24 @@ path still records observed in-place rebuilds. The report's
 \texttt{background\_tail\_sampling} separately records whether the complete
 background proof succeeded~\cite{emptyconsolidationcontrol}.
 
+% Keep the opening line of this qualification with its continuation.
+\begingroup\clubpenalty=10000
+Worksheet custom properties also qualify under a closed schema. Their
+\texttt{customPr} leaves reference binary parts containing arbitrary user-defined
+name/value metadata~\cite{openxmlcustomproperty}. The analyzer recognizes only an
+unprefixed, attribute-free \texttt{customProperties} container directly below the standard worksheet root,
+with empty leaves containing exactly nonempty \texttt{name} and \texttt{r:id}
+attributes, unique serialized names and the known relationship namespace.
+Unknown attributes, children, non-whitespace text, CDATA and namespace rebinding retain the
+conservative extent. This qualification changes only background eligibility:
+metadata remains in the staged files, its XML still contributes to layout
+fingerprints, and existing rebuild blockers are not cleared.
+Changed values, effective formats, geometry, conditional rules and objects keep
+their separate obligations. The report records
+\texttt{custom\_properties\_\allowbreak background\_qualified} independently of
+the complete background proof and the pixel verdict~\cite{worksheetcustomproperties}.
+\par\endgroup
+
 These conditions permit less rendering without sampling the selected union.
 An unresolved outlying object can
 still force a full-grid plan and exhaust the available rendering budget.

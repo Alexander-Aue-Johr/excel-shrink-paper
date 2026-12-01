@@ -318,6 +318,26 @@ despite equal reported native geometry (966$\times$590 versus 976$\times$637
 pixels); its exact-input repeat was equal. That initial finding was not suppressed
 or counted as a zero-difference comparison~\cite{emptyfillidentity}.
 
+Worksheet custom properties caused another conservative expansion in Destatis's
+\texttt{ausfuhrpreise-2170820221125.xlsx}. On
+\emph{Lfd.Nr.\ 2010-2015\_3}, the closed metadata rule reduced 256 wide chunks to
+one \texttt{A1:Y110} region. Across the same original/SheetShrink input pair,
+worksheet regions fell from 1,811 to 791 per partner; two chart exports per
+partner remained. Both completed attempts reported no differences. Total
+elapsed time was 1,389.1 seconds before the rule and 594.0 seconds afterwards;
+selection and transport accounted for 1,321.6 and 541.1 seconds, respectively.
+These are observed completed times, with different cache and concurrent-load
+conditions, rather than an isolated throughput benchmark. Independent decoding
+checked all 793 new image-pair observations, including the existing exact-white
+exterior qualifications; complete image-canvas equality is not claimed.
+An injected year change was detected in the actual workbook, and a separate
+finite fixture with the same metadata family detected an inherited white-to-red
+fill. A deliberately global repaint requiring an oversized full-grid capture
+was rejected and retained as an unvalidated control. Three worksheets with
+unqualified OLE objects still retained their conservative wide plans. The
+targeted and report suites passed 272 and 22 tests, respectively
+\cite{worksheetcustomproperties}.
+
 Among 134 retained SheetShrink comparisons against the selected originals,
 median selection and transport took 7.4 seconds on Destatis (42 pairs),
 30.4 on Data.gov (46), and 3.0 on Enron (46). Historical capture

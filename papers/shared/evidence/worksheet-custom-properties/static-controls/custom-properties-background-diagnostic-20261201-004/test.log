@@ -1,0 +1,32 @@
+warning: variant `SkippedNoRebuild` is never constructed
+  --> excel-shrink-cli\src\regression\targeted_comparison\execution_plan.rs:70:5
+   |
+67 | pub(super) enum StateDecision {
+   |                 ------------- variant in this enum
+...
+70 |     SkippedNoRebuild { source: LaneId },
+   |     ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: variant `KeepInactiveProtectionCellsInDataRange` is never constructed
+   --> excel-shrink-cli\src\visual_profile.rs:297:5
+    |
+291 | pub enum VisualProfile {
+    |          ------------- variant in this enum
+...
+297 |     KeepInactiveProtectionCellsInDataRange,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `VisualProfile` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+
+warning: `excel-shrink-cli` (lib test) generated 2 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.57s
+     Running unittests src\main.rs (target\debug\deps\excel_shrink_cli-32351110eef196a0.exe)
+
+running 1 test
+customProperties diagnostic: before=Some(Rectangle { top: 1, left: 1, bottom: 1048576, right: 16384 }), after=Some(Rectangle { top: 1, left: 1, bottom: 111, right: 24 }), sampling=false -> true
+test regression::targeted_comparison::xml_changes::tests::retained_custom_properties_background_diagnosis ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1219 filtered out; finished in 6.35s
+
