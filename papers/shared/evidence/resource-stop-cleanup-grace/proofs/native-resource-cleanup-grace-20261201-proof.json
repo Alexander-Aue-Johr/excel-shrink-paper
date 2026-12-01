@@ -1,0 +1,90 @@
+{
+  "verified": 1796149181.0728068,
+  "template_sha256": "ab70c978df912ad60fa9a8eaef2fde61545b6f44acc0121b982cff50d003d2d2",
+  "status": "real_kernel_allocation_failure_grace_and_bounded_fallback_verified",
+  "records": [
+    {
+      "name": "clean",
+      "proof": {
+        "observed": 1796149160.7213695,
+        "memory_events": [
+          {
+            "message": 10,
+            "pid": 38616
+          }
+        ],
+        "reserves_available_at_trigger": true,
+        "available_ram_bytes": 65952272384,
+        "available_commit_bytes": 67885416448,
+        "owned_processes": [
+          {
+            "pid": 37820,
+            "birth": 1796149160.5104008,
+            "name": "python3.13.exe"
+          }
+        ],
+        "job_counters_at_trigger": {
+          "peak_job_committed_bytes": 1090207744,
+          "peak_process_committed_bytes": 1080066048,
+          "cpu_user_seconds": 0.0625,
+          "cpu_kernel_seconds": 0.03125,
+          "active_processes": 1
+        },
+        "launcher_exited_during_grace": true,
+        "forced_job_termination": false,
+        "finished": 1796149163.7583985,
+        "job_counters_after_cleanup": {
+          "peak_job_committed_bytes": 1090207744,
+          "peak_process_committed_bytes": 1080066048,
+          "cpu_user_seconds": 0.0625,
+          "cpu_kernel_seconds": 0.046875,
+          "active_processes": 0
+        },
+        "launcher_returncode": 7
+      }
+    },
+    {
+      "name": "hung",
+      "proof": {
+        "observed": 1796149164.0000246,
+        "memory_events": [
+          {
+            "message": 10,
+            "pid": 45696
+          }
+        ],
+        "reserves_available_at_trigger": true,
+        "available_ram_bytes": 65871540224,
+        "available_commit_bytes": 67826987008,
+        "owned_processes": [
+          {
+            "pid": 50432,
+            "birth": 1796149163.779721,
+            "name": "python3.13.exe"
+          }
+        ],
+        "job_counters_at_trigger": {
+          "peak_job_committed_bytes": 1090306048,
+          "peak_process_committed_bytes": 1080074240,
+          "cpu_user_seconds": 0.078125,
+          "cpu_kernel_seconds": 0.03125,
+          "active_processes": 1
+        },
+        "launcher_exited_during_grace": false,
+        "forced_job_termination": true,
+        "finished": 1796149181.0661728,
+        "job_counters_after_cleanup": {
+          "peak_job_committed_bytes": 1090306048,
+          "peak_process_committed_bytes": 1080074240,
+          "cpu_user_seconds": 0.078125,
+          "cpu_kernel_seconds": 0.03125,
+          "active_processes": 0
+        },
+        "launcher_returncode": null
+      }
+    }
+  ],
+  "limitations": [
+    "Native Excel resource-exhaustion recovery still needs an end-to-end control; these controls exercise real contained Python launchers and kernel job limits."
+  ]
+}

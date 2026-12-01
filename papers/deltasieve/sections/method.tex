@@ -335,6 +335,17 @@ unconfirmed exits cannot silently create replacement caches up to the former
 128-slot ceiling. Invalid capacity settings stop the affected queue rather than
 becoming repeated workbook failures~\cite{webviewcapacitybound}.
 
+A rejected allocation inside an owned job is distinct from exhaustion of the
+machine's reserve. If reserves remain available, the outer runner allows up to
+15 seconds for the surviving launcher to perform its existing cleanup, while
+the job's hard limit remains configured. It then verifies whole-job exit. A
+missing exit falls back to termination of that exact job and another exit check;
+a reserve violation bypasses the cleanup grace. The failure record retains the
+kernel notifications, process identities, resource measurements and resulting
+job counters. This permits actual launcher exit receipts to survive an inner
+failure; it does not manufacture receipts after a forced outer-launcher exit
+\cite{resourcecleanupgrace}.
+
 The original-only control worker also uses atomically replaced status files.
 Its opening monitor permits replacement while a snapshot is read and bounds
 retries of transient access denial; persistent denial remains an infrastructure

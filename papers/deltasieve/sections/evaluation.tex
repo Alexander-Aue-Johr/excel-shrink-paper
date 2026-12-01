@@ -698,6 +698,19 @@ These controls establish the tested Rust-child recovery and capacity boundaries;
 they do not establish recovery after killing the outer launcher or completion
 of the ongoing 48-hour observation~\cite{webviewcapacitybound}.
 
+One later NFRL comparison failed during a 5.1-GB allocation request while the
+machine still had more than 50 GB of available RAM and commit. The old outer
+guard terminated the job immediately, leaving two unconfirmed profile markers.
+All 27 recorded process identities were subsequently verified dead, the two
+exact registrations were restored from backed-up journals, and the caches were
+cold-quarantined without inventing an exit certificate. The revised resource-stop
+handler was tested with two real kernel allocation-limit notifications in
+256-MiB Python jobs: a cooperative launcher completed cleanup in 3.04 seconds,
+whereas a stalled launcher reached bounded termination in 17.07 seconds. Both
+final jobs had zero active members. These controls test the runner's grace and
+fallback with contained Python processes; they are not an end-to-end Excel
+resource-exhaustion recovery result~\cite{resourcecleanupgrace}.
+
 \paragraph{Status-reader replacement race}
 One native original-only attempt failed while its opening monitor read a
 replaced status file. The corrected reader completed 2,000 concurrent atomic
