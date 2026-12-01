@@ -187,6 +187,38 @@ SheetShrink does not evaluate formulas or generate cached results. Built-in alia
 cleanup matches names and local scope without checking whether their formulas are
 equivalent.
 
+\subsection{Preserving original font uses across Excel saves}
+A post-submission extension addresses a workbook-wide save effect rather than a
+confirmed pixel regression. In the Data.gov PFAS workbook, removing empty B7 in
+\emph{Excel Table AS6} removed the last explicit use of a font record. Matched
+native controls localized the subsequent font-table and row-descent normalization
+to that cell. Its format uses \texttt{BlinkMacSystemFont}, 12\,pt; the producer
+does not rewrite the font table itself~\cite{fontusagepreservation}.
+
+A read-only byte prepass visits worksheets in stable part-name order before
+parallel cleanup. It records the first empty explicit cell reference for each raw
+font identifier and the identifiers used by explicit content-cell formats. Raw
+font identifiers remain distinct even for equivalent font definitions. The
+unchanged default cell XF supplies an existing reference. Content-cell references
+discharge empty witnesses only when enabled cleanup cannot remove content;
+otherwise all selected empty witnesses remain protected. Row or column inheritance
+alone is not counted as a surviving content witness. Worksheets containing CDATA
+follow the existing unchanged-part path: the prepass skips them, and streaming
+cleanup copies their original bytes. Their font uses cannot be removed, but they
+are conservatively not counted as witnesses that justify deleting another cell.
+Other incomplete or unsupported scans reject partial output rather than guessing.
+
+These cells join the sparse explicit-format dependencies already used for chart
+sources. Preprocessing, row representatives, promotion and tail guards preserve
+their original cell formats. There is at most one selected empty witness per raw
+font identifier, but this is not a bound on all retained cells: an anchored tail
+can retain intervening layout records. Output growth therefore remains an
+experimental outcome to audit. Figure~\ref{fig:font-use-preservation} illustrates
+the retained reference; it does not claim that descent metadata is visually
+irrelevant. This extension is separate from the pinned producer used for the
+earlier corpus-distribution totals~\cite{fontusagepreservation}.
+\input{../shared/figures/font-usage-preservation}
+
 \subsection{Parallel work and output ownership}
 Figures~\ref{fig:hierarchical-scheduling} and~\ref{fig:schedule-execution}
 show the task hierarchy and a schematic execution across threads. Worksheet identity remains shared across

@@ -488,6 +488,44 @@ Excel's internal algorithm or visual harmlessness, and supplies no capture
 exemption. The counterfactual copies are not validation results for the actual
 SheetShrink output~\cite{pfasfontnormalization}.
 
+The subsequent producer extension preserves sparse original font-use witnesses,
+without relaxing DeltaSieve's metadata or pixel checks. The actual new PFAS
+output was 974 bytes larger than the prior 39,175,957-byte output. Its font-use
+prepass took 2.22 seconds; the producer reported 4.96 seconds overall in this
+instrumented run. The unchanged v52 validator then completed seven cell captures
+per partner, all with equal pixels and geometry, in 391.6 seconds including
+retention. Neither blank-margin nor unequal-extent exemptions were used. A
+separate byte-parser audit compared all 14 worksheets' cell contents and found
+zero differences from the original; this does not extend the pixel observations
+to every worksheet area. The earlier B7-restoration counterfactual completed eight
+equal captures per partner in 407.7 seconds and remains separate evidence.
+The older full-fallback run was still incomplete at this observation, so it
+supplies no completed baseline or measured speedup ratio.
+
+The same new producer also passed native repeat controls for the previously
+confirmed chart-format and row-baseline regressions, in 44.2 and 56.2 seconds.
+The Enron output's ZIP-member payloads were unchanged from the prior corrected
+output; the Destatis output grew by 18 bytes. These are local post-submission
+controls, not an updated corpus-wide preservation result. Recleaning into separate
+directories and auditing changed outputs precede any validation-cohort
+replacement~\cite{fontusagepreservation}.
+
+That shadow audit also exposed two limits before admission. Of 1,182 Destatis
+inputs, the first prepass rejected eight workbooks with CDATA, although the
+existing cleaner preserves such worksheet parts unchanged. The compatibility
+correction passed all eleven isolated producer controls: the eight retries and
+the three native-qualified controls above. Every CDATA-containing worksheet part
+in the retries was byte-identical to its source. For the other three controls,
+every ZIP-member payload matched the previously qualified output; container
+entry order differed, so this is not whole-file byte identity. A separate raw
+cell-content audit found zero differences for all eleven original/output pairs.
+Independently, \emph{kulturfinanzbericht-\allowbreak gesamtmaterial-\allowbreak
+1023003229005.xlsx} grew by 699,062 compressed bytes against the
+prior output. Its sheet12 retained 260,886 rather than 2,528 cells. This
+counterexample motivates separating sparse font-use witnesses from broad tail
+retention before corpus-wide adoption; preserving a font-use witness does not
+justify retaining all intervening empty layout cells~\cite{fontusagepreservation}.
+
 Figure~\ref{fig:atlas-stage09} shows the same \texttt{readme!A1:M22}
 reference area across all five tools. The original images agree across
 observations. Check Performance, Inquire and NXPowerLite omit the fill
