@@ -309,6 +309,16 @@ retries of transient access denial; persistent denial remains an infrastructure
 error. This transport handling neither repairs a workbook nor relaxes a native
 comparison~\cite{openingmonitorcontrols}.
 
+Native completion, retained-evidence verification and disposable-scratch cleanup
+are separate outcomes. A filesystem cleanup failure cannot reverse a comparison
+whose inputs, complete bundle and native/retention job exits have been verified.
+Windows scratch cleanup uses extended absolute paths, confined to the exact
+case directory, and rejects reparse points. Derived completion records preserve
+the original failed housekeeping receipt and bind any later cleanup receipt.
+Likewise, a runner-added retry count is checked against its aggregate metrics
+and failed-attempt evidence; it does not license differences in the successful
+renderer's measurements~\cite{completionhousekeeping}.
+
 \subsection{Native image qualification}
 Native images use bounded batches of Office.js \texttt{Range.getImage()}
 requests, synchronized before consumption.
@@ -356,9 +366,10 @@ only opaque-white or fully transparent exterior pixels. Failure to establish
 any condition leaves the finding unexplained. Expanded images and proof fields
 are retained separately: neither the raw pixel/geometry flags nor a required
 researcher review are cleared. The offline Atlas permits switching between
-the recorded and expanded contexts. This implementation remains under isolated
-qualification rather than replacing the running corpus
-method~\cite{automaticnativecontext}.
+the recorded and expanded contexts. Primary findings are published before these
+optional diagnostics, so their failure still leaves the primary observations.
+The implementation is qualified for guarded local runs; previously frozen
+queues retain their earlier runtime~\cite{automaticnativecontext,completionhousekeeping}.
 
 \subsection{Attribution after a finding}
 A native difference can originate in the transformation, calculation, capture
