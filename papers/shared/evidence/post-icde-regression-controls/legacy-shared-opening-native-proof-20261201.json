@@ -1,0 +1,86 @@
+{
+  "status": "native_opening_fix_verified_for_real_pair_and_unshared_control",
+  "created": 1796088392.76712,
+  "binary_sha256": "918094691a8797145ff78b397c7a893f459f6d0f788a139fc3594731c6f4b90a",
+  "capture_policy": "targeted-content-grid-v43",
+  "original_failure": "recovery-enron-startup-diagnosis-20261201/case-001035",
+  "single_change_control": {
+    "total": 1,
+    "queue_sha256": "f42dc269a710d7995e3c470a84e1d77447ace385a1a4aa3f7e3d309301c3b51e",
+    "source_original_sha256": "439501de64b25123ae4c490f1945596444ab48b4a54e2c4c1d62f28e2711d6de",
+    "changed_members": [
+      "xl/_rels/workbook.xml.rels"
+    ],
+    "scope": "Original payload with only the legacy revisionHeaders relationship removed in both lanes. All worksheet and remaining ZIP member payloads unchanged."
+  },
+  "excel_shared_mode_observation": true,
+  "cases": [
+    {
+      "queue_index": 1035,
+      "name": "41b5ec70ed36f31135dc4c819e19c0f0c2b6ad5f554a8aa8fa998c786b672fba.xlsx",
+      "original_sha256": "439501de64b25123ae4c490f1945596444ab48b4a54e2c4c1d62f28e2711d6de",
+      "candidate_sha256": "bd71bb9adfcc9f2020417d48f8f8ff8a673529b35d4574de57bdeecdddb37d7e",
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\legacy-shared-real-native-20261201\\case-001035\\receipt.json",
+      "report": "G:\\deltasieve-work\\post-icde2027\\legacy-shared-real-native-20261201\\case-001035\\retained\\report.json",
+      "report_sha256": "ddb1219830edc164d20b07270b5edc1c178819069383d6b52271d42afd6f9dc4",
+      "capture_preparation": {
+        "O": {
+          "legacy_shared_revision_headers_unlinked": true
+        },
+        "SD": {
+          "legacy_shared_revision_headers_unlinked": true
+        }
+      },
+      "seconds": 12.04502272605896,
+      "capture_counts": {
+        "OR": 1,
+        "OR:charts": 0,
+        "SDR": 1,
+        "SDR:charts": 0
+      },
+      "job_counters": {
+        "peak_job_committed_bytes": 1702998016,
+        "peak_process_committed_bytes": 443666432,
+        "cpu_user_seconds": 11.1875,
+        "cpu_kernel_seconds": 6.796875,
+        "active_processes": 0
+      }
+    },
+    {
+      "queue_index": 1007,
+      "name": "e6d7ce19416a880cad8f0ac8aaa775d392db9cc18b9cc380628c8de9c2064cda.xlsx",
+      "original_sha256": "c8cd9b304ba1cbf75a9f6d22deca4af8af530845a4b24c653e156c8d828ccc40",
+      "candidate_sha256": "df7e28cde8ff8adc3c2625dacd43c17503934f47b61bf93555bc23734bfef18d",
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\legacy-shared-real-native-20261201\\case-001007\\receipt.json",
+      "report": "G:\\deltasieve-work\\post-icde2027\\legacy-shared-real-native-20261201\\case-001007\\retained\\report.json",
+      "report_sha256": "05088be283313f6e02be401321feabe3203e72ef23f58199ac86b0a8fe565edf",
+      "capture_preparation": {
+        "O": {
+          "legacy_shared_revision_headers_unlinked": false
+        },
+        "SD": {
+          "legacy_shared_revision_headers_unlinked": false
+        }
+      },
+      "seconds": 16.04499912261963,
+      "capture_counts": {
+        "OR": 7,
+        "OR:charts": 0,
+        "SDR": 7,
+        "SDR:charts": 0
+      },
+      "job_counters": {
+        "peak_job_committed_bytes": 1999302656,
+        "peak_process_committed_bytes": 533180416,
+        "cpu_user_seconds": 13.203125,
+        "cpu_kernel_seconds": 8.34375,
+        "active_processes": 0
+      }
+    }
+  ],
+  "limitations": [
+    "Compares saved and rebuilt exclusive capture copies. Legacy shared-mode collaboration is outside the observation baseline.",
+    "No corpus-wide visual equality or 48-hour stability proof is implied."
+  ],
+  "researcher_reviewed": false
+}
