@@ -1,0 +1,56 @@
+   Compiling excel-shrink-core v0.1.0 (C:\Users\Johr\.codex\worktrees\datagov-validation-watch\excel-shrink-rust\excel-shrink-core)
+   Compiling excel-shrink-cli v0.1.0 (C:\Users\Johr\.codex\worktrees\datagov-validation-watch\excel-shrink-rust\excel-shrink-cli)
+warning: function `compare_sheet_views` is never used
+   --> excel-shrink-cli\src\regression\value_views.rs:790:15
+    |
+790 | pub(super) fn compare_sheet_views(name: &str, left: &[u8], right: &[u8], left_sst: &SharedStrings, right_sst: &SharedStrings,
+    |               ^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: variant `SkippedNoRebuild` is never constructed
+  --> excel-shrink-cli\src\regression\targeted_comparison\execution_plan.rs:70:5
+   |
+67 | pub(super) enum StateDecision {
+   |                 ------------- variant in this enum
+...
+70 |     SkippedNoRebuild { source: LaneId },
+   |     ^^^^^^^^^^^^^^^^
+
+warning: function `check_rebuild` is never used
+   --> excel-shrink-cli\src\regression\targeted_comparison\execution_plan.rs:128:15
+    |
+128 | pub(super) fn check_rebuild(path: &Path, snapshot: &Snapshot) -> Result<RebuildCheck> {
+    |               ^^^^^^^^^^^^^
+
+warning: function `inspect_metadata` is never used
+   --> excel-shrink-cli\src\regression\targeted_comparison\execution_plan.rs:201:4
+    |
+201 | fn inspect_metadata(
+    |    ^^^^^^^^^^^^^^^^
+
+warning: variant `KeepInactiveProtectionCellsInDataRange` is never constructed
+   --> excel-shrink-cli\src\visual_profile.rs:297:5
+    |
+291 | pub enum VisualProfile {
+    |          ------------- variant in this enum
+...
+297 |     KeepInactiveProtectionCellsInDataRange,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `VisualProfile` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+
+warning: field `image_count` is never read
+  --> excel-shrink-cli\src\validation_report.rs:46:9
+   |
+44 | pub(crate) struct PackagedComparison {
+   |                   ------------------ field in this struct
+45 |     pub report_path: PathBuf,
+46 |     pub image_count: usize,
+   |         ^^^^^^^^^^^
+   |
+   = note: `PackagedComparison` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis
+
+warning: `excel-shrink-cli` (lib) generated 6 warnings
+   Compiling sheetshrink v0.1.0 (C:\Users\Johr\.codex\worktrees\datagov-validation-watch\excel-shrink-rust\apps\sheetshrink)
+    Finished `release` profile [optimized] target(s) in 6m 12s

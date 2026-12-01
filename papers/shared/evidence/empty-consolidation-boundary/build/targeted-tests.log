@@ -1,0 +1,42 @@
+warning: variant `SkippedNoRebuild` is never constructed
+  --> excel-shrink-cli\src\regression\targeted_comparison\execution_plan.rs:70:5
+   |
+67 | pub(super) enum StateDecision {
+   |                 ------------- variant in this enum
+...
+70 |     SkippedNoRebuild { source: LaneId },
+   |     ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: variant `KeepInactiveProtectionCellsInDataRange` is never constructed
+   --> excel-shrink-cli\src\visual_profile.rs:297:5
+    |
+291 | pub enum VisualProfile {
+    |          ------------- variant in this enum
+...
+297 |     KeepInactiveProtectionCellsInDataRange,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `VisualProfile` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+
+
+running 300 tests
+ii...........i..............i..i.............ii.....................iiii........i...... 87/300
+...............ii.................i..................i
+running 1 test
+...........iiitest regression::targeted_comparison::host::profile_pool::tests::acquire_profile_in_child_process ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1207 filtered out; finished in 0.06s
+
+...iiii...i.......i 174/300
+ii................i......
+running 1 test
+test regression::targeted_comparison::host::profile_pool::tests::acquire_profile_in_child_process ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1207 filtered out; finished in 0.01s
+
+...ii......................i..........................ii...... 261/300
+.........ii......iiiii.................
+test result: ok. 260 passed; 0 failed; 40 ignored; 0 measured; 908 filtered out; finished in 6.80s
+
