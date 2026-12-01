@@ -207,6 +207,20 @@ Figures~\ref{fig:chart-format-regression-native} and
 \ref{fig:row-font-regression-native} show the visual details.
 \input{../shared/figures/regression-native}
 
+A further producer regression involved a stored empty row on a worksheet with
+\texttt{zeroHeight="1"}, which makes unstored rows hidden by
+default~\cite{defaultrowvisibilitysdk}. In Data.gov's Crop Residue supplementary
+workbook, \texttt{IN\_Rice}, deletion of row 176 changed native range height and
+an inherited background. DeltaSieve's layout-selected capture recorded unequal
+native range heights and detected a pixel difference; follow-up XML inspection and a single-header
+restoration identified the visibility dependency. A matched negative reproduced
+the finding, while the restoration and actual corrected producer cleared it in
+their selected regions. This is a counterfactual explanation, not an implemented
+automatic causal classification. Blank cell values alone do not justify skipping
+row-layout effects. The producer now retains explicit visible exceptions to the
+hidden default~\cite{defaultrowvisibilitycontrols}.
+\input{../shared/figures/default-row-visibility}
+
 Graphical objects require both package identity and native geometry. Relationship
 mapping binds an object to its actual worksheet. Supported lines include their
 stroke envelope. Zero geometric height alone cannot exclude visible ink.

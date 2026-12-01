@@ -1,0 +1,118 @@
+{
+  "at": 1796163734.223338,
+  "status": "matched_method_row_visibility_regression_reproduced_and_single_header_restoration_clears_observed_finding",
+  "controls": [
+    {
+      "case": 994002,
+      "status": "completed_with_findings",
+      "binary_hashes": {
+        "D:\\DSV2\\runtime-custom-property-background-v65-20261201\\deltasieve.exe": "90b6051e7b97be49b4ce510a0cc363f7ff18986e6590bacaab792bd37f61117b"
+      },
+      "capture_policy": "targeted-content-grid-v65",
+      "report": "G:\\deltasieve-work\\post-icde2027\\zero-height-row176-unmodified-native-20261201\\case-994002\\retained\\report.json",
+      "report_sha256": "45f5fdea15111deb781b9811bfcd1fe517ec3719e6ef9dc2a1b8ee680ffca78b",
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\zero-height-row176-unmodified-native-20261201\\case-994002\\receipt.json",
+      "receipt_sha256": "4d128c4ebcea8bb4e836dd378ab8a3e07664b6ef34f6b7c4a113cf1d4ea7e2cf",
+      "worksheet_observations": [
+        {
+          "blank_margin_ignored": false,
+          "capture_extent_ignored": false,
+          "cell": "A129:T176",
+          "empty_geometry_ignored": false,
+          "geometry_differs": true,
+          "left_geometry": {
+            "comparison_core": {
+              "height": 756.0,
+              "left": 0.0,
+              "top": 2049.0,
+              "width": 2054.25
+            },
+            "height": 756.0,
+            "left": 0.0,
+            "top": 2049.0,
+            "width": 2054.25
+          },
+          "left_png": "evidence/fac996045c436f45c459ed03151f499491c35b75e6ea4ba72577a03e08d2c9ba.png",
+          "left_rendering": "captured",
+          "pixels_compared": true,
+          "pixels_differ": true,
+          "rendering_differs": false,
+          "right_geometry": {
+            "comparison_core": {
+              "height": 740.25,
+              "left": 0.0,
+              "top": 2049.0,
+              "width": 2054.25
+            },
+            "height": 740.25,
+            "left": 0.0,
+            "top": 2049.0,
+            "width": 2054.25
+          },
+          "right_png": "evidence/a436d4b8fc433a04c129e63dca70f5046e52e4f10fe07086eec2038c2fd0dbff.png",
+          "right_rendering": "captured",
+          "sheet": "IN_Rice"
+        }
+      ]
+    },
+    {
+      "case": 994001,
+      "status": "completed_no_differences",
+      "binary_hashes": {
+        "D:\\DSV2\\runtime-custom-property-background-v65-20261201\\deltasieve.exe": "90b6051e7b97be49b4ce510a0cc363f7ff18986e6590bacaab792bd37f61117b"
+      },
+      "capture_policy": "targeted-content-grid-v65",
+      "report": "G:\\deltasieve-work\\post-icde2027\\zero-height-row176-restoration-native-20261201\\case-994001\\retained\\report.json",
+      "report_sha256": "674a69dd71650cc229803bedc2914774c65a33e805d7ece8bbb82e550b8e925d",
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\zero-height-row176-restoration-native-20261201\\case-994001\\receipt.json",
+      "receipt_sha256": "3073de9607bcf630a6757d091b2310b99d9f5cf2dbc243cdb6bd86ad7c907db5",
+      "worksheet_observations": [
+        {
+          "blank_margin_ignored": false,
+          "capture_extent_ignored": false,
+          "cell": "A129:P176",
+          "empty_geometry_ignored": false,
+          "geometry_differs": false,
+          "left_geometry": {
+            "comparison_core": {
+              "height": 756.0,
+              "left": 0.0,
+              "top": 2049.0,
+              "width": 1879.5
+            },
+            "height": 756.0,
+            "left": 0.0,
+            "top": 2049.0,
+            "width": 1879.5
+          },
+          "left_png": "evidence/984894457e723e2d1b2eb92f53c58a2f0bc876a07e7868cd6a1b75de1f3d3b54.webp",
+          "left_rendering": "captured",
+          "pixels_compared": true,
+          "pixels_differ": false,
+          "rendering_differs": false,
+          "right_geometry": {
+            "comparison_core": {
+              "height": 756.0,
+              "left": 0.0,
+              "top": 2049.0,
+              "width": 1879.5
+            },
+            "height": 756.0,
+            "left": 0.0,
+            "top": 2049.0,
+            "width": 1879.5
+          },
+          "right_png": "evidence/984894457e723e2d1b2eb92f53c58a2f0bc876a07e7868cd6a1b75de1f3d3b54.webp",
+          "right_rendering": "captured",
+          "sheet": "IN_Rice"
+        }
+      ]
+    }
+  ],
+  "only_causal_input_change": "<row r=\"176\" spans=\"11:12\" x14ac:dyDescent=\"0.25\"/>",
+  "original_sha256": "e11a761215f9671427d6e785fc087072a7828501e6dcc44b4baba061ff5d3b70",
+  "prior_candidate_sha256": "c6df82146d9bcb8698958bdfbe36ce9851692f28c278a0e0840a2a8b5150a809",
+  "restored_candidate_sha256": "c29de7148d600e2b8447dcb97d78a01000f8290f700c7bf734fde3e72c8e3475",
+  "researcher_reviewed": false,
+  "scope": "Same validator binary/policy and original input. The negative retains the observed geometry/pixel finding; restoring only row176 produces zero retained findings. Selected rectangles differ when the XML layout delta disappears. Actual newly generated producer qualification is still running; no full corpus or researcher review claim."
+}

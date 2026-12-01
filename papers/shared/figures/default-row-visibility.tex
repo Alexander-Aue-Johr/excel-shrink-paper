@@ -1,0 +1,18 @@
+\begin{figure}[t]
+\centering
+\begingroup\footnotesize\ttfamily
+\begin{tabular}{@{}l@{}}
+\normalfont Worksheet default: unstored rows are hidden\\[2pt]
+\detokenize{<sheetFormatPr zeroHeight="1" .../>}\\[4pt]
+\normalfont Earlier unsafe deletion\\[2pt]
+\textcolor{red!70!black}{\detokenize{- <row r="176" .../>}}\\[4pt]
+\normalfont Original and corrected visible exception\\[2pt]
+\textcolor{green!40!black}{\detokenize{  <row r="176" .../>}}
+\end{tabular}
+\endgroup
+\caption{Abbreviated XML from \emph{IN\_Rice}. Row presence is a
+visibility exception under the hidden-by-default sheet setting, even with no
+stored cells. The corrected producer retains the header; unrelated attributes
+are omitted. Native controls are bound in the accompanying evidence.}
+\label{fig:default-row-visibility}
+\end{figure}

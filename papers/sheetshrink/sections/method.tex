@@ -236,6 +236,31 @@ irrelevant. This extension is separate from the pinned producer used for the
 earlier corpus-distribution totals~\cite{fontusagepreservation}.
 \input{../shared/figures/font-usage-preservation}
 
+\subsection{Preserving explicit row visibility}
+With \texttt{sheetFormatPr zeroHeight="1"}, an unstored row is hidden;
+a stored row without an enabled \texttt{hidden} attribute is a visible
+exception~\cite{defaultrowvisibilitysdk}. Empty row headers therefore cannot
+always be treated as redundant layout tails. SheetShrink preserves headers
+through the last explicit visible exception while continuing to clean their
+cell payloads. An explicitly hidden tail does not extend this boundary.
+The rule applies to both final trimming passes, including parallel row cleanup.
+Ordinary false or absent defaults keep their existing cleanup behavior.
+
+This requirement was exposed by Data.gov's Crop Residue supplementary workbook,
+sheet \texttt{IN\_Rice}, row 176. Removing its empty header reduced the native
+height of \texttt{A129:T176} from 756 to 740.25 points and changed an inherited
+grey background at the boundary. A matched-validator negative reproduced the
+finding; restoring only the original row header cleared it. The actual corrected
+producer output also completed without findings in its planned captures.
+The selected rectangle narrows after the XML layout difference disappears, so
+these controls do not have identical pixel denominators. Three actual outputs
+retained the preceding producer's cell contents, and the two earlier chart-format
+and row-font regression controls retained all prior ZIP-member payloads.
+All 326 enabled core tests and 41 pipeline tests passed. Full-corpus reclean and
+required native repetitions remain separate work~\cite{defaultrowvisibilitycontrols}.
+Figure~\ref{fig:default-row-visibility} shows the row-presence dependency.
+\input{../shared/figures/default-row-visibility}
+
 \subsection{Parallel work and output ownership}
 Figures~\ref{fig:hierarchical-scheduling} and~\ref{fig:schedule-execution}
 show the task hierarchy and a schematic execution across threads. Worksheet identity remains shared across
