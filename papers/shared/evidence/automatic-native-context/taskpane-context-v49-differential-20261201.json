@@ -1,0 +1,115 @@
+{
+  "created": 1796118393.490861,
+  "observations": [
+    {
+      "batch": "capture-context-v49-native-positive-20261201",
+      "status": "incomplete_requires_investigation",
+      "native_job_active_processes": 0,
+      "lanes": [
+        {
+          "resident": "resident-O-7c54af75-3055-4399-9074-01dd076cca4c",
+          "configuration_requests": [
+            {
+              "at": "2026-12-01T09:36:17.607Z",
+              "outcome": "new_document",
+              "document_fingerprint": "a896000e931d"
+            },
+            {
+              "at": "2026-12-01T09:36:19.891Z",
+              "outcome": "new_document",
+              "document_fingerprint": "4b28331e9047"
+            }
+          ],
+          "profile_job_exit_confirmed": true,
+          "launcher_events_sha256": "c6d129ac29d35f3450412b0412df42e5ace88aa7685f2172419e903c97671fb4"
+        },
+        {
+          "resident": "resident-SD-26e218bd-740b-4066-9929-a0da86a7c363",
+          "configuration_requests": [
+            {
+              "at": "2026-12-01T09:36:17.552Z",
+              "outcome": "new_document",
+              "document_fingerprint": "9cf07756c16f"
+            }
+          ],
+          "profile_job_exit_confirmed": true,
+          "launcher_events_sha256": "e3a704b22bd6a27f5ef5ac44dd7a8fad79c29c45130c2a16f5e178ceaca556e5"
+        }
+      ]
+    },
+    {
+      "batch": "capture-context-v49-native-positive-retry002-20261201",
+      "status": "incomplete_requires_investigation",
+      "native_job_active_processes": 0,
+      "lanes": [
+        {
+          "resident": "resident-O-f3438de7-fa38-4a4e-a88c-3a17283be19a",
+          "configuration_requests": [
+            {
+              "at": "2026-12-01T09:39:05.068Z",
+              "outcome": "new_document",
+              "document_fingerprint": "c53e43db715c"
+            }
+          ],
+          "profile_job_exit_confirmed": true,
+          "launcher_events_sha256": "9ff908179c5cff3fed6748d4d6f4a7ded3d642d732dd68b0540e03a674579100"
+        },
+        {
+          "resident": "resident-SD-004ad37d-0fb6-403b-95d4-f0a2a678cd19",
+          "configuration_requests": [
+            {
+              "at": "2026-12-01T09:39:05.096Z",
+              "outcome": "new_document",
+              "document_fingerprint": "96c832ff9041"
+            }
+          ],
+          "profile_job_exit_confirmed": true,
+          "launcher_events_sha256": "646d97fea73c3d995e8686c000018f44e5a26666f38c0c5d416ae314559619cc"
+        }
+      ]
+    },
+    {
+      "batch": "taskpane-context-v48-control-20261201",
+      "status": "completed_with_findings",
+      "native_job_active_processes": 0,
+      "lanes": [
+        {
+          "resident": "resident-O-ffea0674-292b-4eaa-9513-13a9d1c732fd",
+          "configuration_requests": [
+            {
+              "at": "2026-12-01T09:40:58.562Z",
+              "outcome": "new_document",
+              "document_fingerprint": "7da766f36cd7"
+            },
+            {
+              "at": "2026-12-01T09:41:01.332Z",
+              "outcome": "new_document",
+              "document_fingerprint": "9c916454a943"
+            }
+          ],
+          "profile_job_exit_confirmed": true,
+          "launcher_events_sha256": "c3f8cde9152ae164e8e025377da85a3fba47d9c64aa279e5d76bf0e2c78f645b"
+        },
+        {
+          "resident": "resident-SD-d57c3140-2ea1-4c32-bec5-ff635d9f81ca",
+          "configuration_requests": [
+            {
+              "at": "2026-12-01T09:40:58.630Z",
+              "outcome": "new_document",
+              "document_fingerprint": "9ed9c2637ef7"
+            },
+            {
+              "at": "2026-12-01T09:41:01.332Z",
+              "outcome": "new_document",
+              "document_fingerprint": "014e23d0f134"
+            }
+          ],
+          "profile_job_exit_confirmed": true,
+          "launcher_events_sha256": "f6d5fe8a615226f6c39f3de3960d3678a0cb0a4457cc2ed4b3dd35224d3677b7"
+        }
+      ]
+    }
+  ],
+  "scope": "Same actual input pair, qualified v48 and candidate v49; startup cause remains unresolved. No protocol guard relaxed.",
+  "limitations": "Configuration requests are reconstructed from sampled launcher/metrics events; these samples are not a complete request log. In particular, a recorded TASKPANE_CONTEXT_CHANGED failure can outlive a sampled view that omits its final configuration request."
+}
