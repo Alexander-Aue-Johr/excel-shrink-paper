@@ -121,6 +121,16 @@ In a Destatis horticulture workbook, SheetShrink reduced column definitions from
 capture selection from 16,101 to 165 regions; all 165 resulting image pairs were
 pixel-identical.
 
+In a separate Data.gov validation control, an empty worksheet-level
+\texttt{dataConsolidate} marker unnecessarily disabled DeltaSieve's existing
+finite-background proof. Qualifying only the attribute-free empty form reduced
+the same original/SheetShrink pair from 2,567 captures per partner in 2,066.2
+seconds to six captures in 32.1 seconds, with no differences. A deliberate
+\texttt{H2} text mutation still produced a pixel finding. This is a local
+validator improvement on \emph{Congress Run Taxa Data Final}, worksheet
+\emph{Taxa Data Complete}; it neither changes SheetShrink nor establishes a
+corpus-wide speedup~\cite{emptyconsolidationcontrol}.
+
 \paragraph{Validation boundaries.}
 In Wanderungen, excluding an empty trailing context row removed a spurious height
 finding. All 37 captured image pairs were pixel-identical under the DeltaSieve

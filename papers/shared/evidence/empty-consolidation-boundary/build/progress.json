@@ -1,0 +1,88 @@
+{
+  "completed": [
+    {
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "regression::targeted_comparison",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 46.05296754837036,
+      "job_counters": {
+        "peak_job_committed_bytes": 2421186560,
+        "peak_process_committed_bytes": 2371469312,
+        "cpu_user_seconds": 41.703125,
+        "cpu_kernel_seconds": 7.890625,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": false
+      },
+      "log_sha256": "1ddc9e443ea2174ff6bf516f96cb40fb743405af1bc44553e2eb267e16af955a",
+      "passed": 1,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "validation_report::tests",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 6.013114929199219,
+      "job_counters": {
+        "peak_job_committed_bytes": 51011584,
+        "peak_process_committed_bytes": 46497792,
+        "cpu_user_seconds": 0.53125,
+        "cpu_kernel_seconds": 0.84375,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": false
+      },
+      "log_sha256": "490886574877accfd7381693b148caaa5892235ee7a9c10d392f6ced43f505fe",
+      "passed": 22,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "command": [
+        "cargo",
+        "build",
+        "--release",
+        "-p",
+        "excel-shrink-cli",
+        "--bin",
+        "deltasieve",
+        "--jobs",
+        "2"
+      ],
+      "returncode": 0,
+      "seconds": 402.79919362068176,
+      "job_counters": {
+        "peak_job_committed_bytes": 2556379136,
+        "peak_process_committed_bytes": 2506969088,
+        "cpu_user_seconds": 436.03125,
+        "cpu_kernel_seconds": 10.171875,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": false
+      },
+      "log_sha256": "f8784c946654859873e2328142176df1f67c5bb302a2d4e8009b9a5ecad22163"
+    }
+  ]
+}

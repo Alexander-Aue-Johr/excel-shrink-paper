@@ -1,0 +1,85 @@
+{
+  "completed": [
+    {
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "excel-shrink-core",
+        "--lib",
+        "--jobs",
+        "2",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 4.014699220657349,
+      "job_counters": {
+        "peak_job_committed_bytes": 51494912,
+        "peak_process_committed_bytes": 39997440,
+        "cpu_user_seconds": 7.890625,
+        "cpu_kernel_seconds": 0.84375,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": false
+      },
+      "log_sha256": "f729c9897c57c6bd0ac8524da2d59adc9a75dbf853532adca291d1e07acbf36c",
+      "passed": 320,
+      "failed": 0,
+      "ignored": 1
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "pipeline::regression_tests",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 58.03858184814453,
+      "job_counters": {
+        "peak_job_committed_bytes": 2683207680,
+        "peak_process_committed_bytes": 2632937472,
+        "cpu_user_seconds": 51.125,
+        "cpu_kernel_seconds": 8.03125,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": false
+      },
+      "log_sha256": "a179b29be9141225a209eba4cc5d7830350edaf00e91fbb3fd5dae551a97cb97",
+      "passed": 41,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "command": [
+        "cargo",
+        "build",
+        "--release",
+        "-p",
+        "sheetshrink",
+        "--jobs",
+        "2"
+      ],
+      "returncode": 0,
+      "seconds": 374.34758019447327,
+      "job_counters": {
+        "peak_job_committed_bytes": 2547929088,
+        "peak_process_committed_bytes": 2497355776,
+        "cpu_user_seconds": 451.1875,
+        "cpu_kernel_seconds": 12.421875,
+        "active_processes": 0
+      },
+      "build_job_cleanup": {
+        "forced": false
+      },
+      "log_sha256": "0fdc303444772b7f3a41da5326742c88e6ea5c8a0af0114d0b071376c0efa129"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "observed": 1796137179.5908306,
+  "case_index": 5349,
+  "name": "Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+  "scope": "Read-only long-plan diagnosis; no plan exemption or equivalence claim. Native comparison still running at observation.",
+  "selection_inputs": {
+    "sheets": [
+      {
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 108,
+          "left": 1,
+          "right": 5,
+          "top": 1
+        },
+        "requested_candidates": 161,
+        "sheet": "Metadata"
+      },
+      {
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 19,
+          "left": 1,
+          "right": 17,
+          "top": 1
+        },
+        "requested_candidates": 76,
+        "sheet": "QC samples"
+      },
+      {
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 1048576,
+          "left": 1,
+          "right": 16384,
+          "top": 1
+        },
+        "requested_candidates": 1873,
+        "sheet": "Taxa Data Complete"
+      }
+    ],
+    "stage": "before_grid_expansion",
+    "version": 1
+  },
+  "capture_region_count": 2567,
+  "inputs": {
+    "original.before-save.xlsx": "81a3feb23ce5438b7dd886981f97ef6cce26eb29442667e0f0fda1c67e60bee5",
+    "default.before-save.xlsx": "313513406f5fbd116489f71765812f2c5f3319ed1501449b0b632230b0f1f3a3",
+    "original.xlsx": "047808e2426947ecb2ad733a029d9bcda0aa8ffce7ab531d1fcb7851eb4ca6cf",
+    "default.xlsx": "de252cef1af48499f8bf65ed61d4509c8dc2c711e8c0f7be8fbd1f42cc920c95"
+  },
+  "column_snapshots": {
+    "original.before-save.xlsx": [
+      {
+        "attributes": {
+          "min": "146",
+          "max": "148",
+          "width": "14.7109375",
+          "customWidth": "1"
+        },
+        "raw_xf": "<ns0:xf xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" />"
+      },
+      {
+        "attributes": {
+          "min": "149",
+          "max": "159",
+          "width": "14.7109375",
+          "style": "98",
+          "customWidth": "1"
+        },
+        "raw_xf": "<ns0:xf xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyAlignment=\"1\"><ns0:alignment wrapText=\"1\" /></ns0:xf>"
+      },
+      {
+        "attributes": {
+          "min": "160",
+          "max": "172",
+          "width": "14.7109375",
+          "customWidth": "1"
+        },
+        "raw_xf": "<ns0:xf xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" />"
+      }
+    ],
+    "default.before-save.xlsx": [
+      {
+        "attributes": {
+          "min": "146",
+          "max": "148",
+          "width": "14.7109375",
+          "customWidth": "1"
+        },
+        "raw_xf": "<ns0:xf xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" />"
+      },
+      {
+        "attributes": {
+          "min": "149",
+          "max": "172",
+          "width": "14.7109375",
+          "customWidth": "1"
+        },
+        "raw_xf": "<ns0:xf xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" />"
+      }
+    ],
+    "original.xlsx": [
+      {
+        "attributes": {
+          "min": "146",
+          "max": "148",
+          "width": "14.7109375",
+          "customWidth": "1"
+        },
+        "raw_xf": "<ns0:xf xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" />"
+      },
+      {
+        "attributes": {
+          "min": "149",
+          "max": "159",
+          "width": "14.7109375",
+          "style": "90",
+          "customWidth": "1"
+        },
+        "raw_xf": "<ns0:xf xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyAlignment=\"1\"><ns0:alignment wrapText=\"1\" /></ns0:xf>"
+      },
+      {
+        "attributes": {
+          "min": "160",
+          "max": "172",
+          "width": "14.7109375",
+          "customWidth": "1"
+        },
+        "raw_xf": "<ns0:xf xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" />"
+      }
+    ],
+    "default.xlsx": [
+      {
+        "attributes": {
+          "min": "146",
+          "max": "172",
+          "width": "14.7109375",
+          "customWidth": "1"
+        },
+        "raw_xf": "<ns0:xf xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" />"
+      }
+    ]
+  },
+  "hypothesis": "Full-height strip for changed ES:FC column defaults. Native-resaved source style90 has only wrapText=1 relative to default XF0; candidate removes it; widths are identical. Investigate restricting row extent for wrap-only differences, preserving actual content/overflow, merge/table/CF/drawing dependencies and unknown fallbacks. Do not treat font-size or fill/border changes as equivalent."
+}

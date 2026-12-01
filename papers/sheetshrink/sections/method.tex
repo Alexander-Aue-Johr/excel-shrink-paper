@@ -209,11 +209,20 @@ are conservatively not counted as witnesses that justify deleting another cell.
 Other incomplete or unsupported scans reject partial output rather than guessing.
 
 These cells join the sparse explicit-format dependencies already used for chart
-sources. Preprocessing, row representatives, promotion and tail guards preserve
-their original cell formats. There is at most one selected empty witness per raw
-font identifier, but this is not a bound on all retained cells: an anchored tail
-can retain intervening layout records. Output growth therefore remains an
-experimental outcome to audit. Figure~\ref{fig:font-use-preservation} illustrates
+sources. Preprocessing and row representatives preserve their original cell
+formats, and row-style promotion is disabled on their rows. A format source alone
+does not extend the visual tail boundary: after the ordinary content, merge,
+drawing and conditional-layout guards determine a removable suffix, only its
+required empty cells and existing row headers remain. Unrecognized suffix markup
+or coordinates preserve the original tail and do not report a removal. Byte
+accounting records the actual net removal after sparse retention. There is at most
+one selected empty witness per raw font identifier; ordinary layout dependencies
+and conservative fallbacks can still retain additional cells. In a real
+Kulturfinanzbericht control, this distinction reduced a 260,886-cell intermediate
+worksheet to 2,530 cells while keeping its font-use witnesses; the workbook grew
+by 90 compressed bytes against the prior output. Corpus-wide adoption remains
+subject to a separate shadow-output audit and native checks~\cite{fontsparsetail}.
+Figure~\ref{fig:font-use-preservation} illustrates
 the retained reference; it does not claim that descent metadata is visually
 irrelevant. This extension is separate from the pinned producer used for the
 earlier corpus-distribution totals~\cite{fontusagepreservation}.

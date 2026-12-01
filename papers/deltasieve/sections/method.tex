@@ -230,6 +230,18 @@ and its following context~\cite{rowborderbackground}. Supported finite filters a
 conditional regions remain in the envelope with following context. Full-grid
 or unresolved application areas retain the conservative path.
 
+A closed metadata case avoids rejecting that existing background proof:
+an attribute-free, empty, unprefixed \texttt{dataConsolidate} element in the standard
+worksheet namespace, directly below the worksheet root, contains no source
+ranges or explicit options~\cite{openxmlconsolidation}. Only this exact form
+qualifies; attributes, child elements, foreign namespaces and nested occurrences
+retain the conservative path. This does not equate changed column styles or
+relax any pixel test. The XML model retains its rebuild blocker, and the native
+path still records observed in-place rebuilds. The report's
+\texttt{inactive\_empty\_data\_consolidation} flag records the recognized marker;
+\texttt{background\_tail\_sampling} separately records whether the complete
+background proof succeeded~\cite{emptyconsolidationcontrol}.
+
 These conditions permit less rendering without sampling the selected union.
 An unresolved outlying object can
 still force a full-grid plan and exhaust the available rendering budget.
