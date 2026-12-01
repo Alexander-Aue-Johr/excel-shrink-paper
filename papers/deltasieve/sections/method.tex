@@ -252,6 +252,18 @@ Measured row and column geometry handles hidden or irregular spans that make
 a fixed cell-count tile unreliable. Later states can repartition an area and
 backfill earlier observations.
 
+A full logical worksheet is a special case: hidden row and column tails can
+make \texttt{A1:XFD1048576} a small rendered rectangle. We admit this fallback
+only if every compared state's native measurement fits one bounded image;
+otherwise it fails before full-grid partitioning. The report retains the
+measurements and decision, and the exported dimensions are checked independently.
+This captures the full requested range rather than claiming a semantic exclusion.
+A separate narrow drawing rule accepts an explicitly vertically clipped,
+zero-height rectangular textbox only with a closed XML template, a complete
+native object census, and matching identity and geometry. Its padded object
+envelope is still captured. Zero height alone is insufficient: overflow remains
+a visible counterexample~\cite{boundedfullgriddevelopment}.
+
 Internal boundaries retain required neighboring context for overflow, merged
 text and other supported layout effects. The final interior is cropped without
 resampling. A context region can change rendering even when its own pixels are

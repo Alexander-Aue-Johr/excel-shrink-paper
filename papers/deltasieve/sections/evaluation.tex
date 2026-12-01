@@ -204,6 +204,20 @@ incomplete instead of receiving a smaller undocumented range or an equality
 classification~\cite{capturedecisiondevelopment}.
 
 \subsection{Reducing work while retaining the selected union}
+A hidden-tail fixture compared the bounded area \texttt{A1:L24} with the full
+logical worksheet in three textbox controls. All twelve native images were
+$841\times481$ pixels; bounded and full-grid exports were pixel-identical within
+each of the six workbook states. Paired comparisons detected both a
+positive-height textbox and a zero-height textbox with vertical overflow, while
+the explicitly clipped zero-height control was unchanged. In the retained
+Destatis traffic workbook \texttt{verkehrsunfaelle-\allowbreak zeitreihen-\allowbreak xlsx-\allowbreak 5462403.xlsx},
+the guarded method completed 206 worksheet captures per state in 390.78 seconds,
+including evidence retention, with no reported differences under the stated
+extent policies. Two full-grid fallbacks measured only about 538--549 points
+wide and 873--899 points high. The previous attempt failed its unbounded-plan
+guard after 292.35 seconds; that failed run is not an end-to-end speed baseline
+and supports no speedup ratio~\cite{boundedfullgriddevelopment}.
+
 The FRPP workbook has 307,920 rows, including 304,140 hidden rows. Of 19,248
 original grid requests, 18,872 have zero area. A read-only geometry probe drove
 the Rust adaptive planner to 64 leaves after 710 probes in 2.815 seconds.
