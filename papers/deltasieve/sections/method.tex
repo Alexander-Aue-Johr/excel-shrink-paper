@@ -319,6 +319,25 @@ Likewise, a runner-added retry count is checked against its aggregate metrics
 and failed-attempt evidence; it does not license differences in the successful
 renderer's measurements~\cite{completionhousekeeping}.
 
+Capture staging keeps one saved workbook window visible and hides secondary
+windows in the private copy, retaining their window and worksheet-view records.
+This bounds the visible taskpane population for one resident client; it does not
+weaken the guard against a different taskpane document connecting after work
+starts. The original workbook bytes remain untouched. Window arrangement and
+opening alternate windows are outside the worksheet-image claim. Potential
+content, formatting and layout changes retain their capture obligations.
+Qualification includes a native multi-window failure reproduction, a completed
+actual pair and an injected visible-text change~\cite{nativesessionboundaries}.
+
+A successful retry is qualified from its unique successful response and matching
+calculation-state record. A failed earlier attempt remains separate evidence.
+The narrowly admitted closing-RPC case requires a completed rebuild, the recorded
+close call, different Excel process identities and corroborated retry metrics;
+its earlier calculation-state record cannot stand in for the successful attempt.
+Resource observers likewise report exhausted metadata-read retries as missing
+observations rather than treating an unreadable status file as an idle worker.
+These are evidence and lifecycle rules, not additional visual exemptions~\cite{nativesessionboundaries}.
+
 \subsection{Native image qualification}
 Native images use bounded batches of Office.js \texttt{Range.getImage()}
 requests, synchronized before consumption.

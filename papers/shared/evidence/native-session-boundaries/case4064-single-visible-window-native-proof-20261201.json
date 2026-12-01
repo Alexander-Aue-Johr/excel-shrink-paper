@@ -1,0 +1,28 @@
+{
+  "observed": 1796126491.5055504,
+  "case": 4064,
+  "actual_inputs_unchanged": true,
+  "receipt_sha256": "587cc1ae4b4865a2944782704eea67e2ebbadd9cea4bb131d7e1a5cc41871704",
+  "report_sha256": "af5983eec25a78c78526cc846deff0125e5eb1a23a6c5422a7b6d818ca015557",
+  "bundle_sha256": "473f995b1899d01900420923080ebaaca8be74ffc563a8ba1efcf9cea30e774a",
+  "all_retained_artifacts_verified": true,
+  "native_and_retention_jobs_exited": true,
+  "capture_counts": {
+    "OR": 6,
+    "OR:charts": 7,
+    "SDR": 6,
+    "SDR:charts": 7
+  },
+  "host_asset_sha256": "bde146dd9258be114c98124c92d876a9f4ef3adc41f1590cd40b76d1f576c2bf",
+  "current_source_matches_prototype": true,
+  "elapsed_seconds": 50.30878019332886,
+  "production_admitted": false,
+  "researcher_reviewed": false,
+  "controls": {
+    "actual_original_two_windows_against_itself": "Reproduced TASKPANE_CONTEXT_CHANGED",
+    "single_window_counterfactual_original": "Native completed; diagnostic-only, not corpus coverage",
+    "minimal_two_window_fixture": "Completed; multiple windows alone do not always reproduce timing-dependent fault",
+    "first_prototype_attempt": "Did not launch native Excel: missing src/archive_processes.ps1 packaging dependency; preserved failure. Repeated with full unchanged dependency bundle."
+  },
+  "normalization_scope": "Only private capture window visibility. Original and candidate corpus files and every saved window record retained."
+}

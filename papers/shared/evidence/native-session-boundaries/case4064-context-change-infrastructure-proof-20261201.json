@@ -1,0 +1,58 @@
+{
+  "observed": 1796125800.7631688,
+  "case": 4064,
+  "terminal": "infrastructure_stopped",
+  "native_job_active_processes": 0,
+  "lanes": [
+    {
+      "lane": "resident-O-6529369c-1412-4e65-a325-7030c9d21239",
+      "profile_job_exit_confirmed": true,
+      "cleanup_completed": 1796125388069,
+      "runtime": {
+        "document_id": "373b7752-fc6d-446a-b648-2f00a41c0ac4",
+        "run_id": "76753254-6239-4ce4-9c6f-8c62c8d1e4dc"
+      },
+      "last_monitor_event": {
+        "at": "2026-12-01T11:43:06.204Z",
+        "details": {
+          "id": "targeted-1",
+          "kind": "diagnosis",
+          "locations": [],
+          "operation_kind": "save",
+          "range_count": 0,
+          "sheet_count": 0,
+          "tile_count": 0
+        },
+        "kind": "job_dispatched",
+        "message": "Command delivered to the add-in.",
+        "sequence": 9
+      },
+      "active_command": "targeted-1",
+      "process_alive": false,
+      "profile": "G:\\deltasieve-work\\post-icde2027\\production-v45-worker5-20261201\\profiles\\slot-000\\private",
+      "metrics_sha256": "eb7d3913db416674d752e099852a2fa690ba553433a1dbd031442d03561d0e68"
+    },
+    {
+      "lane": "resident-SD-fee40697-fb10-41a5-96c1-c03f9cb85e6e",
+      "profile_job_exit_confirmed": true,
+      "cleanup_completed": 1796125386883,
+      "runtime": {
+        "document_id": "a2b4c66a-c09e-4f82-ac40-5d4fc8cc63ac",
+        "run_id": "f31eaded-29ca-4116-b810-c9e957c79fda"
+      },
+      "last_monitor_event": {
+        "at": "2026-12-01T11:43:05.929Z",
+        "kind": "state_changed",
+        "message": "Waiting for the startup quiet period.",
+        "sequence": 6,
+        "state": "settling",
+        "wait_reason": "startup_quiet_period"
+      },
+      "active_command": null,
+      "process_alive": false,
+      "profile": "G:\\deltasieve-work\\post-icde2027\\production-v45-worker5-20261201\\profiles\\slot-001\\private",
+      "metrics_sha256": "7d80566411946e59a7b69f76f1f9cc762af7b316a35610eb282080ca5ad3f9be"
+    }
+  ],
+  "limitation": "Metrics snapshot predates rejected second configuration. It does not identify the new document or establish cause. No guard weakened or cache cleared."
+}

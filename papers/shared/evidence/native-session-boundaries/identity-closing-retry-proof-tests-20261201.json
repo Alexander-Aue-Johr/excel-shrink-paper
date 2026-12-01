@@ -1,0 +1,67 @@
+{
+  "observed": 1796125700.986042,
+  "qualifier_sha256": "f012b229263763c7a6a5e7e838c93e733cb5a6aad29a4502bb5428872b5f309b",
+  "tests": [
+    {
+      "case": "actual corroborated closing RPC retry",
+      "expected_accepted": true,
+      "passed": true
+    },
+    {
+      "case": "boolean retry count",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "wrong retry count",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "changed successful metrics",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "unexpected failure phase",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "wrong HRESULT",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "failed calculation still pending",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "missing close call",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "same Excel PID",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "duplicate request identity",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "mismatched failure backup",
+      "expected_accepted": false,
+      "passed": true
+    },
+    {
+      "case": "aggregate metrics mismatch",
+      "expected_accepted": false,
+      "passed": true
+    }
+  ],
+  "actual_input_modified": false
+}
