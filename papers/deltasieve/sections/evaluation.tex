@@ -611,6 +611,19 @@ are identical or a human-review label. The corrected producer started a separate
 full-corpus shadow cleanup; its outputs have not yet replaced the active
 validation cohort~\cite{fontsparsetail}.
 
+The closed Data.gov shadow pass exposed two further producer-prepass errors:
+\emph{cstove-spectra\_53efde5d31e4.xlsx} and the population-dynamics workbook
+whose SHA-256 begins \texttt{de117b18eb1a}. Both use implicit cell addresses;
+the latter includes fifteen explicitly styled numeric cells. An unstyled cell
+contributes no explicit font witness, and a styled content witness needs only
+its raw font identifier. Only empty-cell preservation anchors require validated
+coordinates. After this correction, both actual outputs were byte-identical to
+their originals. Their existing native original full-rebuild controls therefore
+remain applicable; no new paired pixels are claimed. Twelve preservation
+controls retained every prior ZIP-member payload and had zero cell-content
+differences. The correction passed 322 core and 41 pipeline tests; these controls
+do not establish an exhaustive corpus rerun~\cite{implicitfontcoordinates}.
+
 Figure~\ref{fig:atlas-stage09} shows the same \texttt{readme!A1:M22}
 reference area across all five tools. The original images agree across
 observations. Check Performance, Inquire and NXPowerLite omit the fill

@@ -207,6 +207,14 @@ follow the existing unchanged-part path: the prepass skips them, and streaming
 cleanup copies their original bytes. Their font uses cannot be removed, but they
 are conservatively not counted as witnesses that justify deleting another cell.
 Other incomplete or unsupported scans reject partial output rather than guessing.
+Cell addresses may be implicit. The prepass requires no coordinate for an
+unstyled cell or an explicit styled content reference; only an empty styled cell
+needs a validated address for its preservation anchor. After this compatibility
+correction, two real Data.gov retries produced outputs byte-identical to their
+originals. Twelve
+preservation controls retained all prior ZIP-member payloads and had zero
+cell-content differences; this is not a new whole-corpus native comparison
+claim~\cite{implicitfontcoordinates}.
 
 These cells join the sparse explicit-format dependencies already used for chart
 sources. Preprocessing and row representatives preserve their original cell
