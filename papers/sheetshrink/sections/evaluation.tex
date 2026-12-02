@@ -145,6 +145,11 @@ finding and capture-extent limitation. Separately, native controls verified that
 JavaScript-cache maintenance preserves a deliberately introduced pixel finding
 after profile reuse; this validator lifecycle check is distinct from a
 SheetShrink preservation result~\cite{nativediagnosticcontrols}.
+A separate runner correction recognizes an explicit resident resource-reserve
+exit at the first failed attempt. Receipt replay and negative controls check the
+stop decision; guarded resumption releases only unattempted assignments, not
+failed comparisons. These are execution controls, not additional SheetShrink
+preservation results~\cite{residentreservestop}.
 
 Subsequent validator controls collect format-inclusive used-range and object
 properties from already-open Office.js sessions. Empty, format-only and

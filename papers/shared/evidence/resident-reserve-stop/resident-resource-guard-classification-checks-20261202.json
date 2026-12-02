@@ -1,0 +1,46 @@
+{
+  "created": 1796212932.759555,
+  "status": "passed",
+  "real_positive_receipts": [
+    {
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker1-batch0003-next200-20261201\\case-014599\\receipt.json",
+      "sha256": "a8c3186dd949abd2e91c5725f853e114f1e72b3934213d72af7d4738078dec2d",
+      "index": 14599
+    },
+    {
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker1-batch0003-next200-20261201\\case-014600\\receipt.json",
+      "sha256": "84a2958ee9789650d99b561c168633f2b4d1d48c91b7502072610054deb23aa8",
+      "index": 14600
+    },
+    {
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0003-next200-20261201\\case-014771\\receipt.json",
+      "sha256": "078db296aef0038a64b0f2655566ed603e619b62985e107b985b2c1fc58a8d03",
+      "index": 14771
+    }
+  ],
+  "negative_cases": [
+    {},
+    {
+      "kind": "comparison_failed",
+      "error": "resident exited during opening"
+    },
+    {
+      "kind": "comparison_failed",
+      "error": "Targeted Excel blocked [name_conflict] during opening"
+    },
+    {
+      "kind": "comparison_failed",
+      "error": "Resident RAM guard: physical available unknown"
+    },
+    {
+      "kind": "unrelated",
+      "error": "Resident RAM guard: physical available 100 MiB; system commit headroom 200 MiB; required reserve 8192 MiB."
+    },
+    {
+      "kind": "comparison_failed",
+      "error": null
+    }
+  ],
+  "helper_sha256": "96664ed59ec3babc73b61b5047c3d228ebcb65e9a9eccd44d9ea754acd1639bb",
+  "scope": "Failure classification only. No Excel opening or attempt rerun. Future generated queues stop at the first explicit resident reserve exit; ordinary opening failures remain separate."
+}

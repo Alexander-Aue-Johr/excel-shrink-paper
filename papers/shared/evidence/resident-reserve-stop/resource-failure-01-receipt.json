@@ -1,0 +1,57 @@
+{
+  "corpus": "datagov",
+  "name": "FHLB_Members_Q32024_a7080c710f17.xlsx",
+  "original": "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\FHLB_Members_Q32024_a7080c710f17.xlsx",
+  "sheetshrink": "G:\\deltasieve-work\\post-icde2027\\all-corpus-column-tail-geometry-v71-shadow-20261202\\datagov\\optimized\\FHLB_Members_Q32024_a7080c710f17.xlsx",
+  "original_sha256": "a7080c710f1714c4d4ac93eccf7ae90e888d3e0afba16df83741195277af1475",
+  "sheetshrink_sha256": "a7080c710f1714c4d4ac93eccf7ae90e888d3e0afba16df83741195277af1475",
+  "workbook_reduction_percent": 0.0,
+  "queue_index": 14600,
+  "maximum_worksheet_reduction_percent": 0,
+  "worksheet_declaration_issues": [],
+  "producer_revision_lineage": {
+    "corpus": "datagov",
+    "name": "FHLB_Members_Q32024_a7080c710f17.xlsx",
+    "original_sha256": "a7080c710f1714c4d4ac93eccf7ae90e888d3e0afba16df83741195277af1475",
+    "prior_candidate": "G:\\deltasieve-work\\post-icde2027\\all-corpus-default-row-visibility-v66-shadow-20261201\\datagov\\optimized\\FHLB_Members_Q32024_a7080c710f17.xlsx",
+    "prior_candidate_sha256": "ab611a02ac111e7b55f331270a2da5babed8ed2d5cdc5f70589eb3d4932ded13",
+    "current_candidate": "G:\\deltasieve-work\\post-icde2027\\all-corpus-column-tail-geometry-v71-shadow-20261202\\datagov\\optimized\\FHLB_Members_Q32024_a7080c710f17.xlsx",
+    "current_candidate_sha256": "a7080c710f1714c4d4ac93eccf7ae90e888d3e0afba16df83741195277af1475",
+    "zip_part_payloads_identical": false,
+    "exact_candidate_bytes_identical": false,
+    "changed_parts": [
+      "xl/worksheets/sheet2.xml"
+    ],
+    "closed_audit": {
+      "path": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\datagov-v71-shadow-audit-20261202.jsonl.gz",
+      "sha256": "2c3d3128b08bf4b2f34c353678999c870e0869e402b0d98005720fd2dfa09698",
+      "count": 8623
+    },
+    "audit_record_sha256": "24f4b33230db57d4e828896b34820d9e9f9edc9ff67e085961796ff7a816066b",
+    "qualification": "requires_native_qualification_of_changed_output"
+  },
+  "started": 1796212719.5465648,
+  "directory": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker1-batch0003-next200-20261201\\case-014600",
+  "binary_hashes": {
+    "D:\\DSV2\\runtime-native-worksheet-inventory-v74-20261202\\deltasieve.exe": "04e6cec126c014bcf7b76c66b2067674c7880b5b0428b4e38a4945ab5befda92"
+  },
+  "native": {
+    "returncode": 1,
+    "job_counters": {
+      "peak_job_committed_bytes": 937930752,
+      "peak_process_committed_bytes": 459087872,
+      "cpu_user_seconds": 4.921875,
+      "cpu_kernel_seconds": 2.765625,
+      "active_processes": 0
+    }
+  },
+  "status": "incomplete_requires_investigation",
+  "error": "Native comparison failed; inspect native.log and comparison/failure.json",
+  "failure": {
+    "error": "Excel host: \"Targeted resident exited during opening; inspect G:\\\\deltasieve-work\\\\post-icde2027\\\\production-v74-worker1-batch0003-next200-20261201\\\\case-014600\\\\comparison\\\\resident-O-5b3ec281-e1f9-4f91-a83a-f9edbcf7170a\\\\stderr.log. Resident RAM guard: physical available 8124 MiB; system commit headroom 8813 MiB; required reserve 8192 MiB.. Inspect G:\\\\deltasieve-work\\\\post-icde2027\\\\production-v74-worker1-batch0003-next200-20261201\\\\case-014600\\\\comparison\\\\resident-O-5b3ec281-e1f9-4f91-a83a-f9edbcf7170a\\\\session\\\\metrics.json.  at Wait-TargetedWorkbook, D:\\\\DSV2\\\\runtime-native-worksheet-inventory-v74-20261202\\\\office-capture\\\\TargetedResident.psm1: line 223\\r\\nat Open-TargetedWorkbooks, D:\\\\DSV2\\\\runtime-native-worksheet-inventory-v74-20261202\\\\office-capture\\\\TargetedResident.psm1: line 259\\r\\nat <ScriptBlock>, D:\\\\DSV2\\\\runtime-native-worksheet-inventory-v74-20261202\\\\office-capture\\\\targeted-comparison-host.ps1: line 22\"",
+    "kind": "comparison_failed",
+    "status": "failed",
+    "stop_queue": false
+  },
+  "finished": 1796212725.5800612
+}

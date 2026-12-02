@@ -433,6 +433,15 @@ kernel notifications, process identities, resource measurements and resulting
 job counters. This permits actual launcher exit receipts to survive an inner
 failure; it does not manufacture receipts after a forced outer-launcher exit
 \cite{resourcecleanupgrace}.
+The runner also recognizes the resident's explicit physical-memory/commit-reserve
+exit and stops the queue after its first occurrence, rather than treating it as
+another workbook-opening failure. Three real failure-receipt replays, six
+negative controls and execution of the actual stop branch check this distinction;
+they do not induce a new host-wide memory exhaustion. Resumption releases only
+the exact unattempted suffix of a stopped queue after checking the controller's
+process identity, closed-job evidence and frozen input records. Six stopped
+queues released 445 unattempted assignments; attempted cases remain recorded
+separately~\cite{residentreservestop}.
 
 The original-only control worker also uses atomically replaced status files.
 Its opening monitor permits replacement while a snapshot is read and bounds
