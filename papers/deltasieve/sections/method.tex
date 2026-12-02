@@ -442,6 +442,12 @@ the exact unattempted suffix of a stopped queue after checking the controller's
 process identity, closed-job evidence and frozen input records. Six stopped
 queues released 445 unattempted assignments; attempted cases remain recorded
 separately~\cite{residentreservestop}.
+Retrying an already attempted reserve exit uses a separate authorization bound
+to that failure receipt, its stopped batch and the unchanged input pair. It
+preserves the failed attempt and rejects ordinary name-conflict failures, changed
+receipts and foreign batches. A still-reserved current-input assignment blocks
+another retry. Byte-identical pairs follow the original-only native-control path
+rather than claiming a paired pixel result~\cite{residentreservestop}.
 
 The original-only control worker also uses atomically replaced status files.
 Its opening monitor permits replacement while a snapshot is read and bounds
