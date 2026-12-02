@@ -160,9 +160,13 @@ without another Excel opening. This establishes no paired image comparison;
 ten changed-archive counterexamples are rejected~\cite{nativeidentitymaterialization}.
 Byte identity and observed rendering remain separate evidence: adding an
 original-only rebuild control retains existing paired observations and their
-review state. Five real ledger-row replay controls verify that this admission
-preserves worksheet pixel counts and is idempotent; foreign input identities
-are rejected~\cite{identityobservationretention}.
+review state. Five historical ledger-row replay controls verify retention and
+idempotent admission without qualifying older observations as current evidence.
+Separate synthetic qualified-observation fixtures preserve nonzero pixel counts,
+findings and extent-review flags; foreign input identities are rejected.
+Unqualified observations displaced by newer comparisons remain in a separate
+history and do not count as current coverage. A 40,600-row audit preserves all
+6,512 prior observations~\cite{identityobservationretention}.
 
 \paragraph{Validation boundaries.}
 In Wanderungen, excluding an empty trailing context row removed a spurious height

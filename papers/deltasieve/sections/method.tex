@@ -586,9 +586,15 @@ also supports chart-only inputs that lack a worksheet for the resident add-in.
 Input identity does not assert pixel equality between executions. Admitting an
 identity control therefore retains existing paired observations, worksheet pixel
 counts and review states; it does not clear them. Distinct identity controls
-remain in a provenance history. Five real ledger-row replay controls verify
-this retention and idempotent admission; a foreign-input control is
-rejected~\cite{identityobservationretention}.
+remain in a provenance history. Five historical ledger-row replay controls
+verify retention and idempotent admission without qualifying those older
+observations as current evidence. Separate synthetic qualified-observation
+fixtures verify preservation of nonzero pixel counts, findings and extent-review
+flags; a foreign-input control is rejected. When newer comparisons replace
+unqualified observations in the current selection, a separate history retains
+the complete earlier records without contributing to current coverage. A
+40,600-row reconciliation audit preserves all 6,512 prior observations, including
+36 displaced historical records~\cite{identityobservationretention}.
 A separate rebuild-eligibility check reuses dependency facts from the package scan and a strict part/feature
 allowlist. Formulas, refresh sources, unknown extensions, duplicate members and
 unresolved metadata keep rebuilding enabled. Cached values or an empty capture
