@@ -381,6 +381,14 @@ unconfirmed exits cannot silently create replacement caches up to the former
 128-slot ceiling. Invalid capacity settings stop the affected queue rather than
 becoming repeated workbook failures~\cite{webviewcapacitybound}.
 
+Disposable JavaScript code-cache growth is bounded separately from profile
+capacity. At exclusive lease release, after confirmed whole-job exit, the
+implementation may remove only the profile's JavaScript code-cache subtree when
+it exceeds 64 MiB or 8,192 files. Persistent browser state and sibling caches are
+retained. Reparse points or unexpected entries reject maintenance before deletion;
+a maintenance failure retains the lease marker and quarantine. This adds no
+capture exclusion or visual-equivalence rule~\cite{nativediagnosticcontrols}.
+
 A rejected allocation inside an owned job is distinct from exhaustion of the
 machine's reserve. If reserves remain available, the outer runner allows up to
 15 seconds for the surviving launcher to perform its existing cleanup, while

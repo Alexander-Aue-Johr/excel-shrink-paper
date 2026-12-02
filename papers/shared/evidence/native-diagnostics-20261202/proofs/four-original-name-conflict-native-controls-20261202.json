@@ -1,0 +1,34 @@
+{
+  "at": 1796175826.474347,
+  "diagnostic": "four_original_only_name_conflict_controls",
+  "receipt_sha256": "5922bffc9e755a1ab4eb61dc96f3d51c22067245931835846bcf76e7357939a2",
+  "preparation_sha256": "09dc300ce575d045db9a76df557f076b9abde0f4d574745ac17e10bf7086f5a5",
+  "inputs_manifest_sha256": "ef70a9f66a0e37bc451aff9d37bc392fefbd0a402631a7af9776059210309c09",
+  "native_job_empty": true,
+  "returncode": 1,
+  "prepared": 0,
+  "failed": 4,
+  "cases": [
+    {
+      "name": "kassenergebnis-oeffentlicher-haushalt-2140200223245.xlsx",
+      "status": "failed",
+      "error": "Excel conversion blocked by \"name_conflict\" during opening; inspect G:\\deltasieve-work\\post-icde2027\\name-conflict-original-opening-controls4-20261201\\rebuild\\input-000000\\runtime\\332634cd-1872-4368-a1ab-543bf94538b5"
+    },
+    {
+      "name": "lohn-einkommensteuerstatistik-5731101177005.xlsx",
+      "status": "failed",
+      "error": "Excel conversion blocked by \"name_conflict\" during opening; inspect G:\\deltasieve-work\\post-icde2027\\name-conflict-original-opening-controls4-20261201\\rebuild\\input-000001\\runtime\\45098405-b38b-4bea-8382-07bbe266cbbd"
+    },
+    {
+      "name": "statistischer-bericht-lohn-einkommensteuer-schulgeld-5731103207005.xlsx",
+      "status": "failed",
+      "error": "Excel conversion blocked by \"name_conflict\" during opening; inspect G:\\deltasieve-work\\post-icde2027\\name-conflict-original-opening-controls4-20261201\\rebuild\\input-000002\\runtime\\f87e2c94-705c-481b-a991-10ecd6da3a45"
+    },
+    {
+      "name": "wanderungen-2010120217005.xlsx",
+      "status": "failed",
+      "error": "Excel conversion blocked by \"name_conflict\" during opening; inspect G:\\deltasieve-work\\post-icde2027\\name-conflict-original-opening-controls4-20261201\\rebuild\\input-000003\\runtime\\3f103dfe-8358-470e-8bd4-8a2b87a760b6"
+    }
+  ],
+  "scope": "The original-only opening path reproduces name_conflict for these four inputs. This is not a successful rebuild, paired visual comparison or proof of source corruption. No dialog accepted; all comparisons remain unresolved."
+}

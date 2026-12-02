@@ -1,0 +1,72 @@
+{
+  "at": 1796175984.5437274,
+  "status": "native_cache_release_and_reuse_controls_passed",
+  "observations": [
+    {
+      "case": 998101,
+      "receipt_sha256": "4d68b6713cb0068fb58a114f4e431c1d6e3861fe76d12f1248225c1fc21fc8ff",
+      "report_sha256": "055d43de45b6a7a878c9cd639b7c7d1226219124f42794ab4555d3aabced7ed2",
+      "status": "completed_with_findings",
+      "different_regions": 1,
+      "input_identity": {
+        "status": "different"
+      },
+      "both_image_files_equal_qualified_v65_control": true
+    },
+    {
+      "case": 998102,
+      "receipt_sha256": "0c6e5b99f735ed3761447f3c5b3913e7ac8b00d8b4ced4512469adbd5d98608b",
+      "report_sha256": "56d6f965e1ce5f45630ea6e461f1e45d8ba9b3b08412219bdecf0dc5f883ec00",
+      "status": "completed_with_findings",
+      "different_regions": 1,
+      "input_identity": {
+        "status": "different"
+      },
+      "both_image_files_equal_qualified_v65_control": true
+    },
+    {
+      "case": 998103,
+      "receipt_sha256": "59290b0add8ebbc13511a6f37efda3cd074bd4d6d63eceea08404f41c0749111",
+      "report_sha256": "cdc58831c8c5b7b0db90881ed737d123092491f1d3b67cbb681c8ebcc1d3e424",
+      "status": "completed_no_differences",
+      "different_regions": 0,
+      "input_identity": {
+        "bytes": 2568,
+        "sha256": "0f6adbedf2ce3aeac30027fbd8e8eefdd8c6f85834bdb2dddb82ad743119887f",
+        "status": "identical"
+      }
+    }
+  ],
+  "slots": [
+    {
+      "slot": "slot-000",
+      "maintenance": {
+        "action": "removed_disposable_javascript_code_cache",
+        "boundary": "exclusive_lease_after_confirmed_owned_job_exit",
+        "owner_pid": 29332,
+        "removed_bytes": 67117793,
+        "removed_files": 15,
+        "version": 1
+      },
+      "maintenance_sha256": "1f36024d9e288749434bd724911423aef163892adb653d6192ddb59b1e687bcb",
+      "persistent_sentinel_preserved": true,
+      "current_javascript_cache_exists": true
+    },
+    {
+      "slot": "slot-001",
+      "maintenance": {
+        "action": "removed_disposable_javascript_code_cache",
+        "boundary": "exclusive_lease_after_confirmed_owned_job_exit",
+        "owner_pid": 29332,
+        "removed_bytes": 67117705,
+        "removed_files": 15,
+        "version": 1
+      },
+      "maintenance_sha256": "f67cee7e3bd90d3e0bdbffdb94f99677f5096ee9b95ca75bcb287a097d24b9b7",
+      "persistent_sentinel_preserved": true,
+      "current_javascript_cache_exists": true
+    }
+  ],
+  "images_actually_inspected": "Reused-negative original white and transformed red images viewed; both files also exactly match qualified v65 negative-control bytes.",
+  "scope": "Native byte-threshold pruning and subsequent two-slot reuse are observed. Exact-identity third control bypasses paired captures and is not a third native profile-reuse cycle. This does not prove 48h stability, all capture families or production performance neutrality. No corpus admission or researcher review assigned."
+}
