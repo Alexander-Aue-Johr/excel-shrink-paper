@@ -583,6 +583,12 @@ inputs, a separate owned COM adapter records its own read-only opening,
 calculation-done and save-as recipe; it does not supply a paired pixel result or
 reuse its prepared file as a differently generated comparison state. This path
 also supports chart-only inputs that lack a worksheet for the resident add-in.
+Input identity does not assert pixel equality between executions. Admitting an
+identity control therefore retains existing paired observations, worksheet pixel
+counts and review states; it does not clear them. Distinct identity controls
+remain in a provenance history. Five real ledger-row replay controls verify
+this retention and idempotent admission; a foreign-input control is
+rejected~\cite{identityobservationretention}.
 A separate rebuild-eligibility check reuses dependency facts from the package scan and a strict part/feature
 allowlist. Formulas, refresh sources, unknown extensions, duplicate members and
 unresolved metadata keep rebuilding enabled. Cached values or an empty capture

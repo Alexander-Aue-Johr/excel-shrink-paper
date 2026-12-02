@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "real_cases": [
+    "7721d040d4a49613c993937ec058a41e3debd31c37c41769af70a3761cb49fb6.xlsx",
+    "9cdda87aa8b5421198ad87a2fdd4d6680ad5adafa0ca341e74b3d53ec6a7e05f.xlsx",
+    "d6dee1339bdffac3a241610ca25fdc5630561fef4a8cdc377df29f03b2ebe2a6.xlsx",
+    "d725911c03eeb56f8cd33d466cb52b61205f18f844b46cded8bc3ad6b2cd85b8.xlsx",
+    "f784f38f127a602e6301b65dae4251e6a7320720a963cabcf8cb455fceafb1cb.xlsx"
+  ],
+  "source_sha256": "36dbdbd95446064d77e7d1aa65800be3389cbae557b7952511998913a1fe1963",
+  "checks": [
+    "raw pixel observations retained",
+    "worksheet pixel counts retained",
+    "review status retained",
+    "idempotent repeated admission",
+    "distinct prior identity retained in history",
+    "foreign identity rejected"
+  ],
+  "scope": "Read-only real evidence tests; synthetic history fixtures are not corpus observations."
+}
