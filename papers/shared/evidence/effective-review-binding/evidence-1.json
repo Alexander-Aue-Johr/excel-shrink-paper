@@ -1,0 +1,133 @@
+{
+  "at": 1796170762.7444491,
+  "case": 10824,
+  "report": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker6-next200-20261201\\case-010824\\retained\\report.json",
+  "report_sha256": "33b5d3c5e6207c7cc7f8a9c8aa0bd5b5970e5feb44a91db43d1d217da86239cf",
+  "left_image_sha256": "ed2081cd1e425c73672b4c1025caa659de89b41007e9995466ed4fbc6a7afb1e",
+  "right_image_sha256": "2dbc7c7847e669b06928b545dea0bfb97b71736a67b5489363bce85d5461acda",
+  "image_size": [
+    931,
+    8914
+  ],
+  "changed_pixels": 85,
+  "bbox": [
+    94,
+    26,
+    103,
+    38
+  ],
+  "formula_diagnostics": {
+    "note": "Optional dependency explanations; no visual verdict or coverage was changed.",
+    "omitted_regions": 0,
+    "regions": [
+      {
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A2",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46358.037490393515",
+                  "right_value": "46358.03749490741",
+                  "shared_anchor": null,
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:I509",
+          "sheet": "Sheet1",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 1
+        },
+        "finding_index": 0,
+        "kind": "findings",
+        "pair_index": 0
+      }
+    ],
+    "version": 1
+  },
+  "source_versions": {
+    "original": {
+      "source_sha256": "8084c44345317d54c1d59b9307f070d7c9d9edc82e240f912fa2cea16e17bfda",
+      "cell_A2": "<ns0:c xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" r=\"A2\" s=\"33\"><ns0:f ca=\"1\">NOW()</ns0:f><ns0:v>46319.126835416668</ns0:v></ns0:c>",
+      "first_rows": [
+        {
+          "r": "1",
+          "spans": "1:8",
+          "ht": "15.5",
+          "{http://schemas.microsoft.com/office/spreadsheetml/2009/9/ac}dyDescent": "0.35"
+        },
+        {
+          "r": "2",
+          "spans": "1:8",
+          "ht": "15.5",
+          "{http://schemas.microsoft.com/office/spreadsheetml/2009/9/ac}dyDescent": "0.35"
+        },
+        {
+          "r": "3",
+          "spans": "1:8",
+          "ht": "15.5",
+          "{http://schemas.microsoft.com/office/spreadsheetml/2009/9/ac}dyDescent": "0.35"
+        }
+      ],
+      "sheetFormatPr": {
+        "baseColWidth": "10",
+        "defaultRowHeight": "12.5",
+        "{http://schemas.microsoft.com/office/spreadsheetml/2009/9/ac}dyDescent": "0.25"
+      }
+    },
+    "sheetshrink": {
+      "source_sha256": "af486411ad8d9a85dbc7486d5dc64bb644b8626f632377aaf04f4b509666dcd5",
+      "cell_A2": "<ns0:c xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" r=\"A2\" s=\"33\"><ns0:f ca=\"1\">NOW()</ns0:f><ns0:v>46319.126835416668</ns0:v></ns0:c>",
+      "first_rows": [
+        {
+          "r": "1",
+          "spans": "1:3",
+          "ht": "15.5",
+          "{http://schemas.microsoft.com/office/spreadsheetml/2009/9/ac}dyDescent": "0.35"
+        },
+        {
+          "r": "2",
+          "spans": "1:2",
+          "ht": "15.5",
+          "{http://schemas.microsoft.com/office/spreadsheetml/2009/9/ac}dyDescent": "0.35"
+        },
+        {
+          "r": "3",
+          "spans": "1:8",
+          "ht": "15.5",
+          "{http://schemas.microsoft.com/office/spreadsheetml/2009/9/ac}dyDescent": "0.35"
+        }
+      ],
+      "sheetFormatPr": {
+        "baseColWidth": "10",
+        "defaultRowHeight": "12.5",
+        "{http://schemas.microsoft.com/office/spreadsheetml/2009/9/ac}dyDescent": "0.25"
+      }
+    }
+  },
+  "review_status": "Visual review required",
+  "classification": "formula_suspected",
+  "exclusive_cause_proven": false,
+  "scope": "Exact RGB pixel-mask and native changed-value dependency census; no automatic regression waiver or researcher review."
+}
