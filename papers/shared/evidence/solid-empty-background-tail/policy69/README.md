@@ -1,0 +1,7 @@
+# Policy69 qualification evidence
+
+Run `python verify.py` to verify the retained native reports, every bundle member, the focused source snapshot, input copies and test-log bindings. This verification does not launch Excel. Absolute paths inside raw historical receipts describe the original execution environment; the package indexes provide portable local paths without rewriting those receipts.
+
+Thirteen native workflows cover two empty-background positives, visible/dependency negatives, styled and bare default-hidden geometry controls, one painted default-hidden negative, and the exact Finance repetition. White surfaces versus zero area use the existing exact-white exemption and retain measured height differences. The painted control must remain a finding. Two geometry-control results reconstructed after a failed expectation did not carry input hashes in their raw result dictionaries; the input index explicitly records this distinction. Original hashes are additionally tied to retained workbook inventories. These entries do not invent missing raw fields.
+
+The runtime manifest describes the complete frozen build. `source/` contains the ten focused method/UI source files, not a standalone full build tree. `inputs/` contains actual native input pairs. Native wrappers and command lines remain in the raw proofs. The earlier parent-directory policy68 evidence is historical and was subsequently quarantined. No corpus-wide, human-review or48-hour stability claim is made by this package.

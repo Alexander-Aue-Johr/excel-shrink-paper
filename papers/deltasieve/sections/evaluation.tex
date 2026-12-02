@@ -967,6 +967,31 @@ An unchanged-input native repeat completed 29 worksheet and 27 chart
 observations in 216 seconds with zero visual differences and nine nonvisual
 geometry observations. Coverage remains limited to the selected areas.
 
+\paragraph{Cell-free solid-background tails}
+The Destatis workbook \emph{statistischer-bericht-finanzvermoegen-2140510237005.xlsx}
+retains cell-free font/height row records below finite content, including rows
+118--229 on sheets \texttt{71411-06} and \texttt{71411-07}. The new guarded
+background rule reduces the selected envelopes' lower boundary on these sheets
+from row 230 to row 110. An exact-input native repetition completes 781 image
+pairs with zero differences, versus 2,317 in the completed earlier run. The earlier
+total runner time is 1,001.55 seconds, including scratch cleanup; the new native
+execution plus retention takes 372.23 seconds and excludes scratch cleanup.
+Capture selection/transport records 950,565 ms and 326,578 ms respectively.
+Different endpoints and host conditions preclude a controlled end-to-end
+speedup claim~\cite{solidemptybackgroundtail}.
+
+Qualification retains thirteen native workflows, fifteen static pairs and
+source-bound tests. Empty-background controls plan zero captures; text,
+formula, fill, border and dependency counterexamples retain captures. A
+\texttt{zeroHeight} fixture exposed an omitted visibility condition in the
+initial candidate. The corrected planner captures the stored visible row and
+retains its 13.5-point versus zero-height observation. An exactly white surface
+uses the existing exact-blank exemption; changing the common background to blue
+instead produces a rendering/geometry finding. Thus the blank fixture alone is
+not a proven visible-pixel regression. The initial candidate was quarantined;
+its raw attempts remain separate from the corrected-policy evidence. These local
+controls establish neither whole-corpus completion nor multi-day stability.
+
 \paragraph{Close deadline controls}
 An Enron attempt (\texttt{7ea6d844...802a0.xlsx}) reached its three selected
 worksheet regions, on Delta Hedge, Factor Hedge and Gamma Hedge, but failed

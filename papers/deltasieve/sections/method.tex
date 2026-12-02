@@ -272,6 +272,18 @@ and its following context~\cite{rowborderbackground}. Supported finite filters a
 conditional regions remain in the envelope with following context. Full-grid
 or unresolved application areas retain the conservative path.
 
+An entirely cell-free trailing row can carry font and automatic-height hints
+without adding ink to a known uniform solid background. On default-visible
+worksheets, DeltaSieve can bound this tail only when the explicit row style's
+non-font identity matches the known full-width column background. Explicit
+cells, fixed heights, borders, hidden/outline state, unfamiliar attributes and
+finite content or dependency extents retain their obligations. The existing
+whole-background gate must also succeed. On default-hidden worksheets
+(\texttt{zeroHeight}), stored non-hidden row headers remain visible exceptions
+and extend the relevant frontier even without cells or styles. The report's
+\texttt{solid\_empty\_row\_tail\_excluded} flag records a planning exclusion,
+not observed pixel equality beyond the envelope~\cite{solidemptybackgroundtail}.
+
 A closed metadata case avoids rejecting that existing background proof:
 an attribute-free, empty, unprefixed \texttt{dataConsolidate} element in the standard
 worksheet namespace, directly below the worksheet root, contains no source

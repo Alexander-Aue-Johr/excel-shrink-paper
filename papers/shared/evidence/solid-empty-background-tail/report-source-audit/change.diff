@@ -1,0 +1,48 @@
+--- v78/content_bounds.rs
++++ v79/content_bounds.rs
+@@ -373,6 +373,16 @@
+                 entry
+             });
+         }
++        // A deterministic tail proof can remove the last candidate. Keep its
++        // explanation visible without inventing a capture or pixel observation.
++        for sheet in &self.solid_empty_row_tail_excluded {
++            coverage.entry(sheet.clone()).or_insert_with(|| {
++                let bounds = self.bounds.get(sheet).copied().map(Rectangle::capture_bounds);
++                let mut entry = self.coverage(sheet, bounds);
++                entry.reason = "solid-empty-background-tail-no-capture-candidate";
++                entry
++            });
++        }
+         Ok((selected, coverage.into_values().collect()))
+     }
+ }
+@@ -419,6 +429,28 @@
+         let json = serde_json::to_value(&coverage)?;
+         assert_eq!(json[0]["inactive_empty_data_consolidation"], true);
+         assert!(coverage[0].clipped_to_content > 0);
++        Ok(())
++    }
++
++    #[test]
++    fn empty_solid_tail_proof_is_reported_without_claiming_pixel_coverage() -> Result<()> {
++        let mut content = bounds("A1:C3")?;
++        content.solid_empty_row_tail_excluded.insert("Data".into());
++        let (selected, coverage) = content.select(&BTreeSet::new())?;
++        assert!(selected.is_empty());
++        assert_eq!(coverage.len(), 1);
++        assert_eq!(coverage[0].reason, "solid-empty-background-tail-no-capture-candidate");
++        assert!(coverage[0].solid_empty_row_tail_excluded);
++        assert_eq!(coverage[0].requested_candidates, 0);
++        assert_eq!(coverage[0].selected_capture_regions, 0);
++        assert_eq!(coverage[0].selected_grid_tiles, 0);
++        let (_, with_candidate) = content.select(&BTreeSet::from([Candidate {
++            sheet: "Data".into(), cell: "A1".into(),
++        }]))?;
++        assert_eq!(with_candidate.len(), 1);
++        assert_eq!(with_candidate[0].reason, "outside-content-envelope");
++        assert_eq!(with_candidate[0].requested_candidates, 1);
++        assert_eq!(with_candidate[0].selected_capture_regions, 1);
+         Ok(())
+     }
+ 

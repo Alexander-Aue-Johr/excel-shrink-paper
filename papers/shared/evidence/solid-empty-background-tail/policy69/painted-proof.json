@@ -1,0 +1,103 @@
+{
+  "at": 1796233536.5341957,
+  "status": "native_visible_default_hidden_counterexample_detected",
+  "prior_proof_sha256": "7a02beae7b1b1df3f61320c5fdf4d781d863c7f48fc6c2f0099b052154b9590c",
+  "fixture_manifest_sha256": "15925222dd0742823b2fe6700e7e3c33b5601f6779d100dad7ac6b99edf748f7",
+  "result": {
+    "label": "default-hidden-blue",
+    "original_sha256": "13f4c41787b33165f6f74ca1626670d77dd50d19dc43f48d19d168f2b3a76a94",
+    "candidate_sha256": "565228c9b6ef4f19e561d8ce6964f943c3e0374d7dc7a542f178a7db7cb2b9b4",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "G:\\deltasieve-work\\post-icde2027\\default-hidden-painted-native-v80-180-20261202\\fixture\\original.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\default-hidden-painted-native-v80-180-20261202\\fixture\\candidate.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\default-hidden-painted-native-v80-180-20261202\\default-hidden-blue\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\default-hidden-painted-native-v80-180-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796233518.504825,
+      "finished": 1796233534.5227714,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1537216512,
+        "peak_process_committed_bytes": 401793024,
+        "cpu_user_seconds": 15.28125,
+        "cpu_kernel_seconds": 10.28125,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\default-hidden-painted-native-v80-180-20261202\\default-hidden-blue\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\default-hidden-painted-native-v80-180-20261202\\default-hidden-blue\\retained"
+      ],
+      "started": 1796233534.523624,
+      "finished": 1796233536.5301087,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 3055616,
+        "peak_process_committed_bytes": 1785856,
+        "cpu_user_seconds": 0.0,
+        "cpu_kernel_seconds": 0.03125,
+        "active_processes": 0
+      }
+    },
+    "elapsed_native_and_retention_seconds": 18.029452323913574,
+    "report": "G:\\deltasieve-work\\post-icde2027\\default-hidden-painted-native-v80-180-20261202\\default-hidden-blue\\retained\\report.json",
+    "report_sha256": "72a3d1f2b46747f5b628200d756731c5e92cf66a96ed2076fe88d0c101d8e46e",
+    "different_regions": 1,
+    "captures_per_side": 1,
+    "content_coverage": [
+      {
+        "background_tail_sampling": true,
+        "bounded_active_filter": false,
+        "cf_blank_tail_excluded": false,
+        "clipped_to_content": 2,
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 138,
+          "left": 1,
+          "right": 3,
+          "top": 1
+        },
+        "custom_properties_background_qualified": false,
+        "inactive_empty_data_consolidation": false,
+        "inactive_list_validation_extensions": false,
+        "inactive_standard_list_validations": false,
+        "inactive_stored_views": false,
+        "reason": "outside-content-envelope",
+        "redundant_inherited_rows": false,
+        "requested_candidates": 3,
+        "selected_capture_regions": 1,
+        "selected_grid_tiles": 1,
+        "sheet": "Tail",
+        "skipped_outside_content": 0,
+        "solid_empty_row_tail_excluded": false,
+        "unpainted_blank_row_tail_excluded": false,
+        "width_only_column_tail_excluded": false
+      }
+    ],
+    "timings_ms": {
+      "capture_selection_and_transport": 302,
+      "image_comparisons": 19
+    }
+  },
+  "scope": "Visible painted zero-area transition must not receive the exact-white exemption. No production admission follows automatically."
+}

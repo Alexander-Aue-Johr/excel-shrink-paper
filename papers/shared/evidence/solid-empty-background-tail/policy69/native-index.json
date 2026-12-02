@@ -1,0 +1,756 @@
+[
+  {
+    "label": "same-solid-empty-tail",
+    "report": "native/same-solid-empty-tail/retained/report.json",
+    "report_sha256": "843974d6be8c2f9fd88c73cc7cc49c73215c0dd47951b2585b33c6564e264c06",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\same-solid-empty-tail\\original.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\same-solid-empty-tail\\candidate.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\same-solid-empty-tail\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796232664.6630478,
+      "finished": 1796232682.6810386,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1538334720,
+        "peak_process_committed_bytes": 422830080,
+        "cpu_user_seconds": 15.21875,
+        "cpu_kernel_seconds": 10.6875,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\same-solid-empty-tail\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\same-solid-empty-tail\\retained"
+      ],
+      "started": 1796232682.6820343,
+      "finished": 1796232684.688459,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 3014656,
+        "peak_process_committed_bytes": 1748992,
+        "cpu_user_seconds": 0.0,
+        "cpu_kernel_seconds": 0.015625,
+        "active_processes": 0
+      }
+    }
+  },
+  {
+    "label": "same-fill-gridlines-off",
+    "report": "native/same-fill-gridlines-off/retained/report.json",
+    "report_sha256": "07da2af8ac1310e476279fe73f985d85cb3210b8d3c08b78a327fe607ddd88a3",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\same-fill-gridlines-off\\original.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\same-fill-gridlines-off\\candidate.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\same-fill-gridlines-off\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796232684.6929758,
+      "finished": 1796232700.7084785,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1585405952,
+        "peak_process_committed_bytes": 432623616,
+        "cpu_user_seconds": 14.296875,
+        "cpu_kernel_seconds": 10.46875,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\same-fill-gridlines-off\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\same-fill-gridlines-off\\retained"
+      ],
+      "started": 1796232700.709359,
+      "finished": 1796232702.7149825,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 2965504,
+        "peak_process_committed_bytes": 1712128,
+        "cpu_user_seconds": 0.015625,
+        "cpu_kernel_seconds": 0.015625,
+        "active_processes": 0
+      }
+    }
+  },
+  {
+    "label": "text-in-tail",
+    "report": "native/text-in-tail/retained/report.json",
+    "report_sha256": "c6a7b287376568e3fb574e71b94c6534725be8e8a3b4989a70875ffcd0929e5c",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\text-in-tail\\original.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\text-in-tail\\candidate.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\text-in-tail\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796232702.7193232,
+      "finished": 1796232718.735459,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1628741632,
+        "peak_process_committed_bytes": 449646592,
+        "cpu_user_seconds": 14.53125,
+        "cpu_kernel_seconds": 10.078125,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\text-in-tail\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\text-in-tail\\retained"
+      ],
+      "started": 1796232718.7362623,
+      "finished": 1796232720.748618,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 3497984,
+        "peak_process_committed_bytes": 2236416,
+        "cpu_user_seconds": 0.015625,
+        "cpu_kernel_seconds": 0.015625,
+        "active_processes": 0
+      }
+    }
+  },
+  {
+    "label": "formula-in-tail",
+    "report": "native/formula-in-tail/retained/report.json",
+    "report_sha256": "fbed37b1f202c11561a68d5362bf37bf396169773c19cc4eb571386e1c079a86",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\formula-in-tail\\original.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\formula-in-tail\\candidate.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\formula-in-tail\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796232720.7540376,
+      "finished": 1796232738.769539,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1615585280,
+        "peak_process_committed_bytes": 437215232,
+        "cpu_user_seconds": 14.40625,
+        "cpu_kernel_seconds": 10.40625,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\formula-in-tail\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\formula-in-tail\\retained"
+      ],
+      "started": 1796232738.770422,
+      "finished": 1796232740.7761624,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 3493888,
+        "peak_process_committed_bytes": 2232320,
+        "cpu_user_seconds": 0.0,
+        "cpu_kernel_seconds": 0.0,
+        "active_processes": 0
+      }
+    }
+  },
+  {
+    "label": "different-fill",
+    "report": "native/different-fill/retained/report.json",
+    "report_sha256": "607923aedd5cc791daa2c75d64d9b63ca7c8683d1f4ae8295d874a52748a3343",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\different-fill\\original.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\different-fill\\candidate.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\different-fill\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796232740.7814686,
+      "finished": 1796232756.796978,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1571119104,
+        "peak_process_committed_bytes": 448155648,
+        "cpu_user_seconds": 14.734375,
+        "cpu_kernel_seconds": 9.3125,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\different-fill\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\different-fill\\retained"
+      ],
+      "started": 1796232756.7977138,
+      "finished": 1796232758.809539,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 3522560,
+        "peak_process_committed_bytes": 2244608,
+        "cpu_user_seconds": 0.015625,
+        "cpu_kernel_seconds": 0.0,
+        "active_processes": 0
+      }
+    }
+  },
+  {
+    "label": "border-in-tail",
+    "report": "native/border-in-tail/retained/report.json",
+    "report_sha256": "506c8d2af3a2c83dba0cc5a0eaa4579309a6c15fa8d6cd82a38c1e50c2997163",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\border-in-tail\\original.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\border-in-tail\\candidate.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\border-in-tail\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796232758.8162293,
+      "finished": 1796232774.832396,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1600323584,
+        "peak_process_committed_bytes": 447332352,
+        "cpu_user_seconds": 14.421875,
+        "cpu_kernel_seconds": 10.1875,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\border-in-tail\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\border-in-tail\\retained"
+      ],
+      "started": 1796232774.8331378,
+      "finished": 1796232776.8386688,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 3489792,
+        "peak_process_committed_bytes": 2232320,
+        "cpu_user_seconds": 0.015625,
+        "cpu_kernel_seconds": 0.0,
+        "active_processes": 0
+      }
+    }
+  },
+  {
+    "label": "content-below",
+    "report": "native/content-below/retained/report.json",
+    "report_sha256": "2e60307a0efcd6c3db10d40321d3bd1cd383639a113dc361a72563da1dbe5f44",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\content-below\\original.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\content-below\\candidate.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\content-below\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796232776.844839,
+      "finished": 1796232794.8615973,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1574842368,
+        "peak_process_committed_bytes": 445079552,
+        "cpu_user_seconds": 13.890625,
+        "cpu_kernel_seconds": 10.84375,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\content-below\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\content-below\\retained"
+      ],
+      "started": 1796232794.8625755,
+      "finished": 1796232796.869092,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 4763648,
+        "peak_process_committed_bytes": 3489792,
+        "cpu_user_seconds": 0.015625,
+        "cpu_kernel_seconds": 0.0,
+        "active_processes": 0
+      }
+    }
+  },
+  {
+    "label": "merge-crossing-tail",
+    "report": "native/merge-crossing-tail/retained/report.json",
+    "report_sha256": "12d2391ea37f09da0ef361400af65d6c44a2539228fbf3033e5a0a623c3d8f51",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\merge-crossing-tail\\original.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\solid-background-tail-fixtures-165-20261202\\merge-crossing-tail\\candidate.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\merge-crossing-tail\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796232796.8743591,
+      "finished": 1796232816.892483,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1568374784,
+        "peak_process_committed_bytes": 429346816,
+        "cpu_user_seconds": 15.171875,
+        "cpu_kernel_seconds": 10.9375,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\merge-crossing-tail\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\merge-crossing-tail\\retained"
+      ],
+      "started": 1796232816.8933625,
+      "finished": 1796232818.8991992,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 4022272,
+        "peak_process_committed_bytes": 2756608,
+        "cpu_user_seconds": 0.0,
+        "cpu_kernel_seconds": 0.015625,
+        "active_processes": 0
+      }
+    }
+  },
+  {
+    "label": "cf-visible-fill",
+    "report": "native/cf-visible-fill/retained/report.json",
+    "report_sha256": "f16f7e54b9cc289d1b1fe2adb806ad0d22ba1446346d935c00cd388de9ad5478",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\cf-visible-fixture\\original.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\cf-visible-fixture\\candidate.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\cf-visible-fill\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796232818.9703,
+      "finished": 1796232836.9852495,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1628991488,
+        "peak_process_committed_bytes": 452116480,
+        "cpu_user_seconds": 15.078125,
+        "cpu_kernel_seconds": 10.84375,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\cf-visible-fill\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\cf-visible-fill\\retained"
+      ],
+      "started": 1796232836.9861164,
+      "finished": 1796232838.9921658,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 21569536,
+        "peak_process_committed_bytes": 20295680,
+        "cpu_user_seconds": 0.03125,
+        "cpu_kernel_seconds": 0.015625,
+        "active_processes": 0
+      }
+    }
+  },
+  {
+    "label": "default-hidden-styled",
+    "report": "native/default-hidden-styled/retained/report.json",
+    "report_sha256": "a4681d5645c4160af973976de9e0c969c28b6dd9d18f3c3083c879122359b3c6",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-default-hidden-fixture-176-20261202\\original.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-default-hidden-fixture-176-20261202\\candidate.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\default-hidden-styled\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796232838.997661,
+      "finished": 1796232859.014691,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1515118592,
+        "peak_process_committed_bytes": 405729280,
+        "cpu_user_seconds": 15.25,
+        "cpu_kernel_seconds": 10.640625,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\default-hidden-styled\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\default-hidden-styled\\retained"
+      ],
+      "started": 1796232859.0156054,
+      "finished": 1796232861.0214775,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 3035136,
+        "peak_process_committed_bytes": 1765376,
+        "cpu_user_seconds": 0.015625,
+        "cpu_kernel_seconds": 0.015625,
+        "active_processes": 0
+      }
+    }
+  },
+  {
+    "label": "default-hidden-bare",
+    "report": "native/default-hidden-bare/retained/report.json",
+    "report_sha256": "496f3d8262fdfe5dc45f3148fd0214e8517954b206bfb83efeb350418a0c41d0",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-default-hidden-bare-fixture-176-20261202\\original.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-default-hidden-bare-fixture-176-20261202\\candidate.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\default-hidden-bare\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796233126.56539,
+      "finished": 1796233142.5810275,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1499697152,
+        "peak_process_committed_bytes": 402874368,
+        "cpu_user_seconds": 14.71875,
+        "cpu_kernel_seconds": 10.484375,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\default-hidden-bare\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\default-hidden-bare\\retained"
+      ],
+      "started": 1796233142.582056,
+      "finished": 1796233144.588757,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 3067904,
+        "peak_process_committed_bytes": 1789952,
+        "cpu_user_seconds": 0.0,
+        "cpu_kernel_seconds": 0.015625,
+        "active_processes": 0
+      }
+    }
+  },
+  {
+    "label": "finance-real-input",
+    "report": "native/finance-real-input/retained/report.json",
+    "report_sha256": "66bc38c315489982fc2840b643749c576c0746b77c9ec08bb2816217e0d95750",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "\\\\?\\V:\\excel-shrink-paper\\external\\excel-shrink-rust\\.tmp\\validation-temp\\profile-study-20261109\\originals\\statistischer-bericht-finanzvermoegen-2140510237005.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\all-corpus-column-tail-geometry-v71-shadow-20261202\\destatis\\optimized\\statistischer-bericht-finanzvermoegen-2140510237005.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\finance-real-input\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796233144.6285322,
+      "finished": 1796233510.7743459,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 2540179456,
+        "peak_process_committed_bytes": 976109568,
+        "cpu_user_seconds": 429.453125,
+        "cpu_kernel_seconds": 180.09375,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\finance-real-input\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\solid-tail-native-v80-controls-177-20261202\\finance-real-input\\retained"
+      ],
+      "started": 1796233510.7751465,
+      "finished": 1796233516.783475,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 323067904,
+        "peak_process_committed_bytes": 321794048,
+        "cpu_user_seconds": 3.765625,
+        "cpu_kernel_seconds": 0.875,
+        "active_processes": 0
+      }
+    }
+  },
+  {
+    "label": "default-hidden-blue",
+    "report": "native/default-hidden-blue/retained/report.json",
+    "report_sha256": "72a3d1f2b46747f5b628200d756731c5e92cf66a96ed2076fe88d0c101d8e46e",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "-Original",
+        "G:\\deltasieve-work\\post-icde2027\\default-hidden-painted-native-v80-180-20261202\\fixture\\original.xlsx",
+        "-Default",
+        "G:\\deltasieve-work\\post-icde2027\\default-hidden-painted-native-v80-180-20261202\\fixture\\candidate.xlsx",
+        "-Output",
+        "G:\\deltasieve-work\\post-icde2027\\default-hidden-painted-native-v80-180-20261202\\default-hidden-blue\\comparison",
+        "-ObservatoryGroup",
+        "G:\\deltasieve-work\\post-icde2027\\default-hidden-painted-native-v80-180-20261202\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796233518.504825,
+      "finished": 1796233534.5227714,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1537216512,
+        "peak_process_committed_bytes": 401793024,
+        "cpu_user_seconds": 15.28125,
+        "cpu_kernel_seconds": 10.28125,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-solid-empty-tail-v80-20261202\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\default-hidden-painted-native-v80-180-20261202\\default-hidden-blue\\comparison",
+        "G:\\deltasieve-work\\post-icde2027\\default-hidden-painted-native-v80-180-20261202\\default-hidden-blue\\retained"
+      ],
+      "started": 1796233534.523624,
+      "finished": 1796233536.5301087,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 3055616,
+        "peak_process_committed_bytes": 1785856,
+        "cpu_user_seconds": 0.0,
+        "cpu_kernel_seconds": 0.03125,
+        "active_processes": 0
+      }
+    }
+  }
+]
