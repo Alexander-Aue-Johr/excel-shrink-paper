@@ -967,6 +967,19 @@ An unchanged-input native repeat completed 29 worksheet and 27 chart
 observations in 216 seconds with zero visual differences and nine nonvisual
 geometry observations. Coverage remains limited to the selected areas.
 
+\paragraph{Close deadline controls}
+An Enron attempt (\texttt{7ea6d844...802a0.xlsx}) reached its three selected
+worksheet regions, on Delta Hedge, Factor Hedge and Gamma Hedge, but failed
+while closing the transformed session. Its 15-second command cap expired
+before resident cleanup finished; the final owned job had no active descendants.
+The attempt remains incomplete. In a separate macro-free native fixture, an
+injected 16-second close delay reproduces the old failure. The corrected host
+completes that same fixture under its configured 60-second command limit, and
+a painted-cell negative control still yields one recorded image difference.
+The source transport tests also reject an unconfirmed exit and a missing reply.
+These controls do not certify a successful repetition of the affected real
+workbook or multi-day stability~\cite{closecommanddeadline}.
+
 \paragraph{Cache-release and declaration controls}
 Two native negative controls exercised a two-slot profile pool with disposable
 JavaScript caches preseeded above 64 MiB. Both caches were removed after confirmed

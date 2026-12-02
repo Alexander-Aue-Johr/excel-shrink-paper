@@ -1,0 +1,220 @@
+{
+  "at": 1796222988.8571727,
+  "case": 15823,
+  "name": "7ea6d8446929407a16588f331b960ad54c13c29f7b574558d3bdcfc55cf802a0.xlsx",
+  "original_sha256": "1131f5c151bd66699061dd67c47b9807ff1eee54529f36a7050e54f6c52ec756",
+  "candidate_sha256": "4ceffa7d998fca022b37b72676190c5179c4eb98c0be4332c0d74183e5b4f0e1",
+  "receipt_sha256": "e4aae3e529a3b7266caac63d76a1327d053496b8186799fca1efdcef23ceca31",
+  "telemetry_sha256": "8578bd033eb73a784a7a6bc1997b6c9ff9231490220e3d0ae66051dba1b18d52",
+  "failure": {
+    "error": "Excel command \"close\" did not reply within 15 seconds",
+    "kind": "comparison_failed",
+    "status": "failed",
+    "stop_queue": false
+  },
+  "native": {
+    "returncode": 1,
+    "job_counters": {
+      "peak_job_committed_bytes": 1584107520,
+      "peak_process_committed_bytes": 437002240,
+      "cpu_user_seconds": 33.640625,
+      "cpu_kernel_seconds": 26.75,
+      "active_processes": 0
+    }
+  },
+  "current_operation": {
+    "deadline_at": 1796222613587,
+    "id": "a1c03cd1-814d-4f9f-ba3d-9b12db826e44",
+    "job_count": null,
+    "jobs": null,
+    "kind": "close",
+    "lane": "SDR",
+    "range": null,
+    "sheet": null,
+    "started_at": 1796222598587,
+    "state": "awaiting_host_reply"
+  },
+  "last_successful_operation": {
+    "deadline_at": 1796222777875,
+    "finished_at": 1796222598486,
+    "id": "a6f66e40-620b-4687-86a8-feb763595f8c",
+    "job_count": 2,
+    "jobs": [
+      {
+        "kind": "capture_many",
+        "lane": "OR",
+        "sheet": "Gamma Hedge"
+      },
+      {
+        "kind": "capture_many",
+        "lane": "SDR",
+        "sheet": "Gamma Hedge"
+      }
+    ],
+    "kind": "capture_batch",
+    "lane": null,
+    "range": null,
+    "sheet": null,
+    "started_at": 1796222597875,
+    "state": "completed"
+  },
+  "captures": [
+    {
+      "id": "OR",
+      "captures_done": 3,
+      "captures_total": 3
+    },
+    {
+      "id": "SDR",
+      "captures_done": 3,
+      "captures_total": 3
+    }
+  ],
+  "sessions": [
+    {
+      "session": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0005-next200-20261201\\case-015823\\comparison\\resident-O-19cc19d5-bef3-467b-b02b-e68cc13867b1\\session",
+      "metrics_sha256": "492c70e2611d641252e9300b9ce7168126e6f0cf979609cd262e38a16c8aef40",
+      "launcher_result": {
+        "status": "cancelled",
+        "error": "Resident comparison ended before successful completion.",
+        "elapsed_seconds": 47.3897185,
+        "peak_job_bytes": 640446464
+      },
+      "metrics": {
+        "cleanup_started_unix_ms": 1796222613877,
+        "cleanup_processes": [
+          "40344|msedgewebview2|2026-12-02T14:42:56.4106662Z",
+          "52356|deltasieve|2026-12-02T14:42:48.4729139Z",
+          "23948|msedgewebview2|2026-12-02T14:42:55.8475772Z",
+          "31068|msedgewebview2|2026-12-02T14:42:55.7068651Z",
+          "52252|msedgewebview2|2026-12-02T14:42:55.4989677Z",
+          "39116|EXCEL|2026-12-02T14:42:49.9727259Z",
+          "57164|msedgewebview2|2026-12-02T14:42:55.8391141Z",
+          "38684|msedgewebview2|2026-12-02T14:42:55.9856546Z"
+        ],
+        "profile_job_exit_confirmed": true,
+        "cleanup_job_released_unix_ms": 1796222614003,
+        "cleanup_completed_unix_ms": 1796222615350
+      },
+      "client_exit": {
+        "one": {
+          "status": "closed",
+          "stage": "closed",
+          "process_started_unix_ms": 1796222569972,
+          "process_alive": false,
+          "closed": true,
+          "exit_confirmed_unix_ms": 1796222615348
+        }
+      },
+      "events": [
+        {
+          "event": "session_cancelled",
+          "client_id": "",
+          "utc": "2026-12-02T14:43:33.8765192Z",
+          "elapsed_seconds": 45.8860147
+        },
+        {
+          "event": "owned_cleanup_started",
+          "client_id": "",
+          "utc": "2026-12-02T14:43:33.9480488Z",
+          "elapsed_seconds": 45.9578267,
+          "detail": {
+            "processes": [
+              "40344|msedgewebview2|2026-12-02T14:42:56.4106662Z",
+              "52356|deltasieve|2026-12-02T14:42:48.4729139Z",
+              "23948|msedgewebview2|2026-12-02T14:42:55.8475772Z",
+              "31068|msedgewebview2|2026-12-02T14:42:55.7068651Z",
+              "52252|msedgewebview2|2026-12-02T14:42:55.4989677Z",
+              "39116|EXCEL|2026-12-02T14:42:49.9727259Z",
+              "57164|msedgewebview2|2026-12-02T14:42:55.8391141Z",
+              "38684|msedgewebview2|2026-12-02T14:42:55.9856546Z"
+            ]
+          }
+        },
+        {
+          "event": "owned_cleanup_completed",
+          "client_id": "",
+          "utc": "2026-12-02T14:43:35.3507681Z",
+          "elapsed_seconds": 47.3606639
+        }
+      ]
+    },
+    {
+      "session": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0005-next200-20261201\\case-015823\\comparison\\resident-SD-cd80e780-3ea9-4947-9c9f-ad48177ad61d\\session",
+      "metrics_sha256": "d141f633c20a313efe6e042a851a2f50e41b0390dca291fd9830172ddbdad213",
+      "launcher_result": {
+        "status": "complete",
+        "error": null,
+        "elapsed_seconds": 46.441443799999995,
+        "peak_job_bytes": 599687168
+      },
+      "metrics": {
+        "cleanup_started_unix_ms": 1796222599001,
+        "cleanup_processes": [
+          "30224|msedgewebview2|2026-12-02T14:42:54.1527978Z",
+          "56776|msedgewebview2|2026-12-02T14:42:54.6025665Z",
+          "10660|msedgewebview2|2026-12-02T14:42:54.6799164Z",
+          "9736|deltasieve|2026-12-02T14:42:48.4695677Z",
+          "51968|msedgewebview2|2026-12-02T14:42:54.4860753Z",
+          "43464|EXCEL|2026-12-02T14:42:48.8020656Z",
+          "42512|msedgewebview2|2026-12-02T14:42:54.5209943Z",
+          "34116|msedgewebview2|2026-12-02T14:42:53.5355208Z"
+        ],
+        "profile_job_exit_confirmed": true,
+        "cleanup_job_released_unix_ms": 1796222599232,
+        "cleanup_warning": "Excel exit unconfirmed after job release: one"
+      },
+      "client_exit": {
+        "one": {
+          "status": "exit_unconfirmed",
+          "stage": "exit_unconfirmed",
+          "process_started_unix_ms": 1796222568802,
+          "process_alive": null,
+          "closed": false
+        }
+      },
+      "events": [
+        {
+          "event": "session_finished",
+          "client_id": "",
+          "utc": "2026-12-02T14:43:18.9921197Z",
+          "elapsed_seconds": 30.9922503
+        },
+        {
+          "event": "owned_cleanup_started",
+          "client_id": "",
+          "utc": "2026-12-02T14:43:19.1571997Z",
+          "elapsed_seconds": 31.157124699999997,
+          "detail": {
+            "processes": [
+              "30224|msedgewebview2|2026-12-02T14:42:54.1527978Z",
+              "56776|msedgewebview2|2026-12-02T14:42:54.6025665Z",
+              "10660|msedgewebview2|2026-12-02T14:42:54.6799164Z",
+              "9736|deltasieve|2026-12-02T14:42:48.4695677Z",
+              "51968|msedgewebview2|2026-12-02T14:42:54.4860753Z",
+              "43464|EXCEL|2026-12-02T14:42:48.8020656Z",
+              "42512|msedgewebview2|2026-12-02T14:42:54.5209943Z",
+              "34116|msedgewebview2|2026-12-02T14:42:53.5355208Z"
+            ]
+          }
+        },
+        {
+          "event": "owned_cleanup_unconfirmed",
+          "client_id": "",
+          "utc": "2026-12-02T14:43:29.3460080Z",
+          "elapsed_seconds": 41.3463555,
+          "detail": {
+            "clients": [
+              "one"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "assessment": "The 15-second Rust close cap expired while the SD resident launcher was still completing cleanup. Its whole-job exit metric was true, but its retained Excel handle did not signal within the separate 10-second client check. Subsequent stage cleanup also consumed time. This does not establish why Windows process signalling lagged. The full native job ultimately had zero active descendants.",
+  "next_action": "Reproduce the command deadline mismatch with an actual transport test receiving a delayed synthetic close reply, preserving failed exit and no-reply negative controls. Do not waive client/process exit or profile reuse checks.",
+  "qualification": "incomplete_requires_investigation",
+  "visual_regression_claim": false,
+  "runtime_changed": false
+}

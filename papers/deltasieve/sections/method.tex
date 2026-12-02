@@ -415,6 +415,14 @@ unconfirmed exits cannot silently create replacement caches up to the former
 128-slot ceiling. Invalid capacity settings stop the affected queue rather than
 becoming repeated workbook failures~\cite{webviewcapacitybound}.
 
+Closing uses the configured command deadline, including owned-job termination,
+process-exit confirmation and bounded archive cleanup. A separate 15-second
+close cap could expire while this cleanup was still running. Removing that
+shorter cap does not waive confirmed exit or profile-reuse checks; missing
+replies still fail at the configured deadline. Native delayed-reply and painted-cell
+controls check this lifecycle change without introducing a capture exclusion
+\cite{closecommanddeadline}.
+
 Disposable JavaScript code-cache growth is bounded separately from profile
 capacity. At exclusive lease release, after confirmed whole-job exit, the
 implementation may remove only the profile's JavaScript code-cache subtree when

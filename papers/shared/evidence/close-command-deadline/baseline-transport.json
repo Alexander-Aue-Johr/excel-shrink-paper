@@ -1,0 +1,35 @@
+{
+  "at": 1796223085.8267972,
+  "command": [
+    "cargo",
+    "test",
+    "-p",
+    "excel-shrink-cli",
+    "--lib",
+    "--jobs",
+    "2",
+    "regression::targeted_comparison::host::close_deadline_tests",
+    "--",
+    "--nocapture"
+  ],
+  "returncode": 101,
+  "seconds": 18.027442932128906,
+  "job_counters": {
+    "peak_job_committed_bytes": 51269632,
+    "peak_process_committed_bytes": 46710784,
+    "cpu_user_seconds": 0.21875,
+    "cpu_kernel_seconds": 0.265625,
+    "active_processes": 0
+  },
+  "source_hashes": {
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\src\\regression\\targeted_comparison\\host.rs": "5fbf6aeea1ca3ffb81ca2cc3ac6009bae258e8dcc226bac4bf2ef0a279f1bbde",
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\src\\regression\\targeted_comparison\\host_close_tests.rs": "08c40a03d42ffade185626f8de9eca3fdad99c82efe720d390d4d73515c5a26d"
+  },
+  "build_job_cleanup": {
+    "forced": false
+  },
+  "log": "G:\\deltasieve-work\\post-icde2027\\close-deadline-baseline-161-r2-20261202\\tests.log",
+  "log_sha256": "5f471b789e6da8d42ed866b35981901e4ed1e3eaff5b6c1ed1d248209f0d8d6a",
+  "expected_baseline_defect_reproduced": true,
+  "scope": "Actual close transport and telemetry, delayed synthetic reply. No Excel session or profile lease."
+}

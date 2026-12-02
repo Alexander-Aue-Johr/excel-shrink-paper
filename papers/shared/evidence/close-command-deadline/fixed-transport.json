@@ -1,0 +1,44 @@
+{
+  "at": 1796223190.0952566,
+  "command": [
+    "cargo",
+    "test",
+    "-p",
+    "excel-shrink-cli",
+    "--lib",
+    "--jobs",
+    "2",
+    "regression::targeted_comparison",
+    "--quiet"
+  ],
+  "returncode": 0,
+  "seconds": 71.07029557228088,
+  "job_counters": {
+    "peak_job_committed_bytes": 2973327360,
+    "peak_process_committed_bytes": 2922536960,
+    "cpu_user_seconds": 69.65625,
+    "cpu_kernel_seconds": 10.453125,
+    "active_processes": 0
+  },
+  "source_hashes": {
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\src\\regression\\targeted_comparison\\host.rs": "311348e79642bb5e3d9094fdaf4b2d9aee7d595beb52da90fe2b2aad6586f617",
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\src\\regression\\targeted_comparison\\host_close_tests.rs": "3780338316f4111449c82bcd0186c6a0b7f4404e01589adadce14b76cda94c70"
+  },
+  "build_job_cleanup": {
+    "forced": true,
+    "exact_owned_job_residuals": [
+      {
+        "pid": 45364,
+        "birth": 1796223155.3849385,
+        "name": "vctip.exe",
+        "command": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\VCTIP.EXE"
+        ]
+      }
+    ]
+  },
+  "log": "G:\\deltasieve-work\\post-icde2027\\close-deadline-fixed-161-20261202\\tests.log",
+  "log_sha256": "444692a25041670f74704ceebeb16abef76f32d0b178b9a20c4b97a3012dde48",
+  "targeted_suite_passed": true,
+  "scope": "Actual close transport and telemetry, delayed synthetic reply. No Excel session or profile lease."
+}
