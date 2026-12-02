@@ -1,0 +1,281 @@
+{
+  "at": 1796227021.718206,
+  "native": {
+    "command": [
+      "powershell.exe",
+      "-STA",
+      "-NoProfile",
+      "-ExecutionPolicy",
+      "Bypass",
+      "-File",
+      "D:\\DSV2\\runtime-close-deadline-v75-20261202\\office-capture\\run-targeted-comparison.ps1",
+      "-Binary",
+      "D:\\DSV2\\runtime-close-deadline-v75-20261202\\deltasieve.exe",
+      "-Original",
+      "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\7ea6d8446929407a16588f331b960ad54c13c29f7b574558d3bdcfc55cf802a0.xlsx",
+      "-Default",
+      "G:\\deltasieve-work\\post-icde2027\\all-corpus-column-tail-geometry-v71-shadow-20261202\\enron\\optimized\\7ea6d8446929407a16588f331b960ad54c13c29f7b574558d3bdcfc55cf802a0.xlsx",
+      "-Output",
+      "G:\\deltasieve-work\\post-icde2027\\case15823-close-v75-retry-167-20261202\\comparison",
+      "-ObservatoryGroup",
+      "G:\\deltasieve-work\\post-icde2027\\case15823-close-v75-retry-167-20261202\\observatory",
+      "-OperationTimeoutSeconds",
+      "180",
+      "-CaptureIdleTimeoutSeconds",
+      "600"
+    ],
+    "started": 1796227003.6978004,
+    "finished": 1796227021.7177243,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 1638879232,
+      "peak_process_committed_bytes": 434806784,
+      "cpu_user_seconds": 15.015625,
+      "cpu_kernel_seconds": 9.578125,
+      "active_processes": 0
+    }
+  },
+  "authorization_sha256": "feae102afa9cb291d2c20d47cd3d78577477830c9499c380b46a12c0c71b849d",
+  "corpus": "enron",
+  "name": "7ea6d8446929407a16588f331b960ad54c13c29f7b574558d3bdcfc55cf802a0.xlsx",
+  "original_sha256": "1131f5c151bd66699061dd67c47b9807ff1eee54529f36a7050e54f6c52ec756",
+  "sheetshrink_sha256": "4ceffa7d998fca022b37b72676190c5179c4eb98c0be4332c0d74183e5b4f0e1",
+  "status": "completed_native_retry_pending_coverage_qualification",
+  "retention": {
+    "command": [
+      "D:\\DSV2\\runtime-close-deadline-v75-20261202\\deltasieve.exe",
+      "retain-comparison",
+      "G:\\deltasieve-work\\post-icde2027\\case15823-close-v75-retry-167-20261202\\comparison",
+      "G:\\deltasieve-work\\post-icde2027\\case15823-close-v75-retry-167-20261202\\retained"
+    ],
+    "started": 1796227021.724669,
+    "finished": 1796227023.7306855,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 38690816,
+      "peak_process_committed_bytes": 37429248,
+      "cpu_user_seconds": 0.078125,
+      "cpu_kernel_seconds": 0.015625,
+      "active_processes": 0
+    }
+  },
+  "report": "G:\\deltasieve-work\\post-icde2027\\case15823-close-v75-retry-167-20261202\\retained\\report.json",
+  "report_sha256": "f5808fa12ccf21a4a3342db233e7a9ecc58851002391d35c623b34c3f1312939",
+  "report_status": "completed_with_limitations",
+  "portable_report": {
+    "diagnostics": {},
+    "different_regions": 0,
+    "failure": null,
+    "note": "Pixel diagnostics describe retained captures. They do not change the scientific comparison verdict or extend its coverage.",
+    "source_report": "report.json",
+    "version": 1
+  },
+  "native_worksheet_inventories": {
+    "O": {
+      "excel_pid": 14996,
+      "inventory": {
+        "checksum_tiles": 0,
+        "collection": "Excel.Workbook.worksheets",
+        "complete": true,
+        "count": 4,
+        "elapsed_ms": 36.599999994039536,
+        "items": [
+          {
+            "drawing_objects": null,
+            "name": "Delta Hedge",
+            "position": 0,
+            "used_range": null,
+            "visibility": "Visible"
+          },
+          {
+            "drawing_objects": null,
+            "name": "Gamma Hedge",
+            "position": 1,
+            "used_range": null,
+            "visibility": "Visible"
+          },
+          {
+            "drawing_objects": null,
+            "name": "Factor Hedge",
+            "position": 2,
+            "used_range": null,
+            "visibility": "Visible"
+          },
+          {
+            "drawing_objects": {
+              "charts": 0,
+              "shapes": 0
+            },
+            "name": "Module1",
+            "position": 3,
+            "used_range": {
+              "address": null,
+              "includes_formatting": true,
+              "is_null": true
+            },
+            "visibility": "VeryHidden"
+          }
+        ],
+        "ok": true,
+        "operation_timing": {
+          "client": {
+            "office_operation_ms": 36.400000005960464
+          },
+          "elapsed_ms": 1741
+        },
+        "pane_resources": {
+          "active_batch_pixels": 0,
+          "active_batch_tiles": 0,
+          "geometry_cache_entries": 0,
+          "geometry_rows": 0,
+          "js_heap_limit_bytes": 4395630592,
+          "js_heap_used_bytes": 7701928,
+          "last_command_timing": {
+            "capture_ms": 0,
+            "capture_syncs": 0,
+            "command_id": "targeted-1",
+            "execution_ms": 36.599999994039536,
+            "finish_image_ms": 0,
+            "hash_ms": 0,
+            "kind": "diagnosis",
+            "max_capture_batch_tiles": 0,
+            "peak_pending_encoded_bytes": 0,
+            "pipeline_overlap_count": 0,
+            "upload_ms": 0
+          },
+          "peak_pending_encoded_bytes": 0,
+          "pending_encoded_bytes": 0,
+          "pending_png_characters": 0,
+          "pipeline_overlap_count": 0,
+          "retained_capture_plans": 0,
+          "retained_image_bytes": 0,
+          "retained_image_tiles": 0,
+          "retained_tiles": 0,
+          "script_evaluations": 1
+        },
+        "timings": {
+          "capture_ms": 0,
+          "capture_syncs": 0,
+          "execution_ms": 36.599999994039536,
+          "finish_image_ms": 0,
+          "hash_ms": 0,
+          "job_wait_ms": 1976.0999999940395,
+          "max_capture_batch_tiles": 0,
+          "peak_pending_encoded_bytes": 0,
+          "pipeline_overlap_count": 0,
+          "upload_ms": 0
+        },
+        "timings_ms": {
+          "office_operation_ms": 36.400000005960464
+        },
+        "uploaded_images": 0,
+        "version": 1,
+        "workbook_name": "one.xlsx"
+      },
+      "stage": "after_open_before_save"
+    },
+    "SD": {
+      "excel_pid": 50988,
+      "inventory": {
+        "checksum_tiles": 0,
+        "collection": "Excel.Workbook.worksheets",
+        "complete": true,
+        "count": 4,
+        "elapsed_ms": 23.80000001192093,
+        "items": [
+          {
+            "drawing_objects": null,
+            "name": "Delta Hedge",
+            "position": 0,
+            "used_range": null,
+            "visibility": "Visible"
+          },
+          {
+            "drawing_objects": null,
+            "name": "Gamma Hedge",
+            "position": 1,
+            "used_range": null,
+            "visibility": "Visible"
+          },
+          {
+            "drawing_objects": null,
+            "name": "Factor Hedge",
+            "position": 2,
+            "used_range": null,
+            "visibility": "Visible"
+          },
+          {
+            "drawing_objects": {
+              "charts": 0,
+              "shapes": 0
+            },
+            "name": "Module1",
+            "position": 3,
+            "used_range": {
+              "address": null,
+              "includes_formatting": true,
+              "is_null": true
+            },
+            "visibility": "VeryHidden"
+          }
+        ],
+        "ok": true,
+        "operation_timing": {
+          "client": {
+            "office_operation_ms": 23.700000017881393
+          },
+          "elapsed_ms": 33
+        },
+        "pane_resources": {
+          "active_batch_pixels": 0,
+          "active_batch_tiles": 0,
+          "geometry_cache_entries": 0,
+          "geometry_rows": 0,
+          "js_heap_limit_bytes": 4395630592,
+          "js_heap_used_bytes": 7665752,
+          "last_command_timing": {
+            "capture_ms": 0,
+            "capture_syncs": 0,
+            "command_id": "targeted-1",
+            "execution_ms": 23.80000001192093,
+            "finish_image_ms": 0,
+            "hash_ms": 0,
+            "kind": "diagnosis",
+            "max_capture_batch_tiles": 0,
+            "peak_pending_encoded_bytes": 0,
+            "pipeline_overlap_count": 0,
+            "upload_ms": 0
+          },
+          "peak_pending_encoded_bytes": 0,
+          "pending_encoded_bytes": 0,
+          "pending_png_characters": 0,
+          "pipeline_overlap_count": 0,
+          "retained_capture_plans": 0,
+          "retained_image_bytes": 0,
+          "retained_image_tiles": 0,
+          "retained_tiles": 0,
+          "script_evaluations": 1
+        },
+        "timings": {
+          "capture_ms": 0,
+          "capture_syncs": 0,
+          "execution_ms": 23.80000001192093,
+          "finish_image_ms": 0,
+          "hash_ms": 0,
+          "job_wait_ms": 2113.4000000059605,
+          "max_capture_batch_tiles": 0,
+          "peak_pending_encoded_bytes": 0,
+          "pipeline_overlap_count": 0,
+          "upload_ms": 0
+        },
+        "timings_ms": {
+          "office_operation_ms": 23.700000017881393
+        },
+        "uploaded_images": 0,
+        "version": 1,
+        "workbook_name": "one.xlsx"
+      },
+      "stage": "after_open_before_save"
+    }
+  }
+}

@@ -977,8 +977,14 @@ injected 16-second close delay reproduces the old failure. The corrected host
 completes that same fixture under its configured 60-second command limit, and
 a painted-cell negative control still yields one recorded image difference.
 The source transport tests also reject an unconfirmed exit and a missing reply.
-These controls do not certify a successful repetition of the affected real
-workbook or multi-day stability~\cite{closecommanddeadline}.
+A subsequent exact-input repetition of the affected real workbook completes
+in 18.02 seconds with zero differing regions. Native inventories include all
+four worksheets; the very-hidden Module1 has a null used range and no charts
+or shapes. Both owned jobs close, and every retained artifact is verified.
+Closing takes 559 ms and 348 ms in this repetition, so it does not reproduce
+the earlier delay or establish its cause. The failed attempt remains retained;
+neither these controls nor this repetition establish multi-day
+stability~\cite{closecommanddeadline}.
 
 \paragraph{Cache-release and declaration controls}
 Two native negative controls exercised a two-slot profile pool with disposable
