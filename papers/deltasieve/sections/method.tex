@@ -449,6 +449,13 @@ receipts and foreign batches. A still-reserved current-input assignment blocks
 another retry. Byte-identical pairs follow the original-only native-control path
 rather than claiming a paired pixel result~\cite{residentreservestop}.
 
+Before deleting verified successful scratch data, the local runner retains the
+telemetry run identity, timestamps and aggregate operation timings in the attempt
+receipt. A closed native comparison retained 79 timing rows after scratch
+removal. Missing telemetry is flagged; malformed telemetry preserves the scratch
+through an explicit attempt error. These diagnostic totals can overlap between
+lanes and are not additive wall time or a visual verdict~\cite{compactoperationtimings}.
+
 The original-only control worker also uses atomically replaced status files.
 Its opening monitor permits replacement while a snapshot is read and bounds
 retries of transient access denial; persistent denial remains an infrastructure
