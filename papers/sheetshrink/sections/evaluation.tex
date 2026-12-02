@@ -132,13 +132,16 @@ validator improvement on \emph{Congress Run Taxa Data Final}, worksheet
 corpus-wide speedup~\cite{emptyconsolidationcontrol}.
 
 \paragraph{Native declaration checks.}
-In two Enron original/SheetShrink pairs, source declarations with empty
-relationship IDs remained native, very-hidden Worksheet objects. Excel opening
-and saving materialized identical empty worksheet parts for the previously
-unbound declarations in both variants. We therefore do not discard such entries
-as orphans from their XML appearance alone. This diagnostic is not a full rebuild
-or paired visual validation, and it does not qualify the remaining affected
-workbooks. Separately, native controls verified that bounded disposable
+Of 703 pairs with unbound source sheet declarations, 696 (695 Enron, one
+Data.gov) completed native open-save on both sides. Excel materialized 1,684
+identical empty, very-hidden worksheet parts. We checked native object type and
+visibility, complete paired inventories, saved part hashes, and the absence of
+cells or drawing-bearing children; the declarations are not discarded as
+orphans from their XML appearance alone. Seven pairs failed to open on both
+sides and remain unresolved. This property audit is neither a full rebuild nor
+a paired visual comparison. It resolved declaration-only blockers for 193
+workbooks with existing qualified native comparisons, preserving every pixel
+finding and capture-extent limitation. Separately, native controls verified that bounded disposable
 JavaScript-cache maintenance preserves a deliberately introduced pixel finding
 after profile reuse; this validator lifecycle check is distinct from a
 SheetShrink preservation result~\cite{nativediagnosticcontrols}.
