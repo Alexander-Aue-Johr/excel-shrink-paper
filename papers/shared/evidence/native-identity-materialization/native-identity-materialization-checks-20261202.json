@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "real_cases": [
+    {
+      "status": "native_identity_unbound_empty_veryhidden_materialization_verified",
+      "sheets": [
+        {
+          "name": "Daily Macro",
+          "part": "xl/worksheets/sheet3.xml",
+          "saved_part_sha256": "9e39f0a1c4de5a4845e22dd110290fbbe27ec8c07823088433f132b8f7262baf",
+          "bytes": 916
+        },
+        {
+          "name": "Monthly Macro",
+          "part": "xl/worksheets/sheet4.xml",
+          "saved_part_sha256": "6de4f9b2be58fc913041120e611945e62d0d786a32c7d43fc2b58fbecb045eab",
+          "bytes": 916
+        }
+      ],
+      "scope": "Original-only exact-input identity control; saved empty XML, not paired pixels or an Office.js used-range observation."
+    },
+    {
+      "status": "native_identity_unbound_empty_veryhidden_materialization_verified",
+      "sheets": [
+        {
+          "name": "Daily Macro",
+          "part": "xl/worksheets/sheet2.xml",
+          "saved_part_sha256": "31ccc5a30c2c559ef3735c2d74e61f7c4e95c9b25a34c425e119b252d4e929a3",
+          "bytes": 916
+        },
+        {
+          "name": "Monthly Macro",
+          "part": "xl/worksheets/sheet3.xml",
+          "saved_part_sha256": "9e39f0a1c4de5a4845e22dd110290fbbe27ec8c07823088433f132b8f7262baf",
+          "bytes": 916
+        }
+      ],
+      "scope": "Original-only exact-input identity control; saved empty XML, not paired pixels or an Office.js used-range observation."
+    }
+  ],
+  "rejected": [
+    "cell",
+    "empty_styled_row",
+    "drawing",
+    "extension",
+    "relationships",
+    "sheet_name",
+    "sheet_visibility",
+    "bound_sheet_type",
+    "external_sheet",
+    "nested_view"
+  ],
+  "source_sha256": "5ec144cc94c236ed7dbcd09dcd71d39fad4ffbc490167b3d5bd4a80533d4564f",
+  "test_sha256": "8433cb5afd759c85e3c08b5ab9928cd8ec203e587cdf53bcfa7214c37a621dbe",
+  "scope": "Saved-sheet property guard. Caller must independently verify exact input identity and successful closed native rebuild; no paired pixels."
+}
