@@ -1,0 +1,67 @@
+{
+  "at": 1796189758.3356113,
+  "binary_sha256": "65e4f1b9e2315fc88a2ba208ce8af99b9e17c0b2dc187465874a6306a5eae178",
+  "build_manifest_sha256": "8f9531577c25cc1fc9513d2ffeb672692c20ca4c600c4bf7bbffa54f9c29ea77",
+  "records": [
+    {
+      "index": 998431,
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\full-grid-preflight-v72-native-controls3-20261202\\case-998431\\receipt.json",
+      "receipt_sha256": "e8d8fb2b4f3e9cf6ed47a7c6a8fa8c6c14f531a18921d5e3483e66c00ecaf21d",
+      "wall_seconds": 122.15330219268799,
+      "status": "incomplete_requires_investigation",
+      "measurements": [
+        {
+          "lane": "OR",
+          "sheet": "Adaytum Flight Details",
+          "operation": "measure_batch",
+          "calls": 1,
+          "failed": 0,
+          "elapsed_ms": 37,
+          "geometry_ms": 15.099999994039536,
+          "render_ms": 0.0,
+          "upload_ms": 0.0
+        },
+        {
+          "lane": "SDR",
+          "sheet": "Adaytum Flight Details",
+          "operation": "measure_batch",
+          "calls": 1,
+          "failed": 0,
+          "elapsed_ms": 29,
+          "geometry_ms": 6.800000011920929,
+          "render_ms": 0.0,
+          "upload_ms": 0.0
+        }
+      ],
+      "failure": {
+        "error": "Full worksheet capture Adaytum Flight Details!A1:XFD1048576 exceeds the single-image budget; refusing partition",
+        "kind": "unbounded_capture_plan",
+        "status": "failed",
+        "stop_queue": false
+      }
+    },
+    {
+      "index": 998432,
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\full-grid-preflight-v72-native-controls3-20261202\\case-998432\\receipt.json",
+      "receipt_sha256": "4dfc4c12e60f292d4a0674b70a936ddf9900928a24d7cdabf48d60ddd28ab557",
+      "wall_seconds": 22.09231448173523,
+      "status": "completed_with_findings",
+      "report_sha256": "e326c843cf0b455d50780c8001bbcf3500f4242cc083e049c071743af74162ed",
+      "bundle_sha256": "e65f367c1d5f6dd8b3031f7f7d3fc8640aaac7b91eaa408f9001e97f268fcc2e",
+      "differences": 1
+    },
+    {
+      "index": 998433,
+      "receipt": "G:\\deltasieve-work\\post-icde2027\\full-grid-preflight-v72-native-controls3-20261202\\case-998433\\receipt.json",
+      "receipt_sha256": "9311ac72689c14ed7428d0649755ddc0f182433db712129b17838e6fc1c90fa7",
+      "wall_seconds": 24.083234786987305,
+      "status": "completed_no_differences",
+      "report_sha256": "1bfdfc76c1f102ff3256a887bebd97654dbf0fabf688b529c3fa76d1496a2523",
+      "bundle_sha256": "94685b9c2082f91a131228e4ca894976ec81de33ccb00080f0873fa10c77ceeb",
+      "differences": 0
+    }
+  ],
+  "capture_assets_exactly_equal_to_v68": true,
+  "capture_asset_files": 218,
+  "scope": "Priority-order qualification only. Expected full-grid rejection is not a successful corpus validation. Finite negative/positive verdicts retained; no coverage omission, researcher review or 48-hour stability claim."
+}
