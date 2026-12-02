@@ -1,0 +1,2492 @@
+{
+  "status": "closed",
+  "finished": 1796179797.2324982,
+  "corpus": "datagov",
+  "output": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\datagov-v66-shadow-audit-20261201.jsonl.gz",
+  "output_sha256": "784138b665b68fd8d0ee9354f2348c9f4d5a7cb38286895344ab1ea6c9d3e08d",
+  "counts": {
+    "payload_identity_reuse_candidate": 8588,
+    "changed_output_requires_qualification": 35,
+    "known_unsupported": 494
+  },
+  "inventory": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\all-corpus-validation-inventory-font-preservation-v64-staged-20261201.jsonl.gz",
+  "inventory_sha256": "14bd325fe24332037cd6183b6bad43af65a77c7524e79be6cfd28e12d0a8589e",
+  "producer_manifest_sha256": "bec9adde2134187a01908ffbaccf15400b0aa9f514c92febf898f671a0de6689",
+  "producer_binary_sha256": "ecdc0df09390c7d507bffe96248d24720d1469b879c5fe7c11d558903ab7d658",
+  "producer_receipt": "G:\\deltasieve-work\\post-icde2027\\all-corpus-default-row-visibility-v66-shadow-20261201\\datagov\\receipt.json",
+  "producer_receipt_sha256": "a74b951048bd33c685af97b4e286e0a65eab4e526ac8c8d2f36f971cfd7c5b29",
+  "report_sha256": "84f6e2b953c1a75f841aa71d25a8121343a0771168876a300cfa8d4817a22870",
+  "exclusions": [
+    {
+      "name": "30x30-conserved-areas-marine-ceb80__1cb75b62-a6db-4552-b8b9-f2873642f3dc_2dba3352922e.xlsx",
+      "original_sha256": "2dba3352922e57234ccc957615f9d020228e9425021d54f5cdcea8095a141de7",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "30x30-conserved-areas-marine-ceb80__1cb75b62-a6db-4552-b8b9-f2873642f3dc_8fe9ac9b2ab1.xlsx",
+      "original_sha256": "8fe9ac9b2ab185240234351bb24eb4742e43df284cb10842ef018b17f86ecc91",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "30x30-conserved-areas-terrestrial-2022-ac213__44921ac6-e2de-423d-b369-d1792079edd0_014a8e175277.xlsx",
+      "original_sha256": "014a8e175277e64e87e9574667b7d0dfff824781ff7388d164574c27eef2482d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "30x30-conserved-areas-terrestrial-2022-ac213__44921ac6-e2de-423d-b369-d1792079edd0_38287de5dd32.xlsx",
+      "original_sha256": "38287de5dd32177fcb028b5779905463013ff821db6f320af909deb98bc60765",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "30x30-conserved-areas-terrestrial-2024__b2e4beac-83d2-4482-8071-d4017eec28b2_737e3b88eec9.xlsx",
+      "original_sha256": "737e3b88eec9a6ad50e6dee7cf288cab72d01fbdbb8059ccf36e70503dae2168",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "30x30-conserved-areas-terrestrial-2024__b2e4beac-83d2-4482-8071-d4017eec28b2_ad8a423efe0b.xlsx",
+      "original_sha256": "ad8a423efe0bdc617b7c4cf53201d63d13a47e286cdb8aaaddce1448f37d2948",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "30x30-ecoregions-011be__758fc2af-0ed7-47e6-90ca-c46079307d0f_d1715fc08e4b.xlsx",
+      "original_sha256": "d1715fc08e4b1d27a494614380880319d34c8c3c853bfeeb6c280d7357fe28c0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "30x30-ecoregions-011be__758fc2af-0ed7-47e6-90ca-c46079307d0f_e469c7c1028c.xlsx",
+      "original_sha256": "e469c7c1028c71a7f993be583eb73346d0212853ba5cd3a37a3f898b3f9a3be0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "Fig2_Data_2d05798a60f0.xlsx",
+      "original_sha256": "2d05798a60f081d1f16eb51a64af4f351a3c363edc33ffaf82d8cf56b008b0c2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "ace-biodiversity-rank-5-c972c__cabdf580-5ba2-4df0-be76-dc8a5f6ee509_54ca8f520b49.xlsx",
+      "original_sha256": "54ca8f520b4946c2674624e98ceb990186d036719ac5f6150a390d8259a0f49a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "ace-climate-resilience-ranks-4-5-1c0c4__799ec0ec-9367-4876-bf96-9726712441a0_29dcb2d50a7e.xlsx",
+      "original_sha256": "29dcb2d50a7eb4932a79592d080ba3d5fdf2fda45fa66993d6cae33c7567c861",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "ace-connectivity-ranks-4-5-766dd__0a6d62e8-19f3-4500-87d7-5ea1242ea36f_236bfa507ad6.xlsx",
+      "original_sha256": "236bfa507ad67714b970b33ed668619b73f496a440229f4ca00a31fa74cde5ef",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "ace-irreplaceability-rank-4-5-c997f__a0d7b4c8-e3e7-4791-aa78-4536a129ca8b_3d0fda9202c0.xlsx",
+      "original_sha256": "3d0fda9202c0dcf44db951fee91f1e5c78a44d7f9131fda08c30688f7b98b642",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "assembly-districts__2fe8524a-719d-4823-90c0-e6fc0ea79c9f_eacc47665305.xlsx",
+      "original_sha256": "eacc476653051e6efdd51a505785b965b4c3f1692b847953c0963f652ea1c2ae",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "base-exclusions-solar-f906b__95e4c105-b362-4a9b-a0c2-1403af9b076d_35ee4273d74f.xlsx",
+      "original_sha256": "35ee4273d74fbfa0a9a3980508ce837c0d27a4d56c11b4e11e7ca8186a91f1d9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "base-exclusions-wind-2cd56__92490147-1d64-4d3f-b8dc-22aff1264d73_5868e8642668.xlsx",
+      "original_sha256": "5868e8642668b7d317263ce35327b70b0039de7ccf5954627b67c529c4ac0d26",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-ca-drecp-acec-polygons-f7cf9__74927946-50d0-47a0-a6fe-78359af80e1f_923e0d40c965.xlsx",
+      "original_sha256": "923e0d40c96519fe249d589047f19ed1a7086a90a38ab4df5619f00623ffe70b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-ca-drecp-development-focus-areas-polygons-235d9__e726c6fb-ad3e-43ee-a4e6-8851523f68e3_c8117961243b.xlsx",
+      "original_sha256": "c8117961243bb4b24af77ddca0597efc6ec247e1ac1abf3f9aad2ef4fb064279",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-ca-drecp-special-recreation-and-extensive-recreation-managment-areas-polygons-a2aa1__b3aaddb1-9c9d-422f-9f83-4f89ee037afc_2b5bc55e442e.xlsx",
+      "original_sha256": "2b5bc55e442eabc857e89e44ac3f278816db34a635766e92101c1c3677653ad3",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-ca-twin-peaks-hma-home-range-polygon-b5aa6__d743a67d-4c14-4f41-97bf-e89b1b6d070e_21926a6bacf8.xlsx",
+      "original_sha256": "21926a6bacf8d8e86cf29d64605ef52be97b24c6366e43d25250e315722f1172",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-closed-to-fluid-mineral-leasing-cb0b1__abb1115b-ff72-4774-898d-02698b6b2dc9_acb9611c4cbb.xlsx",
+      "original_sha256": "acb9611c4cbb53080e5a0a07890208577314f86ed80bd3f4c4748b8bf2a2d6c6",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-deferred-removed-closed-sale-parcels__7fc7600a-dad4-4ea3-bac0-365c6b329f46_1ec7dd669deb.xlsx",
+      "original_sha256": "1ec7dd669deb235d9b1d1aea0681a4aa6efd7777c2a4ad968ee8db05ff702435",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-fm-lease-sale-q4-2025-4e810__25d742c4-324e-4a44-be05-f9405ea7cbe8_0e82ffef204f.xlsx",
+      "original_sha256": "0e82ffef204ffae4fcb15ac10342da642b888e50d157b2edef3d3e566a2282b6",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-oil-and-gas-lease-sale-q1-march-2026__725b4044-b055-4f9e-bf86-9d91e3fe70ae_0c8ac3a0c3f5.xlsx",
+      "original_sha256": "0c8ac3a0c3f55bdda6476db11c53335d888198ceb156472e8a528999030da804",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-oil-and-gas-lease-sale-q3-2025-fcfc1__6b06bb50-8acc-4443-b008-7fa3f1ca28d7_5e58763278d2.xlsx",
+      "original_sha256": "5e58763278d20fc2eaa9968732904fbe3cbb878c32244325b915d7371d992c39",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-oil-and-gas-potential-e4c2a__6266ce48-8631-4c6e-be3b-10dce36a082f_1b1525936290.xlsx",
+      "original_sha256": "1b1525936290620de651738919045fcadcf74e4dfdf8b6c8348c4c1a98633039",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-oil-gas-lease-sale-2013-2022__673f9842-75be-47d7-8551-c0d225f64992_01c3367f7bae.xlsx",
+      "original_sha256": "01c3367f7baef2674a84be35930331acffc843101e00104e7d159997875101f8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-plss-first-division-section-43841__9e48c1db-9aa6-41a9-b34d-8712f48e69cf_8f406a26666f.xlsx",
+      "original_sha256": "8f406a26666fdeb1aab84ba381c7a33926076b114ab15d57f9c837257ae651b2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-plss-meandered-water-3edd3__773ce642-4aa1-43e9-8a43-719ab785a93d_af2c1dba65b4.xlsx",
+      "original_sha256": "af2c1dba65b49d887d9cd1ed89dcd7ad639eef13c7691c85b1946b06fcf373bc",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-plss-special-survey-5208b__07479587-7208-4dc7-90f5-5c3107370ecd_7e38e1c3f200.xlsx",
+      "original_sha256": "7e38e1c3f20044e2757a22341d5624a5ec6f73e38706747338f1b015a7a05666",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-plss-township-91fee__40dfa399-8d4c-4f75-ab38-15c5522840d3_326c851ad12b.xlsx",
+      "original_sha256": "326c851ad12b2d8d8a180f845b369079f757e0e79fafc2408c6c84911225ce84",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-plss-township-91fee__40dfa399-8d4c-4f75-ab38-15c5522840d3_b32818dd198d.xlsx",
+      "original_sha256": "b32818dd198d09dd1238e4bb87dfca53d778de8de7a36c34464c09daad79a237",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-q1-2026-deferred-oil-and-gas-lease-sale-parcels__e8e5e0fc-e88b-4b9a-a40e-3bad56198206_4e11ad95d609.xlsx",
+      "original_sha256": "4e11ad95d6092a7d787f38194f233a2164b5e1283e2658856ef23dbe11ffc8d5",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-q1-2026-deferred-oil-and-gas-lease-sale-parcels__e8e5e0fc-e88b-4b9a-a40e-3bad56198206_9442517fa0c6.xlsx",
+      "original_sha256": "9442517fa0c6f67c2be24017d77d5f9d54bea6754b52c943bfcef6eb7a789da2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-co-q2-2026-oil-and-gas-lease-sale__bc4751d6-76d9-44d6-b346-a0dc4da640a2_7f276d846458.xlsx",
+      "original_sha256": "7f276d84645898474c227b701de66b7b502da0c2919db1eebb3733b225ddb433",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-colorado-weg-v-haaland-supplemental-analysis-ea-parcels-879d9__b6405f66-7851-4ee1-b3ee-08839247658d_af2b1a83a5eb.xlsx",
+      "original_sha256": "af2b1a83a5eb12007027e92bbb345b6861135774ddfb2c3d47fae9b62afe3142",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-eastern-states-so-land-use-planning-area-boundary-polygon-arcs-ce56c__85342d37-1045-4ccd-b0d0-8747a16424cd_6f9c0725a4f4.xlsx",
+      "original_sha256": "6f9c0725a4f46e6487a1835ee483e0054b9de9c87e1d7a6f1011555d295d8d91",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-es-administrative-unit-office-380a3__40d6ef7e-057e-4453-aee0-643afd3b427d_0d5cf38003bf.xlsx",
+      "original_sha256": "0d5cf38003bf0c1552c647b72b1ccc8dadd0f2a9f4ea3e288d84abb359d97870",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-es-fa-natl-landscape-conservation-systems-nms-and-ncas-4ec26__a2bb8293-2a5f-4042-8b1f-37871090f8a2_a0bb3ab0af56.xlsx",
+      "original_sha256": "a0bb3ab0af56b0f39063d1bc199f14a5dd54036696af1d37438ef21051e4d753",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-es-so-completed-vegetation-treatment-area-polygons-b819e__5ccd1ebe-fa36-496f-930a-8183f73554a8_55bec4bbc2ae.xlsx",
+      "original_sha256": "55bec4bbc2ae9a3180198efcd5c6392772a6659bece87b511671f7fa8c12a2c2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-es-so-national-recreation-site-points-e9cad__f721543d-b281-4fac-b4ef-f01ac5383220_4df48aa5a33c.xlsx",
+      "original_sha256": "4df48aa5a33c4f8e3248b8959593827061e9bf8074880c951925e3e7c841c48c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-es-so-national-recreation-site-polygons-03d8a__d33177b6-08b7-4e3a-b896-7adc1a0e99bc_c090772444d2.xlsx",
+      "original_sha256": "c090772444d202c0afbddf5c0740eeb5abd6eac9400b5e63af71c81f98fb0b7f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-id-boise-district-military-artillery-impact-area-ota-poly-hub-d7c72__587075a3-1a76-4c53-a1a0-4876d5bdacbc_dbc505977bf2.xlsx",
+      "original_sha256": "dbc505977bf2e27448e72bb2d9f854dc298a0a5dec37d6fba07bd5063445423b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-greater-sagegrouse-final-eis-wafwa-poly-a0b79__2c105f00-0a24-4842-a1a8-58bf2ef4e58a_c3734452d99b.xlsx",
+      "original_sha256": "c3734452d99bbeefad87fda347ac17491ffaf2f7fdb7405c86b9839cbfd91219",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-right-of-way-line-32f89__2167eedd-ea85-4cfc-af56-3d037071e75d_bb8759ea0fac.xlsx",
+      "original_sha256": "bb8759ea0face1ad455b8b2c7e5be66fa3f3e7624bf940c53b47a56210a64097",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-right-of-way-point-4427f__ee3d2a60-54f7-4698-b210-26089cca6f3c_b9439423ef1f.xlsx",
+      "original_sha256": "b9439423ef1fb2d4aab7a96a3660efdb8597ab00b3be3c74ae8049fab320fd84",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-right-of-way-poly-31141__43965beb-d638-4e00-b790-9d84f016204b_37713813062d.xlsx",
+      "original_sha256": "37713813062d3e9b824d311eb2aeecfe27249f375fe79dbcf2624b561d027fb7",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-sage-grouse-habitat-2009-poly-hub-b3ffa__e0f2c80e-6555-44b3-9c10-eae740d62eac_48f8ea31752e.xlsx",
+      "original_sha256": "48f8ea31752e617f81c404041812181fd305f26353160ed21dc4c50526741989",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-sage-grouse-habitat-2011-poly-hub-b8054__4094b9e5-5a09-495f-982d-a854f8da0323_c576aecdab40.xlsx",
+      "original_sha256": "c576aecdab4058c6d80d0013599583f7915fe119521ac97fef87873e75426a3d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-sage-grouse-habitat-2012-poly-hub-7ecce__73e1be1e-9aed-4e85-b249-97fa6c4d01e2_c9974dbf76f2.xlsx",
+      "original_sha256": "c9974dbf76f21620a055f3ffb9363674b1d28b6c753d1481a17c6d534922cc4b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-sage-grouse-habitat-2014-poly-hub-245e4__0342edbd-1cba-4eec-9ced-9e87d168077b_31ad655a7cf0.xlsx",
+      "original_sha256": "31ad655a7cf07310ae80809b062f2e4d20759e15c2c371baa0ca4cd8db7fa4aa",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-sw-montana-greater-sagegrouse-final-eis-conservation-areas-57473__2876b501-d42a-4f6a-b5db-b96c59801076_4309d43e3d4d.xlsx",
+      "original_sha256": "4309d43e3d4dda9be83ed2c32be2e8822788b15169a8059b15e1d257ca08aff9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-sw-montana-greater-sagegrouse-final-eis-habitat-management-areas-2015rod-poly-90504__004736cf-0cc3-4d23-8d44-f9ef1a1a5653_b028f8824ed0.xlsx",
+      "original_sha256": "b028f8824ed0e50b0e750d810054ff818f5ceea5943172bb8a6a5cabd0cd4f45",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-sw-montana-greater-sagegrouse-final-eis-sagebrush-focal-areas-2015rod-poly-989ee__60232c2a-d683-4f5c-ae96-1f02a12b38f3_3bcb4826453b.xlsx",
+      "original_sha256": "3bcb4826453b7fcd1e5712a42fdb53c648f7c07acd17249c27510de15e3afd9a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-sw-montana-greater-sagegrouse-final-eis-winter-habitat-df2c9__e631b82c-2242-4519-af3c-cc604b3946f9_ec2173b25673.xlsx",
+      "original_sha256": "ec2173b25673efe2a271957e55e160b035f420ead7126f4e1abc3a41355ee365",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-wild-horse-and-burro-herd-area-poly-cdab1__42e29370-823f-44d9-97f5-d91b8e6c4b46_5963f89d58d0.xlsx",
+      "original_sha256": "5963f89d58d0aae806842a5aaa90165eefef22d49ae871f5b84e8458a182e808",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-idaho-wild-horse-and-burro-herd-management-area-poly-a5878__2d202af7-527f-4d30-85c6-1c3eedc0bc6a_01a33a59ce89.xlsx",
+      "original_sha256": "01a33a59ce89d389cb5fb878654a3e37c9afbbfeeb10f76eb03a2e26335ea0a0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-lupa-general-public-lands-3e60a__eaecc46f-f2bc-4cc0-a150-0c3125b0c2cc_a490f7582a0f.xlsx",
+      "original_sha256": "a490f7582a0f9dbda05869986c8eaa4f50536b5c06fd97524da6563cc15cd786",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-lupa-renewable-energy-designations-9e271__51539cdf-c9b8-47d9-9ffa-153372ff17b5_2a96de53ad4b.xlsx",
+      "original_sha256": "2a96de53ad4b5382da00b414af78d78a5082d64c77bc56ef4d2dc581930e944d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-montana-dakotas-oil-and-gas-leases-2021-polygon-01362__49bd2426-f19b-4ef5-a58f-c4dd624a4b9e_ab976a831616.xlsx",
+      "original_sha256": "ab976a831616b5a08eae7bf3a41c0c40abd52dcfe923a3d3ee201d3ade9d7f5c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-montana-dakotas-recreation-sites-2021-point-be230__61244f7c-6526-49f4-bf22-de62f071335c_d06dcee22d65.xlsx",
+      "original_sha256": "d06dcee22d65fe97a6823899c4657d3d5ed06257520bd83dbfc1cc58fc06ff33",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-national-taylor-grazing-act-district-boundaries-polygons-b4675__68aa5297-e0e7-4cc2-a96f-527caa38a216_f5210e439f44.xlsx",
+      "original_sha256": "f5210e439f44afa9d7af9dbf8f0a5d00a45ce1d831d77ebe1c4d66b74054c1f1",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-3dep-lidar-priorities-43181__982d57b8-3276-488f-b6ce-996f51875a85_6ea8ce7eee2d.xlsx",
+      "original_sha256": "6ea8ce7eee2d464f92e85e228dfbd8c45d0aed728ad985b62b5e8c4c4348bd02",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-accessible-recreation-points-63784__057c0464-9bd8-4901-a9a0-2efd56d88b80_8f52525f5d98.xlsx",
+      "original_sha256": "8f52525f5d98927a5c97218ed991e5a279af4f2ad4b4bb7980ca1a68a041fb21",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-accessible-recreation-points-63784__057c0464-9bd8-4901-a9a0-2efd56d88b80_f6618e7e5cd5.xlsx",
+      "original_sha256": "f6618e7e5cd52df5b258797f45e44960099afb2e1eca0b545bd1827d30ca46a6",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-aim-lmf-hub-e539d__fdea5663-0e5b-4828-8edf-261ea4017ab4_947c195bd1a0.xlsx",
+      "original_sha256": "947c195bd1a0472f41b266a93521a09fd59f9fd3c7693cb8b8d0687e3c271101",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-aim-lmf-hub-e539d__fdea5663-0e5b-4828-8edf-261ea4017ab4_c01d3cc404e4.xlsx",
+      "original_sha256": "c01d3cc404e4990f4ead7edf2fb74eb6eb503573804138dd2d3da1240e0d27b0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-aim-lotic-indicators-hub-5d150__ee907ca5-f6d0-4882-8eb3-a5e7ca1b35ee_6e3ed5a13925.xlsx",
+      "original_sha256": "6e3ed5a13925162b6db5e5114bc20004ab24ae7f52161fd19d5dd6e903cbebd2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-aim-lotic-indicators-hub-5d150__ee907ca5-f6d0-4882-8eb3-a5e7ca1b35ee_a0eaa7f94f86.xlsx",
+      "original_sha256": "a0eaa7f94f86c179110db3bd98bcb4f86e31b689783937eb3720548a76dcf9d5",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-aim-riparian-and-wetland-indicators-hub-277f0__0bd65289-1595-4525-b22f-c9a7da7ccbb7_4ca0216d299a.xlsx",
+      "original_sha256": "4ca0216d299a2a11859425b3c33e81bedac61e1287bcbac8683f24f28b90f10f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-aim-terradat-hub-95399__ed4bb30f-4bc9-422b-be40-7db42d5c19d3_80426e93c85e.xlsx",
+      "original_sha256": "80426e93c85e4eefbbda7341f4ff57fb86bf031b875e033c3242e3c92c0562e0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-aim-terradat-hub-95399__ed4bb30f-4bc9-422b-be40-7db42d5c19d3_9e7ed85b3623.xlsx",
+      "original_sha256": "9e7ed85b3623c216469e385279b1860ff2106b24778cdf016951d0433518ed45",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-approved-land-use-plans-09730__13b377b5-bd62-4ec8-9c65-4799c689fa2c_9157cd9f0b82.xlsx",
+      "original_sha256": "9157cd9f0b8296ca204599e76d38787f16a4b990f8cc205c724f521d16fb47b8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-approved-land-use-plans-09730__13b377b5-bd62-4ec8-9c65-4799c689fa2c_dfe375e86813.xlsx",
+      "original_sha256": "dfe375e868133e79f80a8e5b2a8d9fce14fae3e3efe694602ba83a386c59317b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-areas-of-critical-environmental-concern-b16c2__7ad5f41c-8b85-4da5-94a5-0eaa49f4c638_7cde31a6754a.xlsx",
+      "original_sha256": "7cde31a6754aee8f2bc6457f1fc1cdffd4f3b83e85aa81ac1ff35a205abb637e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-areas-of-critical-environmental-concern-b16c2__7ad5f41c-8b85-4da5-94a5-0eaa49f4c638_98f361b9da55.xlsx",
+      "original_sha256": "98f361b9da5564e3561e1f43d198526480eabb7aa6f7fabc787f7f3dc51eb9c2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-fire-perimeters-polygon-5a2b4__9e07200c-1628-4c93-8d55-fc3699ae3468_1d4759b852d3.xlsx",
+      "original_sha256": "1d4759b852d36c3fc4dc6618df91abb9a0caf1008681f798360667b6e063f496",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-grazing-allotment-polygons-c2071__7e9ec783-1dc7-435c-92c8-b7515d98349c_bceac34a3345.xlsx",
+      "original_sha256": "bceac34a3345116a876c9f4353647a74ca7f8b00f1e652975c0b6a250d78cb13",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-grazing-pasture-polygons-b7919__287b1646-6264-42d7-80a8-c8cef2f73c94_5f00febe1eca.xlsx",
+      "original_sha256": "5f00febe1ecae61b7772911db8451e4601a6cace16cd301c545e25f019a21ae8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-grazing-pasture-polygons-b7919__287b1646-6264-42d7-80a8-c8cef2f73c94_d407c91513e9.xlsx",
+      "original_sha256": "d407c91513e98651a78f45b5a2c51c59ac9dc46da6126479b811cb6bf15391c8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-gtlf-limited-public-motorized-roads-b47a4__c3e6a49c-3d1c-44eb-a436-4a4da9661983_a20af62adb6f.xlsx",
+      "original_sha256": "a20af62adb6f649aaa3de84c165884ef3ca93fdbe214be870ef87c10622e813b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-gtlf-limited-public-motorized-trails-2b6e1__2bbfa7b9-8ad3-4bfc-82c4-cc4c846393df_b36478be81f9.xlsx",
+      "original_sha256": "b36478be81f94b42cfa753a2e400d0717230f6ce8cb136e75bc9b7112e2a0bd5",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-gtlf-public-managed-trails-cee44__e6edbff6-578a-430a-ab81-4c9bf2f5d117_61d62b71b132.xlsx",
+      "original_sha256": "61d62b71b13275c93319d65d30b397cf9c715ee833bfd0d2dccff3690e3cbd79",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-gtlf-public-motorized-roads-72528__e5fec319-4b85-457b-9071-96904d8ea855_105d9f3de121.xlsx",
+      "original_sha256": "105d9f3de1211806e469851497ed5198db750bf937f9a353d21239af6304fe41",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-gtlf-public-nonmechanized-trails-b5efd__5ddb0658-4779-4e01-baa6-3ec16d581822_17d78b97bf59.xlsx",
+      "original_sha256": "17d78b97bf599d85cd4944b847778e2daa2316acf66cd6dbe33c66c662823a0d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-gtlf-public-nonmechanized-trails-b5efd__5ddb0658-4779-4e01-baa6-3ec16d581822_e26e4e62871e.xlsx",
+      "original_sha256": "e26e4e62871e5d2ddc2d56866a78d276959e3b271dc25d0712dec74796e83255",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-gtlf-public-nonmotorized-trails-36232__fadf46ca-49e3-4267-aabf-4b40cfeb4aa6_23631e7f4279.xlsx",
+      "original_sha256": "23631e7f42793268b7a1aca54a4ce02da47d339bf69a1d8a2e9b570caadd8aa2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-gtlf-public-nonmotorized-trails-36232__fadf46ca-49e3-4267-aabf-4b40cfeb4aa6_582ad03849e1.xlsx",
+      "original_sha256": "582ad03849e1508028bfdfba4b696c4360b9c005677229aa58a52285c83d01a7",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-gtlf-public-not-assessed-trails-edd48__3753eb88-5df8-47c7-a3d5-4c21bc52f488_f22a7098c983.xlsx",
+      "original_sha256": "f22a7098c9837f0f20ec2b38301c734244365fd74848aa94a2e91af2cdfc739b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-historic-areas-of-critical-environmental-concern-98c57__a8017e01-ea1f-4c6a-9c2b-2f0424d1f8fb_b6d33f71e663.xlsx",
+      "original_sha256": "b6d33f71e66391820168c7fe38f265dd31fc96cf06d882b8fa8e941ffdf39fbd",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-historic-areas-of-critical-environmental-concern-98c57__a8017e01-ea1f-4c6a-9c2b-2f0424d1f8fb_eaadf9331972.xlsx",
+      "original_sha256": "eaadf93319727183f4eeaa32c12dab4e615fc08a5f9702387c707738fb754ee9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-nlcs-national-monuments-national-conservation-areas-polygons-8a16a__f601e52d-539a-4677-90f0-e3204a7bb0d5_95c5384846ec.xlsx",
+      "original_sha256": "95c5384846ecda8e49aa325404a746c658d8bbc8c648f1deaade98cac979f6f2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-nlcs-national-monuments-national-conservation-areas-polygons-8a16a__f601e52d-539a-4677-90f0-e3204a7bb0d5_bdfc66c5f4d6.xlsx",
+      "original_sha256": "bdfc66c5f4d684595d8b1d74629960e7c3874fc162c3715314546ec67c3c3450",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-nlcs-wilderness-areas-polygons-e9679__a8f1de2a-4415-402b-b1f8-1e9bbf8dc5cb_618ae2fe508f.xlsx",
+      "original_sha256": "618ae2fe508f13bf4989baebafb1f2207ad10a7b6077280711f7a6ba525a4a59",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-nlcs-wilderness-areas-polygons-e9679__a8f1de2a-4415-402b-b1f8-1e9bbf8dc5cb_a28d37956f13.xlsx",
+      "original_sha256": "a28d37956f13ee1828302a498da9b4f47637c9a332171d4e6913b1a16e24e088",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-nlcs-wilderness-study-areas-polygons-9ffa8__99b24c79-f245-47b6-870d-de00f1a6c7a5_bf85c1830d1a.xlsx",
+      "original_sha256": "bf85c1830d1a35d090315960026720f2f89f46d4fad4abeb7e8e555ad4adb7bc",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-public-lands-access-data-line-546c3__63e17a0c-6db6-4ae0-ae8a-11e2048a98b5_7f2fd174f33f.xlsx",
+      "original_sha256": "7f2fd174f33fcdc608e08c0b437156a39dc83a38c6831d249d841cf3fbe4272e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-public-lands-access-data-poly-5c8ea__eb0bf040-957a-42d5-b98b-42d5860de2e0_096461a41002.xlsx",
+      "original_sha256": "096461a4100200584b8f2191645f04b244f92bf7c8b3174223ed7b81d5c973ea",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-public-lands-access-data-poly-5c8ea__eb0bf040-957a-42d5-b98b-42d5860de2e0_5509f9774696.xlsx",
+      "original_sha256": "5509f977469668841442f21b093b01ecbf11986b332277d8363333771e2396e4",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-revision-development-land-use-plans-c7ec0__bb5af3ac-25f1-4453-acc6-4e21351a921d_33d6a356709e.xlsx",
+      "original_sha256": "33d6a356709ecb299bc64670904c9983609ad2e2e85cb42784c61194f82433dd",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-revision-development-land-use-plans-c7ec0__bb5af3ac-25f1-4453-acc6-4e21351a921d_5bb2edcbff52.xlsx",
+      "original_sha256": "5bb2edcbff521abdbdc32647d67b9695aac1a1642551e6d6eb012b9ae4a4e760",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-row-gateway-south-tline-derived-polygon-99749__a067d80c-59f5-46c1-8129-af02b82dbcbe_f3e4921e0ce0.xlsx",
+      "original_sha256": "f3e4921e0ce07698c0847e5f406885db33eeb24e6fd1bb89c63b4a1bc0e527f0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-row-gateway-south-tline-derived-polygon-99749__a067d80c-59f5-46c1-8129-af02b82dbcbe_ff8573352e5a.xlsx",
+      "original_sha256": "ff8573352e5a6b5ad416b3b7b02035d986cf079b51ddbbd473867644e2c5eee2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-row-gateway-west-tline-line-36165__f723dde8-32da-41d6-8866-544c33cf74bd_8a932a195def.xlsx",
+      "original_sha256": "8a932a195def0aa71c787cdaeccd73c9bee73f06ebe5f0450e1c44abc2cac62b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-row-ten-west-link-tline-derived-line-201d4__c075e43d-02db-4ead-aea8-f430b190b7a8_ed971940d8fb.xlsx",
+      "original_sha256": "ed971940d8fbfa7ea5718413662ddb4d6bbc559d371b80b5b17c389b90fce5cb",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-row-transwest-express-tline-derived-polygon-3c452__e172435b-5bff-4f49-888e-e89e93072c1a_972da1fdda26.xlsx",
+      "original_sha256": "972da1fdda26e2bf83b0d7ac376919a02ff50196335f021bb203b4071c1f1b48",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-sheep-and-goat-authorized-grazing-allotments-f39b6__0ab9b8c0-cae0-4e15-a728-606111ac4cdc_58f8c1d9ad94.xlsx",
+      "original_sha256": "58f8c1d9ad94dac9375743e533611b92d0c840134e4ba99715c22d59ce4c0e36",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-sheep-and-goat-authorized-grazing-allotments-f39b6__0ab9b8c0-cae0-4e15-a728-606111ac4cdc_8e0ae1540419.xlsx",
+      "original_sha256": "8e0ae1540419f69d04b857b25297f768aa275118afb666e75cf96e771f7dd065",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-sheep-and-goat-billed-grazing-allotments-7a085__b440a04b-cc96-4857-9f43-6848893eb340_720feea2d762.xlsx",
+      "original_sha256": "720feea2d7624908f0335b095c9f6f86096e8add069f27a08e317f3e108caae9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-visual-resource-inventory-classes-polygon-e10a5__fe77b65b-ff74-4867-8e3b-d37e217f87a8_43a34a17c58b.xlsx",
+      "original_sha256": "43a34a17c58bf45a0ddc63ae067f38237248ae58918a0dd5c486f55dff5e74ab",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-visual-resource-inventory-classes-polygon-e10a5__fe77b65b-ff74-4867-8e3b-d37e217f87a8_f52d4ee1f37a.xlsx",
+      "original_sha256": "f52d4ee1f37a09da58c487d3fd0d6c1dfbfc760a769b8a16587763d8a23d26fc",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-westernus-fiat-assessment-areas-2015-polygon-55304__fdb85c89-a292-486b-beb1-dd96c0671d8c_e4d7bfa7b7c1.xlsx",
+      "original_sha256": "e4d7bfa7b7c10417262d47930b5a0ff782eb9f053bb5e2fa8aeb21759013bd16",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-westernus-fiat-esr-priority-areas-2015-polygon-30860__aecdad12-475b-4203-b236-3233e70ce7e2_d4a63b51d5d0.xlsx",
+      "original_sha256": "d4a63b51d5d087150c68f66b9cfe19c1604c4d4024428402fb539a6c4f508681",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-westernus-fiat-fire-operations-priority-areas-2015-polygon-38b00__53d9c39e-b137-4251-82f7-3257df0afeac_7d45521ecb11.xlsx",
+      "original_sha256": "7d45521ecb11023895eb85297d952dd06357e551d90617599c678df42186009b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-westernus-fiat-project-planning-areas-2015-polygon-295a0__42cc8f75-af89-4479-84e1-a7043824581c_35e5e09afa8c.xlsx",
+      "original_sha256": "35e5e09afa8cf84082fca87bcf9fec047ff58a667b465b66c998ae0dfb146b51",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-westernus-grsg-biologically-significant-units-october-2017-update-969a9__83d28a9c-e9c1-4b7a-9072-52b9fb14f720_a24136fbf7d4.xlsx",
+      "original_sha256": "a24136fbf7d4ccc173b66a5512bffe93e84b8881e8290c108d2c4caa5e282842",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-westernus-grsg-rod-habitatmgmtareas-feb-2025-44284__965818a4-e033-4066-a2f3-d2e67b60d9dd_53e720b52f25.xlsx",
+      "original_sha256": "53e720b52f2501172eb38e4b1e4f1f0403a91dc863276e5d2771f94aac448f92",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-westernus-grsg-rod-habitatmgmtareas-feb-2025-44284__965818a4-e033-4066-a2f3-d2e67b60d9dd_b6cee904a69a.xlsx",
+      "original_sha256": "b6cee904a69aaa36dd714a8e0883fdd92850d83d38f4addf064f4748b14d4863",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-wild-horse-and-burro-herd-area-polygons-08896__fe0de539-6c43-47d0-8a63-70216d3a7245_71a93faac4e4.xlsx",
+      "original_sha256": "71a93faac4e47170978b431494889c3e370fea1108126c509dc83d125afbec3f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-natl-wild-horse-and-burro-herd-mgmt-area-polygons-64f19__18d9dbc3-8205-42a3-84a6-b9af7f3334af_71cc56080978.xlsx",
+      "original_sha256": "71cc56080978feb9a49f5cedcfd2c118263d591851b3c9cf6bd1e44f6e958fcd",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-carlsbad-field-office-karst-potential-areas-a0ceb__72f4e16a-d294-4246-af2d-0e7249910c9d_4b05aff204e6.xlsx",
+      "original_sha256": "4b05aff204e619a48f3b05d702fca1ecb9260781d23556c248e820b68b0b6f0a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-conflicted-areas-for-ks-41d23__84dfbc17-0aab-48e8-9966-86251b5bdecd_b30767550c43.xlsx",
+      "original_sha256": "b30767550c4304bf734ec2f2cb9f9636984e05621d67295d83a4504ea4cb3e89",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-conflicted-areas-for-nm-22e69__2537d4a1-3f90-430b-90de-5a1e18e36f00_b102f516ad33.xlsx",
+      "original_sha256": "b102f516ad3330e23151557d59e3c6ca3fe1c05a73517b5a6830c637c6562cb7",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-conflicted-areas-for-ok-879b0__bd3bc127-b75d-4437-982e-97fe30436e5f_1d8736de10ca.xlsx",
+      "original_sha256": "1d8736de10ca2212a67223e95f3ff279c6ebc4b57615ed20f1cfd91974d569cb",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-conflicted-areas-for-ok-879b0__bd3bc127-b75d-4437-982e-97fe30436e5f_aed0d9755451.xlsx",
+      "original_sha256": "aed0d97554513ad731528c7f34222ff85455e1a9e541f475c0f737509f5a134a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-first-division-for-ks-b502f__51d4fc14-4bac-4dbd-8a15-556010bc16e1_bcdf41f9ca08.xlsx",
+      "original_sha256": "bcdf41f9ca086387ae962218f20b77d54349e1f53834d4c7349f6f48117ecacd",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-first-division-for-nm-4323f__83855490-2d68-4112-a54a-bcfefc3141a4_f1136c370ce8.xlsx",
+      "original_sha256": "f1136c370ce804a395f232e6f0e6847600f639be6c855751040da59c9e288ffa",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-first-division-for-ok-20380__f3522fde-1988-4ece-bb41-193a6f36951a_e6f356c47663.xlsx",
+      "original_sha256": "e6f356c4766362519b7616f9cf35ef50a9f4a87ca54f9506fe15b6fcb47141af",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-intersected-for-ks-28609__df4db903-8b1e-4aac-9130-9b1f127f5ad1_ad47b64e192f.xlsx",
+      "original_sha256": "ad47b64e192f0af8207a3b07d0c52d48431d306cb01fd74250ab9d3a2bb2cc44",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-meandered-water-for-ks-8638c__a062fa60-9e57-4f34-b821-1d59bf4c0acc_4cbd4da29867.xlsx",
+      "original_sha256": "4cbd4da29867e13724ac28230201e392b317ff403d9247014f275decc6e705b7",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-meandered-water-for-nm-025cb__05d5be55-109c-435f-8ae2-31d1a6e904fd_555025b4f8c9.xlsx",
+      "original_sha256": "555025b4f8c915d9c38a1a54a56c25dce2d18ad97f78542e5bb57be1550eba77",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-meandered-water-for-ok-d26d0__e3f81225-49cd-4210-985e-fa6b3df48bc1_e71ec6222c20.xlsx",
+      "original_sha256": "e71ec6222c20c3f6132fa11eb2fd02e9ed63d657ba6ff5f948f922263c2e626b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-second-division-for-ks-2db3b__c4bae0d0-c021-4571-8e5c-939146f5ca3f_9562ce429dd6.xlsx",
+      "original_sha256": "9562ce429dd64904e4facdd9f15b8e3d54846a48242df0b3bb0e437be6550382",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-special-survey-areas-for-ks-b0d62__d632c100-5a28-4a51-9a27-cd0290b2be9f_f1996dab36ee.xlsx",
+      "original_sha256": "f1996dab36eeadb940dee9e238d8ebb90c723b729edc901950c842343cc40919",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-special-survey-areas-for-nm-97321__9ae8094e-8a7b-4c76-a2ef-97fafcda9e30_06236ad8a095.xlsx",
+      "original_sha256": "06236ad8a095b27bc0a3fc8ab80e9d86a2f295f15e17be05e3e076f145a33b42",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-survey-points-for-ks-3894c__8b885d6e-59cd-4193-9cdc-e39fb3427ec0_08b6af72bc29.xlsx",
+      "original_sha256": "08b6af72bc29da462decd629b757d77808e0235a9999e8e0d767e45306a1de3e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-survey-points-for-ks-3894c__8b885d6e-59cd-4193-9cdc-e39fb3427ec0_b7926611f2d5.xlsx",
+      "original_sha256": "b7926611f2d55347f9d74387adbdffd1a58bc90c383059245878f8612ffcca20",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-townships-for-ks-27222__9e30bb12-bdf2-43d8-ab5b-3b4346c48c3d_0c39b023cb51.xlsx",
+      "original_sha256": "0c39b023cb5162957a0d7e0a3dced0f74fbb0f0eddd75e7280e6f27a434ac77b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-townships-for-nm-ca6df__d04e9c4d-3121-41d8-afbe-d4bf236a418f_49c949cfa8b5.xlsx",
+      "original_sha256": "49c949cfa8b5a0629e392920dbfb8362d9f5793976b887ea41f8494d079bda10",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-townships-for-nm-ca6df__d04e9c4d-3121-41d8-afbe-d4bf236a418f_b66e978e0375.xlsx",
+      "original_sha256": "b66e978e0375b90cab03af73134051bf5514df458bad4b17ff63f006b6b402f0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nm-region-cadnsdi-townships-for-ok-33de9__29609c24-829d-4ed2-b262-99d7f957c6c1_f47af7acc547.xlsx",
+      "original_sha256": "f47af7acc547ba1926611b87a2ea6d343834399d0b7f87d97a0f94b45969a28d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-nv-plss-cadnsdi-version-2-survey-system-polygon-f0ab4__16c68405-92a5-420e-9150-21f703cf5bbf_0f054bcde761.xlsx",
+      "original_sha256": "0f054bcde76163585a584def9d91b1fcc48bf5f799bdf6865687070d3f854742",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-acquisitions-and-disposals-poly-hub-f90ef__5765cde0-d4cc-4ffd-a9e3-f033b914e7ef_34630a44e7c3.xlsx",
+      "original_sha256": "34630a44e7c31486444bd9eaf1b41eaf0ebd1115acef2e2d3b95143f922e1fef",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-administrative-unit-office-historic-lines-hub-d4abe__31c91053-c01b-4b35-a898-e7afa21379b2_6ddee385624d.xlsx",
+      "original_sha256": "6ddee385624df70d210dda2f7d1933ec3ab1f9e7d9d05b8087e4570afbc7c494",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-administrative-unit-office-historic-polygon-hub-a47df__7b382b21-5518-432d-b1db-d0afd53e888e_85c739327679.xlsx",
+      "original_sha256": "85c739327679bff38b892b08c04b5f22842e11d5f56e2f0e2062ecb3eef37080",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-administrative-unit-office-lines-hub-a8697__32638aa9-b76e-48e8-84dc-d80550ec622d_f82cc93b83a4.xlsx",
+      "original_sha256": "f82cc93b83a496267cf01dc5044a3e3026a019d0b4a6514549dcb40698af1768",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-administrative-unit-office-point-hub-cd035__dbf3d2b3-0cf0-4688-a704-7997f2eeb526_e986eca18fd8.xlsx",
+      "original_sha256": "e986eca18fd84b61757c9694a5efa525976ab41b74a086a0dac54fdc88e76066",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-administrative-unit-office-polygon-hub-388ef__4cb8ec03-db6e-49a0-b16a-f46f3e31849e_90a0b5998f71.xlsx",
+      "original_sha256": "90a0b5998f71daf843bb0468c85c6e14594e25c76aeb06f721d3a58864e124d3",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-administrative-unit-office-polygon-hub-388ef__4cb8ec03-db6e-49a0-b16a-f46f3e31849e_a2ef629f6228.xlsx",
+      "original_sha256": "a2ef629f62289b97d1d48e3a0e6abc6333e5a995f86c58533c8c704a81827dc9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-aerial-photography-center-point-hub-8eb56__5de8ba70-2c92-4f99-9e03-4e3162b83511_e64de9433548.xlsx",
+      "original_sha256": "e64de943354852e3744e3521330dd0b5a044e7fa946cd4c33d79b542144d416b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-aerial-photography-flightlines-line-hub-dcc06__97cb1470-0336-41be-a697-c120ab770a2c_a33fea1c9416.xlsx",
+      "original_sha256": "a33fea1c94161119f5109950db3d6358e11bf242140098abb741791b4a39bc3e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-aerial-photography-footprint-polygon-hub-293f2__f6ca955a-a7ba-4576-a42c-95fc73231cb0_bf8726d1ce50.xlsx",
+      "original_sha256": "bf8726d1ce5077b12b946536b9e6ab9e8122ba2c52fcaa5d7020967ea6e1ffa0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-aerial-photography-project-polygon-hub-d2aff__21a1133b-507f-404f-88b3-38056c573e26_067068c942b7.xlsx",
+      "original_sha256": "067068c942b738ed0e520259f0613a199e9ea192893902d597c44c54a31a6891",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-areas-of-critical-environmental-concern-designated-polygon-hub-3dc08__7c9d840a-2c9a-490d-8116-cfee531331d8_b8dceaf66826.xlsx",
+      "original_sha256": "b8dceaf66826fe03b68bbce2b6c32d52b40068a3510e23887b21cca0fec9f791",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-areas-of-critical-environmental-concern-historic-polygon-hub-d864c__748d3a4e-af10-43a0-b6f3-4289f990e6cd_56190b2dfa2d.xlsx",
+      "original_sha256": "56190b2dfa2d47989c1bc9f0ff2d7f65b22ca8069081c07d5fb1a3cd712350b0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-areas-of-critical-environmental-concern-historic-polygon-hub-d864c__748d3a4e-af10-43a0-b6f3-4289f990e6cd_94122fdb9e95.xlsx",
+      "original_sha256": "94122fdb9e95b0475f5b01d02545b5f86f20d0bb44bfbc939afcc220f924c3a3",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-biological-treatments-polygon-hub-32ff7__c11f05b4-7e0d-4d8c-b7fe-fda589efd9d7_c99cf6f8af97.xlsx",
+      "original_sha256": "c99cf6f8af973c89b50cf2968a7f57ca10f678384f731b24298442d22caf37c9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-cadastral-plss-first-division-polygon-hub-d82aa__9f8e3213-3deb-4991-b3f1-927bda67f9c4_e41381da1a88.xlsx",
+      "original_sha256": "e41381da1a886bec3a93e28bac1384e1c3f7443df396d9a1ae87da1805d2cb2b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-cadastral-plss-special-survey-polygon-hub-2cecb__5896e894-ecb8-47ea-93a7-a0dea2cec6ec_2e391b87bbb9.xlsx",
+      "original_sha256": "2e391b87bbb950c57a91a6920afc758a73fac4c8a4aad917c6bbd3ad048b51e6",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-cadastral-plss-township-polygon-hub-95314__84fd2d6b-555a-4a0e-b061-244940869a61_bb30943402eb.xlsx",
+      "original_sha256": "bb30943402ebd1c9804d88ebe524a05e44816e864b2dc78cdb8cb47fe2d8824e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-county-boundaries-polygon-hub-17dea__7702bbd8-4b11-4232-abc7-f1f078c46cb1_3258dbdf6e26.xlsx",
+      "original_sha256": "3258dbdf6e26d51a6c1b3a7954ceb3f5fcb9b076583846020d519291a23e389e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-county-boundary-line-hub-67472__8fb80f58-ef8a-40ad-bf69-b5e17e7b821a_45fb052ee791.xlsx",
+      "original_sha256": "45fb052ee791fc8b70bb2dfe508f2d01523923eab5258f56be0196312f63d55f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-culverts-point-hub-86b72__dd41ef89-4284-4bba-a6f5-3f4d2c3c10f0_6429308c050d.xlsx",
+      "original_sha256": "6429308c050da46d27dffe4470832e807276444ee72fd8596bb3c8d647bf5979",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-designated-right-of-way-publication-polygon-hub-16952__1d80358a-7593-4c3b-a681-d357457bd6fd_19c5294c9c5a.xlsx",
+      "original_sha256": "19c5294c9c5ad05df606992eaa559926698510c9f040d0b8d953f58d229ace33",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-designated-right-of-way-publication-polygon-hub-16952__1d80358a-7593-4c3b-a681-d357457bd6fd_6ba1cd68ae3a.xlsx",
+      "original_sha256": "6ba1cd68ae3ab8b43d465e6f16cad3379344c36e26998da9b963c9004ce83459",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-designated-wilderness-line-hub-37b0a__258d6130-c4d7-4a5a-98af-f2dfc7c169c3_c73b94cbd9b4.xlsx",
+      "original_sha256": "c73b94cbd9b457daa2eb7d73c8cb24b87c36f936a0bd6dfdfd94cef1635344af",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-designated-wilderness-polygon-hub-3591b__b5231670-8859-4fc5-83b5-586327de1357_8bc4be788b17.xlsx",
+      "original_sha256": "8bc4be788b1775f97659172059d1a50d5b5cef9d47a94f72d60dc3456664b667",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-designated-wilderness-polygon-hub-3591b__b5231670-8859-4fc5-83b5-586327de1357_a5c4d430bb86.xlsx",
+      "original_sha256": "a5c4d430bb8685486856527bca95b84d694142f5576755aa757d5a5391cea7cf",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-district-boundary-land-polygon-hub-504ad__3749b80d-8049-476e-9354-d0adedac7c50_263ff9e2beb4.xlsx",
+      "original_sha256": "263ff9e2beb4e64b847731684f732cbde99583fd70f24cae0fe2df3ac1e4993c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-district-boundary-polygon-hub-00620__db2307f8-ba99-4563-a0f8-c9e04fac0913_27594c7f7b89.xlsx",
+      "original_sha256": "27594c7f7b89d0f5edd80ebd19a49fd14a39fa6c0b7b43421a4f3df4a7bf94b4",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-district-boundary-polygon-hub-00620__db2307f8-ba99-4563-a0f8-c9e04fac0913_5d51a92bb042.xlsx",
+      "original_sha256": "5d51a92bb0426d3c8b920795651f43e39ed879f5f99a3e6dc44fd154ca93d54d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-easements-and-rights-of-way-line-hub-9926b__1396d1c4-0f1d-4884-bee7-d1d9728eed64_6a45ec7ba031.xlsx",
+      "original_sha256": "6a45ec7ba031589e37a375f0137148b2e0ad8fbe7f063f2230ca0a1f1a716ac0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-easements-and-rights-of-way-polygon-hub-eed5e__5941d8be-a75f-4d9f-8792-8f773bc0b97a_da61861f6112.xlsx",
+      "original_sha256": "da61861f61127ae6e5db20fef1969c3d28b8cb208a89041c9458f68b3c23ec24",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-easements-and-rights-of-way-polygon-hub-eed5e__5941d8be-a75f-4d9f-8792-8f773bc0b97a_fe6975dc5240.xlsx",
+      "original_sha256": "fe6975dc5240fcedb4214218ed098bb79750238eaf01ab4d010f151d1e15e722",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-exclosure-protection-treatments-polygon-hub-13104__adb930a7-c42c-4995-abc1-33b10a535509_9f864db18919.xlsx",
+      "original_sha256": "9f864db18919321a23f18798060c42d6ed0b167c9083e1dfaba5f05bcdfc73ab",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-exclosure-protection-treatments-polygon-hub-13104__adb930a7-c42c-4995-abc1-33b10a535509_a02e22be430d.xlsx",
+      "original_sha256": "a02e22be430defbffdc92fcaa85edc9cdff4768f72043854923ad1cdbe4299e8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-field-office-boundary-land-polygon-hub-75234__d5a9387f-1d9e-45ca-a7f0-623d1d6e5d53_eac097222105.xlsx",
+      "original_sha256": "eac09722210562f8b1e064af65e248f30e7bf4148630c3c1826c9efefcd68e16",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-fire-1850-poly-hub-5dee3__6f8d3124-fd09-4297-8295-b8f3c537fdbe_29a216feda5b.xlsx",
+      "original_sha256": "29a216feda5b5d345d2517c9a2424f17b0d23c0da1371bdbb65f59daf537bb4c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-fire-1850-poly-hub-5dee3__6f8d3124-fd09-4297-8295-b8f3c537fdbe_31ed9d94e995.xlsx",
+      "original_sha256": "31ed9d94e995b803167abd3be3fc4f4c4d23c74a9554ee2842643d358e4cb6c2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-fire-1890-poly-hub-f0399__3439bd6f-9478-497a-bf2c-53ef90a609f5_94a710913cf5.xlsx",
+      "original_sha256": "94a710913cf5e738d7c8fc7d0bb6682c3d951be09a333e3e4990feeb34dbed18",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-fire-1920-poly-hub-b3f79__e48df05c-193a-4e2d-bf25-74f0bd184105_9c8f69e455f3.xlsx",
+      "original_sha256": "9c8f69e455f3485ddac84260e747915d8ec5c4c690a586f35d2cb534aad1292f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-fire-1940-poly-hub-e84c8__1452c6ec-f409-44d2-84af-17ba66e11ef3_1b6a4f0a70b6.xlsx",
+      "original_sha256": "1b6a4f0a70b6bf7f66686a846b36d90d03fe2b09a740dee53abf698ce2c9bc69",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-fire-point-hub-ecbb7__34600fed-a9ce-4aad-aed0-94f9d65a8089_5e425b00c7c1.xlsx",
+      "original_sha256": "5e425b00c7c122f4be87f6e8dc6d64c3d7180f3114aca2161d1781be74cf8974",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-fire-poly-hub-beec3__15999890-95af-4f70-9369-85f80c0df096_e9e44d03e82c.xlsx",
+      "original_sha256": "e9e44d03e82c58d668964155907b20d34524ec492ff3c23f99669c174fb285e2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-fish-anadromous-arc-hub-af20e__a4ee75de-1216-4588-8cda-aced14dd1ad9_5218b9a237e6.xlsx",
+      "original_sha256": "5218b9a237e64e86110f5cc4d703fa2b23abccd15ed23125b947df9ba4af37ad",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-fish-anadromous-polygon-hub-421bd__8c351686-e25e-463f-ae5d-9961b3a71d92_539fdd930bb0.xlsx",
+      "original_sha256": "539fdd930bb0041a440a039953360277b98bfece58f426885fa7fd10e0c9053e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-fish-non-native-arc-hub-1b486__481be2a6-3420-4e29-a42f-eb337e577b38_c861d6166a79.xlsx",
+      "original_sha256": "c861d6166a792cf58cdf6a319684422c45bc87ce54febe25578319d321bfc278",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-fish-non-native-polygon-hub-bfb9a__97327ac1-6364-4a43-bee2-c03f35dc8fed_4f79b23928fc.xlsx",
+      "original_sha256": "4f79b23928fc5ec0a490f05e33aaa355ec55b3ac9ac040e6b4ed872f2b5edf58",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-fish-resident-arc-hub-67799__1bc1ddf5-40d7-4400-82a0-72a6ca29791f_c4019ce15798.xlsx",
+      "original_sha256": "c4019ce157989c905acbd98e9c6150d889031cd781cbefdee5411a80815e2bc0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-fish-resident-polygon-hub-d7686__616f76ae-59b0-4c49-841b-f1c61cdbb740_1240493334dd.xlsx",
+      "original_sha256": "1240493334ddafc9c9b0b926eec118d23473a011e61220b43f356b152fc52bd3",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-greater-sage-grouse-general-and-priority-habitat-management-area-polygon-hub-ded9c__b78a3c62-7742-4bd3-be36-e556659fab22_4db67137e1cd.xlsx",
+      "original_sha256": "4db67137e1cd793f73c2871b5252648ef207c2a96efe01e99b9a0835cba18893",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-greater-sage-grouse-general-and-priority-habitat-management-area-polygon-hub-ded9c__b78a3c62-7742-4bd3-be36-e556659fab22_dca58176e984.xlsx",
+      "original_sha256": "dca58176e9841c50541be56a09e0814a16fd496133abf16e6e1ca2f6cd60b651",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-ground-transportation-gtrn-highways-line-hub-9b1f9__43cba8b6-b732-4623-a55d-11e422c512f1_b34bdd66835e.xlsx",
+      "original_sha256": "b34bdd66835e47df7225d12dd660daf7fbb00340f93206fd4927d28c5ef94443",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-ground-transportation-gtrn-segment-point-hub-a5b71__a5ae83d4-5e22-448c-9a6b-091717d030ec_ceb2969e062e.xlsx",
+      "original_sha256": "ceb2969e062eb821fd6602cce9f61bda142aac20c2fdd10f770eceb0faa95dc5",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-ground-transportation-gtrn-trails-line-hub-765dc__636bff80-59ad-48da-9a01-abca121d481a_e60e03b8be53.xlsx",
+      "original_sha256": "e60e03b8be535bfb7953c251cf8622a61c7005113ddf8ed33a67c420482b1d5a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-hydrography-area-polygon-hub-6011a__9ce81080-dab1-4d61-9070-8b8548468a01_23cf032f2ded.xlsx",
+      "original_sha256": "23cf032f2ded322927b83eea48b0c18e5cccf822c7e4276b57e02736d67c11fb",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-hydrography-waterbody-polygon-hub-6310a__8b766ff7-417b-4ec4-bb3f-676b2b011e93_ff59cdf927e7.xlsx",
+      "original_sha256": "ff59cdf927e7311ae132579ac82798262cb0aa33ea5c6f20074e8eed18429596",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-leases-and-claims-polygon-hub-eb292__c914ad55-ecbc-47ae-8618-16f513d28d39_44faa16d612d.xlsx",
+      "original_sha256": "44faa16d612d2a22358cf64024c5c7fc4ded0c6b3ef6794daa3aecb6f8c40f59",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-lwc-inventory-polygon-hub-d44ea__e6c12f59-e523-4f5c-a252-c5348737c784_964960f3aeb3.xlsx",
+      "original_sha256": "964960f3aeb39d9dad132c69cc886b8586e1fb1fe383963d5b414fcb2ae34b28",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-lwc-management-polygon-hub-d298f__58d07272-82c6-4ebe-b46d-17bfe53c0c1d_7df6a2a69a67.xlsx",
+      "original_sha256": "7df6a2a69a67d8d00377df6929738d48f2e42f2e0bd8b25f0edc4f59d5b9af46",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-management-ownership-dissolve-polygon-hub-079fc__b721fe6a-0787-433d-87ea-c416be8c658d_671c987ea97e.xlsx",
+      "original_sha256": "671c987ea97e21cc21e999bb4cbc8b7e65a5deff44990300dbe7ac15d639edda",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-management-ownership-polygon-hub-a8cee__e91e65cf-603d-48bc-9f4f-519c5c3ed1c2_3e539bc9ef2e.xlsx",
+      "original_sha256": "3e539bc9ef2ec600a637734fa488e7e44eda3dea6f68a9f74216bb795f783a1a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-mechanical-treatments-polygon-hub-87d2a__63610e08-a680-43da-9133-3f0a0c96642c_816be55dc0e9.xlsx",
+      "original_sha256": "816be55dc0e999d570424a1df26a44885ef690effdcbe1d87ee35a5c294253ca",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-mineral-stipulations-polygon-hub-0d843__53318275-1fd2-4612-b738-cc6b9f7d5fd7_073d937dc01c.xlsx",
+      "original_sha256": "073d937dc01cdeb7d193ff1216dde3a4c3712bbf66461645955f0cbda157b924",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-mineral-stipulations-polygon-hub-0d843__53318275-1fd2-4612-b738-cc6b9f7d5fd7_8fb106937f4b.xlsx",
+      "original_sha256": "8fb106937f4b567c0e248559814d066cecb10227c0b5640b3c0ca1e3b863c55b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-monitoring-and-sample-point-hub-f38a1__416d4afc-8c6f-4392-8343-8a8cb0407540_2760c218ae7b.xlsx",
+      "original_sha256": "2760c218ae7bafe53b932b425711c4531929802a23c5793f32e3ba62613a5d69",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-monitoring-and-sample-point-hub-f38a1__416d4afc-8c6f-4392-8343-8a8cb0407540_40da6bdb006c.xlsx",
+      "original_sha256": "40da6bdb006c373265d31df4916425961cc4eba7acf4681750f794e5cd8568f0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-non-native-arc-hub-6d5dd__991fba56-6d4c-42d7-b2cb-79d07512cabd_c9afaf9786ce.xlsx",
+      "original_sha256": "c9afaf9786ce93d4c23c655d1f04536cf57ca9962e601fd1ad508d231b3c7355",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-northern-spotted-owl-site-summary-publication-point-hub-59774__1ae5a813-83d5-462a-89d7-36749ed147b0_937f25e9a507.xlsx",
+      "original_sha256": "937f25e9a507681f192294061f85e6ca12d35b8acc60ee8e2f441836ca5a3b88",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-northern-spotted-owl-site-summary-publication-point-hub-59774__1ae5a813-83d5-462a-89d7-36749ed147b0_af7b77d68cd3.xlsx",
+      "original_sha256": "af7b77d68cd31b96ca93bcd4e5fb43a114728b87217888bda7b92eb839d429e5",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-northern-spotted-owl-sites-publication-point-hub-e0ae4__3028bb00-0108-463f-aacf-9c1ede41db8b_620b695c540d.xlsx",
+      "original_sha256": "620b695c540de7d01f792a91451657d093b5808845fa78e90c74ad369721255e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-northern-spotted-owl-sites-publication-point-hub-e0ae4__3028bb00-0108-463f-aacf-9c1ede41db8b_a2e9eeb2a03f.xlsx",
+      "original_sha256": "a2e9eeb2a03fde5c84d40a5d451ad9d8677b68aaf09dafd90cb22e0f0cb6f23e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-ocean-lines-hub-b5743__4657f8ad-9cc5-4444-b73c-5531b8585b91_dafb7e0eb3da.xlsx",
+      "original_sha256": "dafb7e0eb3daa6ac39566c27ec7a9f7cf816a821e65af93ce99d48a237194451",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-ocean-polygon-hub-7bd3c__9cb85242-9825-4698-b976-1e9e599bfbb0_abf7f2be7790.xlsx",
+      "original_sha256": "abf7f2be77900bdf1821c63622519b3d43d14a7faabb8d833137245b8f6d5ec4",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-oregon-washington-state-boundary-polygon-hub-8c76a__3eb3c233-cbbd-4471-9c2a-79a75823b701_e15ad8256814.xlsx",
+      "original_sha256": "e15ad82568143c5c4d3705c686323f9af42112db0936e59934686441b6836aed",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-oregon-washington-state-boundary-polygon-hub-8c76a__3eb3c233-cbbd-4471-9c2a-79a75823b701_f442cb674c60.xlsx",
+      "original_sha256": "f442cb674c60dc5e45675c4eb940c18df92ed9e7ed7d21da6cc6459a74835f55",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-other-national-designation-polygon-hub-d8ef0__2cb07d72-77d4-49f3-a367-8d660fca98e6_27f6e0e2b227.xlsx",
+      "original_sha256": "27f6e0e2b2278b16c6c3d826baf53a8891b51cb15192550e60e9781e96afc88d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-other-national-designations-line-hub-f9dea__cb7ea945-0d6e-44bc-bb76-766f7a7d2bf5_b4b2c1e6b306.xlsx",
+      "original_sha256": "b4b2c1e6b306dd54270de458d81aa76958dbd03507bedb2bec7acebdec374da5",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-prescribed-fire-treatments-polygon-hub-499d1__b5a2d411-676d-4320-9d64-a2d177f7ebd1_bc1c3640a35a.xlsx",
+      "original_sha256": "bc1c3640a35a0f50bb60604f409dc5a38fbe6ecd0359bcdd2e1e9cf849fa2014",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-quads-1-degree-polygon-hub-bb3c7__3cac1618-da3f-4bc0-be1c-dc2d012623b0_ba18a3407559.xlsx",
+      "original_sha256": "ba18a34075592787979879ff6cbb9d1c4eb4b840b2c89ced9ad3024a268c084e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-quads-100k-polygon-hub-1a3dc__e0bbe897-1b08-449f-9070-6c24eea781c2_821737df49ef.xlsx",
+      "original_sha256": "821737df49efcab7e976b33e413ac765c179b912ca94e810a62852eaae7e4e40",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-quads-12k-polygon-hub-b5171__60c78c87-c46e-4efa-b9ff-7e930e6f80c1_af8149c89498.xlsx",
+      "original_sha256": "af8149c89498247fdf4dc11a6a29b242544a52e9274c6f323a3622105b7ef50e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-quads-24k-polygon-hub-29169__b056706a-1045-49f7-b85a-0e96869d6340_4a414ae3ddd5.xlsx",
+      "original_sha256": "4a414ae3ddd5cf1bf362adab7b0dfa600a02d658743be2ab7be72a373e4248e7",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-quads-250k-polygon-hub-10fb9__55f0b086-3a4b-45db-bcba-f267336bccac_e4fe46f6ca8a.xlsx",
+      "original_sha256": "e4fe46f6ca8af7745d7aa8c8444afaf0ca569bb528dad51bc937bb968fef2891",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-quads-250k-polygon-hub-10fb9__55f0b086-3a4b-45db-bcba-f267336bccac_ec52cc0840a2.xlsx",
+      "original_sha256": "ec52cc0840a2c2b413077bf90c2ba6a6ee0d1b493a15fe7b75052ea6a6a46d64",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-quads-63k-polygon-hub-28ca0__d94e8fa2-036a-4c00-9be0-6654928ec914_69e46cc3eba2.xlsx",
+      "original_sha256": "69e46cc3eba29a88549ce8ddae64a5609e771c49fad6ca92d3808e1c8ab05597",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-recreation-management-areas-publication-polygon-hub-b3574__fac5185e-6f48-4f0a-ad3d-f35a3be9b3fc_bcbc59f88db6.xlsx",
+      "original_sha256": "bcbc59f88db6cc1379ee11b53238a8cc2383fdeddab3a40b300a49619ddb1ff5",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-recreation-site-point-hub-ad9f5__137fa64b-4f9b-42c3-aa37-1c33a4d0c463_5ded678cac49.xlsx",
+      "original_sha256": "5ded678cac49484f33ac821f4b049a85af8c8b0aa79d0edff3ac4fd5a9fa28e9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-recreation-site-polygon-centroid-point-hub-06865__648c8e73-1c83-4f41-904d-7afd7e1177e4_fc0710ebb274.xlsx",
+      "original_sha256": "fc0710ebb2742fe12da1031c78a88dad2653bd648a129e20754e43cc7a9e61e7",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-remote-sensing-lidar-footprint-polygon-hub-3fc30__c9fa952d-9cd1-4c0c-bc37-40b3420c3513_03b89ae0f67e.xlsx",
+      "original_sha256": "03b89ae0f67e142e3cb413de09ec31a566eb6228a6c127bf2b7ff619b5567d6f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-remote-sensing-lidar-project-polygon-hub-33190__2e5b43ea-6d19-4c9e-8f9b-5903045bb549_43f2dfe573c5.xlsx",
+      "original_sha256": "43f2dfe573c5ea4944f212cd22fc5aefe7304c8d879fe10ffda81e13f3462165",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-remote-sensing-satellite-footprint-polygon-hub-6cbf9__cb74ae2d-5574-4eda-a438-8b4e347502bc_cc1ec70ab5ec.xlsx",
+      "original_sha256": "cc1ec70ab5ecde8af26887c63f3d2538dea5b45f77f8c59490d1c8ecc04ea56b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-revegetation-treatments-polygon-hub-cc29c__9c49f50f-a69d-461e-9938-b861d3f417d3_d01003fa63f3.xlsx",
+      "original_sha256": "d01003fa63f320ede203025e85d4069b03fa0513509b15ae4ed848da25c6256e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-rmps-for-western-oregon-land-use-allocation-polygon-hub-82947__dae751f0-f3f6-47fc-8c05-b78ab03da427_0ed5acd226cc.xlsx",
+      "original_sha256": "0ed5acd226cca9c5bedafa83903701e3410d78e0b118408f5dce2302e26ecca9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-site-potential-tree-height-featureclass-hub-b20ee__b6ae3617-2b26-4b75-91f6-2e3d729d9438_b183398bcc0d.xlsx",
+      "original_sha256": "b183398bcc0d415d78c884aee7395e49a2420553afbd4eb2d2b2e51a8c5d6ec1",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-stand-exam-publication-point-hub-d5d1f__1d68becb-c5a2-40a7-8322-594c740688ce_d7b73aee152a.xlsx",
+      "original_sha256": "d7b73aee152a5071c495538790dd36df7050482451e6d61007e546b709d46ccf",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-state-office-boundaries-polygon-hub-6ab3d__fdcbfb26-b743-4b9c-a196-b4822fa098b1_d9f5a0a98af1.xlsx",
+      "original_sha256": "d9f5a0a98af16d0c1beb25263eea3a1a38a2c01b093750f3fdb51f3ea7c38b26",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-status-line-hub-aae43__3b883b0b-6c33-4739-873e-dd160cf8d22a_9e798a68490c.xlsx",
+      "original_sha256": "9e798a68490c4addb8817f217b3ced2766ce1165350bb85045ba91a72325c35b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-stream-location-sample-point-hub-fc452__988332a3-2f20-4f9a-ae67-1f0e299d768f_94583cc01e53.xlsx",
+      "original_sha256": "94583cc01e53d5cf067bf56e3f3652e31f707356034261469bd432d304d16cfc",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-structures-line-hub-b5ffe__f9869c81-d8e1-4ee2-b6c9-4bf6440b84ca_48dcf39fd483.xlsx",
+      "original_sha256": "48dcf39fd483c8ca2bb23161b274bb08988b6762e2fc0eb764431b8873b0a988",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-structures-line-hub-b5ffe__f9869c81-d8e1-4ee2-b6c9-4bf6440b84ca_bc0ac2dec172.xlsx",
+      "original_sha256": "bc0ac2dec172bbff98a7912450b8d2793c3824755318cca8a2cfa47875dc818b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-structures-point-hub-b529f__960b9e41-8fcd-4ba0-aa44-295cfc62d9b5_12d8b85a9e10.xlsx",
+      "original_sha256": "12d8b85a9e107c68d899f4bb2d7395dbe2f1ea3f55a582650bc7ed7727228e62",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-subsurface-rights-polygon-hub-28ddc__71446900-e9eb-417b-b3ad-983a30d08135_8614e4dc5aae.xlsx",
+      "original_sha256": "8614e4dc5aae12db15566735785422967c0d0277c20421bc388fb1593fc7280a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-timber-production-capability-class-polygon-hub-53e49__30cbfad6-bcfd-4fdf-a4ed-74fb3662db57_d79463e72043.xlsx",
+      "original_sha256": "d79463e72043072ffecd0c6bc22e0dd837222ec0e676157bf4ff588594c915c4",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-visual-resource-inventory-publication-polygon-hub-c18e3__e33df9e7-f59c-4f4d-bcd7-4f57aeb4e744_13b7b4f21772.xlsx",
+      "original_sha256": "13b7b4f2177236be612327677f642ae7a31432b1959267cca734cd2672ea2f0a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-visual-resource-management-polygon-hub-b2226__c37d4582-c74e-478a-b149-030aa170c7cc_9b3f4807b335.xlsx",
+      "original_sha256": "9b3f4807b33504281eaff4c1bf149a19900c669b801e557a7179e7fcd8babf83",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-water-quality-and-quantity-cross-section-sample-publication-point-hub-d1d6d__dba9c89b-750c-4bd2-962a-93c0e94eed29_925885a5cb82.xlsx",
+      "original_sha256": "925885a5cb8271e3d05621372edbce8806378f44d913b6fdd975f4a8fe7ae093",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-water-quality-and-quantity-cross-section-sample-publication-point-hub-d1d6d__dba9c89b-750c-4bd2-962a-93c0e94eed29_b2df9357276b.xlsx",
+      "original_sha256": "b2df9357276b52408f7277d5856a2fd4a4bfadbab03799857faba62c6bf5845b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-water-quality-and-quantity-stream-discharge-sample-publication-point-hub-500c3__1167d206-84de-4aa3-8338-9320418f5ad0_e470e5c9f295.xlsx",
+      "original_sha256": "e470e5c9f2957573b99974497017ac58478370bf71a6e29854d975c0c4830f0e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-water-quality-and-quantity-stream-grab-sample-sample-publication-point-hub-b739e__717da732-9e91-4465-acb4-c36a7e00b109_29cde54ee569.xlsx",
+      "original_sha256": "29cde54ee569cc2219312c7222764c3b7ad8460cc5030827528e16b23bc8f389",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-water-quality-and-quantity-stream-grab-sample-sample-publication-point-hub-b739e__717da732-9e91-4465-acb4-c36a7e00b109_73c66bef3b69.xlsx",
+      "original_sha256": "73c66bef3b699697be7913072e4717864ce8461f061a0ee31dca804ae7f0b017",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-water-quality-and-quantity-stream-shade-sample-publication-point-hub-59093__d0247ba5-8958-4c69-86d6-af5c5847bbdc_ae5d6a7658c5.xlsx",
+      "original_sha256": "ae5d6a7658c5900ba03e8916cdd210333b4fc29506aabdb03b20be8760c3a1aa",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-water-quality-and-quantity-stream-temperature-sample-publication-point-hub-5d247__fb67f453-c6cd-4e74-82c4-bb76615a45d5_9d556a5a769b.xlsx",
+      "original_sha256": "9d556a5a769b9211d77367221478040435113b64a3653d16ccd99458ea473044",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-wild-and-scenic-river-corridor-polygon-hub-df874__27509913-8dec-45db-aa19-259ff8908bf6_48d4aaf7ca07.xlsx",
+      "original_sha256": "48d4aaf7ca07e275623efa5314178e6756140142a5af2823c81de90df6880d9d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-wild-and-scenic-rivers-corridor-line-hub-f30b2__594d94ac-5383-4183-8523-92c678ac1090_3245f0fcb6a0.xlsx",
+      "original_sha256": "3245f0fcb6a057b35bd0f1712caca3229be3feb9cf707e1f1c320a6959a3e001",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-wild-and-scenic-rivers-line-hub-db5bc__88f6aeb9-7c40-49eb-bb12-bf7d627cce3e_3a3513d56ebc.xlsx",
+      "original_sha256": "3a3513d56ebc691d247c2b0f82b1f510066abbd71225f130be00a5c7576a3100",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-wild-horse-and-burro-herd-area-polygons-hub-4ec9f__545ace7b-1296-4f9e-9034-863a8df1bf16_e8510bd61cc2.xlsx",
+      "original_sha256": "e8510bd61cc27a74769a37bd75d41e18e78024d7ce57964f02c3ab0f2bacd7ab",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "blm-or-withdrawals-polygon-hub-2af0a__d0f13a05-2212-493c-b70e-b577a2f73066_b3672c73346a.xlsx",
+      "original_sha256": "b3672c73346a702c5b8e66213b0b380626d1430613ba1efecf1db6c90932d630",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "buildings-10e17__12548193-a413-465c-8015-8cac443a66e0_720db78f5590.xlsx",
+      "original_sha256": "720db78f559051368c52e992f6f8549c0ed8c5f2d0a22b5e14fd3cf85c060490",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "buildings-10e17__12548193-a413-465c-8015-8cac443a66e0_ae4ebb5e5f0a.xlsx",
+      "original_sha256": "ae4ebb5e5f0a0ae7899338c9ba691b0b30954e4bb7cc9ee579686a105ceba175",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "ca-4th-climate-change-assessment-regions-00f12__0bf6698a-fdc7-48f8-b67c-e6bf8af24128_27c6d7115ad5.xlsx",
+      "original_sha256": "27c6d7115ad528309f9bb3300f9dc01f92c299dbc20e29e0a449eb697cfdea8e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "ca-4th-climate-change-assessment-regions-canad83-e7338__95a46ed6-8e92-4f48-b621-b2ec888d0cd9_c43545d1f973.xlsx",
+      "original_sha256": "c43545d1f973eabab9a9cf6d87a287c91b6e79a27f4894e6453c3940eb5ea691",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "ca-congress-districts-and-membership-2024-2026__299862de-0c92-47e4-9811-24277c3a9cb9_767692b82781.xlsx",
+      "original_sha256": "767692b8278185da52d01e60248145b12fac40a030f54a54f690f33d7f0a0dba",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "ca-congress-districts-and-membership-2024-2026__299862de-0c92-47e4-9811-24277c3a9cb9_a3936ae79adc.xlsx",
+      "original_sha256": "a3936ae79adc8f76274b37bd25d861b23c25a5a9ffdc0c404e37a27342f8a7c8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "ca-zip-code-boundaries__05739cd2-6881-4b21-b667-720e5b972206_00ca9c59ed79.xlsx",
+      "original_sha256": "00ca9c59ed79d82874e692c46109dbf7cf897b76b944378b489279d92e449732",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-fire-administrative-units-72800__09d3fdbe-03d8-4cd2-b465-013b7707521d_f890660ce5bf.xlsx",
+      "original_sha256": "f890660ce5bf0953a07766d6eaa4f755c513c3b3c1c676f28ccecf8418ec9e51",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-fire-emergency-notices-historical-ta83-0dea3__903c8de1-8ee6-485b-ab94-e3069ee974a1_6b43a10a747e.xlsx",
+      "original_sha256": "6b43a10a747e8ee1b454b50a65133f652482e9ce4bd885ab37c4fba40ce2a0d8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-fire-emergency-notices-ta83-228a7__05a8096a-feb1-47ae-a6c5-7aa22a3c1899_51fef2cba8b6.xlsx",
+      "original_sha256": "51fef2cba8b65a66bc73f4469e39c717f9f5dd6445362615eb9111e7a6faceec",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-fire-exemption-notices-historical-ta83-888be__64002458-d68e-411a-85cc-1e680af716fe_21503bf0d472.xlsx",
+      "original_sha256": "21503bf0d47258a6d6593b6332af77d953dd29621e96cb6fb173bf1afaf4ba3c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-fire-exemption-notices-historical-ta83-888be__64002458-d68e-411a-85cc-1e680af716fe_a10b01ad6cfc.xlsx",
+      "original_sha256": "a10b01ad6cfca42234447a89b4aa711f0da4e1f7539a1fb068ce9b4163313bf5",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-fire-exemption-notices-right-of-way-historical-ta83-020f3__28e5056b-a534-4935-a3f2-f3c290460e8a_af44d092e3b9.xlsx",
+      "original_sha256": "af44d092e3b999c4904ebb162b91cceec0401fb62f15804be9ab524d8612c445",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-fire-exemption-notices-right-of-way-historical-ta83-020f3__28e5056b-a534-4935-a3f2-f3c290460e8a_e4a0e670b90f.xlsx",
+      "original_sha256": "e4a0e670b90f0d36a8a64b99e39373016cb4d1f0e7ad62b85582d5d10f39e16a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-fire-exemption-notices-right-of-way-ta83-bf699__ddb1196b-10aa-475d-9e1b-28c7b7d0d164_208d75c9cc73.xlsx",
+      "original_sha256": "208d75c9cc735715911cec2fcac7505d40f7db748fb95e446bff5398fa6b4448",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-fire-exemption-notices-ta83-d1542__9215e4df-4ebc-4358-81de-b2a9414449d5_af773b639994.xlsx",
+      "original_sha256": "af773b639994f7688b0af8276f3aa1c6ba1470d48f847504d726c1f318d648c8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-fire-forest-districts-ta83-66a6f__96ea99fe-81aa-4840-9cab-82510488c822_e21b4b3c0d4d.xlsx",
+      "original_sha256": "e21b4b3c0d4d231f18666fcb0dbb32c9d55e4c2a4f9ba01ed91dff87d92262c2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-fire-notices-of-timber-operations-ta83-1034a__64173ed0-b5e6-4749-9320-27d9c437319f_d2cbea7205b0.xlsx",
+      "original_sha256": "d2cbea7205b00638e116a9456b8cf06ef4b2b85bed8c561dae55ab81746518d0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-fire-working-forest-harvest-notices-ta83-c4dfa__6cb9f389-1e33-47e9-9e45-3491b86f956f_190a69020c8e.xlsx",
+      "original_sha256": "190a69020c8e2971bc50506324fa1b2e1a8249d65389f59bb4af90ec417c1750",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-fire-working-forest-management-plans-ta83-71887__261b0300-9043-4cc2-be8a-637fe34b6c41_d295d208dc73.xlsx",
+      "original_sha256": "d295d208dc7312976023e3aab38cfb8ebb1519062813f06303f750197938ba86",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cal-vtp-treatment-areas-public-view-2a7ad__169afaa0-4798-44c8-befa-17f9d833a929_9fd12a1f7ea3.xlsx",
+      "original_sha256": "9fd12a1f7ea3c3e9559a534056d726a67b0c5bfdd889901b4e52bac0e4a37ab5",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "calenviroscreen-4-0-results-94c97__2454e3fc-38d1-4d81-b8d9-015f63b99d8f_9773a776a927.xlsx",
+      "original_sha256": "9773a776a927c55e9097ea51684cf6c3124cdd7175f5f4c4e15a2eb0ccc8180b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "calheatscore-mapping-tool-view__3aa8a413-1615-4557-bd51-a1df2ebe246a_413179e86583.xlsx",
+      "original_sha256": "413179e86583c4f3b183e033f2ec47514ec82363ee2dbc650400a51676cf2dd6",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-building-climate-zones-48893__986ded85-eada-45ec-a5c0-376070c74140_547d95b4b0f7.xlsx",
+      "original_sha256": "547d95b4b0f7fea4788f854ce6bb7995c9715a8f78e0770350365789cc90a46c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-building-climate-zones-48893__986ded85-eada-45ec-a5c0-376070c74140_9567d9414db8.xlsx",
+      "original_sha256": "9567d9414db8890f54be9b07469a396b8db7ba641a22e37a3768ed094f3b09ed",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-census-designated-places-cdps__0b31e3ff-6f71-48d4-9cf0-32bda0dc0d18_12343f89ae9a.xlsx",
+      "original_sha256": "12343f89ae9a6089dfb15078d9c3047eb694afc724eb7a1c8d58123242b90adb",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-city-boundaries-and-identifiers__a5de57f7-5dd9-4a70-8d39-76261423a3dd_097b74c98aeb.xlsx",
+      "original_sha256": "097b74c98aeb593b8b117e1110da06c7ddf9ef911b97309652ec78b74f70de88",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-counties-e547e__5696afd6-648f-4c3c-8e47-8fb103a268ed_2d3ab155e93a.xlsx",
+      "original_sha256": "2d3ab155e93a9da13ccc5b9cf690baa3e3732bc06039d8a460d3c009ef6cba5b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-counties-e547e__5696afd6-648f-4c3c-8e47-8fb103a268ed_3f649a05ed76.xlsx",
+      "original_sha256": "3f649a05ed76d89276c71e8cc9fa7be21e6b5a786c3e8057fc797739a6aab8ba",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-county-boundaries-and-identifiers-with-coastal-buffers__73c820b9-9468-4df9-961d-0e1ddd82a730_745c1b0170cf.xlsx",
+      "original_sha256": "745c1b0170cfd542f8b4981199700dae51c293e9a8a19c8a3965e7e7084d759b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-county-boundaries-and-identifiers-with-coastal-buffers__73c820b9-9468-4df9-961d-0e1ddd82a730_cb2db4128af1.xlsx",
+      "original_sha256": "cb2db4128af1e71fa59fd798787fe50b609d516587fc783417500056f403250a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-county-boundaries-and-identifiers__a43a7055-cc75-4438-942b-498029099ec7_20f756f2808e.xlsx",
+      "original_sha256": "20f756f2808e45558efd0037ba28a993b46fd937b48b2c2caecf6b98569d0c38",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-county-boundaries-and-identifiers__a43a7055-cc75-4438-942b-498029099ec7_8f0ef3861dd4.xlsx",
+      "original_sha256": "8f0ef3861dd40f9aee6215d0fef3c98934ce7f235abdb95149a476b0fe0de8eb",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-courts-of-appeal-jurisdictions__84ee209a-d67d-425b-af5a-9e2ca54fc9cb_838b3b2e8632.xlsx",
+      "original_sha256": "838b3b2e863256150ebee6245ffba8d71c901ae1a0a04f2fd9c642ea62ab3cfc",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-electric-balancing-authority-areas-retired__0832e8d3-0381-414b-99a9-e5c0d86103f3_52677c5807ad.xlsx",
+      "original_sha256": "52677c5807ad2ee57025ac214b9eed7f01c6153a7e1b0f935d61c56a4fb8b313",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-electric-balancing-authority-areas-retired__0832e8d3-0381-414b-99a9-e5c0d86103f3_8954a682d6b3.xlsx",
+      "original_sha256": "8954a682d6b3f0d29ac076b6ac6db5035039b083868737c238490688ed68eb40",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-electric-transmission-lines-085a0__72a7d4ed-ddb6-487d-af6f-db04d39890c5_f9633497cbdc.xlsx",
+      "original_sha256": "f9633497cbdcdb53b17cb144dc83f74d58301c77957553c639afa70b92c981b5",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-electricity-demand-forecast-zones-7731d__20f52b39-b125-487a-9ee4-d9e2b5d61987_c33c20203fd9.xlsx",
+      "original_sha256": "c33c20203fd97b034ecf7f5c4a6f90fae902357a53cbbeb15236d86feb4f5a7f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-evacuation-aggregation-layer-b85e4__5564d4b2-f994-4f7a-b852-51eb9e7c8cc2_69a151e88eb5.xlsx",
+      "original_sha256": "69a151e88eb5bc4487db4775b47846a40cab67102076f24fc804588779ca6522",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-fire-perimeters-1950-c3fa2__e829f20e-64fa-4101-a34a-fd6bbf5f48b8_8cb46bddd283.xlsx",
+      "original_sha256": "8cb46bddd283205262d07475956f070e911339dc0273e22d5a337c1fb61bc35c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-fire-perimeters-1950-c3fa2__e829f20e-64fa-4101-a34a-fd6bbf5f48b8_8f0767d6c087.xlsx",
+      "original_sha256": "8f0767d6c08731f18ceb2783a771f16fad61b75bce48a18fb6e9f907bb0f6948",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-fire-perimeters-all-5b4ee__ccafca19-a278-495d-ac43-d8a556f353bf_156cb630a940.xlsx",
+      "original_sha256": "156cb630a94074427ca28fdff532e2610827d13c481106c5b120e0877db1e908",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-fire-perimeters-all-5b4ee__ccafca19-a278-495d-ac43-d8a556f353bf_350391235b85.xlsx",
+      "original_sha256": "350391235b854bc1163be3c55a791253a3fa5937a3514daff42122d81cc284bd",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-fish-passage-assessment-database-ds69-e125a__f1a3f499-e1d0-46f4-9d0c-a345bc606ec0_5ff4381e2e59.xlsx",
+      "original_sha256": "5ff4381e2e59bab3eeef0b357c64615ca7801b894239d4200d841e57481c8703",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-fish-passage-assessment-database-ds69-e125a__f1a3f499-e1d0-46f4-9d0c-a345bc606ec0_94f7e5bf019d.xlsx",
+      "original_sha256": "94f7e5bf019d7d7ec9a81d601d5a86b17100c189701d918bb8a3b610abb38585",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-overlapping-cities-and-counties-and-identifiers-with-coastal-buffers__dbb42632-8080-4acf-92a4-0bdd2c1581ac_8787476ede6a.xlsx",
+      "original_sha256": "8787476ede6ae3b17cc0c66d59605a76f65c2afcff2087f009c2e6461d87358e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-overlapping-cities-and-counties-and-identifiers__3fe6c8fd-7836-43f4-817d-408e5849e88b_1606fe4b648a.xlsx",
+      "original_sha256": "1606fe4b648a81080f1089dc4983ad0f3e2b598949949d204f51676324168b4c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-overlapping-cities-and-counties-and-identifiers__3fe6c8fd-7836-43f4-817d-408e5849e88b_713d4acd1f67.xlsx",
+      "original_sha256": "713d4acd1f67bb0babec7a96bb012e4624123dcc828e6cb0be1e7d00b6b594b7",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-power-plants-469d0__d3a60f6c-f305-4f75-8e85-c2f7729205ac_b0f003b834de.xlsx",
+      "original_sha256": "b0f003b834deac1c51e574a7b841a3898eead04faab81ba89595748c683fc5cc",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-power-plants-469d0__d3a60f6c-f305-4f75-8e85-c2f7729205ac_f9fdf77d5f04.xlsx",
+      "original_sha256": "f9fdf77d5f04bc8cf80bf7e8d2606159259ca2bfdfa13c72195463b006ca4efa",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-private-schools-2023-24__03098a1d-a1f2-45ff-93e4-9178b793c966_c0ba30c9eae0.xlsx",
+      "original_sha256": "c0ba30c9eae014fd0c3f79379b1a44da4629b46213198ee3ab1c770d55eb5922",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-public-schools-2021-22-3c098__965ca54e-9efc-4bc3-825c-b10a11be4447_6dc07173f9fc.xlsx",
+      "original_sha256": "6dc07173f9fc508be5c14480287c6de857ced6fb19ce9f3e6fb9478cdc7e7631",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-public-schools-2023-24-bdab1__8ca276f8-c34c-4205-bb62-2b12ce2b9716_2aa1469e6af8.xlsx",
+      "original_sha256": "2aa1469e6af8eb43cb7313c7f336369e2005973f8455c916e85d6cb736e363d7",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-school-district-offices-2024-25__9cf47224-f618-4bf4-865f-65a6fe12d3e5_6152da7a4f3d.xlsx",
+      "original_sha256": "6152da7a4f3d9f1137dd79c88d2cfeecc596c19ff3fde6f4d58b582d7bbb6482",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-school-district-offices-2024-25__9cf47224-f618-4bf4-865f-65a6fe12d3e5_d13da839c17d.xlsx",
+      "original_sha256": "d13da839c17d614f7ad942ba66906f4da12c11bc004cc2eaeac5049771e1aede",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-seed-zones-88d42__e1cdc5ba-c58d-497f-8f1d-35ded69c8008_4691d4cf538d.xlsx",
+      "original_sha256": "4691d4cf538df6d786e38a2d397a276d915693ee11444ff1eca26e53d40776f7",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-state-assembly-districts-october-2024-36228__5561416c-682d-4438-b217-5e1c61a70be6_55047bec4f2e.xlsx",
+      "original_sha256": "55047bec4f2ed5f7a7cd158e0df69ba3c5e70f83b55fb876fee1167c1e0c0086",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-state-boundary__bad3ad4d-7a9f-4f7d-b141-1daeaf939587_fe274634e091.xlsx",
+      "original_sha256": "fe274634e091d809c7bf646e0575fc5901d7344455c7a6d19274cbde26ed2ed6",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-state-senate-districts-october-2024-9737b__6441a004-4c76-444e-8d82-29925dbe4eed_eb889b0d3bb4.xlsx",
+      "original_sha256": "eb889b0d3bb49532a6197138f15d8ff8fcd1e3c9689964b4fada7357fe0b1e79",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-statewide-zoning-north__274beca6-3b90-4658-8ef5-5c2f3e90aa41_33c0a3a329e8.xlsx",
+      "original_sha256": "33c0a3a329e86154297ec9c5f1dd423ec37d5c5a951bc0bcc8396a3849105bd6",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-statewide-zoning-south__f562838a-00ca-46d7-b229-be437837fc65_6b0296d8b820.xlsx",
+      "original_sha256": "6b0296d8b820bc3950726f29303827ffe9f1c8675261d8d72f06fc460238f3ee",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "california-wildland-fire-direct-protection-areas-2025-usfs__0ff8f69c-0184-4b52-b8d9-51ae786c13a1_ff7e39eac3a6.xlsx",
+      "original_sha256": "ff7e39eac3a67db89753b54269ceb0a2946600a67595dc359df4c37f04389513",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "campgrounds-16a91__9442f72d-6b31-4d87-aa1e-2df62d54c98e_025df32aa752.xlsx",
+      "original_sha256": "025df32aa752c769c8f06a67dc011c79dc23fc8a02334e51d6fb14e1d68b04fc",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "campgrounds-16a91__9442f72d-6b31-4d87-aa1e-2df62d54c98e_a93dc4c16d9f.xlsx",
+      "original_sha256": "a93dc4c16d9fbb6e6778a53a2eed6b83408fea526b9c54310e6cbbdb4b7fdf10",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cec-cropland-index-model-classified-43420__c64f6e1e-026d-4b0b-a416-af2e339848f2_29ac8d6dec56.xlsx",
+      "original_sha256": "29ac8d6dec56055287a917e8af1b1b381db1abd3f511addce599697ec359a813",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cec-cropland-index-model-classified-43420__c64f6e1e-026d-4b0b-a416-af2e339848f2_f46bc0afa3a2.xlsx",
+      "original_sha256": "f46bc0afa3a2804124d329c949db7aa11e30cff968c9978935a583e21938b365",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cec-headquarters-4fd91__bdd73bc0-d209-4f21-9b6d-a61f3d41260f_5df59967184e.xlsx",
+      "original_sha256": "5df59967184ef246491b0fc2f5b96e3ae19ecfaa1c679fb7ea4e4983c5ed65ef",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "certified-unified-program-agency-cupa-and-participating-agency-pa-boundaries__b9d67a97-a578-453b-951f-abb034dc6c31_a859d11f25c0.xlsx",
+      "original_sha256": "a859d11f25c0bab18148e07937aa823d58a8ea4aeb4ade1b9a21d2d4e4541436",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "certified-unified-program-agency-cupa-and-participating-agency-pa-boundaries__b9d67a97-a578-453b-951f-abb034dc6c31_c1ea08673e14.xlsx",
+      "original_sha256": "c1ea08673e14c189bd68fd73ab78fd9742329a4fa844e6d8a4c8f87279b69b12",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cgs-alquist-priolo-fault-zones__5df8f6d0-a057-4b55-80c9-e89ca68d2f9d_fb8cda5a7233.xlsx",
+      "original_sha256": "fb8cda5a7233d9a772b81fe0d8e8bdc3039286a6dff40e1aed358fa7b91daad4",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cgs-seismic-hazards-program-landslide-zones-29854__3ee83baf-b5ee-4371-a0ca-2bbd1ae0a1ed_a9a0b90b81fb.xlsx",
+      "original_sha256": "a9a0b90b81fb18b9b327f06ebd36c41be4c2f61cb9f0d6791289c5bf30fc6bb0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cgs-seismic-hazards-program-liquefaction-zones-bea24__132e6d44-3e31-427b-ac3a-a75ea106ff1f_83a3cb06e6c8.xlsx",
+      "original_sha256": "83a3cb06e6c86f81bd0c1d10d7dec49b30d2dad47e5f978420e50217d49b903e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cgs-seismic-hazards-program-unevaluated-areas-d76de__69c4dbae-6d98-43a4-bb8e-77c4cfb058f6_6c4806083741.xlsx",
+      "original_sha256": "6c4806083741ad73e4bbe37ff03d13cb6240e3975dd8d7186624ba22d6268739",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "clean-transportation-program-a9b03__d9e629a0-e67c-41c9-b30b-e67d9ef622f2_9ce51c53fc20.xlsx",
+      "original_sha256": "9ce51c53fc207da90538cd59eba93a0fa4d9824f22a681011751bcf68929b962",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "cleanupsites-1b7eb__e2085af8-da31-4fa4-973d-41d592229835_5bb7df3901cc.xlsx",
+      "original_sha256": "5bb7df3901cc26e38c0619861a634dd2f44c81abd06d676ab2af02ef4653a91e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "coastalzone-cf552__56276e90-78f6-4e86-a888-c9d47c38a889_f7294936b55e.xlsx",
+      "original_sha256": "f7294936b55e6ed01f3b9d46ee9ed9c8415a7ee65599f528219c01e4d6eebc34",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "community-vulnerability-bcdc-2020-e61b6__f7770d34-b0bb-41ca-ba11-5a0c35482ab4_12b62b185dea.xlsx",
+      "original_sha256": "12b62b185dea86f58c7af099873452cde075a4b9d4d59492b3386d44a49c1fb7",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "critical-habitat-b931c__849a7e13-ca5a-46cf-a88f-b8352f202df6_c0c7ae6cecbc.xlsx",
+      "original_sha256": "c0c7ae6cecbcb36c613d5b43e552288fd9c7fa08e279b571a1c0541f7198b906",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "critical-habitat-b931c__849a7e13-ca5a-46cf-a88f-b8352f202df6_daafbb2a6578.xlsx",
+      "original_sha256": "daafbb2a657890a08d40ad10c78cb8d1c0b7f3918b3bf65e7aae59b7cb0bc994",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__04a8f216-1f10-4787-9c0c-99fdcf7d5753_aceac9e049e6.xlsx",
+      "original_sha256": "aceac9e049e61fcc7dc5356212d9d25687fb94da5294472c43557ac08a673a29",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__06af53f7-c387-4871-916a-728665d4c62f_7f6b55c365e1.xlsx",
+      "original_sha256": "7f6b55c365e16a1cd42401238162628d9457c6d1a6dec221d20dbb00a5922ab8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__0996c4ee-40d1-430d-82a9-0ffba1b75e0d_15f5cc77c04e.xlsx",
+      "original_sha256": "15f5cc77c04eaf3756d8568cb324a4167c183e8c02c1ddf8f6db27d9dbbc21ef",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__0b8c11b5-c89f-4865-865c-f1e8c467d094_ab08504127b9.xlsx",
+      "original_sha256": "ab08504127b966563ed0d8b1d5e2e80153bb24010054c8aed2630596c7654574",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__0d9f6c91-a841-4fa0-9f1e-9d26a03d0610_fdf0b76f8528.xlsx",
+      "original_sha256": "fdf0b76f852883940f9e90c29453b736ee15b23e309688dce1468376ce10cb8c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__159366ee-77ec-4b26-ac07-9165f696a9aa_9c73f72c661f.xlsx",
+      "original_sha256": "9c73f72c661fcbd1fa57f11de7e611395f98f1c366bff809852495d51d0c1f79",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__17248e42-060d-44bf-aa30-53fabe8c439d_f8408e1ea619.xlsx",
+      "original_sha256": "f8408e1ea6199cd1d423cb18217ebaca11b32235104eea23415fc224ec4b3ee8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__1857bca1-5a6c-44dd-bb98-7df2c3ae75d5_4c107213277c.xlsx",
+      "original_sha256": "4c107213277c86416e75f7f00e19fd4981c5f13ab25f92dbe30ab315c732d6bd",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__18c4979a-3815-4fd3-9063-aa841f4d6c2a_7e3b00cb17ef.xlsx",
+      "original_sha256": "7e3b00cb17efacf4f8d4b378205f08e247461390c2d166dae4d18799867bbd42",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__1e37de05-d32c-43fe-83ef-039eed9bc127_328f8ef0be50.xlsx",
+      "original_sha256": "328f8ef0be50c0e9dfdf5e6f2107324c26f05b6cd1174b28efe2945bc9ee2b65",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__1fca597f-62ad-429c-9fab-2b03e6452ed2_6dd469e02074.xlsx",
+      "original_sha256": "6dd469e0207467567ecb4b630ee3a3d3d0519b283a3a36cf11673d43a479b3dd",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__21810b27-b116-4256-8686-0a1b702cea02_0d4f47f5749d.xlsx",
+      "original_sha256": "0d4f47f5749d386c9bee765465ef8576da83e680c724148acc9be994346f731f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__2a9fe1ad-2477-4fc4-8129-a92d7a53a189_1ce8a9737f3c.xlsx",
+      "original_sha256": "1ce8a9737f3c447eecbdf8385c2a3ec4bf8184c0928ac203b60b63e426bcf0bb",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__2b97128f-9fb4-4134-9bc1-3c234014007c_0605ecb00729.xlsx",
+      "original_sha256": "0605ecb0072939420e7dc9ab512b5c6ea327922f1a1ab527e69a4e2f28ba7c07",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__2b9cb6c4-c969-4c25-9845-176b78b4865e_fbd4b71911e4.xlsx",
+      "original_sha256": "fbd4b71911e41a9b15259fc06242b9812d2fcc4e6a4a6216d81fb5bc1332c370",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__2d70434a-6011-41fd-b3e5-a727e7f0a425_d3b5af3dae26.xlsx",
+      "original_sha256": "d3b5af3dae2623915661d7c42a8ba3eec15c16f09a3f47efc0d6c6f8366d4b3e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__2fdd6a2d-d6ea-458f-9974-3db3afbd8709_9f8c9e54bd88.xlsx",
+      "original_sha256": "9f8c9e54bd88546973bfa34298bc623da898dc3f87c5cd9f542df86aa67bdaed",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__32dde5fb-9521-4f53-8de0-dea0c37c8bae_8ef0a15d62e6.xlsx",
+      "original_sha256": "8ef0a15d62e6e3643747efc1559edd59660e948513a24fb80bf0a5c1a9b02ec1",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__3330ce38-11a6-4089-84f5-b3314b722d1d_043f3a580d32.xlsx",
+      "original_sha256": "043f3a580d321aace30929b8057e9847a2c105a0607c7d0cc71d69903901fc79",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__3488f548-212a-45dc-a36d-3f409e094b00_27b21ee9b598.xlsx",
+      "original_sha256": "27b21ee9b5987348d7edca7eb2c9b9499ecbee2f02960caaf8fb459bd71ff829",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__391aa306-06ec-4822-ae12-69f4d65e8129_f077447bd7c1.xlsx",
+      "original_sha256": "f077447bd7c1351df01ee475eb0be661693ac24f845283f4a14842723076d593",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__42687f13-b024-40a3-97cf-f08a4b64ac78_5c8e7c78cf01.xlsx",
+      "original_sha256": "5c8e7c78cf011a50548f0397b62f71f83ffc99c6e0e43f6420952a765353dc33",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__43a359d3-1d09-46e1-86ac-d88c8db789ca_ffd66fceed22.xlsx",
+      "original_sha256": "ffd66fceed22fdcc136bcdb43b2675457d1f77bfd48bfaa604c5904ea3274a01",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__46e919d6-3055-4fdd-a9b0-13e228c8efca_8014445081d8.xlsx",
+      "original_sha256": "8014445081d890259fbf92f06e5fe6904d058b0b55e208b5016ab150c5da0a68",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__4daad7e1-5db8-492e-8b55-0149278d7032_7c2283c64794.xlsx",
+      "original_sha256": "7c2283c64794f126b2c0634c5d4568947e8c500cc3007f41dbfef41804daf3a1",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__4f7302d3-0eaa-45ff-8749-2055368c11fd_46678b3168ed.xlsx",
+      "original_sha256": "46678b3168edde6716ddc154fb5f504b3f0f8d59efeba38f1b80caee7b6b319e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__4fa08cbe-ad32-488a-9c37-8db7fc6f8b30_dd74f3e73c1f.xlsx",
+      "original_sha256": "dd74f3e73c1fe35bb94ff0def6263cbd445d91cbfda27d03a4363746d804db78",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__505c31db-b8ea-4f00-80e9-a1a6e72cf0b5_3f299ed6ff56.xlsx",
+      "original_sha256": "3f299ed6ff56bc8f5abd0ad4d4519ebf7cb247c0e71d9823810088ffb212924c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__526901b5-c69f-46b3-b070-ca57d293e9a0_fd41015e6ade.xlsx",
+      "original_sha256": "fd41015e6ade74293a6fa30adf215b2f44bc9f24084dea906eeddc6886c8e80f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__52d2bde6-2c0f-43f5-a55d-e5c627f33dae_7994b3e2b8d0.xlsx",
+      "original_sha256": "7994b3e2b8d052e35b5ec744ed43548f45c5acc1cab5eb7440717a59c2a079ba",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__579f4bea-3771-4132-be7a-b3327a0283cd_3eb744db1deb.xlsx",
+      "original_sha256": "3eb744db1deb8e7d11488de4b6878a9164b748e446be1d6ae9918f53f1b4d7a9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__5af9a54a-de60-4920-b6ee-f68f0fa883af_9c8227f76ef9.xlsx",
+      "original_sha256": "9c8227f76ef9e39d7d3e06280ac7272d1e754283c0e383c6d56c2c7ecb52d008",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__5c243340-839e-4ee7-a992-bff23e2505dd_8f8551ad9546.xlsx",
+      "original_sha256": "8f8551ad954664dd2b15120ef3012217138e13fb281b20e7a0af4514a2ea7468",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__5de1f9ea-cf8d-4d71-9051-df5182ed44d3_5c70d2080ae4.xlsx",
+      "original_sha256": "5c70d2080ae4078fcb07d73562de94071693ca3f8ac94476af318114100c5ffb",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__5e04fc6b-e48d-4650-b032-cce2235cbe5e_dbb7400f47f6.xlsx",
+      "original_sha256": "dbb7400f47f618cea438017f1f216283d82bd7077eae1fdb4fba0974074b64d3",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__6119c7e4-bcaf-47eb-9bc3-17a76f4f8499_24c50436ed45.xlsx",
+      "original_sha256": "24c50436ed4578db966cf81947dd9b788f36aac6aaf95efa2353cc95154e4a0d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__61a0008b-69b9-449c-ae73-6887f4b1964f_6488f08ebdf4.xlsx",
+      "original_sha256": "6488f08ebdf43a0715d23ab9c954c50468605dd43e98605ecc7bc17b8d3713da",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__61d1ec05-3f36-4782-81b2-0aa52e2d8467_813003a0a253.xlsx",
+      "original_sha256": "813003a0a253f2ac44ba1e7ac66bc54cb69c099c9c3b919bc7c9408ab12ef3c6",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__61da0327-3376-4cf2-8189-a35cca9f956b_808852126af3.xlsx",
+      "original_sha256": "808852126af3cdc0c7d84f759414b4d7bd9d7b570b3f2a42f0be671c441813a8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__650430db-f096-48e1-8d71-7bca8783947d_13ce75f4ec4c.xlsx",
+      "original_sha256": "13ce75f4ec4ce719990d32f6a89c1eb32744f4f5244546f7e50213e9253fe0a8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__66afae14-bcd9-4c05-82a3-ddbb482cc1aa_cef32d63f846.xlsx",
+      "original_sha256": "cef32d63f84664e1cd758ca93ee44ceaf1db77bae55f263b62ca73854791687a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__66cd7908-7c52-4d46-b604-444be8ab8b7b_bb5ebe4b2d73.xlsx",
+      "original_sha256": "bb5ebe4b2d73eddd64770c7e65040daccbb377c784ed0ac4be0346a3bf894943",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__6814b4af-9a15-4864-8a35-93c57527d93d_9cce7ca58ec2.xlsx",
+      "original_sha256": "9cce7ca58ec2264577a92105370cd4c107407cfa6eba0af2cfe4b6dbcf3dd2b5",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__68821de7-6535-4e9b-a7e9-2964287ed483_48669e54b2fa.xlsx",
+      "original_sha256": "48669e54b2fa07b45b83a5e8eceef789a0a7187db2a1d2af2188d6e552dfc5de",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__68cabcfa-f0cf-4d2f-947e-02f3c0d7ef90_5790d9ed4990.xlsx",
+      "original_sha256": "5790d9ed4990d06af63c4bf918fbae76d0ba2ea0175079c6044355e141536f18",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__6ab5bb91-cd04-4751-becb-32fb698eeeb3_231aa531dee4.xlsx",
+      "original_sha256": "231aa531dee41307aadadb53174d53f2db9e53ba53193baa1fecddc8cd3b93ec",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__6b6eb18f-45c9-4a54-801c-845694708328_5d437e69bbef.xlsx",
+      "original_sha256": "5d437e69bbef5dd19259d466a37caa7064b237845cc95975bd80d9ab3f528dd7",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__6fcc243f-d76d-4b84-9279-61498337fda7_ffc86d678ffc.xlsx",
+      "original_sha256": "ffc86d678ffc80ed33d733986e34e35d88803f2857009bd8b71f596620dbda62",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__72250b12-d0a2-4e2a-bf63-b87ec46916c5_04c2657e2388.xlsx",
+      "original_sha256": "04c2657e238856412999000934ac56efc48af99a53a4dea200b8f97673e8de9d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__7a8696e5-2b48-4cc4-a225-40446b0cd1d4_fffab48b85a0.xlsx",
+      "original_sha256": "fffab48b85a0361bf287921bf3f3d16482f1874205321851a7a795a73e78f4e8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__82b7a4d2-fa2e-42a3-8589-b781fb35fed9_07e1730533fb.xlsx",
+      "original_sha256": "07e1730533fbd6d7f7755f457f35ef3a8848953c11d3d83300d26a7fa8de210b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__82ed36a0-19b5-4c8e-bc9e-abc64226949c_317c254c9df3.xlsx",
+      "original_sha256": "317c254c9df3e8ac8b20b45fce9791d3934142f7ada28c8cad610c06eb03c649",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__8571729d-a0b9-4c90-a640-36a35b04109d_5e34c1e31aa8.xlsx",
+      "original_sha256": "5e34c1e31aa8f062845342760ca51bfb4c18340f213d6afa9bcc3ff45a5c69a9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__86e43f55-1e6b-49bf-bafe-4b9c0422c4f2_5f261eebcc43.xlsx",
+      "original_sha256": "5f261eebcc43020d73bcd6dc41379d8d15419dd4e62dbdad466065f391b2498e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__8ce747ab-45f6-42fb-9e1d-6055b21773e4_1850f829ac1f.xlsx",
+      "original_sha256": "1850f829ac1f3608c025bcfbf5bbe3aef322c7c852eadfbf0b5edaeab487a649",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__8e24f397-93c8-4c10-baf1-a2eecb780951_f0c6af7f760e.xlsx",
+      "original_sha256": "f0c6af7f760e0ec64ce663e19a4d02a8e0fd7521cc4e002fa9abb61091d93877",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__907741f7-8a19-45a3-accb-1915fda4eb98_446e0316ff92.xlsx",
+      "original_sha256": "446e0316ff9207e6a40aaa0b0b0fae7f90237cb16d3efada74cc60cc46b7a94e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__917c6776-8ef2-4b36-ab2b-14ae187cb53d_5afd5e9f27e3.xlsx",
+      "original_sha256": "5afd5e9f27e376732e1d21d1755c6e9210b12942628235dd4e3c6fd5c8cc9c5c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__944e5b85-74a8-4d9e-b157-2f3205c797fb_b4ece593f070.xlsx",
+      "original_sha256": "b4ece593f07070faab51faa077faa417f7024ab52cc8df297ba68b9562bfb990",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__94c6af32-ce7c-4ce6-a2cb-951038457d1a_9947c5bbdc3c.xlsx",
+      "original_sha256": "9947c5bbdc3c1f008100c7ca1d634ca8fea28f777d31196396e9839c119581a3",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__9538bf3e-2b5c-4beb-9bb3-72fc432b39c8_e6de4a19b533.xlsx",
+      "original_sha256": "e6de4a19b533aaf0c851c008392a8092e953219a079b61b9894c36ee1a72d433",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__96c9a1a5-cad4-4ff3-8a89-19d4da6dab5f_7d2814b6f11d.xlsx",
+      "original_sha256": "7d2814b6f11d98e3ddb4e906f83b972bec2bb6a5c4250b69acdd3ac1f72ec631",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__96e2787d-132e-4006-aab7-8ff9eed82499_03d2b1bc63e9.xlsx",
+      "original_sha256": "03d2b1bc63e9f923aedc4ad36412a71fba6afc2ac92cecb5eb8aeffd5ce22580",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__974b8976-b0c7-40cd-9543-1195a2f80580_572882d5829b.xlsx",
+      "original_sha256": "572882d5829b2907b18b7c8dfbdb17da6ba77b399307658a1694168dc8b16894",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__9d2ccb97-da5f-45d2-b25e-ed2fb8869772_082d57ad9c53.xlsx",
+      "original_sha256": "082d57ad9c53efe42c793708de350877b95d0945964ee7ba6a5ba7e4f6f8a8ea",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__9e47da19-3b35-4d1c-a44f-24f16af10998_99965d2dba0d.xlsx",
+      "original_sha256": "99965d2dba0df793f8ca7ecc7911fe397d9c0593ca343a9e7e0f4845e1113f7d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__a2f6c2ae-deb4-40dd-b95a-13d640595f2c_615c3c6db347.xlsx",
+      "original_sha256": "615c3c6db347fc631399f3e6848b0c462c61430bd4771b5c28591a8684019781",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__a51022f1-3e3f-4df2-9ca4-50351332ec0f_ee23a85b6f1d.xlsx",
+      "original_sha256": "ee23a85b6f1dfe2eb6a8a4d0fbb296effae93da78cd03091ff3f822043a8004f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__a6ae7700-5d4a-40c1-a5eb-de426afa841c_10d543a597ea.xlsx",
+      "original_sha256": "10d543a597ea21bf55908007f7df7516cd69602e6ca9c33c9d9572caec35601b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__a792fc60-a126-4856-bcc2-63ef93409968_5a61fd0ef0f9.xlsx",
+      "original_sha256": "5a61fd0ef0f99fa654ce2fece50b2f9692c66a3e1caf42eaa657a0b10e0765f8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__a88340c3-db90-4a68-adb3-879f2fb4de6c_1c54d2c5a2ca.xlsx",
+      "original_sha256": "1c54d2c5a2ca57b55b970d0cc4feb7de0735207748d591fa443bddec6910279f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__a9c48870-16b7-4ed3-b39e-6a764bf68042_0743793af27d.xlsx",
+      "original_sha256": "0743793af27dc38d61f49926359deab27ba245c98c649e8b54579a5b6194c78a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__aba0cdd8-db66-4afd-86ee-a8ac7beb9b5b_0ee7a37a1341.xlsx",
+      "original_sha256": "0ee7a37a13410ee3ad7923be09a92c485be17ebd3e2c6e5869a65c224e32afa9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__ac313c07-6d6f-465b-9a4c-806b87e65c79_323366f5a0ae.xlsx",
+      "original_sha256": "323366f5a0aef079f71da08b963af794e64200eba5996e0043014f30d7ac9f42",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__ad2ba2c2-c107-47e3-ab05-84cd95e27a7d_06ceae3374fc.xlsx",
+      "original_sha256": "06ceae3374fc5289226fefcd0b5c8fbba2eeac0a1f1fbe0d554fe47511496503",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__b10f904e-20ff-4aad-93e8-4986a504aa9c_66a40cdc7c7a.xlsx",
+      "original_sha256": "66a40cdc7c7a7a86b43fd1d4ef2ded48770458f2a844d08d1181ca793768ce26",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__b3ea8750-7041-4c0a-8109-d3f527fa8933_78ef5d118a24.xlsx",
+      "original_sha256": "78ef5d118a24d2759ac637b196e4aa3adc44e4a0ad8a088c2be97bc2ab7260d6",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__b5eb7b41-d541-4217-8202-b84a21707011_e0ea0ab4c0d5.xlsx",
+      "original_sha256": "e0ea0ab4c0d59dd0ce7ae6542944e9e4b668c031f1dd0dce1856edd9c63b4ad8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__b5fbc37f-7916-4aae-a743-31d9e52a8d92_802eb45252ac.xlsx",
+      "original_sha256": "802eb45252ac5dc31058712a2d9185fba071f084682b44c4287c11cc1217d6c9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__b7ef9c52-b0bb-4760-b31c-4cfdcf34f4ee_3b919514a204.xlsx",
+      "original_sha256": "3b919514a2049d056c29a7589fa3e6e1783d552d5b02357280d473320f3c0e3b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__b8617ea1-63c5-4a23-b1b5-8002deea5518_099e0b4c0ce9.xlsx",
+      "original_sha256": "099e0b4c0ce95e80c2b8555559ed7335a5dbd9d907731a06a033fe1efa24c113",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__bcc80cf9-0e89-45d8-904a-e9e8b09d3989_0e3b9e1fe68c.xlsx",
+      "original_sha256": "0e3b9e1fe68c28c3d909a7c86dcd3e941ad71dec51b64d55640da3899955ff5f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__bd3e7d08-170d-429f-a000-16cd69f7e373_d3856fd93648.xlsx",
+      "original_sha256": "d3856fd93648758ff99351e85a54226aac7d73b3f38080f6293800a86a9cb875",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__c2ca54b4-33be-4fe4-9292-45c7abd700bc_9503b10ebfb0.xlsx",
+      "original_sha256": "9503b10ebfb05811c753abce44f1a7927b9dcaed7926ef70f6608b4780626446",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__c3c4e334-d087-4fbf-903b-0d769af65995_07af67f1ffef.xlsx",
+      "original_sha256": "07af67f1ffef1b6a71c06b98bce36b5c3ce63497d862d4ec2dcd9c71a0bf4052",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__c5a95168-cccc-42f5-b80b-193f80f5f76a_33801d84ade7.xlsx",
+      "original_sha256": "33801d84ade7a30d0c0973041a2819e172d6962b651475dc25b841e087735d63",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__c5bc9076-b92d-4d42-8b6b-96b5c563fd2b_ef0daa8a49e5.xlsx",
+      "original_sha256": "ef0daa8a49e54b7237f366ce4d05b0e1a2a3b2d150aa0f13be4bf9bfa2d21373",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__cb01d41b-875b-4bea-bab5-d05bba718e21_d2cf53208277.xlsx",
+      "original_sha256": "d2cf53208277db29a3ff4e6b74877a618c8c9e8570cff8a5a3b968ca403d1dea",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__d6209385-b70b-4909-a968-070b2eb512a0_8860bea4d192.xlsx",
+      "original_sha256": "8860bea4d19222f34a32c76074fbc5de7c1a5ff564d02293415980cef5182e13",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__dbb5405e-be4e-4e04-80a9-ac5610e462a7_e935e81e4b9a.xlsx",
+      "original_sha256": "e935e81e4b9a977519a7065f424f090170e2dfb693562eb46ee400e8599867cc",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__dbf47b30-98c4-422f-b6e0-4f41daeac500_292f4abdae24.xlsx",
+      "original_sha256": "292f4abdae246581203011b11dd41184f8d38f2f9ef08d613e0e14e1661f6e4a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__de53d9e1-509b-4fce-a77d-7ee55574d17b_516fed510566.xlsx",
+      "original_sha256": "516fed510566a0084f4b852622bd5c00015b0e8031a52a54bf33d4f10b865f0f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__e461f539-7350-4fe9-a41b-fc2e22d951ad_c7e6b3746b14.xlsx",
+      "original_sha256": "c7e6b3746b140b4168e102c59e7cdfc2c50b971f05071aa223aa2edecb767da4",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__e7a93441-3e1c-4ec8-bccd-1d28f89f9158_a3f3b354bc6f.xlsx",
+      "original_sha256": "a3f3b354bc6f959b471ec2893bf90a8104169918803a8bc2bc6c25847cb8545d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__ea39db0b-855a-4e9d-b6bf-b5c77d4aaa52_45d6cf099292.xlsx",
+      "original_sha256": "45d6cf099292b79306a4e833ad519bea789db1e90dabc0c407cbc40ef2be5e11",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__eafd9e4f-d826-463e-ad12-fb9e75468ae3_0c40d4d9a6cc.xlsx",
+      "original_sha256": "0c40d4d9a6cca31de20e52884bff4410434fd4f976836113c4fc4546bf69b80e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__edea81ae-ac17-4a8c-a441-4abca7eba6df_f63531bee84e.xlsx",
+      "original_sha256": "f63531bee84ea598f0c27499d592352406efac8058ca5ebbf96a0f5b5c87e2aa",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__ee338cb9-63cf-407e-b366-d07ba2268249_497a293d2202.xlsx",
+      "original_sha256": "497a293d2202860f9e55c7707609f3cebafc99b6a78de7e87b5086d09a095cd6",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "data-from-random-forest-regression-to-predict-farinograph-traits-from-glutopeak-output-in-__f7e86dde-c9e6-4a9f-b438-3fc4cb867e6a_da6364192ed2.xlsx",
+      "original_sha256": "da6364192ed20619fa3e038aaf0d2454de1d87ac4f0e80083a8f2034bef04302",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "draft-cec-cropland-index-model-high-category-for-2026-2027-irp__7003a3b8-f044-4a78-909a-50edffca7ae5_05bba8c4deaf.xlsx",
+      "original_sha256": "05bba8c4deaf4e4c1e4c3c0d51086488ff528f2b6fe8fecd834a1be3790d1786",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "draft-cec-cropland-index-model-high-category-for-2026-2027-irp__7003a3b8-f044-4a78-909a-50edffca7ae5_c80dcee89bbe.xlsx",
+      "original_sha256": "c80dcee89bbe10ca642df327407b33a523c03e4b87d6cd48efa7bb769086d5db",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "draft-critical-habitat-for-2026-2027-irp__0e14a9af-697e-4683-a66a-288cd1eaf898_26bd32db53d9.xlsx",
+      "original_sha256": "26bd32db53d9f5dbde2356742615055ac8c99deff818e6509cee88ce213952f9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "draft-critical-habitat-for-2026-2027-irp__0e14a9af-697e-4683-a66a-288cd1eaf898_772528fd4d45.xlsx",
+      "original_sha256": "772528fd4d4589a5f1f27ffc3fdfe1f22513f5f9607081851d2934980c225e6b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "eelgrass-r7-cdfw-ds1503-8b06f__fb0914d0-e177-46df-96f8-c1f9026ba725_52e36008454a.xlsx",
+      "original_sha256": "52e36008454a585122b6b2888e8d5b067eb1b42da42c60201e70305b14410da9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "electric-load-serving-entities-iou-pou-25383__6ffa6222-13e8-454c-9647-af48f963ce94_5814e928cc15.xlsx",
+      "original_sha256": "5814e928cc15fe08f7282453acbe69e25a23428f422fbf15e974967d9d29a6ee",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "energy-conservation-assistance-act-ecaa-c380f__a739c115-d41a-4ca2-a28d-59f4eaf28815_d8083a2e1483.xlsx",
+      "original_sha256": "d8083a2e14831106b3eb1b829bbab27f171e656810c98cadf47dc3700d1179ab",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "energy-conservation-assistance-act-ecaa-c380f__a739c115-d41a-4ca2-a28d-59f4eaf28815_ee7bdbbe1f5d.xlsx",
+      "original_sha256": "ee7bdbbe1f5df5150e65b8e0aaf7bda143a5ca8001c848dc979d8ed3e6897093",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "fire-hazard-severity-zones-in-sra-effective-april-1-2024-with-lra-recommended-2007-2011-0f229__31727350-d8a2-428d-aef2-204809d04b38_cddfbb7d3a90.xlsx",
+      "original_sha256": "cddfbb7d3a90d56a8cf5db5573cafb9986b78cb30ffb18f26faf127bd5c17c1d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "fires2021-public-view-d160e__f77d67f9-063f-4f7b-8f9d-39cc3591dac4_6a6625c5db3e.xlsx",
+      "original_sha256": "6a6625c5db3e5bb6e38add2bcd729a276abe0f6d42b94a971f6f980558b8e047",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "fires2021-public-view-d160e__f77d67f9-063f-4f7b-8f9d-39cc3591dac4_be18858fb62f.xlsx",
+      "original_sha256": "be18858fb62fcb2a80ec529b5513ba55c3101049785722575ffc472037d2cb0a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "geothermal-resource-potential-by-field-f09ef__5e191593-1a83-4f36-87d9-01c3b59ca842_15fd0e3aaeea.xlsx",
+      "original_sha256": "15fd0e3aaeea16db82c6eff4b819de1c602d84488ef99a806d713f2b2f02b19c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "hazardouswastesites-0282c__ece687a8-c71b-47c6-ac6d-996ee9800f1a_d6bcf1dfd31c.xlsx",
+      "original_sha256": "d6bcf1dfd31c4ccb88c88432e30551c03ed54825e50c413066fa519e90befbda",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "hazardouswastesites-0282c__ece687a8-c71b-47c6-ac6d-996ee9800f1a_f264ddcb4a29.xlsx",
+      "original_sha256": "f264ddcb4a29f43ff129c8aea6fe25b1c812b5e096265ea58284f9be29d21c51",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "hexagon-hxgn-imagery-extents-california-493bc__e78ccfdd-2565-40ee-aae4-ce403400d736_065d43f2f1d0.xlsx",
+      "original_sha256": "065d43f2f1d0d8583e7c9bc0fc6df48265702f12283998b18ab6dd651e22765e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "icesites-7eb49__77c2836c-b175-40af-be63-74f40345e911_1072649485c7.xlsx",
+      "original_sha256": "1072649485c707628eb259e31ab35b3abfb4ecef622b9435b74e5698e06c7b89",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "light-rail-routes-47979__143a481c-6da4-4ba7-acfc-229e3c5bcb1b_6bfc260389a4.xlsx",
+      "original_sha256": "6bfc260389a4cafc075cc5eebc344a283b52cad69ba68126073dd42a37dc89b7",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "light-rail-stops-5d0ea__974845ef-4a14-42b2-889f-605bc93c4c8b_316f6c986bbc.xlsx",
+      "original_sha256": "316f6c986bbcef4cf09e37fdf103237832a40f218c0501e49f663f6b8ebc0b12",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "medium-and-heavy-duty-infrastructure-bf567__a698ca76-5ca9-4ebc-a32d-8f76a8c14274_259e9605b41a.xlsx",
+      "original_sha256": "259e9605b41a0a7b629745d511c0043baad32c8dfa1a0cc40138e8a76d23f342",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "medium-and-heavy-duty-infrastructure-bf567__a698ca76-5ca9-4ebc-a32d-8f76a8c14274_a2dc1f5036a8.xlsx",
+      "original_sha256": "a2dc1f5036a8316ff05d5a86bffd60f7e1e6fbb9d8e2d5dc2738db7478c8b513",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "nevi-2-corridor-groups-october-28-2025__99449f18-0f88-494f-bc48-1eebf436850a_57b01fd8c347.xlsx",
+      "original_sha256": "57b01fd8c3473223ed5a5d8f6b0fb5a13e68b8f8323c661002e27c6b5c4f5c6c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "park-boundaries-54908__f3bb183f-6458-40ea-86dc-bf5b697fdf74_1fb1eb3b514a.xlsx",
+      "original_sha256": "1fb1eb3b514aa3797dd0b6bca8a1dc360d9c7c553fbee52bae9afee15ec2868f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "park-boundaries-54908__f3bb183f-6458-40ea-86dc-bf5b697fdf74_ba3ddbbfeca3.xlsx",
+      "original_sha256": "ba3ddbbfeca3ed175f5e69ee2541fc8bf187dda6f1a8f64fb85ad7c5d0b1f4bf",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "park-entry-points-f7648__dc3dcb52-0208-420b-8c8b-773f2252935f_6d0eb1377956.xlsx",
+      "original_sha256": "6d0eb13779561559c04411ba586f6e77cad50f1c252a7159138fe0a91a751a6d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "parking-lots-and-garage-aa5d7__e64a761e-c8b0-401b-beb4-93a928e2c2b3_a18d4cf53439.xlsx",
+      "original_sha256": "a18d4cf53439a539f8c920cd4fc9338ef0303782c130c0aae857a82057787775",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "parking-points-804f2__2cfa2bd2-dfb1-4684-82dd-ba7ed8a9243f_1fb5177f10ed.xlsx",
+      "original_sha256": "1fb5177f10edf9f2e7e563f9315850a7805ab4cd87091c80a519647010367bef",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "picnic-grounds-0dffc__a137a47c-c02e-4a6b-8781-cd09e94c9a06_3dfde8053ac8.xlsx",
+      "original_sha256": "3dfde8053ac80a775dde98c4f15bec3e9caf6ad397de1ef6182b6c24593acd83",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "planned-ev-charging-stations-awarded-in-nevi-round-1-december-16-2024__0b06f632-d0e6-4e66-8f76-207cd0d2a214_63991ebd1ce4.xlsx",
+      "original_sha256": "63991ebd1ce42517edf27388c1fb9f6ca1b6635b1377edf8c05b46ac05ec6338",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "planned-ev-charging-stations-awarded-in-nevi-round-1-december-16-2024__0b06f632-d0e6-4e66-8f76-207cd0d2a214_f6eee46a2284.xlsx",
+      "original_sha256": "f6eee46a2284f64917f8d4511152bedadef8d3f3b4eee99f1e8b516fc090493f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "power-outage-areas-21f5e__644ddbc5-6f80-4848-9cdc-bb488284f4d2_3fc454cbe53f.xlsx",
+      "original_sha256": "3fc454cbe53f63e78a5c09c7303edc608e740837ef267e95a8782a9ae4d1b1ff",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "power-outages-by-county-d3038__4f192557-f354-4ddb-9c60-bb0259d32631_390987340cf0.xlsx",
+      "original_sha256": "390987340cf0cadc0ba5c845323da900af244ddccb855c41c42cf5900db1cfa3",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "power-outages-by-county-d3038__4f192557-f354-4ddb-9c60-bb0259d32631_c3206a1f22ce.xlsx",
+      "original_sha256": "c3206a1f22ce8dba823b687ace34cff025e6f174b4f159086c379870db42f066",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "protected-areas-exclusion-solar-99e32__988a0545-f058-4c32-8ee8-3452201fc306_567a6ac9d7b9.xlsx",
+      "original_sha256": "567a6ac9d7b9beaab7dd2f279b67fb2bc8eaa2b5998be37ba17b4b59c5cc371e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "protected-areas-exclusion-solar-99e32__988a0545-f058-4c32-8ee8-3452201fc306_8a5e51369175.xlsx",
+      "original_sha256": "8a5e513691756a7a35552192ff8cff06420742d6a5dc4b22c27327207516053b",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "protected-areas-exclusion-wind-e75b8__abbdf06b-d899-418c-9d7a-43d5ab48fe4a_494ecab84ec3.xlsx",
+      "original_sha256": "494ecab84ec3e6a409f8f13385f39692f713832c002327e196d3d1b2d3d6aca2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "protected-areas-exclusion-wind-e75b8__abbdf06b-d899-418c-9d7a-43d5ab48fe4a_8cb1305017e6.xlsx",
+      "original_sha256": "8cb1305017e6124392e88dcfcda260b0923dd59dfbbfc491b3d2c341c52778ab",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "recent-large-fire-perimeters-5000-acres-2c54e__f7928994-2ef3-41d7-b402-49c607e950cb_46f6c3df1b4f.xlsx",
+      "original_sha256": "46f6c3df1b4fe3357dbaf64f398e7f8527005e0c324cea6bee72d63b65771a8e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "recent-large-fire-perimeters-5000-acres-2c54e__f7928994-2ef3-41d7-b402-49c607e950cb_e54b5c3387e7.xlsx",
+      "original_sha256": "e54b5c3387e766f57652491a2e866b094da6bf47101b8a3ba5e0a67ea15bd99d",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "recreational-routes-6d5a9__4b9f9f22-31f3-4111-be5b-6554d366d6ef_80b26eaf7f25.xlsx",
+      "original_sha256": "80b26eaf7f25ac852586c855c213e6c4f91e9b4229340ffa08ed37edeb34b4cd",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "regions-ccsesa__42f14b87-f990-4ded-a1cd-e91ffe321e69_a68813aee061.xlsx",
+      "original_sha256": "a68813aee06118ef1dc94f68768c4ae9d325930ddb74b4f7bc47efc460031eb8",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "regions-ccsesa__42f14b87-f990-4ded-a1cd-e91ffe321e69_cd1ce3dc1286.xlsx",
+      "original_sha256": "cd1ce3dc1286db4b43a215c228dabbd8c02c3314c2921f93f0d101a63b703ee1",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "senate-districts-cc87b__3296d140-bd7f-450e-ace9-ee15f390db8a_786c69763e45.xlsx",
+      "original_sha256": "786c69763e452a1ed0d64b459c3c2e1643841312c9b75355b561d0d238ef7d7c",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "sf-bay-eelgrass-bcdc-2020-6899a__320d09b0-d0a0-4747-a5c6-6882ec50b6a3_b3794c628b65.xlsx",
+      "original_sha256": "b3794c628b652b245fa4f3dc66c61e085d17b32a69cf9a47041cee21d1a24bf0",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "sf-bay-tidal-datums-2016-4c7e5__c9741362-aa7e-429e-9a24-f8691717d306_c42d822359b1.xlsx",
+      "original_sha256": "c42d822359b1799425b058fe0477fe2798726c37deb40c91bfc57ed16b76d872",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "shoreline-vulnerability-index-bcdc-2021-22e8c__6243c363-0672-495f-8631-dac67f8137d7_ebfaa0898266.xlsx",
+      "original_sha256": "ebfaa08982664f46f0a4be2c695aff3f57397494cb5aead840e2e21d420486fe",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "solar-footprints-in-california-6c4c7__8ac1f99a-43f8-4c8c-a783-d3321d1ea163_881181466824.xlsx",
+      "original_sha256": "88118146682419d2bb6b26b571bd7b36527c7b0625c1424aa3e3daa97e25eb38",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "solar-footprints-in-california-6c4c7__8ac1f99a-43f8-4c8c-a783-d3321d1ea163_b23c73fbf153.xlsx",
+      "original_sha256": "b23c73fbf15319180b992dc4c609fc2df82bd8eece07c7959abbd4e2ac50c9d1",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "solar-techno-economic-exclusion-b393c__45977017-3bf7-463d-8f96-5e60c97eab0e_6a2f785def9e.xlsx",
+      "original_sha256": "6a2f785def9e622d1074849c40868cfa04b7fcd66cea3f92ec2d8f8abbb33f0f",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "solar-techno-economic-exclusion-b393c__45977017-3bf7-463d-8f96-5e60c97eab0e_7457c5451393.xlsx",
+      "original_sha256": "7457c5451393baa72f4bda7092d5f285371198c3b27ea276113bfb9358c26ee3",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "structures-9221c__0034f598-0732-4976-8e72-9afac79260cb_0f7e5b4aee9c.xlsx",
+      "original_sha256": "0f7e5b4aee9cca3540d4690906194e800e0cf7e67bb0623feb37777f80a2ed5e",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "terrestrial-and-marine-reference-e6edc__6b3bbe7a-9dfb-4a84-a077-b85c8e7897d4_0ce5ffa07420.xlsx",
+      "original_sha256": "0ce5ffa0742055203a8b2ec8d82340b99a3826fa4d657622ca38d6ce7f6f3fe6",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "vegetation-santa-clara-and-santa-cruz-counties-ds3116-ff659__a4b6cd4e-4a94-4fab-92c9-dd062bb24e73_35039509da6a.xlsx",
+      "original_sha256": "35039509da6a3a6d69b3bed8970158927108e42fdbed4f8e5f46e40348ce6332",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "vegetation-santa-clara-and-santa-cruz-counties-ds3116-ff659__a4b6cd4e-4a94-4fab-92c9-dd062bb24e73_d72ec7a02605.xlsx",
+      "original_sha256": "d72ec7a02605a9c48aed84093270c441bb1c9d6d3f3dc18b34b6eed1a0a7f9b9",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "wind-generation-time-interval-exploration-data-403dc__eb21ad89-d281-4dbc-8d59-737eb5984b22_01b0c45b6b1c.xlsx",
+      "original_sha256": "01b0c45b6b1c9e4b4cea60c60f1c0a65f17f5641d994a73adcbb24f15f2d74cd",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "wind-generation-time-interval-exploration-data-403dc__eb21ad89-d281-4dbc-8d59-737eb5984b22_d284910af44a.xlsx",
+      "original_sha256": "d284910af44aafcd46e0d502f3b9a216fc7d73d0e2ad852412e27ec5ff806ac2",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "wind-resource-areas-2023-bd470__9faf7eb2-a512-4b95-89dc-86dd7646c1f6_519af76eb26b.xlsx",
+      "original_sha256": "519af76eb26ba227e4533c9c85799a0e57d046ec7adc6cfc183895317a999e66",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "wind-resource-areas-2023-bd470__9faf7eb2-a512-4b95-89dc-86dd7646c1f6_c9676ac915ba.xlsx",
+      "original_sha256": "c9676ac915ba0720b9861075e1cb4d334f6f6f20c1def1c1fe42e372d0054f95",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    },
+    {
+      "name": "wind-techno-economic-exclusion-2a76e__c9894f28-fdba-4752-9fa5-13b0d087e00b_59710b182825.xlsx",
+      "original_sha256": "59710b182825bfb5d356ef54dbedcf25c9eb90367adb6274b58bd0e8e803763a",
+      "reason": "Skipped XLSX with unsupported XML namespaces: xl/workbook.xml"
+    }
+  ],
+  "scope": "Exact source/output identities and complete ZIP payload maps. Changed outputs are not visually qualified by this audit. Native evidence is never relabelled."
+}

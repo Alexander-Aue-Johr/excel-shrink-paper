@@ -256,8 +256,14 @@ The selected rectangle narrows after the XML layout difference disappears, so
 these controls do not have identical pixel denominators. Three actual outputs
 retained the preceding producer's cell contents, and the two earlier chart-format
 and row-font regression controls retained all prior ZIP-member payloads.
-All 326 enabled core tests and 41 pipeline tests passed. Full-corpus reclean and
-required native repetitions remain separate work~\cite{defaultrowvisibilitycontrols}.
+All 326 enabled core tests and 41 pipeline tests passed~\cite{defaultrowvisibilitycontrols}.
+The subsequent reclean processed all 40,106 supported inputs across the three
+corpora; 494 inputs remained explicitly unsupported. Compared with the preceding
+producer, 24,135 outputs were byte-identical, 15,772 changed only their ZIP
+container, and 199 changed member payloads. Closed cell audits of all 199
+changed outputs found unchanged cell contents relative to that preceding
+producer. These checks do not replace the required native repetitions of
+changed outputs~\cite{producerrevisionaudits}.
 Figure~\ref{fig:default-row-visibility} shows the row-presence dependency.
 \input{../shared/figures/default-row-visibility}
 

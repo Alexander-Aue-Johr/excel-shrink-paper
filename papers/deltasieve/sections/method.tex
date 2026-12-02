@@ -556,7 +556,13 @@ plan do not establish calculation independence.
 
 Completed-result reuse requires compatible source identities, selected parts,
 implementation, state-preparation policy and rendering environment. Uncompressed member
-digests make identity independent of ZIP order and compression. A prior
+digests make identity independent of ZIP order and compression. After freshly
+verifying the complete archive digest, a closed complete member-digest map need
+not be recomputed by reinflating identical bytes. The reuse record retains the
+actually observed candidate identity separately from the effective current
+producer output; an older, unmatched archive still needs a direct member scan.
+A full ledger control produced the same 3,894 input/report-bound certificates
+with and without this shortcut~\cite{producerrevisionaudits}. A prior
 part selection must cover every newly requested component. User-selected weaker
 component policies remain explicit evaluation choices, with correspondingly
 bounded claims. Interrupted runs and missing image receipts cannot supply

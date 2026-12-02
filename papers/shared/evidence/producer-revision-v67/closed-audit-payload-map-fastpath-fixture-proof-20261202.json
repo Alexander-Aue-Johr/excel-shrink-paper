@@ -1,0 +1,27 @@
+{
+  "at": 1796181694.29829,
+  "fixtures": [
+    {
+      "case": "prior",
+      "all_prior_proof_fields_equal": true,
+      "fresh_decompression_scans": 0,
+      "observed_map_source": "fresh_archive_identity_to_closed_prior_audit_map"
+    },
+    {
+      "case": "current",
+      "all_prior_proof_fields_equal": true,
+      "fresh_decompression_scans": 0,
+      "observed_map_source": "fresh_archive_identity_to_closed_current_audit_map"
+    },
+    {
+      "case": "older_direct",
+      "all_prior_proof_fields_equal": true,
+      "fresh_decompression_scans": 1,
+      "observed_map_source": "fresh_direct_observed_zip_payload_scan"
+    }
+  ],
+  "tampered_frozen_audit_rejected": true,
+  "changed_observed_payload_rejected": true,
+  "helper_sha256": "531203c204fc5e61a27814861a59d451a9b8d55788822ed4980f7a7aa310e5e4",
+  "scope": "Synthetic byte-proof behavior controls only; no native workbook or corpus result. Existing running qualifier and its sources are unchanged."
+}
