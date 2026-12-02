@@ -1,0 +1,50 @@
+--- before/excel-shrink-cli/src/regression/targeted_comparison/capture_layout.rs
++++ after/excel-shrink-cli/src/regression/targeted_comparison/capture_layout.rs
+@@ -136,6 +136,9 @@
+     mut measure: impl FnMut(&[Candidate]) -> Result<Vec<BTreeMap<LaneId, Geometry>>>,
+ ) -> Result<BTreeMap<Candidate, BTreeMap<LaneId, Geometry>>> {
+     let mut pending: Vec<_> = coalesce(selected)?.into_iter().collect();
++    // Check whole-sheet single-image obligations before subdividing other ranges.
++    // A later rejection must not require thousands of unrelated geometry calls.
++    pending.sort_by_key(is_full_grid);
+     let mut leaves = BTreeMap::new();
+     while let Some(first) = pending.pop() {
+         let limit = batch_size()?;
+@@ -281,6 +284,37 @@
+     }
+ 
+     #[test]
++    fn rejects_oversized_full_grid_before_partitioning_another_sheet() {
++        let selected = [
++            Candidate { sheet: "A".into(), cell: "A1:XFD1048576".into() },
++            Candidate { sheet: "Z".into(), cell: "Q129:XFD1048576".into() },
++        ].into();
++        let mut calls = 0;
++        let error = plan(&selected, |candidate| {
++            calls += 1;
++            assert_eq!(candidate.sheet, "A");
++            Ok([(LaneId::OR, Geometry {
++                left: 0.0, top: 0.0, width: 1_000_000.0, height: 15_000_000.0,
++            })].into())
++        }).unwrap_err();
++        assert_eq!(calls, 1);
++        assert!(full_grid_budget_exceeded(&error));
++    }
++
++    #[test]
++    fn full_grid_priority_preserves_all_fitting_selected_regions() -> Result<()> {
++        let selected = [
++            Candidate { sheet: "A".into(), cell: "A1:XFD1048576".into() },
++            Candidate { sheet: "Z".into(), cell: "Q129:Z130".into() },
++        ].into();
++        let result = plan(&selected, |_| Ok([(LaneId::OR, Geometry {
++            left: 0.0, top: 0.0, width: 100.0, height: 100.0,
++        })].into()))?;
++        assert_eq!(result.keys().cloned().collect::<BTreeSet<_>>(), selected);
++        Ok(())
++    }
++
++    #[test]
+     fn geometry_batches_preserve_partition_and_reduce_round_trips() -> Result<()> {
+         let selected = [candidate("A1:P1048576")].into();
+         let geometry = |candidate: &Candidate| -> Result<BTreeMap<LaneId, Geometry>> {

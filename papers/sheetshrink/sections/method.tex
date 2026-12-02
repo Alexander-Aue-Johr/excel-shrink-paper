@@ -146,6 +146,18 @@ A white row fill is redundant only if compatible column fills cover every column
 through XFD. Compatible column ranges can be merged while preserving local
 overrides and geometry needed for borders.
 
+An empty column's width remains geometry even when its cells carry no values.
+A development check of Enron workbook \texttt{8786050d\ldots} found that
+\emph{PL Expense Analysis}, \emph{Adaytum Flight Details} and
+\emph{Adaytum by Month} acquired wider trailing columns after cleanup.
+For example, the original I:XFD band had width 9.140625, whereas the output
+extended H's width 18.7109375 across that band; native resaving retained the
+change. Tail merging now requires equal width, custom-width, best-fit, outline
+and collapsed declarations, and cannot extend explicit geometry over inherited
+gaps. The isolated corrected producer preserves all column geometry declarations
+in these three sheets. Its independent native comparison remains pending;
+this XML check alone is not a completed visual validation~\cite{columngeometryfontcontrols}.
+
 \subsection{Hidden content and the Wanderungen case}
 \label{sec:wanderungen}
 SheetShrink uses a conservative heuristic to remove certain hidden numeric tails.
