@@ -146,6 +146,13 @@ JavaScript-cache maintenance preserves a deliberately introduced pixel finding
 after profile reuse; this validator lifecycle check is distinct from a
 SheetShrink preservation result~\cite{nativediagnosticcontrols}.
 
+Subsequent validator controls collect format-inclusive used-range and object
+properties from already-open Office.js sessions. Empty, format-only and
+object-bearing very-hidden sheets are distinguished; the painted-blank negative
+still produces a pixel finding. This is supplementary declaration evidence,
+not another SheetShrink preservation result or a substitute for missing visual
+comparisons~\cite{nativeworksheetproperties}.
+
 \paragraph{Validation boundaries.}
 In Wanderungen, excluding an empty trailing context row removed a spurious height
 finding. All 37 captured image pairs were pixel-identical under the DeltaSieve

@@ -1,0 +1,79 @@
+{
+  "at": 1796195776.484044,
+  "rows": [
+    {
+      "corpus": "diagnostic",
+      "name": "inventory-counterexamples.xlsx",
+      "original": "G:\\deltasieve-work\\post-icde2027\\native-worksheet-inventory-v74-fixtures-20261202\\inventory\\original.xlsx",
+      "sheetshrink": "G:\\deltasieve-work\\post-icde2027\\native-worksheet-inventory-v74-fixtures-20261202\\inventory\\candidate.xlsx",
+      "original_sha256": "114afb8ad547dfb80dd0b945d6281cb3184970c03cf2c784cb2469aa50c3fa8d",
+      "sheetshrink_sha256": "8d7bd1f72200edd177f1ddb58fc03629ff6d060523504644ece36bd8ebf88861",
+      "queue_index": 998471,
+      "diagnostic_only": true,
+      "expectations": {
+        "inventory_fixture": true
+      },
+      "diagnostic_scope": "Native inventory feature qualification, not corpus coverage or researcher review."
+    },
+    {
+      "corpus": "diagnostic",
+      "name": "real-unbound-declarations.xlsx",
+      "original": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\001b09d618a9210f1c57e074ab0c9285753f0d20f79ec1a61c4970087d34da9e.xlsx",
+      "sheetshrink": "G:\\deltasieve-work\\post-icde2027\\all-corpus-font-usage-v55-shadow-20261201\\enron\\optimized\\001b09d618a9210f1c57e074ab0c9285753f0d20f79ec1a61c4970087d34da9e.xlsx",
+      "original_sha256": "aa60cd3d12354d01e51ea376de241c82356bcb5c647ab25b2de78e7386cc7d03",
+      "sheetshrink_sha256": "554c8846b42fae556822fd4b9ace82c9da01c6fc89ee37fca189bd5fec217fb4",
+      "queue_index": 998472,
+      "diagnostic_only": true,
+      "expectations": {
+        "real_declaration_record": {
+          "corpus": "enron",
+          "name": "001b09d618a9210f1c57e074ab0c9285753f0d20f79ec1a61c4970087d34da9e.xlsx",
+          "original_sha256": "aa60cd3d12354d01e51ea376de241c82356bcb5c647ab25b2de78e7386cc7d03",
+          "candidate_sha256": "554c8846b42fae556822fd4b9ace82c9da01c6fc89ee37fca189bd5fec217fb4",
+          "declaration_names": [
+            "Daily Macro",
+            "Monthly Macro"
+          ],
+          "status": "paired_native_empty_veryhidden_declarations_verified",
+          "source_audit": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\native-sheet-declaration-controls4-normalized-audit-20261202.json",
+          "source_audit_sha256": "fe96de863999f7dcfb759f265156cd7497ff82af054be48cd7a193db82cab7c2",
+          "full_rebuild": false,
+          "paired_pixels": false,
+          "researcher_reviewed": false
+        }
+      },
+      "diagnostic_scope": "Native inventory feature qualification, not corpus coverage or researcher review."
+    },
+    {
+      "corpus": "diagnostic",
+      "name": "painted-blank.xlsx",
+      "original": "G:\\deltasieve-work\\post-icde2027\\blank-row-style-representative-fixtures-20261202\\painted-blank\\original.xlsx",
+      "sheetshrink": "G:\\deltasieve-work\\post-icde2027\\blank-row-style-representative-fixtures-20261202\\painted-blank\\removed-A1.xlsx",
+      "original_sha256": "c6de65dcd28beebac1f2a42fbc5e0095c28f57ef149a5be9b4c2d55bf7c5ee28",
+      "sheetshrink_sha256": "a624328f547093d62311ebc406b7417a5dd8c0adf27522ea00cbc71a1c5f96b7",
+      "queue_index": 998473,
+      "diagnostic_only": true,
+      "expectations": {
+        "expected_pixel_finding": true
+      },
+      "diagnostic_scope": "Native inventory feature qualification, not corpus coverage or researcher review."
+    },
+    {
+      "corpus": "diagnostic",
+      "name": "centered-overflow-retry.xlsx",
+      "original": "G:\\deltasieve-work\\post-icde2027\\blank-row-style-overflow-fixtures-20261202\\centered-blank-auto\\original.xlsx",
+      "sheetshrink": "G:\\deltasieve-work\\post-icde2027\\blank-row-style-overflow-fixtures-20261202\\centered-blank-auto\\removed-B1.xlsx",
+      "original_sha256": "f3395d683e7fab9b9fb62974fa41d042077ba61969663ab0949dfaa0e10db1d6",
+      "sheetshrink_sha256": "7cb5f0a44fc3be78c871c1eca9373b8b29dcbbe8ff2f93ea6d8e1944ad3be95f",
+      "queue_index": 998474,
+      "diagnostic_only": true,
+      "expectations": {
+        "prior_failure": "capture_idle_timeout; no qualified result from the prior attempt"
+      },
+      "diagnostic_scope": "Native inventory feature qualification, not corpus coverage or researcher review."
+    }
+  ],
+  "runner_sha256": "ef2d605306aec34e05aec3dbf105bc37e9f2f3b31b4ce129a94aa90fb50f3555",
+  "manifest_sha256": "08b66c19cbfe686467846786f82805943bbcd2092ffb21f36f9681e7ccd80490",
+  "scope": "Exact fixture XML and native expectations frozen; outcomes remain unobserved."
+}
