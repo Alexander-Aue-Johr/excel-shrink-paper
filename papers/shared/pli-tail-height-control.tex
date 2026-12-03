@@ -1,0 +1,30 @@
+\paragraph{Empty tail heights.}
+Data.gov workbook \texttt{plibuildingpermits}\allowbreak
+\texttt{august2018\_}\allowbreak\texttt{91650b1633cf.xlsx},
+worksheet \emph{PLI\_Public Website Monthly Summ}, exposed an early-pruning
+failure. Empty row 1190 has a fixed height of 22.5 points; the sheet default
+is 15 points, and the column style supplies thin borders. Removing the row
+changed its native measured height to 15 points and shifted the captured
+table borders. The relevant XML difference is:
+\begin{quote}\small\ttfamily
+\textcolor{red!70!black}{\detokenize{- <row r="1190" ht="22.5" customHeight="1" .../>}}\\
+\textcolor{green!40!black}{\detokenize{+ <row r="1190" ht="22.5" customHeight="1" .../>}}
+\end{quote}
+The first line denotes the earlier deletion; the second restores the original
+header. The unchanged descent extension is abbreviated.
+The output-stage height guard was insufficient because range selection had
+already discarded the cell-free suffix. The correction retains height-bearing
+visible tail rows during range selection whenever effective column borders
+make their geometry relevant. Borderless height-only tails remain subject to
+the existing rules.
+
+DeltaSieve planned the affected range, measured the height discrepancy and
+reported differing pixels; identifying the producer's premature pruning
+required follow-up source inspection. The corrected producer output is
+byte-identical to this original. Independently restoring just the missing row
+also reproduces all original ZIP-part payloads. Both closed native control
+workflows reported no differences; identity-equivalent controls required no
+new pixel captures. These results establish this concrete repair, not completed
+corpus revalidation or researcher review. Checksums, native receipts and the
+earlier retained images are recorded in the local evidence packet
+\texttt{pli-tail-height} (2026-12-03).

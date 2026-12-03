@@ -1,0 +1,71 @@
+{
+  "at": 1796320158.5042927,
+  "status": "actual_output_and_one_row_restoration_qualified",
+  "results": [
+    {
+      "role": "actual_corrected_producer",
+      "receipt": "V:\\deltasieve-work\\post-icde2027\\production-v94-worker2-batch0026-next2-20261203\\case-039174\\receipt.json",
+      "receipt_sha256": "22695a42e5d66108c8ebd866c24df2e3cfa39b3602e6c6595a93d90b7ede9139",
+      "report": "V:\\deltasieve-work\\post-icde2027\\production-v94-worker2-batch0026-next2-20261203\\case-039174\\retained\\report.json",
+      "report_sha256": "186fd3e05122146fa6fd8a2158995d6d92bbc1df597c0c6840d932ac85f25b6b",
+      "status": "completed_no_differences",
+      "capture_counts": {
+        "OR:charts": 0
+      },
+      "input_identity": {
+        "bytes": 125410,
+        "sha256": "91650b1633cfe4c8e3b90acf7e3aafcd1db1d22f682436636c6c19a329f04c22",
+        "status": "identical"
+      },
+      "all_zip_payloads_equal_to_original": true,
+      "native_job": {
+        "peak_job_committed_bytes": 951017472,
+        "peak_process_committed_bytes": 470409216,
+        "cpu_user_seconds": 8.75,
+        "cpu_kernel_seconds": 5.640625,
+        "active_processes": 0
+      },
+      "retention_job": {
+        "peak_job_committed_bytes": 3067904,
+        "peak_process_committed_bytes": 1798144,
+        "cpu_user_seconds": 0.0,
+        "cpu_kernel_seconds": 0.015625,
+        "active_processes": 0
+      }
+    },
+    {
+      "role": "one_row_restoration_control",
+      "receipt": "V:\\deltasieve-work\\post-icde2027\\production-v94-worker2-batch0026-next2-20261203\\case-049174\\receipt.json",
+      "receipt_sha256": "8d9590e7aa80bba6806ed3ff92d877119e1a08667154b993c40fcca42441d992",
+      "report": "V:\\deltasieve-work\\post-icde2027\\production-v94-worker2-batch0026-next2-20261203\\case-049174\\retained\\report.json",
+      "report_sha256": "01bf61c677cc90af5922de190813efabc2ba0b4f2623de36a35b335cbb0991ee",
+      "status": "completed_no_differences",
+      "capture_counts": {
+        "OR:charts": 0,
+        "SDR:charts": 0
+      },
+      "input_identity": {
+        "status": "different"
+      },
+      "all_zip_payloads_equal_to_original": true,
+      "native_job": {
+        "peak_job_committed_bytes": 1580859392,
+        "peak_process_committed_bytes": 468865024,
+        "cpu_user_seconds": 17.0,
+        "cpu_kernel_seconds": 10.984375,
+        "active_processes": 0
+      },
+      "retention_job": {
+        "peak_job_committed_bytes": 3088384,
+        "peak_process_committed_bytes": 1830912,
+        "cpu_user_seconds": 0.0,
+        "cpu_kernel_seconds": 0.015625,
+        "active_processes": 0
+      }
+    }
+  ],
+  "source_investigation_sha256": "394c7418ae3ab4b57962aa19fbb1847f16ee8cd504c4f93570c594f708dff4fc",
+  "producer_build_sha256": "a2b24e49f94b0270cff42371c2d0b07a40c6f3343c310d38bc1e3239d2d3f294",
+  "scope": "Earlier native comparison observed the22.5to15point change and differing table borders. Corrected output is byte-identical to original. Independent restoration has identical ZIP payloads to original. Both closed native workflows report no differences; no new pixel captures or live height checks were requested for these identity-equivalent controls. This does not complete corpus regeneration, general visual equivalence or human review.",
+  "researcher_reviewed": false
+}
