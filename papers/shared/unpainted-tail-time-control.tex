@@ -16,3 +16,24 @@ does not justify a general rule preserving all nondefault empty tail heights.
 The original findings and native measurements remain retained, and this
 controlled attribution is distinct from researcher review or an automatic
 explanation of arbitrary volatile-formula findings~\cite{unpaintedtailtimecontrol}.
+
+\paragraph{Colored background continuation}
+In Data.gov workbook \texttt{2017\_usitc\_fevs\_}\allowbreak
+\texttt{results\_report\_}\allowbreak\texttt{1980d2b83481.xlsx},
+\emph{DASHBOARD\_TRENDING} inherits a gray background across all columns.
+Removing empty rows 127--130, whose cell formats include Calibri 11 alongside
+Arial 10, reduced their native heights from 15 to 12.75 points.
+The resulting 384 worksheet findings reference only five distinct image pairs.
+Every shared pixel matches, and the extra scanlines repeat the last shared
+scanline. This observation alone cannot distinguish an infinite background
+from a finite painted edge and therefore does not justify ignoring colored
+margins.
+
+Restoring only the original row headers did not resolve the findings: Excel
+removed those headers again. Restoring the four complete empty rows, including
+their cell formats, yielded no differences in a regular targeted comparison
+with six worksheet regions and six charts. Only one of these regions belongs
+to the trending sheet; this is not a repetition of all 384 original regions.
+The controls establish a cell-format-dependent empty-row geometry effect, not a new
+capture-exclusion rule. Unqualified dropdown, VML, and compatibility metadata
+still retain their conservative fallback~\cite{coloredbgtailcontrol}.
