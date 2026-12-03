@@ -1,0 +1,130 @@
+{
+  "at": 1796288492.1606817,
+  "status": "actual_corrected_producer_native_workflow_passed",
+  "causal_control_sha256": "c98579ab66170aefb244dec1271e8017070c91d0d4fc899a1eba671ab30dcf3f",
+  "producer_output_proof_sha256": "c789a2af37b19963313a2d8cb95011d6845eb9dd83e3c5fbfd5d2a5a14a1fd2f",
+  "result": {
+    "label": "actual-producer-output",
+    "original_sha256": "292e08cd3f07fad79410bcf1facf3f60798622e5c7d636635ba7bbf6001cca10",
+    "candidate_sha256": "f17f92208eda9feba273643363db94bfc4aae29dea02be78883c3e467d8e858a",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-atlas-diagnostic-display-v88-20261203\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-atlas-diagnostic-display-v88-20261203\\deltasieve.exe",
+        "-Original",
+        "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\43eba125bb7b3ee4dd8f65467f886256f25bb86b1bf5a49f19f21bb63d44a2ad.xlsx",
+        "-Default",
+        "D:\\DSV2\\hidden-row-actual-producer-845-20261203\\optimized\\43eba125bb7b3ee4dd8f65467f886256f25bb86b1bf5a49f19f21bb63d44a2ad.xlsx",
+        "-Output",
+        "D:\\DSV2\\contacts-actual-producer-native-899-20261203\\actual-producer-output\\comparison",
+        "-ObservatoryGroup",
+        "D:\\DSV2\\contacts-actual-producer-native-899-20261203\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796288466.1042593,
+      "finished": 1796288490.123266,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1975525376,
+        "peak_process_committed_bytes": 462409728,
+        "cpu_user_seconds": 26.53125,
+        "cpu_kernel_seconds": 13.0,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-atlas-diagnostic-display-v88-20261203\\deltasieve.exe",
+        "retain-comparison",
+        "D:\\DSV2\\contacts-actual-producer-native-899-20261203\\actual-producer-output\\comparison",
+        "D:\\DSV2\\contacts-actual-producer-native-899-20261203\\actual-producer-output\\retained"
+      ],
+      "started": 1796288490.126767,
+      "finished": 1796288492.145818,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 394272768,
+        "peak_process_committed_bytes": 393011200,
+        "cpu_user_seconds": 0.953125,
+        "cpu_kernel_seconds": 0.15625,
+        "active_processes": 0
+      }
+    },
+    "elapsed_native_and_retention_seconds": 26.056021213531494,
+    "report": "D:\\DSV2\\contacts-actual-producer-native-899-20261203\\actual-producer-output\\retained\\report.json",
+    "report_sha256": "016efd320f29255ce39d2287c4b32d43bb1fa2893c7ae430b43d8382062528e4",
+    "different_regions": 0,
+    "captures_per_side": 6,
+    "content_coverage": [
+      {
+        "background_tail_sampling": false,
+        "bounded_active_filter": false,
+        "cf_blank_tail_excluded": false,
+        "clipped_to_content": 0,
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 1048576,
+          "left": 1,
+          "right": 16384,
+          "top": 1
+        },
+        "custom_properties_background_qualified": false,
+        "inactive_empty_data_consolidation": false,
+        "inactive_list_validation_extensions": false,
+        "inactive_standard_list_validations": false,
+        "inactive_stored_views": false,
+        "reason": "outside-content-envelope",
+        "redundant_inherited_rows": false,
+        "requested_candidates": 12069,
+        "selected_capture_regions": 2,
+        "selected_grid_tiles": 18,
+        "sheet": "Contacts",
+        "skipped_outside_content": 0,
+        "solid_empty_row_tail_excluded": false,
+        "unpainted_blank_row_tail_excluded": false,
+        "width_only_column_tail_excluded": false
+      },
+      {
+        "background_tail_sampling": false,
+        "bounded_active_filter": false,
+        "cf_blank_tail_excluded": false,
+        "clipped_to_content": 0,
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 1048576,
+          "left": 1,
+          "right": 16384,
+          "top": 1
+        },
+        "custom_properties_background_qualified": false,
+        "inactive_empty_data_consolidation": false,
+        "inactive_list_validation_extensions": false,
+        "inactive_standard_list_validations": false,
+        "inactive_stored_views": false,
+        "reason": "outside-content-envelope",
+        "redundant_inherited_rows": false,
+        "requested_candidates": 58628,
+        "selected_capture_regions": 4,
+        "selected_grid_tiles": 57,
+        "sheet": "Detail Pipeline",
+        "skipped_outside_content": 0,
+        "solid_empty_row_tail_excluded": false,
+        "unpainted_blank_row_tail_excluded": false,
+        "width_only_column_tail_excluded": false
+      }
+    ],
+    "timings_ms": {
+      "capture_selection_and_transport": 2355,
+      "image_comparisons": 271
+    }
+  },
+  "scope": "One actual corrected producer output against unchanged original, including native geometry and whatever captures the qualified planner requires. Not whole corpus regeneration, researcher review or48hclaim."
+}

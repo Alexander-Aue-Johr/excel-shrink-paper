@@ -1,0 +1,255 @@
+{
+  "at": 1796288465.9266,
+  "status": "actual_hidden_row_restoration_native_control_passed",
+  "fixture_sha256": "3fa4ee79e3dda394efc01d006af5f51b0492fdd26197d2dbd252b477eb3e6c4f",
+  "runtime_manifest_sha256": "0365a4d4bf40f8b8687c4f52d62f1b305f6690acfda9b260c7892ef881e44301",
+  "results": [
+    {
+      "label": "candidate-repacked",
+      "original_sha256": "292e08cd3f07fad79410bcf1facf3f60798622e5c7d636635ba7bbf6001cca10",
+      "candidate_sha256": "855822a2b57f4c36cb2220d8ca18b46d2d9b4e916f4b54a530e1f2d80ec2e508",
+      "native": {
+        "command": [
+          "powershell.exe",
+          "-STA",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "D:\\DSV2\\runtime-atlas-diagnostic-display-v88-20261203\\office-capture\\run-targeted-comparison.ps1",
+          "-Binary",
+          "D:\\DSV2\\runtime-atlas-diagnostic-display-v88-20261203\\deltasieve.exe",
+          "-Original",
+          "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\43eba125bb7b3ee4dd8f65467f886256f25bb86b1bf5a49f19f21bb63d44a2ad.xlsx",
+          "-Default",
+          "D:\\DSV2\\contacts-hidden-row-counterfactual-834-20261203\\candidate-repacked-control.xlsx",
+          "-Output",
+          "D:\\DSV2\\contacts-hidden-row-native-898-20261203\\candidate-repacked\\comparison",
+          "-ObservatoryGroup",
+          "D:\\DSV2\\contacts-hidden-row-native-898-20261203\\observatory",
+          "-OperationTimeoutSeconds",
+          "180",
+          "-CaptureIdleTimeoutSeconds",
+          "600"
+        ],
+        "started": 1796288305.7801294,
+        "finished": 1796288437.8394182,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 2049925120,
+          "peak_process_committed_bytes": 491192320,
+          "cpu_user_seconds": 135.765625,
+          "cpu_kernel_seconds": 80.234375,
+          "active_processes": 0
+        }
+      },
+      "retention": {
+        "command": [
+          "D:\\DSV2\\runtime-atlas-diagnostic-display-v88-20261203\\deltasieve.exe",
+          "retain-comparison",
+          "D:\\DSV2\\contacts-hidden-row-native-898-20261203\\candidate-repacked\\comparison",
+          "D:\\DSV2\\contacts-hidden-row-native-898-20261203\\candidate-repacked\\retained"
+        ],
+        "started": 1796288437.840293,
+        "finished": 1796288439.8458781,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 335478784,
+          "peak_process_committed_bytes": 334209024,
+          "cpu_user_seconds": 1.3125,
+          "cpu_kernel_seconds": 0.296875,
+          "active_processes": 0
+        }
+      },
+      "elapsed_native_and_retention_seconds": 134.08472156524658,
+      "report": "D:\\DSV2\\contacts-hidden-row-native-898-20261203\\candidate-repacked\\retained\\report.json",
+      "report_sha256": "276d31688dbcfe1bae785fd5dfb416c49a29dd272a64f797835dc32048c95947",
+      "different_regions": 2,
+      "captures_per_side": 263,
+      "content_coverage": [
+        {
+          "background_tail_sampling": false,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 0,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 1048576,
+            "left": 1,
+            "right": 16384,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 12081,
+          "selected_capture_regions": 259,
+          "selected_grid_tiles": 2064,
+          "sheet": "Contacts",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        },
+        {
+          "background_tail_sampling": false,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 0,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 1048576,
+            "left": 1,
+            "right": 16384,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 58628,
+          "selected_capture_regions": 4,
+          "selected_grid_tiles": 57,
+          "sheet": "Detail Pipeline",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        }
+      ],
+      "timings_ms": {
+        "capture_selection_and_transport": 109052,
+        "image_comparisons": 569
+      }
+    },
+    {
+      "label": "candidate-hidden-rows-restored",
+      "original_sha256": "292e08cd3f07fad79410bcf1facf3f60798622e5c7d636635ba7bbf6001cca10",
+      "candidate_sha256": "f9e607c2221cc837fbbc91a4ebd1db16a2a17b9ec6600cb82a64fb8a5aa4bf1e",
+      "native": {
+        "command": [
+          "powershell.exe",
+          "-STA",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "D:\\DSV2\\runtime-atlas-diagnostic-display-v88-20261203\\office-capture\\run-targeted-comparison.ps1",
+          "-Binary",
+          "D:\\DSV2\\runtime-atlas-diagnostic-display-v88-20261203\\deltasieve.exe",
+          "-Original",
+          "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\43eba125bb7b3ee4dd8f65467f886256f25bb86b1bf5a49f19f21bb63d44a2ad.xlsx",
+          "-Default",
+          "D:\\DSV2\\contacts-hidden-row-counterfactual-834-20261203\\candidate-hidden-rows-restored.xlsx",
+          "-Output",
+          "D:\\DSV2\\contacts-hidden-row-native-898-20261203\\candidate-hidden-rows-restored\\comparison",
+          "-ObservatoryGroup",
+          "D:\\DSV2\\contacts-hidden-row-native-898-20261203\\observatory",
+          "-OperationTimeoutSeconds",
+          "180",
+          "-CaptureIdleTimeoutSeconds",
+          "600"
+        ],
+        "started": 1796288439.8846948,
+        "finished": 1796288463.9030569,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 1965723648,
+          "peak_process_committed_bytes": 462024704,
+          "cpu_user_seconds": 25.875,
+          "cpu_kernel_seconds": 14.625,
+          "active_processes": 0
+        }
+      },
+      "retention": {
+        "command": [
+          "D:\\DSV2\\runtime-atlas-diagnostic-display-v88-20261203\\deltasieve.exe",
+          "retain-comparison",
+          "D:\\DSV2\\contacts-hidden-row-native-898-20261203\\candidate-hidden-rows-restored\\comparison",
+          "D:\\DSV2\\contacts-hidden-row-native-898-20261203\\candidate-hidden-rows-restored\\retained"
+        ],
+        "started": 1796288463.9039192,
+        "finished": 1796288465.9100347,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 394858496,
+          "peak_process_committed_bytes": 393605120,
+          "cpu_user_seconds": 1.03125,
+          "cpu_kernel_seconds": 0.125,
+          "active_processes": 0
+        }
+      },
+      "elapsed_native_and_retention_seconds": 26.039066314697266,
+      "report": "D:\\DSV2\\contacts-hidden-row-native-898-20261203\\candidate-hidden-rows-restored\\retained\\report.json",
+      "report_sha256": "eaa8fa14b42544c8769dba01815adf69c4565bd809a36b67f6cc43909e5ce001",
+      "different_regions": 0,
+      "captures_per_side": 6,
+      "content_coverage": [
+        {
+          "background_tail_sampling": false,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 0,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 1048576,
+            "left": 1,
+            "right": 16384,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 12069,
+          "selected_capture_regions": 2,
+          "selected_grid_tiles": 18,
+          "sheet": "Contacts",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        },
+        {
+          "background_tail_sampling": false,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 0,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 1048576,
+            "left": 1,
+            "right": 16384,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 58628,
+          "selected_capture_regions": 4,
+          "selected_grid_tiles": 57,
+          "sheet": "Detail Pipeline",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        }
+      ],
+      "timings_ms": {
+        "capture_selection_and_transport": 2170,
+        "image_comparisons": 262
+      }
+    }
+  ],
+  "scope": "One actualcase counterfactual and repackedcontrol; correctedproduceroutput and corpusregeneration still required. No researcher review or global claim."
+}

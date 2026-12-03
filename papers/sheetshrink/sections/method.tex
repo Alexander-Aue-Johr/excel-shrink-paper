@@ -273,10 +273,12 @@ With \texttt{sheetFormatPr zeroHeight="1"}, an unstored row is hidden;
 a stored row without an enabled \texttt{hidden} attribute is a visible
 exception~\cite{defaultrowvisibilitysdk}. Empty row headers therefore cannot
 always be treated as redundant layout tails. SheetShrink preserves headers
-through the last explicit visible exception while continuing to clean their
-cell payloads. An explicitly hidden tail does not extend this boundary.
+through the last explicit visibility exception while continuing to clean their
+cell payloads. Under a hidden default, an explicitly hidden tail does not
+extend this boundary; under a visible default, an explicitly hidden row does.
 The rule applies to both final trimming passes, including parallel row cleanup.
-Ordinary false or absent defaults keep their existing cleanup behavior.
+The guard therefore compares each stored row's visibility with the worksheet
+default, rather than qualifying only hidden-by-default worksheets.
 
 This requirement was exposed by Data.gov's Crop Residue supplementary workbook,
 sheet \texttt{IN\_Rice}, row 176. Removing its empty header reduced the native
@@ -298,6 +300,7 @@ producer. These checks do not replace the required native repetitions of
 changed outputs~\cite{producerrevisionaudits}.
 Figure~\ref{fig:default-row-visibility} shows the row-presence dependency.
 \input{../shared/figures/default-row-visibility}
+\input{../shared/figures/contacts-hidden-row-control}
 
 \subsection{Parallel work and output ownership}
 Figures~\ref{fig:hierarchical-scheduling} and~\ref{fig:schedule-execution}

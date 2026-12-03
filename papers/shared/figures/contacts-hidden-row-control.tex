@@ -1,0 +1,43 @@
+\paragraph{Hidden exceptions under a visible default.}
+Two Enron workbook variants expose the converse case on \emph{Contacts}:
+84 empty hidden rows after the last payload row, 1126, were removed.
+The affected spans are 1127--1148, 1158--1197 and 1199--1220.
+Native measurement changed their height from zero to 12.75 points.
+This is a genuine layout regression, not chart-rendering noise: the earlier
+candidate's two differing captures contained additional white/yellow background
+below an otherwise identical common rectangle. The schematic XML distinction is
+\begin{quote}\small\ttfamily
+Original/corrected: \detokenize{<row r="1127" hidden="1" .../>}\\
+Earlier candidate: row header absent (visible sheet default).
+\end{quote}
+Restoring only these 84 original empty row records in a controlled candidate
+removed the two findings: the repacked control used 263 captures per side;
+the restoration used six and had no detected difference. Independently generated
+outputs from the corrected producer completed with six and seven captures per
+side, respectively, and no detected differences or Contacts height mismatches.
+The changed capture denominators reflect the removed layout discrepancy;
+these controls do not establish exhaustive whole-grid equality or completed
+corpus revalidation. The two workbook identities and native controls are retained
+in the local evidence records \texttt{898}, \texttt{899} and \texttt{900}
+dated 2026-12-03. No researcher review is inferred from these automated controls.
+
+\begin{figure}[t]
+\centering
+\begin{minipage}[t]{0.47\linewidth}
+\centering\small Original\\[2pt]
+\fbox{\includegraphics[width=0.94\linewidth]{../shared/evidence/contacts-hidden-row/images/native-original.png}}\\
+\small 2,851 $\times$ 1,246 pixels
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}
+\centering\small Earlier SheetShrink output\\[2pt]
+\fbox{\includegraphics[width=0.94\linewidth]{../shared/evidence/contacts-hidden-row/images/native-earlier-candidate.png}}\\
+\small 2,851 $\times$ 2,674 pixels
+\end{minipage}
+\caption{Native Contacts capture A1025:AF1280 at a common horizontal scale.
+Removing hidden empty row headers expands the captured rectangle by 1,428
+pixel rows. The common rectangle is RGBA-identical; the added area continues
+the white/yellow background. Borders and labels belong to this figure, not the
+native captures. Restoring the headers and independently regenerating corrected
+outputs cleared the findings in the separate controls described above.}
+\label{fig:contacts-hidden-row-control}
+\end{figure}
