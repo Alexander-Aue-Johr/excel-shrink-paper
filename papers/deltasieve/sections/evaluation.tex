@@ -1103,6 +1103,24 @@ changing a cell value, and changing a wide column so that the capture width fell
 from 2,965 to 2,901 pixels. These concrete compatibility checks do not establish
 corpus-wide equivalence~\cite{storedcolumnwidths}.
 
+\paragraph{Bounded lossless packaging}
+A local development experiment compares serial retention with two-image
+preparation using PNGs derived without pixel changes from 16 selected, largest
+verified-equal native captures of \emph{Table S9 -- Spearman correlation}, plus
+two real differing chart observations. Four commands in serial--parallel--
+parallel--serial order produced identical report and manifest bytes, including
+all encoded image identities; all owned jobs closed. Mean command time fell
+from 6.57 to 3.31 seconds (1.98$\times$ for this sample), while peak job commit
+increased from approximately 314 to 625\,MiB. Seven focused tests also passed,
+including serial-byte/reference parity, protected differences, transparent
+pixels, PNG fallback and failure without a completion manifest. One optional
+image diagnostic was ignored and is not included in that count. The first
+serial measurement was preserved after correcting an optional-field check in
+the benchmark verifier; no timed command was repeated. Concurrent production
+work and OS caches remain possible influences. This is a small retention
+benchmark, not a corpus-throughput or native-capture speedup; inherited native,
+browser and production-admission checks remain separate~\cite{boundedretention}.
+
 \subsection{Evaluation limits}
 Bounded controls, stress cases and partial campaigns do not establish population
 recall, corpus-wide equivalence or matched end-to-end speedup. Broader independent

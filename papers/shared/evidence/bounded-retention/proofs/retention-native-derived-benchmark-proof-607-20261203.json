@@ -1,0 +1,115 @@
+{
+  "at": 1796269489.7220201,
+  "status": "native_derived_retention_abba_closed",
+  "derived_input_proof": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\retention-native-derived-input-proof-605-20261203.json",
+  "derived_input_proof_sha256": "06408746cbcff601ef8ce2a754c0b195faa33ae1c378701a408bffcb9e4bd655",
+  "runtimes": {
+    "83": {
+      "path": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\runtime-stored-print-metadata-v83-20261203.json",
+      "sha256": "f70c71202af2aba49f8ac50cc4fb1af377b87176f7903971b6992a81a0131123",
+      "binary": "D:\\DSV2\\runtime-stored-print-metadata-v83-20261203\\deltasieve.exe",
+      "binary_sha256": "bb44ecb7cceeb16d4221682e22db90fa65235b8aa63fc50bf62060e69d1bbb1e"
+    },
+    "85": {
+      "path": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\runtime-bounded-retention-v85-20261203.json",
+      "sha256": "eb7c205a1ae216ae3ab4b83d7f0ea807dca12fa25f07490e0dbcce440d0322ca",
+      "binary": "D:\\DSV2\\runtime-bounded-retention-v85-20261203\\deltasieve.exe",
+      "binary_sha256": "913e5b1531edd054c7ae87b70d32ad433eb1b9744f014d06e69e4671746ba17b"
+    }
+  },
+  "results": [
+    {
+      "command": [
+        "D:\\DSV2\\runtime-stored-print-metadata-v83-20261203\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\retention-native-derived-inputs-605-20261203",
+        "G:\\deltasieve-work\\post-icde2027\\retention-native-derived-benchmark-606-20261203\\serial-first"
+      ],
+      "started": 1796269448.1747756,
+      "finished": 1796269454.6950274,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 329089024,
+        "peak_process_committed_bytes": 327819264,
+        "cpu_user_seconds": 5.09375,
+        "cpu_kernel_seconds": 0.65625,
+        "active_processes": 0
+      },
+      "label": "serial-first",
+      "runtime": "83",
+      "seconds": 6.520251750946045,
+      "bundle_identical_to_first": true
+    },
+    {
+      "command": [
+        "D:\\DSV2\\runtime-bounded-retention-v85-20261203\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\retention-native-derived-inputs-605-20261203",
+        "G:\\deltasieve-work\\post-icde2027\\retention-native-derived-benchmark-606-20261203\\parallel-first"
+      ],
+      "started": 1796269476.2526562,
+      "finished": 1796269479.8450298,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 655798272,
+        "peak_process_committed_bytes": 654520320,
+        "cpu_user_seconds": 4.984375,
+        "cpu_kernel_seconds": 0.546875,
+        "active_processes": 0
+      },
+      "label": "parallel-first",
+      "runtime": "85",
+      "seconds": 3.5923736095428467,
+      "bundle_identical_to_first": true
+    },
+    {
+      "command": [
+        "D:\\DSV2\\runtime-bounded-retention-v85-20261203\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\retention-native-derived-inputs-605-20261203",
+        "G:\\deltasieve-work\\post-icde2027\\retention-native-derived-benchmark-606-20261203\\parallel-second"
+      ],
+      "started": 1796269479.8746507,
+      "finished": 1796269482.9106314,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 655503360,
+        "peak_process_committed_bytes": 654241792,
+        "cpu_user_seconds": 4.765625,
+        "cpu_kernel_seconds": 0.71875,
+        "active_processes": 0
+      },
+      "label": "parallel-second",
+      "runtime": "85",
+      "seconds": 3.035980701446533,
+      "bundle_identical_to_first": true
+    },
+    {
+      "command": [
+        "D:\\DSV2\\runtime-stored-print-metadata-v83-20261203\\deltasieve.exe",
+        "retain-comparison",
+        "G:\\deltasieve-work\\post-icde2027\\retention-native-derived-inputs-605-20261203",
+        "G:\\deltasieve-work\\post-icde2027\\retention-native-derived-benchmark-606-20261203\\serial-second"
+      ],
+      "started": 1796269482.946386,
+      "finished": 1796269489.563937,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 329052160,
+        "peak_process_committed_bytes": 327786496,
+        "cpu_user_seconds": 4.859375,
+        "cpu_kernel_seconds": 0.765625,
+        "active_processes": 0
+      },
+      "label": "serial-second",
+      "runtime": "83",
+      "seconds": 6.617550849914551,
+      "bundle_identical_to_first": true
+    }
+  ],
+  "serial_mean_seconds": 6.568901300430298,
+  "parallel_mean_seconds": 3.31417715549469,
+  "observed_ratio_serial_over_parallel": 1.9820610040532949,
+  "resume_note": "First closed serial execution preserved. Initial606 verifier assumed a nonempty artifacts field; empty artifacts are omitted by the manifest schema. Corrected verifier resumes without rerunning that execution.",
+  "scope": "16largest equal native-derived PNGs and2actual differing chart captures. All4manifests identical and owned jobs closed. Local retention sample only, not a new native workbook comparison, corpus throughput claim or runtime admission. Concurrent production and OS-cache effects remain possible."
+}

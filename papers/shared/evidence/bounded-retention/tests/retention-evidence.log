@@ -1,0 +1,43 @@
+   Compiling corpus-runner v0.1.0 (G:\deltasieve-work\post-icde2027\retention-parallel-source-599-20261203\source\crates\corpus-runner)
+   Compiling excel-shrink-core v0.1.0 (G:\deltasieve-work\post-icde2027\retention-parallel-source-599-20261203\source\excel-shrink-core)
+   Compiling excel-automation v0.1.0 (G:\deltasieve-work\post-icde2027\retention-parallel-source-599-20261203\source\crates\excel-automation)
+   Compiling deltasieve-engine v0.1.0 (G:\deltasieve-work\post-icde2027\retention-parallel-source-599-20261203\source\crates\deltasieve-engine)
+   Compiling excel-shrink-cli v0.1.0 (G:\deltasieve-work\post-icde2027\retention-parallel-source-599-20261203\source\excel-shrink-cli)
+warning: variant `SkippedNoRebuild` is never constructed
+  --> excel-shrink-cli\src\regression\targeted_comparison\execution_plan.rs:70:5
+   |
+67 | pub(super) enum StateDecision {
+   |                 ------------- variant in this enum
+...
+70 |     SkippedNoRebuild { source: LaneId },
+   |     ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: variant `KeepInactiveProtectionCellsInDataRange` is never constructed
+   --> excel-shrink-cli\src\visual_profile.rs:297:5
+    |
+291 | pub enum VisualProfile {
+    |          ------------- variant in this enum
+...
+297 |     KeepInactiveProtectionCellsInDataRange,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `VisualProfile` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+
+warning: `excel-shrink-cli` (lib test) generated 2 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 28s
+     Running unittests src\main.rs (V:/excel-shrink-paper/external/excel-shrink-rust/target\debug\deps\excel_shrink_cli-32351110eef196a0.exe)
+
+running 8 tests
+test validation_report::evidence::compression_tests::retained_equal_capture_storage_encoding_preserves_all_pixels ... ignored, Requires EQUAL_CAPTURE_DIAG_IMAGE retained equal capture
+test validation_report::evidence::compression_tests::an_image_shared_with_a_difference_is_protected ... ok
+test validation_report::evidence::compression_tests::failed_batch_never_publishes_a_completion_manifest ... ok
+test validation_report::evidence::compression_tests::lossless_capture_encoding_preserves_transparent_pixels_and_large_dimensions ... ok
+test validation_report::evidence::compression_tests::expanded_context_evidence_survives_retention_without_clearing_raw_difference ... ok
+test validation_report::evidence::compression_tests::batched_retention_matches_serial_bytes_aliases_and_protection ... ok
+test validation_report::evidence::compression_tests::existing_evidence_reencoding_is_lossless_protected_and_idempotent ... ok
+test validation_report::evidence::compression_tests::equal_png_recompression_preserves_pixels_and_protects_differences ... ok
+
+test result: ok. 7 passed; 0 failed; 1 ignored; 0 measured; 1241 filtered out; finished in 0.12s
+

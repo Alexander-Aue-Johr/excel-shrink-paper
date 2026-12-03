@@ -500,6 +500,18 @@ retries of transient access denial; persistent denial remains an infrastructure
 error. This transport handling neither repairs a workbook nor relaxes a native
 comparison~\cite{openingmonitorcontrols}.
 
+\paragraph{Bounded evidence retention}
+Evidence packaging prepares at most two images concurrently, then publishes
+files and reference aliases serially in a deterministic order. Only captures
+already verified equal are eligible for recompression; an image also referenced
+by a differing or unverified observation retains its original encoding.
+Lossless WebP or a smaller PNG fallback is accepted only after checking exact
+decoded RGBA equality. Capture resolution, scientific difference flags and
+coverage are unchanged. Workers never write shared files or the completion
+manifest; that manifest is published only after the report and every referenced
+payload are retained. Failed preparation leaves an incomplete package rather
+than a successful result~\cite{boundedretention}.
+
 Native completion, retained-evidence verification and disposable-scratch cleanup
 are separate outcomes. A filesystem cleanup failure cannot reverse a comparison
 whose inputs, complete bundle and native/retention job exits have been verified.

@@ -1,0 +1,9 @@
+# Bounded lossless retention evidence
+
+This is a local development experiment, not a new native workbook validation or a production admission. The raw input contains PNGs decoded without pixel changes from16largest verified-equal native Spearman captures, plus two real differing chart observations. Proof605 binds the original retained image identities and decoded RGBA identities. Source report/bundle files under native-provenance describe the full historical packages; only selected image payloads are copied here, not those full packages.
+
+Four retention commands used serial83, parallel85, parallel85, serial83. Every output manifest and report and every encoded image identity matched. The first serial command was not rerun: verifier606 initially assumed that the optional empty artifacts map was always serialized; verifier607 resumed the already closed measurement. All receipts, logs and outputs remain preserved. A full first output package and the other three matching report/manifests are included without duplicate payloads.
+
+The seven focused tests cover parity with serial retention, protected differences, transparent pixels, large-dimension PNG fallback, expanded context evidence, idempotent reencoding and failure without a completion manifest. One optional real-image diagnostic was ignored and is not counted as passed. Source snapshots and their dependency lock are provided; operational scripts retain their original local runtime paths and require the established local bounded-runner environment.
+
+The small ABBA sample is not a corpus throughput, native capture or48-hour stability result. The performance candidate inherits an unadmitted reporting diagnostic; native/browser qualification and production admission remain separate. No researcher review is asserted.
