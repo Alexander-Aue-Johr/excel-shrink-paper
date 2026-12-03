@@ -1,0 +1,37 @@
+   Compiling corpus-runner v0.1.0 (G:\deltasieve-work\post-icde2027\background-schema-source-622-20261203\source\crates\corpus-runner)
+   Compiling excel-shrink-core v0.1.0 (G:\deltasieve-work\post-icde2027\background-schema-source-622-20261203\source\excel-shrink-core)
+   Compiling excel-automation v0.1.0 (G:\deltasieve-work\post-icde2027\background-schema-source-622-20261203\source\crates\excel-automation)
+   Compiling deltasieve-engine v0.1.0 (G:\deltasieve-work\post-icde2027\background-schema-source-622-20261203\source\crates\deltasieve-engine)
+   Compiling excel-shrink-cli v0.1.0 (G:\deltasieve-work\post-icde2027\background-schema-source-622-20261203\source\excel-shrink-cli)
+warning: variant `SkippedNoRebuild` is never constructed
+  --> excel-shrink-cli\src\regression\targeted_comparison\execution_plan.rs:70:5
+   |
+67 | pub(super) enum StateDecision {
+   |                 ------------- variant in this enum
+...
+70 |     SkippedNoRebuild { source: LaneId },
+   |     ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: variant `KeepInactiveProtectionCellsInDataRange` is never constructed
+   --> excel-shrink-cli\src\visual_profile.rs:297:5
+    |
+291 | pub enum VisualProfile {
+    |          ------------- variant in this enum
+...
+297 |     KeepInactiveProtectionCellsInDataRange,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `VisualProfile` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+
+warning: `excel-shrink-cli` (lib test) generated 2 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 42s
+     Running unittests src\main.rs (V:/excel-shrink-paper/external/excel-shrink-rust/target\debug\deps\excel_shrink_cli-32351110eef196a0.exe)
+
+running 2 tests
+test regression::targeted_comparison::staged::background_diagnostics::tests::hint_requires_vertical_only_geometry_and_never_classifies_expanded_context ... ok
+test regression::targeted_comparison::staged::background_diagnostics::tests::generated_extent_diagnosis_survives_complete_evidence_packaging ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 1248 filtered out; finished in 0.04s
+

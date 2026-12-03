@@ -1,0 +1,73 @@
+{
+  "at": 1796270517.9673905,
+  "status": "background_schema_cross_stage_tests_completed",
+  "source_stage": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\background-schema-source-stage-622-20261203.json",
+  "source_stage_sha256": "c38112fcfa19d0a30c8fb70415ec48dc561aa19d7a0fbf90e290dd1b6ca50140",
+  "results": [
+    {
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "G:\\deltasieve-work\\post-icde2027\\background-schema-source-622-20261203\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "regression::targeted_comparison::staged::background_diagnostics",
+        "--",
+        "--nocapture"
+      ],
+      "started": 1796270406.7868748,
+      "finished": 1796270515.8641121,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 4373876736,
+        "peak_process_committed_bytes": 4324122624,
+        "cpu_user_seconds": 125.375,
+        "cpu_kernel_seconds": 14.828125,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": [
+        {
+          "pid": 15144,
+          "birth": 1796270508.5811024,
+          "name": "vctip.exe"
+        }
+      ]
+    },
+    {
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "G:\\deltasieve-work\\post-icde2027\\background-schema-source-622-20261203\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "validation_report::evidence::compression_tests",
+        "--",
+        "--nocapture"
+      ],
+      "started": 1796270515.8649704,
+      "finished": 1796270517.871778,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 51449856,
+        "peak_process_committed_bytes": 46841856,
+        "cpu_user_seconds": 0.265625,
+        "cpu_kernel_seconds": 0.359375,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    }
+  ],
+  "scope": "Focused retention tests: serial/batched bytes and aliases, protected differences, transparent pixels, large PNG fallback and failure without completion manifest. Actual large-case benchmark and native/browser qualification remain required."
+}
