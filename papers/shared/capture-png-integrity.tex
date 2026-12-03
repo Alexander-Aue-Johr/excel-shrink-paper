@@ -1,0 +1,26 @@
+\paragraph{Capture integrity and bounded recovery}
+An image header is not sufficient evidence of a complete capture. In Enron
+workbook \texttt{5c5d79b3\ldots}, Office.js repeatedly exported an incomplete PNG
+for \emph{SEP K MDQRATE!A1:O128}: the final IDAT chunk lacked compressed pixel
+data. The validator now checks chunk boundaries, CRCs and the terminal IEND
+before publishing an image receipt; strict pixel decoding remains required.
+It neither repairs missing pixels nor treats a failed image as equality.
+
+A rejected PNG first permits two recaptures of the same range, with unchanged
+measured geometry. If the export remains invalid, the host settles every
+dispatched lane before returning a typed capture failure. The planner then
+repartitions the complete selected union against every live state's native
+geometry, measuring new children again. The per-image budget decreases from
+32 to 8, 2, then 0.5 million estimated pixels. Successful sibling
+receipts remain immutable; retry filenames include their partition identity.
+The single-cell and full-grid guards still apply, and exhaustion remains an
+incomplete comparison rather than an exclusion.
+
+On the actual workbook, automatic recovery reached the 2-million-pixel budget
+and preserved the exact selected-cell union. The final comparison contained
+17 worksheet regions and six chart comparisons, without differences. A separate
+negative control changed numeric literals \texttt{F7} and \texttt{F127} on the
+same worksheet; both distant changes remained detected after recovery. Each
+native comparison plus evidence retention took about 48 seconds on this host.
+These are two controlled observations, not a corpus-wide guarantee or a matched
+throughput benchmark~\cite{capturepngintegritycontrols}.

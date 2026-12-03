@@ -1,0 +1,71 @@
+{
+  "at": 1796291388.3426738,
+  "image": "D:\\DSV2\\recovered-native-20261203\\production-v88-worker1-batch0024-next200-20261203\\case-020671\\comparison\\evidence-OR\\375278694d9d84d0dd1b958633b9d19ac2035b597aed21b0e60b399f28b96d6c.png",
+  "image_sha256": "35c316a9eb21e03234dfb401ed1406f2cbc7ecb77bee05fa85276d2d57b3fbee",
+  "bytes": 262172,
+  "complete_chunks_before_fault": [
+    {
+      "kind": "IHDR",
+      "offset": 8,
+      "length": 13,
+      "crc_equal": true
+    },
+    {
+      "kind": "sRGB",
+      "offset": 33,
+      "length": 1,
+      "crc_equal": true
+    },
+    {
+      "kind": "pHYs",
+      "offset": 46,
+      "length": 9,
+      "crc_equal": true
+    },
+    {
+      "kind": "IDAT",
+      "offset": 67,
+      "length": 65461,
+      "crc_equal": true
+    },
+    {
+      "kind": "IDAT",
+      "offset": 65540,
+      "length": 65524,
+      "crc_equal": true
+    },
+    {
+      "kind": "IDAT",
+      "offset": 131076,
+      "length": 65524,
+      "crc_equal": true
+    },
+    {
+      "kind": "IDAT",
+      "offset": 196612,
+      "length": 65524,
+      "crc_equal": true
+    }
+  ],
+  "first_fault": {
+    "kind": "truncated_chunk",
+    "chunk": "IDAT",
+    "offset": 262148,
+    "declared_payload_bytes": 65524,
+    "available_payload_and_following_bytes": 12
+  },
+  "ends_with_iend_bytes": true,
+  "receipt_sha256": "b7462037e23b05422d1283047a8fff4eaa7e81d2e75d2b92f73f42760511d2f7",
+  "native": {
+    "returncode": 1,
+    "job_counters": {
+      "peak_job_committed_bytes": 2018086912,
+      "peak_process_committed_bytes": 499056640,
+      "cpu_user_seconds": 30.265625,
+      "cpu_kernel_seconds": 21.484375,
+      "active_processes": 0
+    }
+  },
+  "evidence_unchanged": true,
+  "scope": "Malformed PNG is reproducible after native job closure. A nonempty file and IEND suffix do not prove complete chunk structure. Export/transport timing cause not yet proven; no visual verdict or retry qualification."
+}

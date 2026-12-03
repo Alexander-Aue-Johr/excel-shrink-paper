@@ -1,0 +1,166 @@
+{
+  "at": 1796295193.4108636,
+  "status": "frozen_capture_integrity_tests_passed",
+  "source_stage_sha256": "a0d003571c277a86a818ba7a069d71acde96d523ececc1fbdb0a0230647f547a",
+  "results": [
+    {
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "D:\\DSV2\\png-partition-source-1003-20261203\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "regression::targeted_comparison::capture_layout::tests",
+        "--",
+        "--nocapture"
+      ],
+      "started": 1796295092.1892626,
+      "finished": 1796295177.2532115,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 4379684864,
+        "peak_process_committed_bytes": 4333277184,
+        "cpu_user_seconds": 104.546875,
+        "cpu_kernel_seconds": 10.296875,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": [
+        {
+          "pid": 54248,
+          "birth": 1796295169.2854958,
+          "name": "vctip.exe"
+        }
+      ]
+    },
+    {
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.EXE",
+        "--test",
+        "D:\\DSV2\\png-partition-source-1003-20261203\\source\\excel-shrink-cli\\office-capture\\web\\resident-diagnosis.test.js"
+      ],
+      "started": 1796295177.2634122,
+      "finished": 1796295179.2712097,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 51412992,
+        "peak_process_committed_bytes": 27369472,
+        "cpu_user_seconds": 0.046875,
+        "cpu_kernel_seconds": 0.078125,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    },
+    {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\png-partition-tests-1004-20261203\\invalid-png-response.ps1"
+      ],
+      "started": 1796295179.2727997,
+      "finished": 1796295181.2845373,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 90312704,
+        "peak_process_committed_bytes": 89038848,
+        "cpu_user_seconds": 0.203125,
+        "cpu_kernel_seconds": 0.34375,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    },
+    {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\png-partition-tests-1004-20261203\\png-guard.ps1"
+      ],
+      "started": 1796295181.2857687,
+      "finished": 1796295183.2978396,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 77582336,
+        "peak_process_committed_bytes": 74338304,
+        "cpu_user_seconds": 0.25,
+        "cpu_kernel_seconds": 0.171875,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    },
+    {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\png-partition-tests-1004-20261203\\chart-retry.ps1"
+      ],
+      "started": 1796295183.2990203,
+      "finished": 1796295187.3115656,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 90128384,
+        "peak_process_committed_bytes": 88870912,
+        "cpu_user_seconds": 0.28125,
+        "cpu_kernel_seconds": 0.34375,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    },
+    {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\png-partition-tests-1004-20261203\\worker-protocol.ps1"
+      ],
+      "started": 1796295187.3124983,
+      "finished": 1796295189.3221223,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 92057600,
+        "peak_process_committed_bytes": 85319680,
+        "cpu_user_seconds": 0.296875,
+        "cpu_kernel_seconds": 0.125,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    },
+    {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\png-partition-tests-1004-20261203\\chart-only-selection.ps1"
+      ],
+      "started": 1796295189.3233757,
+      "finished": 1796295193.3347545,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 214544384,
+        "peak_process_committed_bytes": 213282816,
+        "cpu_user_seconds": 1.203125,
+        "cpu_kernel_seconds": 0.53125,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    }
+  ],
+  "scope": "Capture partition suite,9JS tests,5PowerShell controls including settled sibling responses. Native actual-case and visible-change controls remain required."
+}

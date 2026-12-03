@@ -402,6 +402,8 @@ Measured row and column geometry handles hidden or irregular spans that make
 a fixed cell-count tile unreliable. Later states can repartition an area and
 backfill earlier observations.
 
+\input{../shared/capture-png-integrity}
+
 A full logical worksheet is a special case: hidden row and column tails can
 make \texttt{A1:XFD1048576} a small rendered rectangle. We admit this fallback
 only if every compared state's native measurement fits one bounded image;
