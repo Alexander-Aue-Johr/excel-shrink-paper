@@ -1,0 +1,28 @@
+\paragraph{Preserving existing workbook add-ins}
+Capture instrumentation must coexist with workbook-owned extensions.
+An ArcGIS-equipped Data.gov workbook exposed an earlier assumption that
+the taskpane package belonged exclusively to the capture helper. The local
+development implementation instead assigns a unique extension instance,
+records ownership in a durable sidecar, and inserts nonconflicting parts and
+relationships into a private workbook copy. Cleanup follows that identity in
+the currently saved package and removes only the owned extension. It does not
+restore a stale metadata backup over settings saved by another add-in.
+Ambiguous relationships, unknown dependencies and inconsistent ownership fail
+closed; the source workbook remains unchanged.
+
+Package controls cover foreign panes, modified foreign settings and renamed
+extension parts. A retained native comparison of the actual ArcGIS pair also
+completed without pixel findings. Across its four saved states, the foreign
+extension identifier, configuration, bindings, taskpane metadata, relationships
+and content types remain equal to the respective inputs under XML
+canonicalization. No extra webextension parts remain. Both native and retention
+jobs closed with no active descendants, and input hashes were rechecked.
+Current-source entry-point tests separately verify zero and two foreign panes;
+the helper is included among the conversion pool's embedded assets.
+
+These observations support selective package cleanup for the tested cases.
+They do not prove arbitrary third-party add-in behavior, foreign WebView
+lifecycle isolation, or multi-day stability. The frozen corpus runtimes remain
+separate from this local source integration. Hash-bound records are retained in
+the local \texttt{foreign-taskpane-preservation} evidence packet (2026-12-04);
+no researcher review is inferred.
