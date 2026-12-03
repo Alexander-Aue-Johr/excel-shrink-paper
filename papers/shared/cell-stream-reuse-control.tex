@@ -1,0 +1,27 @@
+\paragraph{Reusing identical cell streams.}
+Native validation retains several saved and rebuilt versions of each workbook.
+Their temporary cell records can dominate scratch storage even when the cells
+are unchanged. DeltaSieve now shares identical completed cell streams within
+one comparison. The key is the existing SHA-256 over every serialized 40-byte
+record, including coordinates, visibility, formula and value-type flags, and
+the cell fingerprint. A duplicate adopts the same owned-file handle; row and
+column metadata, styles, conditional formatting and capture obligations remain
+in separate snapshots. This changes neither the cell-equivalence rule nor the
+visual verdict. Each new archive state is still parsed and written once, and
+a transient second stream can exist before sharing is established.
+
+A local controlled replay of the Data.gov workbook
+\texttt{Data\_with\_descriptions\_}\allowbreak%
+\texttt{clean\_updated\_oct15\_}\allowbreak%
+\texttt{6f34aeea351c.xlsx} parsed six versions and recorded 14 stream-handle
+substitutions. Its verdict, capture plan and retained XML-transition artifacts
+matched the preceding runtime. Sampling every two seconds observed a maximum
+of 2.492\,GiB of cell-record scratch; this is not an exact peak or a comparable
+before/after measurement. Attempt times were 323.4 and 325.3 seconds, so this
+single replay establishes no speedup. Two synthetic native counterexamples
+still exposed a value change from 111 to 222 and, with identical cell XML, a
+row-height change from 15 to 30 points. The latter retained both geometry and
+pixel differences despite shared cell streams. These controls support local
+comparison-runtime admission, not complete corpus validation or a 48-hour
+stability claim. Checksums, native receipts and control images are retained in
+the local evidence packet \texttt{cell-stream-native-controls} (2026-12-03).

@@ -1,0 +1,87 @@
+{
+  "at": 1796327566.8167355,
+  "status": "large_native95_replay_matches_bound_native94_scientific_projections",
+  "matched_report_fields": [
+    "capture_counts",
+    "candidate_count",
+    "capture_policy",
+    "capture_partition",
+    "chart_capture_mode",
+    "comparisons",
+    "content_coverage",
+    "conditional_formatting",
+    "full_grid_geometry_checks",
+    "height_checks",
+    "native_drawing_bounds"
+  ],
+  "native_worksheet_inventory_content_equal": true,
+  "inventory_telemetry_excluded": {
+    "top_level": [
+      "excel_pid"
+    ],
+    "inventory_fields": [
+      "elapsed_ms",
+      "timings_ms",
+      "pane_resources",
+      "operation_timing",
+      "timings"
+    ]
+  },
+  "xml_transition_audits_equal": true,
+  "records": [
+    {
+      "receipt": "V:\\deltasieve-work\\post-icde2027\\production-v94-worker1-batch0034-next126-20261203\\case-033381\\receipt.json",
+      "receipt_sha256": "e87dd777f2ade423dc19c875e909f11304e785529bd5b9a41f28797f08715fbb",
+      "report_sha256": "179cda9a22e00f89e65f3053f5dce30e45892c41b85cf840776f77e606db41ac",
+      "actual_attempt_seconds": 323.4087896347046,
+      "xml_snapshot_statistics": {
+        "elapsed_ms": 189360,
+        "parsed_versions": 6,
+        "reads": 14,
+        "reused_versions": 8,
+        "stylesheet_editor_metadata_qualifications": {
+          "redundant_empty_fill_apply_flag": 2,
+          "stylesheet_xr_editor_namespace": 6,
+          "unused_stylesheet_x16r2_namespace": 6
+        }
+      },
+      "native_job": {
+        "peak_job_committed_bytes": 3013808128,
+        "peak_process_committed_bytes": 876322816,
+        "cpu_user_seconds": 419.140625,
+        "cpu_kernel_seconds": 55.109375,
+        "active_processes": 0
+      }
+    },
+    {
+      "receipt": "V:\\deltasieve-work\\post-icde2027\\production-v95-worker1-batch0001-next1-20261203\\case-033381\\receipt.json",
+      "receipt_sha256": "e67c57e1301bb84de421c211b69a53f826a2a8e703673c70ba77f65bc1cc9458",
+      "report_sha256": "83e659080752190cd01a11d920d8a1a87fc8c3ad3036444ff2a7a73b67a378fb",
+      "actual_attempt_seconds": 325.3342170715332,
+      "xml_snapshot_statistics": {
+        "elapsed_ms": 190465,
+        "parsed_versions": 6,
+        "reads": 14,
+        "reused_cell_streams": 14,
+        "reused_versions": 8,
+        "stylesheet_editor_metadata_qualifications": {
+          "redundant_empty_fill_apply_flag": 2,
+          "stylesheet_xr_editor_namespace": 6,
+          "unused_stylesheet_x16r2_namespace": 6
+        }
+      },
+      "native_job": {
+        "peak_job_committed_bytes": 3029196800,
+        "peak_process_committed_bytes": 885854208,
+        "cpu_user_seconds": 427.03125,
+        "cpu_kernel_seconds": 54.140625,
+        "active_processes": 0
+      }
+    }
+  ],
+  "observed_peak_scratch_bytes": 2675701680,
+  "observed_peak_scratch_gib": 2.491941377520561,
+  "sample_count": 165,
+  "sample_sha256": "25e4ffac2ea15d23a0e9b9ecd53ea77026f39178b8c7cf0f29b0fdcd3bcaefaa",
+  "scope": "Exact input identities, verdict, selected plan/geometry projections and retained XML transition artifact identities match. Native worksheet inventory data match after explicitly excluding process IDs and timing/heap telemetry. Two-second sampling is not an exact peak; successful runtime94baseline had no comparable sampled scratch peak. Wall times323.4vs325.3seconds from one run each do not establish a speed change. Native changed-value and identical-cell/different-layout counterexamples are pending; candidate95is not admitted."
+}
