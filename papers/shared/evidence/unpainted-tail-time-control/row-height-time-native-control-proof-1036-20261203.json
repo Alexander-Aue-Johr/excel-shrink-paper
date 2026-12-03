@@ -1,0 +1,615 @@
+{
+  "at": 1796297702.6664443,
+  "status": "fixed_time_control_confirms_only_unpainted_tail_extent",
+  "fixture_proof_sha256": "6100799529ff889eee402c64a45fa62e62dc7decbe85c6339be5214ef2fad415",
+  "runtime_manifest_sha256": "67120166e6abdc269f397bf7a7246ec92f4d99f102b948fac16befe404a5ad49",
+  "result": {
+    "label": "actual-tail-fixed-time",
+    "original_sha256": "ecf0515a2719b351ed45a67ead863dfce9a67f0c7ec04136242dfd79f6e2d2e5",
+    "candidate_sha256": "ac9e2678d6108fe372beb4e118f94243f0b1d79ae4259c6eea3e909e95f1a28a",
+    "native": {
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\deltasieve.exe",
+        "-Original",
+        "D:\\DSV2\\row-height-time-controlled-fixture-1035-20261203\\original-fixed-time.xlsx",
+        "-Default",
+        "D:\\DSV2\\row-height-time-controlled-fixture-1035-20261203\\sheetshrink-fixed-time.xlsx",
+        "-Output",
+        "D:\\DSV2\\row-height-time-native-control-1036-20261203\\actual-tail-fixed-time\\comparison",
+        "-ObservatoryGroup",
+        "D:\\DSV2\\row-height-time-native-control-1036-20261203\\observatory",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1796297619.8630166,
+      "finished": 1796297661.8897042,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 2065457152,
+        "peak_process_committed_bytes": 482365440,
+        "cpu_user_seconds": 38.625,
+        "cpu_kernel_seconds": 21.0625,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\deltasieve.exe",
+        "retain-comparison",
+        "D:\\DSV2\\row-height-time-native-control-1036-20261203\\actual-tail-fixed-time\\comparison",
+        "D:\\DSV2\\row-height-time-native-control-1036-20261203\\actual-tail-fixed-time\\retained"
+      ],
+      "started": 1796297661.8914986,
+      "finished": 1796297665.89847,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 727773184,
+        "peak_process_committed_bytes": 726515712,
+        "cpu_user_seconds": 4.734375,
+        "cpu_kernel_seconds": 0.5625,
+        "active_processes": 0
+      }
+    },
+    "elapsed_native_and_retention_seconds": 46.053215742111206,
+    "report": "D:\\DSV2\\row-height-time-native-control-1036-20261203\\actual-tail-fixed-time\\retained\\report.json",
+    "report_sha256": "dff085141bf073135be265d13943b8015032578d039be9f588b36cdd90494aa0",
+    "different_regions": 0,
+    "captures_per_side": 20,
+    "content_coverage": [
+      {
+        "background_tail_sampling": true,
+        "bounded_active_filter": false,
+        "cf_blank_tail_excluded": false,
+        "clipped_to_content": 0,
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 1352,
+          "left": 1,
+          "right": 68,
+          "top": 1
+        },
+        "custom_properties_background_qualified": false,
+        "inactive_empty_data_consolidation": false,
+        "inactive_list_validation_extensions": false,
+        "inactive_standard_list_validations": false,
+        "inactive_stored_views": false,
+        "reason": "outside-content-envelope",
+        "redundant_inherited_rows": false,
+        "requested_candidates": 2,
+        "selected_capture_regions": 2,
+        "selected_grid_tiles": 8,
+        "sheet": "Assumptions",
+        "skipped_outside_content": 0,
+        "solid_empty_row_tail_excluded": false,
+        "unpainted_blank_row_tail_excluded": false,
+        "width_only_column_tail_excluded": false
+      },
+      {
+        "background_tail_sampling": true,
+        "bounded_active_filter": false,
+        "cf_blank_tail_excluded": false,
+        "clipped_to_content": 0,
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 477,
+          "left": 1,
+          "right": 224,
+          "top": 1
+        },
+        "custom_properties_background_qualified": false,
+        "inactive_empty_data_consolidation": false,
+        "inactive_list_validation_extensions": false,
+        "inactive_standard_list_validations": false,
+        "inactive_stored_views": false,
+        "reason": "outside-content-envelope",
+        "redundant_inherited_rows": false,
+        "requested_candidates": 9770,
+        "selected_capture_regions": 4,
+        "selected_grid_tiles": 14,
+        "sheet": "Balance Sheet",
+        "skipped_outside_content": 0,
+        "solid_empty_row_tail_excluded": false,
+        "unpainted_blank_row_tail_excluded": false,
+        "width_only_column_tail_excluded": false
+      },
+      {
+        "background_tail_sampling": false,
+        "bounded_active_filter": false,
+        "cf_blank_tail_excluded": false,
+        "clipped_to_content": 4,
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 82,
+          "left": 1,
+          "right": 66,
+          "top": 1
+        },
+        "custom_properties_background_qualified": false,
+        "inactive_empty_data_consolidation": false,
+        "inactive_list_validation_extensions": false,
+        "inactive_standard_list_validations": false,
+        "inactive_stored_views": false,
+        "reason": "outside-content-envelope",
+        "redundant_inherited_rows": false,
+        "requested_candidates": 9,
+        "selected_capture_regions": 1,
+        "selected_grid_tiles": 5,
+        "sheet": "Cash Flow",
+        "skipped_outside_content": 0,
+        "solid_empty_row_tail_excluded": false,
+        "unpainted_blank_row_tail_excluded": false,
+        "width_only_column_tail_excluded": false
+      },
+      {
+        "background_tail_sampling": true,
+        "bounded_active_filter": false,
+        "cf_blank_tail_excluded": false,
+        "clipped_to_content": 1,
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 114,
+          "left": 1,
+          "right": 17,
+          "top": 1
+        },
+        "custom_properties_background_qualified": false,
+        "inactive_empty_data_consolidation": false,
+        "inactive_list_validation_extensions": false,
+        "inactive_standard_list_validations": false,
+        "inactive_stored_views": false,
+        "reason": "outside-content-envelope",
+        "redundant_inherited_rows": false,
+        "requested_candidates": 11,
+        "selected_capture_regions": 1,
+        "selected_grid_tiles": 2,
+        "sheet": "Condensed Three Statement",
+        "skipped_outside_content": 1,
+        "solid_empty_row_tail_excluded": true,
+        "unpainted_blank_row_tail_excluded": false,
+        "width_only_column_tail_excluded": false
+      },
+      {
+        "background_tail_sampling": true,
+        "bounded_active_filter": false,
+        "cf_blank_tail_excluded": false,
+        "clipped_to_content": 0,
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 77,
+          "left": 1,
+          "right": 22,
+          "top": 1
+        },
+        "custom_properties_background_qualified": false,
+        "inactive_empty_data_consolidation": false,
+        "inactive_list_validation_extensions": false,
+        "inactive_standard_list_validations": false,
+        "inactive_stored_views": false,
+        "reason": "outside-content-envelope",
+        "redundant_inherited_rows": false,
+        "requested_candidates": 105,
+        "selected_capture_regions": 1,
+        "selected_grid_tiles": 2,
+        "sheet": "Data Tables",
+        "skipped_outside_content": 0,
+        "solid_empty_row_tail_excluded": false,
+        "unpainted_blank_row_tail_excluded": false,
+        "width_only_column_tail_excluded": false
+      },
+      {
+        "background_tail_sampling": false,
+        "bounded_active_filter": false,
+        "cf_blank_tail_excluded": false,
+        "clipped_to_content": 714,
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 301,
+          "left": 1,
+          "right": 70,
+          "top": 1
+        },
+        "custom_properties_background_qualified": false,
+        "inactive_empty_data_consolidation": false,
+        "inactive_list_validation_extensions": false,
+        "inactive_standard_list_validations": false,
+        "inactive_stored_views": false,
+        "reason": "outside-content-envelope",
+        "redundant_inherited_rows": false,
+        "requested_candidates": 11584,
+        "selected_capture_regions": 2,
+        "selected_grid_tiles": 15,
+        "sheet": "Income Statement",
+        "skipped_outside_content": 66,
+        "solid_empty_row_tail_excluded": false,
+        "unpainted_blank_row_tail_excluded": false,
+        "width_only_column_tail_excluded": false
+      },
+      {
+        "background_tail_sampling": true,
+        "bounded_active_filter": false,
+        "cf_blank_tail_excluded": false,
+        "clipped_to_content": 0,
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 1824,
+          "left": 1,
+          "right": 93,
+          "top": 1
+        },
+        "custom_properties_background_qualified": false,
+        "inactive_empty_data_consolidation": false,
+        "inactive_list_validation_extensions": false,
+        "inactive_standard_list_validations": false,
+        "inactive_stored_views": false,
+        "reason": "outside-content-envelope",
+        "redundant_inherited_rows": false,
+        "requested_candidates": 4028,
+        "selected_capture_regions": 8,
+        "selected_grid_tiles": 24,
+        "sheet": "Pro Forma Cash Flow Detail",
+        "skipped_outside_content": 0,
+        "solid_empty_row_tail_excluded": false,
+        "unpainted_blank_row_tail_excluded": false,
+        "width_only_column_tail_excluded": false
+      },
+      {
+        "background_tail_sampling": true,
+        "bounded_active_filter": false,
+        "cf_blank_tail_excluded": false,
+        "clipped_to_content": 2,
+        "content_envelope_with_one_cell_margin": {
+          "bottom": 29,
+          "left": 1,
+          "right": 55,
+          "top": 1
+        },
+        "custom_properties_background_qualified": false,
+        "inactive_empty_data_consolidation": false,
+        "inactive_list_validation_extensions": false,
+        "inactive_standard_list_validations": false,
+        "inactive_stored_views": false,
+        "reason": "outside-content-envelope",
+        "redundant_inherited_rows": false,
+        "requested_candidates": 35,
+        "selected_capture_regions": 1,
+        "selected_grid_tiles": 4,
+        "sheet": "Revolver",
+        "skipped_outside_content": 0,
+        "solid_empty_row_tail_excluded": false,
+        "unpainted_blank_row_tail_excluded": true,
+        "width_only_column_tail_excluded": false
+      }
+    ],
+    "timings_ms": {
+      "capture_selection_and_transport": 10744,
+      "image_comparisons": 1216
+    }
+  },
+  "pixel_observations": [
+    {
+      "sheet": "Assumptions",
+      "region": "A1:AF256",
+      "original_dimensions": [
+        3173,
+        4253
+      ],
+      "candidate_dimensions": [
+        3173,
+        4253
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Assumptions",
+      "region": "AG1:BL256",
+      "original_dimensions": [
+        2154,
+        4253
+      ],
+      "candidate_dimensions": [
+        2154,
+        4253
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Balance Sheet",
+      "region": "A1:AK128",
+      "original_dimensions": [
+        4520,
+        1931
+      ],
+      "candidate_dimensions": [
+        4520,
+        1931
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Balance Sheet",
+      "region": "AL1:BV128",
+      "original_dimensions": [
+        3993,
+        1931
+      ],
+      "candidate_dimensions": [
+        3993,
+        1931
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Balance Sheet",
+      "region": "BW1:ES128",
+      "original_dimensions": [
+        4801,
+        1931
+      ],
+      "candidate_dimensions": [
+        4801,
+        1931
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Balance Sheet",
+      "region": "ET1:HP128",
+      "original_dimensions": [
+        4801,
+        1931
+      ],
+      "candidate_dimensions": [
+        4801,
+        1931
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Cash Flow",
+      "region": "A1:BN82",
+      "original_dimensions": [
+        4934,
+        654
+      ],
+      "candidate_dimensions": [
+        4934,
+        654
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Condensed Three Statement",
+      "region": "A1:Q114",
+      "original_dimensions": [
+        1507,
+        1692
+      ],
+      "candidate_dimensions": [
+        1507,
+        1694
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 3014,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Data Tables",
+      "region": "A1:V77",
+      "original_dimensions": [
+        1551,
+        1324
+      ],
+      "candidate_dimensions": [
+        1551,
+        1324
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Income Statement",
+      "region": "A1:AI301",
+      "original_dimensions": [
+        3729,
+        2338
+      ],
+      "candidate_dimensions": [
+        3729,
+        2338
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Income Statement",
+      "region": "AJ1:BR301",
+      "original_dimensions": [
+        3603,
+        2338
+      ],
+      "candidate_dimensions": [
+        3603,
+        2338
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Pro Forma Cash Flow Detail",
+      "region": "A1:O256",
+      "original_dimensions": [
+        1735,
+        4352
+      ],
+      "candidate_dimensions": [
+        1735,
+        4352
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Pro Forma Cash Flow Detail",
+      "region": "A257:O512",
+      "original_dimensions": [
+        1735,
+        4372
+      ],
+      "candidate_dimensions": [
+        1735,
+        4372
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Pro Forma Cash Flow Detail",
+      "region": "AF1:AT512",
+      "original_dimensions": [
+        1628,
+        8723
+      ],
+      "candidate_dimensions": [
+        1628,
+        8723
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Pro Forma Cash Flow Detail",
+      "region": "AU1:BJ256",
+      "original_dimensions": [
+        1810,
+        4352
+      ],
+      "candidate_dimensions": [
+        1810,
+        4352
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Pro Forma Cash Flow Detail",
+      "region": "AU257:BJ512",
+      "original_dimensions": [
+        1810,
+        4372
+      ],
+      "candidate_dimensions": [
+        1810,
+        4372
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Pro Forma Cash Flow Detail",
+      "region": "BK1:BY512",
+      "original_dimensions": [
+        1447,
+        8723
+      ],
+      "candidate_dimensions": [
+        1447,
+        8723
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Pro Forma Cash Flow Detail",
+      "region": "BZ1:CO512",
+      "original_dimensions": [
+        1097,
+        8723
+      ],
+      "candidate_dimensions": [
+        1097,
+        8723
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Pro Forma Cash Flow Detail",
+      "region": "P1:AE512",
+      "original_dimensions": [
+        1612,
+        8723
+      ],
+      "candidate_dimensions": [
+        1612,
+        8723
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 0,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    },
+    {
+      "sheet": "Revolver",
+      "region": "A1:BC29",
+      "original_dimensions": [
+        3963,
+        474
+      ],
+      "candidate_dimensions": [
+        3963,
+        476
+      ],
+      "common_pixels_identical": true,
+      "extra_opaque_white_pixels": 7926,
+      "raw_geometry_differs": false,
+      "capture_extent_ignored": false
+    }
+  ],
+  "researcher_reviewed": false,
+  "scope": "Actual pair with all nine NOW expressions replaced identically by a deterministic DATE formula. Every common captured pixel matches; additional extent is strictly opaque white. Raw original findings and native row-height differences remain retained. No producer regression fix or corpus/human-review waiver."
+}

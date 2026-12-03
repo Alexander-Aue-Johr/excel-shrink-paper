@@ -1,0 +1,18 @@
+\paragraph{Separating unpainted extent from volatile text}
+A changed native row height is not by itself a change to visible content.
+In Enron workbook \texttt{881fd954\ldots}, removing empty row 114 of
+\emph{Condensed Three Statement} changed its native height from 11.25 to
+12.75 points. The resulting images were $1507\times1692$ and
+$1507\times1694$ pixels; their shared area also differed at a \texttt{NOW()}
+display. Restoring only the two removed row headers in this workbook confirmed
+the height cause, including row 28 of \emph{Revolver}.
+
+A separate controlled pair replaced all nine \texttt{NOW()} expressions in
+both isolated copies with the same deterministic \texttt{DATE(2026,1,1)}
+formula. Every shared captured pixel then matched. The extra 3,014 pixels in
+the first worksheet and 7,926 in \emph{Revolver} were exclusively opaque white;
+the existing white-margin comparison reported no differences. Thus this control
+does not justify a general rule preserving all nondefault empty tail heights.
+The original findings and native measurements remain retained, and this
+controlled attribution is distinct from researcher review or an automatic
+explanation of arbitrary volatile-formula findings~\cite{unpaintedtailtimecontrol}.

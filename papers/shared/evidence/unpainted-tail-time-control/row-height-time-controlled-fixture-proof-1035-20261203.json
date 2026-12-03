@@ -1,0 +1,38 @@
+{
+  "at": 1796297589.993699,
+  "status": "fixed_time_formula_control_prepared",
+  "files": [
+    {
+      "kind": "original",
+      "source": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\881fd9549b43d3b7f5a82dbc6bdf23eb4b1c4f588b579fb4eeb0156621c5f54a.xlsx",
+      "source_sha256": "2203297b753e6b5ea8b4db98aa4fc4f4cdf93da8ed0c4ee3caeab13ead7869ae",
+      "output": "D:\\DSV2\\row-height-time-controlled-fixture-1035-20261203\\original-fixed-time.xlsx",
+      "output_sha256": "ecf0515a2719b351ed45a67ead863dfce9a67f0c7ec04136242dfd79f6e2d2e5",
+      "changed_formula_counts": {
+        "xl/worksheets/sheet2.xml": 1,
+        "xl/worksheets/sheet5.xml": 1,
+        "xl/worksheets/sheet6.xml": 2,
+        "xl/worksheets/sheet7.xml": 2,
+        "xl/worksheets/sheet8.xml": 2,
+        "xl/worksheets/sheet9.xml": 1
+      }
+    },
+    {
+      "kind": "sheetshrink",
+      "source": "D:\\DSV2\\all-corpus-hidden-row-v90-shadow-20261203\\enron\\optimized\\881fd9549b43d3b7f5a82dbc6bdf23eb4b1c4f588b579fb4eeb0156621c5f54a.xlsx",
+      "source_sha256": "558e215b675b2214ecf941c795f1496097479bb9a31be0738c3231ac64247c71",
+      "output": "D:\\DSV2\\row-height-time-controlled-fixture-1035-20261203\\sheetshrink-fixed-time.xlsx",
+      "output_sha256": "ac9e2678d6108fe372beb4e118f94243f0b1d79ae4259c6eea3e909e95f1a28a",
+      "changed_formula_counts": {
+        "xl/worksheets/sheet7.xml": 2,
+        "xl/worksheets/sheet6.xml": 2,
+        "xl/worksheets/sheet9.xml": 1,
+        "xl/worksheets/sheet2.xml": 1,
+        "xl/worksheets/sheet8.xml": 2,
+        "xl/worksheets/sheet5.xml": 1
+      }
+    }
+  ],
+  "replacement": "NOW() -> DATE(2026,1,1)",
+  "scope": "Only NOW expressions changed in both isolated copies; row heights and cleanup differences remain untouched. No original files changed, native verdict or researcher review yet."
+}
