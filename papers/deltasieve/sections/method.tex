@@ -345,6 +345,12 @@ conditional rules merely at the last populated row. The inspection record marks
 \texttt{default\_column\_width\_shadowed}; that planning proof is distinct from
 a pixel comparison or researcher review~\cite{shadowedcolumndefault}.
 
+Stored numeric widths are preserved as finite, nonnegative metadata rather than
+rejected by a fixed 260-unit parser ceiling. Geometry is measured independently
+in Excel; the correction neither clamps the stored width nor invents a rendered
+size. The existing limits of 30,000 pixels per image edge and 32 megapixels
+continue to bound captures. Negative and nonfinite widths remain invalid~\cite{storedcolumnwidths}.
+
 Additional native blank-cell controls distinguish retained font witnesses from
 unrepresented typography. Removing a redundant blank was invariant with a matching
 retained visible or empty font witness in the tested automatic, fixed and wrapped

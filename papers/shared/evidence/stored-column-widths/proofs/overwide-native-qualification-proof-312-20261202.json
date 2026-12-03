@@ -1,0 +1,1003 @@
+{
+  "at": 1796251106.8155499,
+  "status": "isolated_native_checks_closed_pending_admission",
+  "results": [
+    {
+      "label": "actual-00",
+      "original_sha256": "adce06a96500df0b29f808f0b8c6bc3915cf9b68c1fff309fcea92ba0613e9b0",
+      "candidate_sha256": "ebb87736ed0190b54c76e1cade2e3d7ef5e68a56a58c8419daba05b9371e29d9",
+      "native": {
+        "command": [
+          "powershell.exe",
+          "-STA",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\office-capture\\run-targeted-comparison.ps1",
+          "-Binary",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "-Original",
+          "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\1e4be4478169093ab4e10a94c278f944bb9b1bc7a7cd765c9f6448b7616df92d.xlsx",
+          "-Default",
+          "G:\\deltasieve-work\\post-icde2027\\all-corpus-column-tail-geometry-v71-shadow-20261202\\enron\\optimized\\1e4be4478169093ab4e10a94c278f944bb9b1bc7a7cd765c9f6448b7616df92d.xlsx",
+          "-Output",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-00\\comparison",
+          "-ObservatoryGroup",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\observatory",
+          "-OperationTimeoutSeconds",
+          "180",
+          "-CaptureIdleTimeoutSeconds",
+          "600"
+        ],
+        "started": 1796250896.2588384,
+        "finished": 1796250914.277551,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 1626656768,
+          "peak_process_committed_bytes": 467509248,
+          "cpu_user_seconds": 15.640625,
+          "cpu_kernel_seconds": 10.3125,
+          "active_processes": 0
+        }
+      },
+      "retention": {
+        "command": [
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "retain-comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-00\\comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-00\\retained"
+        ],
+        "started": 1796250914.2784915,
+        "finished": 1796250916.2842572,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 14008320,
+          "peak_process_committed_bytes": 12734464,
+          "cpu_user_seconds": 0.015625,
+          "cpu_kernel_seconds": 0.015625,
+          "active_processes": 0
+        }
+      },
+      "elapsed_native_and_retention_seconds": 20.02889919281006,
+      "report": "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-00\\retained\\report.json",
+      "report_sha256": "655e16e5403e3320bf99b8f96042095daa2a132fd086f574d2fa6614b51376d3",
+      "different_regions": 0,
+      "captures_per_side": 1,
+      "content_coverage": [
+        {
+          "background_tail_sampling": true,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 0,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 6,
+            "left": 1,
+            "right": 4,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 4,
+          "selected_capture_regions": 1,
+          "selected_grid_tiles": 1,
+          "sheet": "source",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        }
+      ],
+      "timings_ms": {
+        "capture_selection_and_transport": 400,
+        "image_comparisons": 21
+      },
+      "kind": "corpus",
+      "name": "1e4be4478169093ab4e10a94c278f944bb9b1bc7a7cd765c9f6448b7616df92d.xlsx",
+      "researcher_reviewed": false
+    },
+    {
+      "label": "actual-01",
+      "original_sha256": "30f43c768f195bdcc64abdc0a8a7149659565f3246ec31262562106ca5ee94e0",
+      "candidate_sha256": "637462689e84bb0374e8243e6988ccde34421269bb663bafe7599a5277357514",
+      "native": {
+        "command": [
+          "powershell.exe",
+          "-STA",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\office-capture\\run-targeted-comparison.ps1",
+          "-Binary",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "-Original",
+          "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\1ec7831b884b4eaa755c3396b64c6cda0ce7909c5c23be2c57091cf86e973e78.xlsx",
+          "-Default",
+          "G:\\deltasieve-work\\post-icde2027\\all-corpus-column-tail-geometry-v71-shadow-20261202\\enron\\optimized\\1ec7831b884b4eaa755c3396b64c6cda0ce7909c5c23be2c57091cf86e973e78.xlsx",
+          "-Output",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-01\\comparison",
+          "-ObservatoryGroup",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\observatory",
+          "-OperationTimeoutSeconds",
+          "180",
+          "-CaptureIdleTimeoutSeconds",
+          "600"
+        ],
+        "started": 1796250916.3054562,
+        "finished": 1796250936.322882,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 1605156864,
+          "peak_process_committed_bytes": 421904384,
+          "cpu_user_seconds": 15.9375,
+          "cpu_kernel_seconds": 10.75,
+          "active_processes": 0
+        }
+      },
+      "retention": {
+        "command": [
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "retain-comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-01\\comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-01\\retained"
+        ],
+        "started": 1796250936.3239582,
+        "finished": 1796250938.32996,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 37355520,
+          "peak_process_committed_bytes": 36093952,
+          "cpu_user_seconds": 0.078125,
+          "cpu_kernel_seconds": 0.03125,
+          "active_processes": 0
+        }
+      },
+      "elapsed_native_and_retention_seconds": 22.027678728103638,
+      "report": "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-01\\retained\\report.json",
+      "report_sha256": "bb22601166608c3603ff05435bf486a57edbde4efc529fcfb9b27b5e57be66a6",
+      "different_regions": 0,
+      "captures_per_side": 1,
+      "content_coverage": [
+        {
+          "background_tail_sampling": true,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 2,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 17,
+            "left": 1,
+            "right": 3,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 2,
+          "selected_capture_regions": 1,
+          "selected_grid_tiles": 1,
+          "sheet": "source",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        }
+      ],
+      "timings_ms": {
+        "capture_selection_and_transport": 290,
+        "image_comparisons": 36
+      },
+      "kind": "corpus",
+      "name": "1ec7831b884b4eaa755c3396b64c6cda0ce7909c5c23be2c57091cf86e973e78.xlsx",
+      "researcher_reviewed": false
+    },
+    {
+      "label": "actual-02",
+      "original_sha256": "b406311328ee11e6d0d60f30e3d9f3231da7a131ba60e975deee73dfad4a0f68",
+      "candidate_sha256": "f98553200c2fe63d471d857878d60635e4944cf96b9223de9d57b2cbfd4f4095",
+      "native": {
+        "command": [
+          "powershell.exe",
+          "-STA",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\office-capture\\run-targeted-comparison.ps1",
+          "-Binary",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "-Original",
+          "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\1fd812d005498c977335596e978dccbd9f9d6d0f39df37a01ef75e0b54de66ef.xlsx",
+          "-Default",
+          "G:\\deltasieve-work\\post-icde2027\\all-corpus-column-tail-geometry-v71-shadow-20261202\\enron\\optimized\\1fd812d005498c977335596e978dccbd9f9d6d0f39df37a01ef75e0b54de66ef.xlsx",
+          "-Output",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-02\\comparison",
+          "-ObservatoryGroup",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\observatory",
+          "-OperationTimeoutSeconds",
+          "180",
+          "-CaptureIdleTimeoutSeconds",
+          "600"
+        ],
+        "started": 1796250938.3476548,
+        "finished": 1796250956.364093,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 1655861248,
+          "peak_process_committed_bytes": 461811712,
+          "cpu_user_seconds": 15.65625,
+          "cpu_kernel_seconds": 11.1875,
+          "active_processes": 0
+        }
+      },
+      "retention": {
+        "command": [
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "retain-comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-02\\comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-02\\retained"
+        ],
+        "started": 1796250956.3650174,
+        "finished": 1796250958.37099,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 14094336,
+          "peak_process_committed_bytes": 12820480,
+          "cpu_user_seconds": 0.015625,
+          "cpu_kernel_seconds": 0.015625,
+          "active_processes": 0
+        }
+      },
+      "elapsed_native_and_retention_seconds": 20.026755571365356,
+      "report": "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-02\\retained\\report.json",
+      "report_sha256": "522a693dfedb5366627ccf3af11b27781063c1b939f9151f70447584c2c5d005",
+      "different_regions": 0,
+      "captures_per_side": 1,
+      "content_coverage": [
+        {
+          "background_tail_sampling": true,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 0,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 6,
+            "left": 1,
+            "right": 4,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 4,
+          "selected_capture_regions": 1,
+          "selected_grid_tiles": 1,
+          "sheet": "source",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        }
+      ],
+      "timings_ms": {
+        "capture_selection_and_transport": 311,
+        "image_comparisons": 29
+      },
+      "kind": "corpus",
+      "name": "1fd812d005498c977335596e978dccbd9f9d6d0f39df37a01ef75e0b54de66ef.xlsx",
+      "researcher_reviewed": false
+    },
+    {
+      "label": "actual-03",
+      "original_sha256": "6b13c89b6ea6c2c3aa8e1fbff6072069710a4fe797668e915862ccb798063e67",
+      "candidate_sha256": "91c438673195e6cb65d00702a0bd3668ba9ee715d3c87d1c151195ca6a69bf5f",
+      "native": {
+        "command": [
+          "powershell.exe",
+          "-STA",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\office-capture\\run-targeted-comparison.ps1",
+          "-Binary",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "-Original",
+          "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\23283a9c182e30190746b088bae51810e3fd4b30e4cffdc758a24a0aa64eb04f.xlsx",
+          "-Default",
+          "G:\\deltasieve-work\\post-icde2027\\all-corpus-column-tail-geometry-v71-shadow-20261202\\enron\\optimized\\23283a9c182e30190746b088bae51810e3fd4b30e4cffdc758a24a0aa64eb04f.xlsx",
+          "-Output",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-03\\comparison",
+          "-ObservatoryGroup",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\observatory",
+          "-OperationTimeoutSeconds",
+          "180",
+          "-CaptureIdleTimeoutSeconds",
+          "600"
+        ],
+        "started": 1796250958.3891644,
+        "finished": 1796250976.4059408,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 1698066432,
+          "peak_process_committed_bytes": 453750784,
+          "cpu_user_seconds": 16.53125,
+          "cpu_kernel_seconds": 11.484375,
+          "active_processes": 0
+        }
+      },
+      "retention": {
+        "command": [
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "retain-comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-03\\comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-03\\retained"
+        ],
+        "started": 1796250976.406923,
+        "finished": 1796250978.414367,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 14004224,
+          "peak_process_committed_bytes": 12730368,
+          "cpu_user_seconds": 0.03125,
+          "cpu_kernel_seconds": 0.015625,
+          "active_processes": 0
+        }
+      },
+      "elapsed_native_and_retention_seconds": 20.028465747833252,
+      "report": "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-03\\retained\\report.json",
+      "report_sha256": "98f99a8e54ef9057f7e055a79bdc00d8408cd0d046a69e2f6dd14c02fe6d3fdb",
+      "different_regions": 0,
+      "captures_per_side": 1,
+      "content_coverage": [
+        {
+          "background_tail_sampling": true,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 0,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 6,
+            "left": 1,
+            "right": 4,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 4,
+          "selected_capture_regions": 1,
+          "selected_grid_tiles": 1,
+          "sheet": "source",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        }
+      ],
+      "timings_ms": {
+        "capture_selection_and_transport": 299,
+        "image_comparisons": 22
+      },
+      "kind": "corpus",
+      "name": "23283a9c182e30190746b088bae51810e3fd4b30e4cffdc758a24a0aa64eb04f.xlsx",
+      "researcher_reviewed": false
+    },
+    {
+      "label": "actual-04",
+      "original_sha256": "88b39b43b1da5b877fe527e716ea493ebd3b77f1acd3e55dee063cb6f442bbb6",
+      "candidate_sha256": "4f50f5c7638587e6b49202f43b7e72ad60d7ff5d0b530d7133bc1b625001dcc3",
+      "native": {
+        "command": [
+          "powershell.exe",
+          "-STA",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\office-capture\\run-targeted-comparison.ps1",
+          "-Binary",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "-Original",
+          "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\7af51584f222655098861ea27b76eb135712120713b334a31bdd10aa7f87a589.xlsx",
+          "-Default",
+          "G:\\deltasieve-work\\post-icde2027\\all-corpus-column-tail-geometry-v71-shadow-20261202\\enron\\optimized\\7af51584f222655098861ea27b76eb135712120713b334a31bdd10aa7f87a589.xlsx",
+          "-Output",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-04\\comparison",
+          "-ObservatoryGroup",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\observatory",
+          "-OperationTimeoutSeconds",
+          "180",
+          "-CaptureIdleTimeoutSeconds",
+          "600"
+        ],
+        "started": 1796250978.4327917,
+        "finished": 1796250996.4476106,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 1604964352,
+          "peak_process_committed_bytes": 422760448,
+          "cpu_user_seconds": 15.4375,
+          "cpu_kernel_seconds": 11.375,
+          "active_processes": 0
+        }
+      },
+      "retention": {
+        "command": [
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "retain-comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-04\\comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-04\\retained"
+        ],
+        "started": 1796250996.4489737,
+        "finished": 1796250998.4548478,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 37306368,
+          "peak_process_committed_bytes": 36048896,
+          "cpu_user_seconds": 0.0625,
+          "cpu_kernel_seconds": 0.046875,
+          "active_processes": 0
+        }
+      },
+      "elapsed_native_and_retention_seconds": 20.026142120361328,
+      "report": "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-04\\retained\\report.json",
+      "report_sha256": "d654c8617b36d9fe7c53c4d4226883b0b1fa45aa31982798d48f5875c24e0d48",
+      "different_regions": 0,
+      "captures_per_side": 1,
+      "content_coverage": [
+        {
+          "background_tail_sampling": true,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 2,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 17,
+            "left": 1,
+            "right": 3,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 2,
+          "selected_capture_regions": 1,
+          "selected_grid_tiles": 1,
+          "sheet": "source",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        }
+      ],
+      "timings_ms": {
+        "capture_selection_and_transport": 583,
+        "image_comparisons": 33
+      },
+      "kind": "corpus",
+      "name": "7af51584f222655098861ea27b76eb135712120713b334a31bdd10aa7f87a589.xlsx",
+      "researcher_reviewed": false
+    },
+    {
+      "label": "actual-05",
+      "original_sha256": "f7d6a63d0cd805d74b730212ae07be6f11facb73178b45200a3c2f231970c39c",
+      "candidate_sha256": "a1eff00b53fec0fd12343ebf23bbcf05d2bac275190654eede362b9e1a525ae8",
+      "native": {
+        "command": [
+          "powershell.exe",
+          "-STA",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\office-capture\\run-targeted-comparison.ps1",
+          "-Binary",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "-Original",
+          "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\7db3b489682f5d539fdcdbb39a275c74c1019c0a26422b707f6ab44baa7eb792.xlsx",
+          "-Default",
+          "G:\\deltasieve-work\\post-icde2027\\all-corpus-column-tail-geometry-v71-shadow-20261202\\enron\\optimized\\7db3b489682f5d539fdcdbb39a275c74c1019c0a26422b707f6ab44baa7eb792.xlsx",
+          "-Output",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-05\\comparison",
+          "-ObservatoryGroup",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\observatory",
+          "-OperationTimeoutSeconds",
+          "180",
+          "-CaptureIdleTimeoutSeconds",
+          "600"
+        ],
+        "started": 1796250998.4742012,
+        "finished": 1796251018.4904435,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 1693962240,
+          "peak_process_committed_bytes": 474099712,
+          "cpu_user_seconds": 16.5,
+          "cpu_kernel_seconds": 10.3125,
+          "active_processes": 0
+        }
+      },
+      "retention": {
+        "command": [
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "retain-comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-05\\comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-05\\retained"
+        ],
+        "started": 1796251018.4913716,
+        "finished": 1796251020.4975212,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 14049280,
+          "peak_process_committed_bytes": 12767232,
+          "cpu_user_seconds": 0.0,
+          "cpu_kernel_seconds": 0.015625,
+          "active_processes": 0
+        }
+      },
+      "elapsed_native_and_retention_seconds": 22.026782751083374,
+      "report": "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-05\\retained\\report.json",
+      "report_sha256": "cdba681ee121aa98f1cf81cfca7adde26464f5a816206ca439af02ce1503fd7c",
+      "different_regions": 0,
+      "captures_per_side": 1,
+      "content_coverage": [
+        {
+          "background_tail_sampling": true,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 0,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 6,
+            "left": 1,
+            "right": 4,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 4,
+          "selected_capture_regions": 1,
+          "selected_grid_tiles": 1,
+          "sheet": "source",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        }
+      ],
+      "timings_ms": {
+        "capture_selection_and_transport": 281,
+        "image_comparisons": 21
+      },
+      "kind": "corpus",
+      "name": "7db3b489682f5d539fdcdbb39a275c74c1019c0a26422b707f6ab44baa7eb792.xlsx",
+      "researcher_reviewed": false
+    },
+    {
+      "label": "actual-06",
+      "original_sha256": "3636fb0293548d272ba3e284cb836aa3305747d35539b31898dc426c1cc37e27",
+      "candidate_sha256": "51b1e2d5733253e01b30fa1c8943b37ce4b0503d13eb9ebb90acedf2aaf25564",
+      "native": {
+        "command": [
+          "powershell.exe",
+          "-STA",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\office-capture\\run-targeted-comparison.ps1",
+          "-Binary",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "-Original",
+          "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\8a92437336bb9f7a9da53c5fc27d30857c4aa7a24c6bb3711a9331953388758c.xlsx",
+          "-Default",
+          "G:\\deltasieve-work\\post-icde2027\\all-corpus-column-tail-geometry-v71-shadow-20261202\\enron\\optimized\\8a92437336bb9f7a9da53c5fc27d30857c4aa7a24c6bb3711a9331953388758c.xlsx",
+          "-Output",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-06\\comparison",
+          "-ObservatoryGroup",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\observatory",
+          "-OperationTimeoutSeconds",
+          "180",
+          "-CaptureIdleTimeoutSeconds",
+          "600"
+        ],
+        "started": 1796251020.515907,
+        "finished": 1796251040.53221,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 1595408384,
+          "peak_process_committed_bytes": 415019008,
+          "cpu_user_seconds": 16.6875,
+          "cpu_kernel_seconds": 10.921875,
+          "active_processes": 0
+        }
+      },
+      "retention": {
+        "command": [
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "retain-comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-06\\comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-06\\retained"
+        ],
+        "started": 1796251040.5332332,
+        "finished": 1796251042.5394084,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 22933504,
+          "peak_process_committed_bytes": 21659648,
+          "cpu_user_seconds": 0.03125,
+          "cpu_kernel_seconds": 0.015625,
+          "active_processes": 0
+        }
+      },
+      "elapsed_native_and_retention_seconds": 22.026505708694458,
+      "report": "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-06\\retained\\report.json",
+      "report_sha256": "9b23f3dff69fdbc618cf1620c7b407b442de99b4f88de21dc7b46a40ea5c2fdf",
+      "different_regions": 0,
+      "captures_per_side": 1,
+      "content_coverage": [
+        {
+          "background_tail_sampling": true,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 0,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 13,
+            "left": 1,
+            "right": 4,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 4,
+          "selected_capture_regions": 1,
+          "selected_grid_tiles": 1,
+          "sheet": "source",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        }
+      ],
+      "timings_ms": {
+        "capture_selection_and_transport": 528,
+        "image_comparisons": 24
+      },
+      "kind": "corpus",
+      "name": "8a92437336bb9f7a9da53c5fc27d30857c4aa7a24c6bb3711a9331953388758c.xlsx",
+      "researcher_reviewed": false
+    },
+    {
+      "label": "actual-07",
+      "original_sha256": "8ad241fec1ac8e97ff7112dbdebdc9fe8c4baa5eccc5f3ffc7a4fdd0cd32aedd",
+      "candidate_sha256": "3aeccbee101cbd2a9bbcd69f2937d40698b26040143e10322243f782bc722473",
+      "native": {
+        "command": [
+          "powershell.exe",
+          "-STA",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\office-capture\\run-targeted-comparison.ps1",
+          "-Binary",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "-Original",
+          "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\ab50181810f1baf5125dbbadc40bae4dfcedc097455eed14f9310b4572c683a7.xlsx",
+          "-Default",
+          "G:\\deltasieve-work\\post-icde2027\\all-corpus-column-tail-geometry-v71-shadow-20261202\\enron\\optimized\\ab50181810f1baf5125dbbadc40bae4dfcedc097455eed14f9310b4572c683a7.xlsx",
+          "-Output",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-07\\comparison",
+          "-ObservatoryGroup",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\observatory",
+          "-OperationTimeoutSeconds",
+          "180",
+          "-CaptureIdleTimeoutSeconds",
+          "600"
+        ],
+        "started": 1796251042.6043344,
+        "finished": 1796251062.6272364,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 1735364608,
+          "peak_process_committed_bytes": 479727616,
+          "cpu_user_seconds": 17.328125,
+          "cpu_kernel_seconds": 10.0625,
+          "active_processes": 0
+        }
+      },
+      "retention": {
+        "command": [
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "retain-comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-07\\comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-07\\retained"
+        ],
+        "started": 1796251062.6281419,
+        "finished": 1796251064.6344059,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 159580160,
+          "peak_process_committed_bytes": 158330880,
+          "cpu_user_seconds": 0.125,
+          "cpu_kernel_seconds": 0.046875,
+          "active_processes": 0
+        }
+      },
+      "elapsed_native_and_retention_seconds": 22.0333194732666,
+      "report": "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\actual-07\\retained\\report.json",
+      "report_sha256": "a0a15eccc9220d396c2b4c9adc6403560e5726bfd5aaf8f016831da61575890a",
+      "different_regions": 0,
+      "captures_per_side": 1,
+      "content_coverage": [
+        {
+          "background_tail_sampling": true,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 0,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 102,
+            "left": 1,
+            "right": 12,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 59,
+          "selected_capture_regions": 1,
+          "selected_grid_tiles": 1,
+          "sheet": "source",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        }
+      ],
+      "timings_ms": {
+        "capture_selection_and_transport": 445,
+        "image_comparisons": 61
+      },
+      "kind": "corpus",
+      "name": "ab50181810f1baf5125dbbadc40bae4dfcedc097455eed14f9310b4572c683a7.xlsx",
+      "researcher_reviewed": false
+    },
+    {
+      "label": "value-change",
+      "original_sha256": "7e3a8b921bfe80ea5feb9e95e4e9978820103a185d4353de37569f23704d1783",
+      "candidate_sha256": "4831f55903a268462b9671a5036568dc18357379dbca6cf3a3887667f0128623",
+      "native": {
+        "command": [
+          "powershell.exe",
+          "-STA",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\office-capture\\run-targeted-comparison.ps1",
+          "-Binary",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "-Original",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-fixtures-312-20261202\\baseline.xlsx",
+          "-Default",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-fixtures-312-20261202\\value-change.xlsx",
+          "-Output",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\value-change\\comparison",
+          "-ObservatoryGroup",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\observatory",
+          "-OperationTimeoutSeconds",
+          "180",
+          "-CaptureIdleTimeoutSeconds",
+          "600"
+        ],
+        "started": 1796251064.6558862,
+        "finished": 1796251084.6746724,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 1589612544,
+          "peak_process_committed_bytes": 416399360,
+          "cpu_user_seconds": 16.40625,
+          "cpu_kernel_seconds": 10.96875,
+          "active_processes": 0
+        }
+      },
+      "retention": {
+        "command": [
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "retain-comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\value-change\\comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\value-change\\retained"
+        ],
+        "started": 1796251084.6755989,
+        "finished": 1796251086.681532,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 4808704,
+          "peak_process_committed_bytes": 3534848,
+          "cpu_user_seconds": 0.015625,
+          "cpu_kernel_seconds": 0.015625,
+          "active_processes": 0
+        }
+      },
+      "elapsed_native_and_retention_seconds": 22.030346155166626,
+      "report": "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\value-change\\retained\\report.json",
+      "report_sha256": "6e7ed2f10269e9af9f9eed9301001ba9dc9eac4850c23103641308db4b09995a",
+      "different_regions": 1,
+      "captures_per_side": 1,
+      "content_coverage": [
+        {
+          "background_tail_sampling": false,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 1,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 2,
+            "left": 1,
+            "right": 3,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 1,
+          "selected_capture_regions": 1,
+          "selected_grid_tiles": 1,
+          "sheet": "Wide",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        }
+      ],
+      "timings_ms": {
+        "capture_selection_and_transport": 281,
+        "image_comparisons": 115
+      },
+      "kind": "fixture",
+      "name": null,
+      "researcher_reviewed": false
+    },
+    {
+      "label": "geometry-change",
+      "original_sha256": "7e3a8b921bfe80ea5feb9e95e4e9978820103a185d4353de37569f23704d1783",
+      "candidate_sha256": "395a36741bb2715c419a8e88e0736d7b506abb3dc25a66fae5380be0679e11a0",
+      "native": {
+        "command": [
+          "powershell.exe",
+          "-STA",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\office-capture\\run-targeted-comparison.ps1",
+          "-Binary",
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "-Original",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-fixtures-312-20261202\\baseline.xlsx",
+          "-Default",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-fixtures-312-20261202\\geometry-change.xlsx",
+          "-Output",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\geometry-change\\comparison",
+          "-ObservatoryGroup",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\observatory",
+          "-OperationTimeoutSeconds",
+          "180",
+          "-CaptureIdleTimeoutSeconds",
+          "600"
+        ],
+        "started": 1796251086.702008,
+        "finished": 1796251104.7199774,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 1577226240,
+          "peak_process_committed_bytes": 431472640,
+          "cpu_user_seconds": 15.390625,
+          "cpu_kernel_seconds": 10.9375,
+          "active_processes": 0
+        }
+      },
+      "retention": {
+        "command": [
+          "D:\\DSV2\\runtime-overwide-column-v82-20261202\\deltasieve.exe",
+          "retain-comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\geometry-change\\comparison",
+          "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\geometry-change\\retained"
+        ],
+        "started": 1796251104.7208087,
+        "finished": 1796251106.727199,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 4710400,
+          "peak_process_committed_bytes": 3444736,
+          "cpu_user_seconds": 0.0,
+          "cpu_kernel_seconds": 0.0,
+          "active_processes": 0
+        }
+      },
+      "elapsed_native_and_retention_seconds": 20.02921772003174,
+      "report": "G:\\deltasieve-work\\post-icde2027\\overwide-native-qualification-312-20261202\\geometry-change\\retained\\report.json",
+      "report_sha256": "f12d235e9212b41ad7196bb2f499037c2ef30516ac13ae3b949183c4120f3fe6",
+      "different_regions": 1,
+      "captures_per_side": 1,
+      "content_coverage": [
+        {
+          "background_tail_sampling": false,
+          "bounded_active_filter": false,
+          "cf_blank_tail_excluded": false,
+          "clipped_to_content": 0,
+          "content_envelope_with_one_cell_margin": {
+            "bottom": 2,
+            "left": 1,
+            "right": 3,
+            "top": 1
+          },
+          "custom_properties_background_qualified": false,
+          "inactive_empty_data_consolidation": false,
+          "inactive_list_validation_extensions": false,
+          "inactive_standard_list_validations": false,
+          "inactive_stored_views": false,
+          "reason": "outside-content-envelope",
+          "redundant_inherited_rows": false,
+          "requested_candidates": 1,
+          "selected_capture_regions": 1,
+          "selected_grid_tiles": 1,
+          "sheet": "Wide",
+          "skipped_outside_content": 0,
+          "solid_empty_row_tail_excluded": false,
+          "unpainted_blank_row_tail_excluded": false,
+          "width_only_column_tail_excluded": false
+        }
+      ],
+      "timings_ms": {
+        "capture_selection_and_transport": 254,
+        "image_comparisons": 24
+      },
+      "kind": "fixture",
+      "name": null,
+      "researcher_reviewed": false
+    }
+  ],
+  "source_bindings": {
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\runtime-overwide-column-v82-20261202.json": "d9a5c13da1047d70f7f2f516d341964169c0321869bbb3155b8045a088b467b8",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\overwide-native-qualification-inputs-312-20261202.json": "9eea9f49ac7b9e2119adf4ccfab0e9ef0fdf344e1519814c48b443817f9a1df3",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\lane2-planned-width-boundary-315-20261202.json": "9e667e1938591a3120f1337e3113abaf3494a4bcc79a1903c0195ace71b7850e"
+  },
+  "binary_sha256": "78399dcd0025a7514de365b5528321d774b26be8c60bd639065b4b79e36d4bc0",
+  "scope": "Eight raw actual corpus comparisons and two independent visible wide-column controls. Raw findings retained. No automatic production/method admission, corpus credit or researcher review."
+}

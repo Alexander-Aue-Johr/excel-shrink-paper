@@ -1093,6 +1093,16 @@ in all four states; this bounded observation also cannot establish whole-sheet
 coverage. The ordinary full-grid capture guard still rejected the workbook, which remains
 unvalidated. No capture is waived by the diagnostic~\cite{nativediagnosticcontrols}.
 
+\paragraph{Stored widths beyond the parser ceiling}
+Eight Enron originals each contain a stored column width between 273.57 and
+402.29 units, exceeding the earlier 260-unit parser guard. Native Excel opened
+and resaved all sixteen original/SheetShrink inputs while retaining those
+widths. Complete comparisons with the corrected parser reported no differences
+for the eight pairs. Two independent controls retained visible differences:
+changing a cell value, and changing a wide column so that the capture width fell
+from 2,965 to 2,901 pixels. These concrete compatibility checks do not establish
+corpus-wide equivalence~\cite{storedcolumnwidths}.
+
 \subsection{Evaluation limits}
 Bounded controls, stress cases and partial campaigns do not establish population
 recall, corpus-wide equivalence or matched end-to-end speedup. Broader independent

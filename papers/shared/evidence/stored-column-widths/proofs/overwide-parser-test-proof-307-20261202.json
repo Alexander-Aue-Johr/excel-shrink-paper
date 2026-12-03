@@ -1,0 +1,76 @@
+{
+  "at": 1796249473.819026,
+  "status": "focused_tests_passed",
+  "results": [
+    {
+      "label": "visual-plan",
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "G:\\deltasieve-work\\post-icde2027\\overwide-parser-v82-source-305-20261202\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "regression::office_plan::visual_plan::tests",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 117.07423901557922,
+      "job_counters": {
+        "peak_job_committed_bytes": 4434546688,
+        "peak_process_committed_bytes": 4387426304,
+        "cpu_user_seconds": 120.203125,
+        "cpu_kernel_seconds": 13.859375,
+        "active_processes": 0
+      },
+      "owned_job_residual_cleanup": [
+        {
+          "pid": 23700,
+          "birth": 1796249455.1288664,
+          "name": "vctip.exe"
+        }
+      ],
+      "log": "G:\\deltasieve-work\\post-icde2027\\overwide-parser-tests-307-20261202\\visual-plan.log",
+      "log_sha256": "6bd61412c3a036eeb78a381ea9b5a429db75015d99d9d1658c71721aeb79562a",
+      "passed": true
+    },
+    {
+      "label": "capture-layout",
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "G:\\deltasieve-work\\post-icde2027\\overwide-parser-v82-source-305-20261202\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "regression::targeted_comparison::capture_layout::tests",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 2.0132691860198975,
+      "job_counters": {
+        "peak_job_committed_bytes": 51752960,
+        "peak_process_committed_bytes": 47144960,
+        "cpu_user_seconds": 0.15625,
+        "cpu_kernel_seconds": 0.265625,
+        "active_processes": 0
+      },
+      "owned_job_residual_cleanup": [],
+      "log": "G:\\deltasieve-work\\post-icde2027\\overwide-parser-tests-307-20261202\\capture-layout.log",
+      "log_sha256": "1d3eed9ce35f0d7091341eddd1879c6a625831d795c7a3eca91e82e098044415",
+      "passed": true
+    }
+  ],
+  "source_stage_sha256": "5e7316bbb4510dcfa55be21bbc5cffd10a95019fe36281735ab7bba16b8fcbe2",
+  "scope": "Width parsing and native geometry-budget unit suites only. No Excel execution, paired visual coverage, new runtime admission, or48h claim."
+}
