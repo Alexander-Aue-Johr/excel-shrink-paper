@@ -1121,6 +1121,30 @@ work and OS caches remain possible influences. This is a small retention
 benchmark, not a corpus-throughput or native-capture speedup; inherited native,
 browser and production-admission checks remain separate~\cite{boundedretention}.
 
+\paragraph{Stored alternate-view options and a large false-positive plan}
+For Data.gov \texttt{LayoutY2018\_\allowbreak992c6ebced6f.xlsx}, the rebuilt
+\emph{Field Directory} worksheet differed only at three revision identifiers on
+stored-view auto-filters. Unrecognized stored print options kept the layout
+fingerprint conservative, producing the region A1:XFD366 and 1,280 capture
+pairs on this sheet. The completed baseline used 1,289 pairs across the workbook
+and took 564.28 seconds. After the scoped extension, an actual repetition used
+nine pairs and again reported no differences. Its native comparison plus
+retention took 24.04 seconds; this excludes some outer-runner work included in
+the baseline attempt, so the two totals do not establish a matched end-to-end
+speedup. The same report timer for capture selection and transport fell from
+536.03 to 2.28 seconds in these two observations; concurrent load and execution
+order were not randomized.
+
+Six stored-view and twenty XML-change tests passed, with eight optional XML
+tests ignored. Three additional native fixtures produced no finding for a
+stored-options-only change and retained one pixel finding each for active
+formula display and a visible cell mutation. All four candidate native and
+retention jobs closed successfully. The artifact verifier checks complete
+candidate packages; baseline report and receipt metadata are packaged separately
+from its original image archive. This is a real-case planning result and bounded
+control evidence, not completed corpus validation or production admission
+\cite{storedviewprintoptions}.
+
 \paragraph{Strict recapture of historical extent exclusions}
 Two Data.gov Snowshoe-hare workbook variants had four historical extent
 exclusions in total: \emph{1998}, A193:AD384, and \emph{2010}, A1:BK128,

@@ -1,0 +1,32 @@
+{
+  "at": 1796274124.417383,
+  "source_manifest_sha256": "44832a93536eb63781dec0e7821c009f45d70ad581c4be974bfba660e3c72696",
+  "source_fixture_sha256": "58c082a85c5a666f84bc8d76e817f7ffae68afdd3bb558319ac68d9654d83691",
+  "cases": [
+    {
+      "label": "stored-options-only",
+      "original": "G:\\deltasieve-work\\post-icde2027\\stored-view-print-options-native-inputs-684-20261203\\baseline.xlsx",
+      "original_sha256": "95e0e0c476444a0aefa00835c0193aee382dec3100796903f752b2824c60bf7b",
+      "candidate": "G:\\deltasieve-work\\post-icde2027\\stored-view-print-options-native-inputs-684-20261203\\stored-options-only.xlsx",
+      "candidate_sha256": "0aa088244ea029381db97bc52f61708de353fea97b1ffab6e7049925780372d4",
+      "expected": null
+    },
+    {
+      "label": "active-formulas",
+      "original": "G:\\deltasieve-work\\post-icde2027\\stored-view-print-options-native-inputs-684-20261203\\baseline.xlsx",
+      "original_sha256": "95e0e0c476444a0aefa00835c0193aee382dec3100796903f752b2824c60bf7b",
+      "candidate": "G:\\deltasieve-work\\post-icde2027\\stored-view-print-options-native-inputs-684-20261203\\active-formulas.xlsx",
+      "candidate_sha256": "710e28c821f75488caf5c593f6d000afce7ba1441a0f0762478d4aa7012e98ff",
+      "expected": "visible-change"
+    },
+    {
+      "label": "visible-cell",
+      "original": "G:\\deltasieve-work\\post-icde2027\\stored-view-print-options-native-inputs-684-20261203\\baseline.xlsx",
+      "original_sha256": "95e0e0c476444a0aefa00835c0193aee382dec3100796903f752b2824c60bf7b",
+      "candidate": "G:\\deltasieve-work\\post-icde2027\\stored-view-print-options-native-inputs-684-20261203\\visible-cell.xlsx",
+      "candidate_sha256": "82ecd4f5dd8ffa4c1656c4cfac812b3789c049092507ee8fb25adbb11213b6ae",
+      "expected": "visible-change"
+    }
+  ],
+  "scope": "New derivative native fixtures, not yet opened or validated. All retain stored view plus closed boolean/printOptions markup; active-view and cell negatives remain distinct."
+}

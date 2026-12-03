@@ -1,0 +1,58 @@
+warning: variant `SkippedNoRebuild` is never constructed
+  --> excel-shrink-cli\src\regression\targeted_comparison\execution_plan.rs:70:5
+   |
+67 | pub(super) enum StateDecision {
+   |                 ------------- variant in this enum
+...
+70 |     SkippedNoRebuild { source: LaneId },
+   |     ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: variant `KeepInactiveProtectionCellsInDataRange` is never constructed
+   --> excel-shrink-cli\src\visual_profile.rs:297:5
+    |
+291 | pub enum VisualProfile {
+    |          ------------- variant in this enum
+...
+297 |     KeepInactiveProtectionCellsInDataRange,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `VisualProfile` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+
+warning: `excel-shrink-cli` (lib test) generated 2 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.28s
+     Running unittests src\main.rs (V:/excel-shrink-paper/external/excel-shrink-rust/target\debug\deps\excel_shrink_cli-32351110eef196a0.exe)
+
+running 28 tests
+test regression::targeted_comparison::xml_changes::tests::inspect_retained_background_extents ... ignored, Requires XML_DIAG_LEFT and XML_DIAG_OUTPUT retained snapshot paths
+test regression::targeted_comparison::xml_changes::tests::inspect_retained_state_selection ... ignored, Requires XML_DIAG_LEFT and XML_DIAG_RIGHT retained XLSX paths
+test regression::targeted_comparison::xml_changes::tests::compatibility_ui_setting_is_not_a_conditional_rendering_dependency ... ok
+test regression::targeted_comparison::xml_changes::tests::equal_addresses_are_not_equal_changes ... ok
+test regression::targeted_comparison::xml_changes::tests::drawing_anchors_do_not_become_worksheet_rows_or_columns ... ok
+test regression::targeted_comparison::xml_changes::tests::retained_abwasser_native_lines_bound_background_tail ... ignored, Requires LINE_DIAG_REFERENCE with the retained Abwasser native inventory
+test regression::targeted_comparison::xml_changes::tests::retained_custom_properties_background_qualification ... ignored, Requires XML_DIAG_LEFT and XML_DIAG_WITHOUT_CUSTOM_PROPERTIES diagnostic copies
+test regression::targeted_comparison::xml_changes::tests::retained_omitted_row_style_keeps_a_finite_tail_envelope ... ignored, requires ROW_DEFAULT_STYLE_FIXTURE with retained rebuilt partners
+test regression::targeted_comparison::xml_changes::tests::retained_pdf_icon_background_keeps_ole_qualification_separate ... ignored, Requires XML_DIAG_LEFT retained Elterngeld workbook
+test regression::targeted_comparison::xml_changes::tests::retained_qualified_line_sheet_bounds_are_finite ... ignored, Requires LINE_BOUNDS_FIXTURE with the retained Bevoelkerungsbewegung workbook
+test regression::targeted_comparison::xml_changes::tests::retained_stored_view_and_literal_filter_have_finite_background_bounds ... ignored, requires STORED_VIEW_BACKGROUND_FIXTURE with retained rebuilt partners
+test regression::targeted_comparison::xml_changes::tests::metadata_audit_and_cell_scan_produce_the_same_conditional_catalogue ... ok
+test regression::targeted_comparison::xml_changes::tests::repeated_row_metadata_shares_storage_without_losing_coordinates ... ok
+test regression::targeted_comparison::xml_changes::tests::format_permutations_preserve_cell_row_column_and_cf_layout_identity ... ok
+test regression::targeted_comparison::xml_changes::tests::merge_reordering_preserves_layout_but_changed_or_ambiguous_merges_do_not ... ok
+test regression::targeted_comparison::xml_changes::tests::border_height_hints_use_row_checks_and_unknown_values_keep_layout_fallback ... ok
+test regression::targeted_comparison::xml_changes::tests::finite_conditional_formatting_keeps_background_tail_bounded ... ok
+test regression::targeted_comparison::xml_changes::tests::active_filter_changes_keep_metadata_and_capture_the_complete_finite_envelope ... ok
+test regression::targeted_comparison::xml_changes::tests::custom_properties_bound_background_without_erasing_metadata_obligations ... ok
+test regression::targeted_comparison::xml_changes::tests::bounded_drawings_preserve_uniform_background_proof_and_unknown_markup_fallback ... ok
+test regression::targeted_comparison::xml_changes::tests::mixed_fill_background_keeps_paint_transitions_without_empty_width_tail ... ok
+test regression::targeted_comparison::xml_changes::tests::inactive_list_validation_extension_keeps_background_tail_bounded ... ok
+test regression::targeted_comparison::xml_changes::tests::stored_views_do_not_replace_active_layout_or_unknown_metadata ... ok
+test regression::targeted_comparison::xml_changes::tests::only_attribute_free_empty_consolidation_keeps_background_bounded ... ok
+test regression::targeted_comparison::xml_changes::tests::background_band_sampling_requires_supported_views_and_blank_inactive_cf ... ok
+test regression::targeted_comparison::xml_changes::tests::shadowed_default_width_preserves_other_layout_and_rejects_column_gaps ... ok
+test regression::targeted_comparison::xml_changes::tests::large_change_audit_roundtrips_without_growing_the_main_report ... ok
+test regression::targeted_comparison::xml_changes::tests::exterior_blank_changes_are_counted_but_deleted_real_values_are_retained ... ok
+
+test result: ok. 20 passed; 0 failed; 8 ignored; 0 measured; 1223 filtered out; finished in 1.47s
+

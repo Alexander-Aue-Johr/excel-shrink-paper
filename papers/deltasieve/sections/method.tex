@@ -296,6 +296,18 @@ printing. The report's \texttt{inactive\_stored\_views} and
 \texttt{background\_tail\_sampling} flags identify the distinct metadata and
 background decisions. Cell, height and chart obligations remain independent~\cite{storedprintviews}.
 
+The same scoped parser additionally accepts Boolean \texttt{showPageBreaks} and
+\texttt{printArea} attributes and an empty \texttt{printOptions} child containing
+only Boolean \texttt{horizontalCentered}. These describe stored view or print
+settings~\cite{openxmlcustomviewprint}; they do not activate that view. Unknown
+options, invalid Boolean values, children or nesting remain conservative. The
+complete stored metadata stays in the audit. Thus differing revision identifiers
+on a recognized stored auto-filter need not create an active whole-sheet layout
+obligation; active view, cell and geometry changes remain independent. Native
+stored-only and visible-change controls exercise this bounded extension
+\cite{storedviewprintoptions}.
+
+
 A closed metadata case avoids rejecting that existing background proof:
 an attribute-free, empty, unprefixed \texttt{dataConsolidate} element in the standard
 worksheet namespace, directly below the worksheet root, contains no source

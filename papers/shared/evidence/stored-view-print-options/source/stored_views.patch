@@ -1,0 +1,63 @@
+--- stored_views.before.rs
++++ stored_views.rs
+@@ -149,6 +149,29 @@
+     }
+ 
+     #[test]
++    fn stored_page_break_and_print_options_require_boolean_values() -> Result<()> {
++        for value in ["0", "1", "false", "true"] {
++            let attributes = format!(r#"showPageBreaks="{value}" printArea="{value}""#);
++            let body = format!(r#"<printOptions horizontalCentered="{value}"/>"#);
++            assert!(scan_print_view(&attributes, &body)?.qualified());
++        }
++        for (attributes, body) in [
++            (r#"showPageBreaks="future""#, ""),
++            (r#"printArea="2""#, ""),
++            ("", r#"<printOptions horizontalCentered="future"/>"#),
++            ("", r#"<printOptions future="1"/>"#),
++            ("", r#"<printOptions horizontalCentered="1"><future/></printOptions>"#),
++            ("", r#"<extLst><printOptions horizontalCentered="1"/></extLst>"#),
++        ] {
++            assert!(!scan_print_view(attributes, body)?.qualified());
++        }
++        let before = scan_print_view(r#"showPageBreaks="0" printArea="0""#, "")?;
++        let after = scan_print_view(r#"showPageBreaks="1" printArea="1""#, "")?;
++        assert_ne!(before.metadata_digest(), after.metadata_digest());
++        Ok(())
++    }
++
++    #[test]
+     fn metadata_digest_retains_stored_attributes_and_namespace_context() -> Result<()> {
+         let mut digests = Vec::new();
+         for (namespace, formulas) in [("urn:a", "0"), ("urn:b", "0"), ("urn:a", "1")] {
+@@ -304,6 +327,8 @@
+             (2, b"customSheetView") => &[
+                 b"guid",
+                 b"showRuler",
++                b"showPageBreaks",
++                b"printArea",
+                 b"fitToPage",
+                 b"showAutoFilter",
+                 b"scale",
+@@ -326,6 +351,9 @@
+             }
+             (3, b"pageMargins") if tag.kind == Kind::Empty => {
+                 &[b"left", b"right", b"top", b"bottom", b"header", b"footer"]
++            }
++            (3, b"printOptions") if tag.kind == Kind::Empty => {
++                &[b"horizontalCentered"]
+             }
+             (3, b"pageSetup") if tag.kind == Kind::Empty => &[
+                 b"paperSize",
+@@ -383,7 +411,10 @@
+                 if !self.namespace_is(prefix, value) {
+                     return Ok(false);
+                 }
+-            } else if name == b"fitToPage" && attributes.contains(&name) {
++            } else if attributes.contains(&name)
++                && (matches!(name, b"fitToPage" | b"showPageBreaks" | b"printArea")
++                    || tag.name == b"printOptions")
++            {
+                 if !matches!(value, b"0" | b"1" | b"false" | b"true") {
+                     return Ok(false);
+                 }
