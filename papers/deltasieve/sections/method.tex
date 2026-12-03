@@ -499,6 +499,17 @@ receipts and foreign batches. A still-reserved current-input assignment blocks
 another retry. Byte-identical pairs follow the original-only native-control path
 rather than claiming a paired pixel result~\cite{residentreservestop}.
 
+An opening name conflict is not a pixel-comparison result or evidence of an
+Add-in startup failure. Legacy built-in aliases can coexist with prefixed names
+in the same scope while referring to different ranges. Static XML inspection
+therefore cannot justify discarding an alias from a comparison input merely
+because a similarly named built-in exists. A local SheetShrink guard now requires
+matching scope, expression bytes and remaining attributes before removing such
+an alias. Its unit tests and two real producer-output controls are retained
+separately; they do not repair an original-side opening conflict or establish a
+visual-regression verdict. Affected comparisons remain unresolved until qualified
+native evidence is available~\cite{reservednameequivalence}.
+
 Before deleting verified successful scratch data, the local runner retains the
 telemetry run identity, timestamps and aggregate operation timings in the attempt
 receipt. A closed native comparison retained 79 timing rows after scratch

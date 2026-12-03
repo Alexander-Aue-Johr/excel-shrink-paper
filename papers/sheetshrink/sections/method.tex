@@ -202,9 +202,22 @@ text overflow and row layout.
 
 Metadata cleanup follows separate rules. Calculation-chain cleanup identifies
 removed cells by worksheet and preserves entries whose targets cannot be resolved.
-SheetShrink does not evaluate formulas or generate cached results. Built-in alias
-cleanup matches names and local scope without checking whether their formulas are
-equivalent.
+SheetShrink does not evaluate formulas or generate cached results. A local
+post-submission guard narrows built-in alias cleanup: an unprefixed name is removed
+only when its \texttt{\_xlnm.} counterpart has the same local or global scope,
+byte-identical expression and matching remaining attributes. Attribute order and
+quote choice do not affect this check; formula spelling is not normalized.
+Different expressions or name metadata are preserved rather than treated as
+duplicates~\cite{reservednameequivalence}.
+
+Two real producer controls distinguish this rule from an opening repair. In
+\texttt{liste-sonstige-FEU-2024-xlsx.xlsx}, the guard retains seven definitions
+previously removed; only \texttt{workbook.xml} changes against the prior candidate.
+In a second Destatis workbook, a matching alias is still removed and every ZIP
+payload matches the prior candidate. Six focused tests and the core suite
+(332 passed, one ignored) check the local implementation. These output checks do
+not establish native visual equivalence: original-side name-conflict failures and
+corpus-wide regeneration remain separate pending work~\cite{reservednameequivalence}.
 
 \subsection{Preserving original font uses across Excel saves}
 A post-submission extension addresses a workbook-wide save effect rather than a
