@@ -731,7 +731,8 @@ two-slot resource guard. The four caches and lease markers were preserved in a
 one-time quarantine after dead-owner, unlocked-file and live-WebView checks;
 the 96 uncompleted inputs resumed with a fresh two-slot pool. This is a cold
 restart, not demonstrated warm reuse or an invented whole-job-exit receipt.
-The forced-launcher-abort recovery path remains an explicit stability limitation
+Recovery without a supervisor-issued exit certificate remains an explicit
+stability limitation
 \cite{fontsparsetail}.
 
 A bounded-allocator follow-up tested a different failure boundary: after both
@@ -748,7 +749,7 @@ and retention jobs had zero active members afterward. The capture-selection
 and comparison sources were unchanged from the qualified empty-marker validator.
 These controls establish the tested Rust-child recovery and capacity boundaries;
 they do not establish recovery after killing the outer launcher or completion
-of the ongoing 48-hour observation~\cite{webviewcapacitybound}.
+of a 48-hour observation~\cite{webviewcapacitybound}.
 
 One later NFRL comparison failed during a 5.1-GB allocation request while the
 machine still had more than 50 GB of available RAM and commit. The old outer
@@ -762,6 +763,8 @@ whereas a stalled launcher reached bounded termination in 17.07 seconds. Both
 final jobs had zero active members. These controls test the runner's grace and
 fallback with contained Python processes; they are not an end-to-end Excel
 resource-exhaustion recovery result~\cite{resourcecleanupgrace}.
+
+\input{../shared/native-profile-reuse-controls}
 
 \paragraph{Status-reader replacement race}
 One native original-only attempt failed while its opening monitor read a

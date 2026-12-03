@@ -1,0 +1,564 @@
+{
+  "started": 1796308535.490745,
+  "status": "native_fault_sequence_and_workbook_switch_verified",
+  "manifest_sha256": "67120166e6abdc269f397bf7a7246ec92f4d99f102b948fac16befe404a5ad49",
+  "binary_sha256": "9538d8e446ceaa7036e19a35188809ef0ef48288660c78b68c1acc1e0c6677e1",
+  "original_sha256": "81a3feb23ce5438b7dd886981f97ef6cce26eb29442667e0f0fda1c67e60bee5",
+  "candidate_sha256": "09858d3329cede279e4249428fda067bd1c8e65fc7d64e246eb969afcf185ef6",
+  "injections": {
+    "startup-abort": {
+      "owner_pid": 47428,
+      "owner_birth": 1796308536.1261313,
+      "leases": [
+        {
+          "lease_id": "44cc5450-940e-4552-9854-13ef3fff7412",
+          "owner_pid": 47428,
+          "owner_started_ms": 1796308536126,
+          "session": "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\startup-abort\\resident-O-babaa646-b1c3-4b69-ad0b-6f8ff77215b0\\session",
+          "version": 1
+        },
+        {
+          "lease_id": "af270063-9263-410c-b19a-4a50f5240c95",
+          "owner_pid": 47428,
+          "owner_started_ms": 1796308536126,
+          "session": "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\startup-abort\\resident-SD-e9fe2851-c35c-44fb-a6c3-3861d1b13790\\session",
+          "version": 1
+        }
+      ],
+      "telemetry_revision": 9,
+      "original_steps": {
+        "discover": "done",
+        "open": "running",
+        "save": "pending",
+        "inspect_save": "pending",
+        "optimize": "skipped",
+        "inspect_optimization": "skipped",
+        "measure_heights": "pending",
+        "capture_before": "pending",
+        "recalculate": "skipped",
+        "capture_after": "skipped",
+        "compare": "pending",
+        "close": "pending"
+      },
+      "action": "terminate_exact_owned_job_before_original_open_completed",
+      "owned_pids": [
+        50480,
+        58516,
+        47428,
+        39760
+      ]
+    },
+    "opened-excel-timeout": {
+      "owner_pid": 36628,
+      "owner_birth": 1796308556.3745668,
+      "leases": [
+        {
+          "lease_id": "6711d419-59be-472a-96cd-6015dd879ea0",
+          "owner_pid": 36628,
+          "owner_started_ms": 1796308556374,
+          "session": "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\opened-excel-timeout\\resident-O-06eb7d9b-c30c-4b25-ab3a-776cfc661aa4\\session",
+          "version": 1
+        },
+        {
+          "lease_id": "5cc08bd3-2c95-47c7-828c-128c2af575a7",
+          "owner_pid": 36628,
+          "owner_started_ms": 1796308556374,
+          "session": "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\opened-excel-timeout\\resident-SD-8d46469e-c70e-44b8-ab47-fd1526e38f0d\\session",
+          "version": 1
+        }
+      ],
+      "telemetry_revision": 27,
+      "original_steps": {
+        "discover": "done",
+        "open": "done",
+        "save": "pending",
+        "inspect_save": "pending",
+        "optimize": "skipped",
+        "inspect_optimization": "skipped",
+        "measure_heights": "pending",
+        "capture_before": "pending",
+        "recalculate": "skipped",
+        "capture_after": "skipped",
+        "compare": "pending",
+        "close": "pending"
+      },
+      "action": "suspend_exact_opened_owned_excel_until_operation_timeout",
+      "excel_pid": 21708,
+      "excel_birth": 1796308558.8929844
+    }
+  },
+  "attempts": [
+    {
+      "label": "startup-abort",
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\deltasieve.exe",
+        "-Original",
+        "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Default",
+        "D:\\DSV2\\all-corpus-hidden-row-v90-shadow-20261203\\datagov\\optimized\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Output",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\startup-abort",
+        "-ObservatoryGroup",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\observatory",
+        "-OperationTimeoutSeconds",
+        "90",
+        "-CaptureIdleTimeoutSeconds",
+        "120"
+      ],
+      "returncode": 124,
+      "elapsed_seconds": 0.7697300910949707,
+      "job_counters": {
+        "peak_job_committed_bytes": 108290048,
+        "peak_process_committed_bytes": 74932224,
+        "cpu_user_seconds": 0.21875,
+        "cpu_kernel_seconds": 0.265625,
+        "active_processes": 0
+      },
+      "owned_job_exit_certificate": {
+        "path": "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\startup-abort\\owned-job-exit-47428-1796308536126.json",
+        "sha256": "921e01b751440369efcbf9999b4d3c3c97be58c4eea0e29bf165ce79b4a6c3a4",
+        "profile_leases": 2
+      },
+      "profile_slots": [
+        "slot-000",
+        "slot-001"
+      ]
+    },
+    {
+      "label": "recovery-after-startup-abort",
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\deltasieve.exe",
+        "-Original",
+        "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Default",
+        "D:\\DSV2\\all-corpus-hidden-row-v90-shadow-20261203\\datagov\\optimized\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Output",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\recovery-after-startup-abort",
+        "-ObservatoryGroup",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\observatory",
+        "-OperationTimeoutSeconds",
+        "90",
+        "-CaptureIdleTimeoutSeconds",
+        "120"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 19.48176336288452,
+      "job_counters": {
+        "peak_job_committed_bytes": 1756303360,
+        "peak_process_committed_bytes": 443514880,
+        "cpu_user_seconds": 17.875,
+        "cpu_kernel_seconds": 12.59375,
+        "active_processes": 0
+      },
+      "report_sha256": "a6fdab82d5b7b93c0cf2f7e5035e20082f4bd68376d6d7675cd254e5e69949f2",
+      "capture_counts": {
+        "OR": 6,
+        "OR:charts": 0,
+        "SDR": 6,
+        "SDR:charts": 0
+      },
+      "telemetry_run_id": "1796308536659-e72910a9-750c-4c94-8adf-316330783608",
+      "original_sha256": "81a3feb23ce5438b7dd886981f97ef6cce26eb29442667e0f0fda1c67e60bee5",
+      "observed_sheet_names": [
+        "Metadata",
+        "QC samples",
+        "Taxa Data Complete",
+        "Variable List"
+      ],
+      "profile_slots": [
+        "slot-000",
+        "slot-001"
+      ]
+    },
+    {
+      "label": "opened-excel-timeout",
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\deltasieve.exe",
+        "-Original",
+        "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Default",
+        "D:\\DSV2\\all-corpus-hidden-row-v90-shadow-20261203\\datagov\\optimized\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Output",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\opened-excel-timeout",
+        "-ObservatoryGroup",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\observatory",
+        "-OperationTimeoutSeconds",
+        "15",
+        "-CaptureIdleTimeoutSeconds",
+        "120"
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 88.50905227661133,
+      "job_counters": {
+        "peak_job_committed_bytes": 1528635392,
+        "peak_process_committed_bytes": 468819968,
+        "cpu_user_seconds": 13.953125,
+        "cpu_kernel_seconds": 12.046875,
+        "active_processes": 0
+      },
+      "failure": {
+        "error": "Excel command \"worksheet_inventory\" did not reply within 15 seconds",
+        "kind": "comparison_failed",
+        "status": "failed",
+        "stop_queue": false
+      },
+      "profile_slots": [
+        "slot-000",
+        "slot-001"
+      ]
+    },
+    {
+      "label": "recovery-after-timeout",
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\deltasieve.exe",
+        "-Original",
+        "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Default",
+        "D:\\DSV2\\all-corpus-hidden-row-v90-shadow-20261203\\datagov\\optimized\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Output",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\recovery-after-timeout",
+        "-ObservatoryGroup",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\observatory",
+        "-OperationTimeoutSeconds",
+        "90",
+        "-CaptureIdleTimeoutSeconds",
+        "120"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 19.9600830078125,
+      "job_counters": {
+        "peak_job_committed_bytes": 1687048192,
+        "peak_process_committed_bytes": 447508480,
+        "cpu_user_seconds": 17.0,
+        "cpu_kernel_seconds": 12.71875,
+        "active_processes": 0
+      },
+      "report_sha256": "64b881767d16c27ffaceb2da8d0eb9161e843e615f76f8b9af2d3be97a2c7e37",
+      "capture_counts": {
+        "OR": 6,
+        "OR:charts": 0,
+        "SDR": 6,
+        "SDR:charts": 0
+      },
+      "telemetry_run_id": "1796308644665-f0e77a08-7ad6-47e6-b510-b6db36cfe6b4",
+      "original_sha256": "81a3feb23ce5438b7dd886981f97ef6cce26eb29442667e0f0fda1c67e60bee5",
+      "observed_sheet_names": [
+        "Metadata",
+        "QC samples",
+        "Taxa Data Complete",
+        "Variable List"
+      ],
+      "profile_slots": [
+        "slot-000",
+        "slot-001"
+      ]
+    }
+  ],
+  "additional_attempts": [
+    {
+      "label": "malformed-workbook",
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\deltasieve.exe",
+        "-Original",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\deliberately-invalid-archive.xlsx",
+        "-Default",
+        "D:\\DSV2\\all-corpus-hidden-row-v90-shadow-20261203\\datagov\\optimized\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Output",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\malformed-workbook",
+        "-ObservatoryGroup",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\observatory",
+        "-OperationTimeoutSeconds",
+        "90",
+        "-CaptureIdleTimeoutSeconds",
+        "120"
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 0.5722894668579102,
+      "job_counters": {
+        "peak_job_committed_bytes": 86425600,
+        "peak_process_committed_bytes": 85159936,
+        "cpu_user_seconds": 0.3125,
+        "cpu_kernel_seconds": 0.171875,
+        "active_processes": 0
+      },
+      "failure": {
+        "status": "failed",
+        "error": "Comparison process exited without a failure receipt; queue admission must stop.",
+        "exit_code": 1,
+        "stop_queue": true,
+        "kind": "comparison_process_exit"
+      },
+      "early_input_failure": {
+        "cause": "controlled_invalid_zip",
+        "launcher_queue_stopped": true,
+        "log_sha256": "6d7623162e8be4ddd89d4d65644fed09153b456cc93392ad7a6c1405372eea8f",
+        "scope": "Supervised controlled-fixture diagnosis only; production may not automatically skip unknown failures."
+      },
+      "profile_slots": [
+        "slot-000",
+        "slot-001"
+      ]
+    },
+    {
+      "label": "recovery-after-malformed-workbook",
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\deltasieve.exe",
+        "-Original",
+        "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Default",
+        "D:\\DSV2\\all-corpus-hidden-row-v90-shadow-20261203\\datagov\\optimized\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Output",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\recovery-after-malformed-workbook",
+        "-ObservatoryGroup",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\observatory",
+        "-OperationTimeoutSeconds",
+        "90",
+        "-CaptureIdleTimeoutSeconds",
+        "120"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 20.308419227600098,
+      "job_counters": {
+        "peak_job_committed_bytes": 1689575424,
+        "peak_process_committed_bytes": 434733056,
+        "cpu_user_seconds": 16.703125,
+        "cpu_kernel_seconds": 13.375,
+        "active_processes": 0
+      },
+      "report_sha256": "3cc64f58f43ccab94f425bd7c55aeba351c4617d10e6ac45c73d9919d981459e",
+      "capture_counts": {
+        "OR": 6,
+        "OR:charts": 0,
+        "SDR": 6,
+        "SDR:charts": 0
+      },
+      "telemetry_run_id": "1796308665232-3a6ed677-6bf3-46e9-b2cc-709988df04ed",
+      "original_sha256": "81a3feb23ce5438b7dd886981f97ef6cce26eb29442667e0f0fda1c67e60bee5",
+      "observed_sheet_names": [
+        "Metadata",
+        "QC samples",
+        "Taxa Data Complete",
+        "Variable List"
+      ],
+      "profile_slots": [
+        "slot-000",
+        "slot-001"
+      ]
+    },
+    {
+      "label": "different-workbook",
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\deltasieve.exe",
+        "-Original",
+        "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Chemical_Canister_final_cc1ae818bee1.xlsx",
+        "-Default",
+        "D:\\DSV2\\all-corpus-hidden-row-v90-shadow-20261203\\datagov\\optimized\\Chemical_Canister_final_cc1ae818bee1.xlsx",
+        "-Output",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\different-workbook",
+        "-ObservatoryGroup",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\observatory",
+        "-OperationTimeoutSeconds",
+        "90",
+        "-CaptureIdleTimeoutSeconds",
+        "120"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 16.33602786064148,
+      "job_counters": {
+        "peak_job_committed_bytes": 1599950848,
+        "peak_process_committed_bytes": 444325888,
+        "cpu_user_seconds": 13.953125,
+        "cpu_kernel_seconds": 10.890625,
+        "active_processes": 0
+      },
+      "report_sha256": "5a683245b66ab74675a6ac7c1a64d0c2f1d6613bf6999a9fa8e21e5b6af2527f",
+      "telemetry_sha256": "ed61c2e67ff3b603026efa0a52bf39f2ad0a3ecce711a30766c06212bc236671",
+      "original_sha256": "cc1ae818bee1ff015a29b39e30f146cbe53d9450db04d0ed4db7637a12e7425b",
+      "telemetry_run_id": "1796308685540-3d92f8ca-41b8-481e-9fde-06af67ed02ef",
+      "capture_counts": {
+        "OR:charts": 0,
+        "SDR:charts": 0
+      },
+      "observed_sheet_names": [
+        "Sheet1"
+      ],
+      "profile_slots": [
+        "slot-000",
+        "slot-001"
+      ]
+    },
+    {
+      "label": "return-to-first-workbook",
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\deltasieve.exe",
+        "-Original",
+        "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Default",
+        "D:\\DSV2\\all-corpus-hidden-row-v90-shadow-20261203\\datagov\\optimized\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Output",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\return-to-first-workbook",
+        "-ObservatoryGroup",
+        "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\observatory",
+        "-OperationTimeoutSeconds",
+        "90",
+        "-CaptureIdleTimeoutSeconds",
+        "120"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 20.903173446655273,
+      "job_counters": {
+        "peak_job_committed_bytes": 1693261824,
+        "peak_process_committed_bytes": 434876416,
+        "cpu_user_seconds": 17.375,
+        "cpu_kernel_seconds": 14.03125,
+        "active_processes": 0
+      },
+      "report_sha256": "10b45080ea96241e708455e1e5d69164c8259d97b39eaeb4426a99c3996901e3",
+      "capture_counts": {
+        "OR": 6,
+        "OR:charts": 0,
+        "SDR": 6,
+        "SDR:charts": 0
+      },
+      "telemetry_run_id": "1796308822792-972e942a-235c-4079-8d5b-eb6d413768d1",
+      "original_sha256": "81a3feb23ce5438b7dd886981f97ef6cce26eb29442667e0f0fda1c67e60bee5",
+      "observed_sheet_names": [
+        "Metadata",
+        "QC samples",
+        "Taxa Data Complete",
+        "Variable List"
+      ],
+      "profile_slots": [
+        "slot-000",
+        "slot-001"
+      ]
+    }
+  ],
+  "harness_sha256": "a5b27c30a2271b90a97c04aef238c466acc5a4fefdfe0bee034d45c9e52d2b78",
+  "other_native_owners_at_start": [
+    52208
+  ],
+  "scope": "Eight actual native attempts in one two-profile pool, including startup abort, timeout, malformed input, recoveries and A-to-B-to-A. B was independently verified after a test assertion mishandled disabled CP null totals. No raw prefix modified. This is not a full fault matrix or48hqualification.",
+  "last_closed_execution": {
+    "label": "return-to-first-workbook",
+    "command": [
+      "powershell.exe",
+      "-STA",
+      "-NoProfile",
+      "-ExecutionPolicy",
+      "Bypass",
+      "-File",
+      "D:\\DSV2\\runtime-png-partition-v94-20261203\\office-capture\\run-targeted-comparison.ps1",
+      "-Binary",
+      "D:\\DSV2\\runtime-png-partition-v94-20261203\\deltasieve.exe",
+      "-Original",
+      "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+      "-Default",
+      "D:\\DSV2\\all-corpus-hidden-row-v90-shadow-20261203\\datagov\\optimized\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+      "-Output",
+      "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\return-to-first-workbook",
+      "-ObservatoryGroup",
+      "D:\\DSV2\\native94-abort-timeout-recovery-1159-20261203\\observatory",
+      "-OperationTimeoutSeconds",
+      "90",
+      "-CaptureIdleTimeoutSeconds",
+      "120"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 20.903173446655273,
+    "job_counters": {
+      "peak_job_committed_bytes": 1693261824,
+      "peak_process_committed_bytes": 434876416,
+      "cpu_user_seconds": 17.375,
+      "cpu_kernel_seconds": 14.03125,
+      "active_processes": 0
+    },
+    "report_sha256": "10b45080ea96241e708455e1e5d69164c8259d97b39eaeb4426a99c3996901e3",
+    "capture_counts": {
+      "OR": 6,
+      "OR:charts": 0,
+      "SDR": 6,
+      "SDR:charts": 0
+    },
+    "telemetry_run_id": "1796308822792-972e942a-235c-4079-8d5b-eb6d413768d1",
+    "original_sha256": "81a3feb23ce5438b7dd886981f97ef6cce26eb29442667e0f0fda1c67e60bee5",
+    "observed_sheet_names": [
+      "Metadata",
+      "QC samples",
+      "Taxa Data Complete",
+      "Variable List"
+    ],
+    "profile_slots": [
+      "slot-000",
+      "slot-001"
+    ]
+  },
+  "prefix_proof": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\native94-abort-timeout-recovery-proof-1159-20261203.json",
+  "prefix_proof_sha256": "99796ff889a6f3f8b32a6386613230b2522c97be59f0f89114499e4d1356cbf2",
+  "correction": "Disabled CP lanes have null capture totals. Participating lanes correctly have zero; no stale A captures appeared in B.",
+  "finished": 1796308843.294997
+}

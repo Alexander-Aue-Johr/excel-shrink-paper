@@ -1,0 +1,67 @@
+{
+  "at": 1796309338.287051,
+  "status": "two_native_processes_four_distinct_locked_profiles_observed",
+  "pool": "G:\\deltasieve-work\\post-icde2027\\production-v43-20261201\\profiles",
+  "profile_slots": 4,
+  "lock_violation_error": 33,
+  "free_lock_negative_control_passed": true,
+  "owners": [
+    {
+      "pid": 35116,
+      "birth": 1796309329.8103704,
+      "runner_pid": 54268,
+      "output": "D:\\DSV2\\recovered-native-20261203\\production-v94-worker2-batch0020-next200-20261203\\case-034523\\comparison",
+      "slots": [
+        "slot-000",
+        "slot-001"
+      ]
+    },
+    {
+      "pid": 57396,
+      "birth": 1796309338.097936,
+      "runner_pid": 40212,
+      "output": "D:\\DSV2\\recovered-native-20261203\\production-v94-worker1-batch0030-next200-20261203\\case-039665\\comparison",
+      "slots": [
+        "slot-002",
+        "slot-003"
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "lease_id": "51c0be0c-baa2-4b0a-87fc-6404f23409c2",
+      "owner_pid": 35116,
+      "owner_started_ms": 1796309329810,
+      "session": "D:\\DSV2\\recovered-native-20261203\\production-v94-worker2-batch0020-next200-20261203\\case-034523\\comparison\\resident-O-776097c0-7e89-4cd3-9725-c3e37c66306e\\session",
+      "version": 1
+    },
+    {
+      "lease_id": "b66aa8cd-309a-4ef2-a093-7a0d351e06f4",
+      "owner_pid": 35116,
+      "owner_started_ms": 1796309329810,
+      "session": "D:\\DSV2\\recovered-native-20261203\\production-v94-worker2-batch0020-next200-20261203\\case-034523\\comparison\\resident-SD-d5421bef-7a1b-473a-af8d-222fdaf0de12\\session",
+      "version": 1
+    },
+    {
+      "lease_id": "031922a6-6dd0-492a-80a9-28f493fb6818",
+      "owner_pid": 57396,
+      "owner_started_ms": 1796309338097,
+      "session": "D:\\DSV2\\recovered-native-20261203\\production-v94-worker1-batch0030-next200-20261203\\case-039665\\comparison\\resident-O-4347068e-e2b0-4448-b81a-1acef9b54009\\session",
+      "version": 1
+    },
+    {
+      "lease_id": "24af102e-0850-4af1-9ec6-80cb2404bd11",
+      "owner_pid": 57396,
+      "owner_started_ms": 1796309338097,
+      "session": "D:\\DSV2\\recovered-native-20261203\\production-v94-worker1-batch0030-next200-20261203\\case-039665\\comparison\\resident-SD-42c27501-7ff0-4b10-baaa-5bbcf661e439\\session",
+      "version": 1
+    }
+  ],
+  "marker_sha256": [
+    "88240a7c2f08077c94310de541ae7ba2777d4626439f8a11dab59bf8a1ba0025",
+    "76ed9788116978587fa6af00b6c2a82d723d82771dbf91c03433ab13e4294d00",
+    "179271f7c5b6bba2e88c3167a30180e5abbf76e9dfeed0c46a15f6a64923b26a",
+    "43250178e468344b6cc6c8121bccf3ddc9fb75f1ed34b1b04a44a8b524e804bc"
+  ],
+  "scope": "One coherent live epoch of two actual production Rust owners in the same four-slot pool. Windows rejected all four nonblocking lock probes. Marker bytes and owner birth times stayed unchanged. Not a48hclaim or proof about all future schedules."
+}

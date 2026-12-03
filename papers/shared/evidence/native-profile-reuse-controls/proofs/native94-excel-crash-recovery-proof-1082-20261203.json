@@ -1,0 +1,121 @@
+{
+  "started": 1796303002.07658,
+  "status": "opened_excel_crash_and_same_pool_recovery_passed",
+  "manifest_sha256": "67120166e6abdc269f397bf7a7246ec92f4d99f102b948fac16befe404a5ad49",
+  "binary_sha256": "9538d8e446ceaa7036e19a35188809ef0ef48288660c78b68c1acc1e0c6677e1",
+  "original_sha256": "81a3feb23ce5438b7dd886981f97ef6cce26eb29442667e0f0fda1c67e60bee5",
+  "candidate_sha256": "09858d3329cede279e4249428fda067bd1c8e65fc7d64e246eb969afcf185ef6",
+  "other_native_owners_at_start": [
+    31340
+  ],
+  "attempts": [
+    {
+      "label": "excel-crash",
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\deltasieve.exe",
+        "-Original",
+        "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Default",
+        "D:\\DSV2\\all-corpus-hidden-row-v90-shadow-20261203\\datagov\\optimized\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Output",
+        "D:\\DSV2\\native94-excel-crash-recovery-1082-20261203\\excel-crash",
+        "-ObservatoryGroup",
+        "D:\\DSV2\\native94-excel-crash-recovery-1082-20261203\\observatory",
+        "-OperationTimeoutSeconds",
+        "90",
+        "-CaptureIdleTimeoutSeconds",
+        "180"
+      ],
+      "launcher_pid": 49752,
+      "launcher_birth": 1796303002.0811245,
+      "returncode": 1,
+      "elapsed_seconds": 17.737950801849365,
+      "job_counters": {
+        "peak_job_committed_bytes": 1495883776,
+        "peak_process_committed_bytes": 465367040,
+        "cpu_user_seconds": 14.375,
+        "cpu_kernel_seconds": 10.421875,
+        "active_processes": 0
+      },
+      "remaining_lease_markers": []
+    },
+    {
+      "label": "same-pool-recovery",
+      "command": [
+        "powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "D:\\DSV2\\runtime-png-partition-v94-20261203\\deltasieve.exe",
+        "-Original",
+        "\\\\?\\G:\\SheetShrink-Night-20261109\\artifacts\\datagov\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Default",
+        "D:\\DSV2\\all-corpus-hidden-row-v90-shadow-20261203\\datagov\\optimized\\Congress Run Taxa Data Final_81a3feb23ce5.xlsx",
+        "-Output",
+        "D:\\DSV2\\native94-excel-crash-recovery-1082-20261203\\same-pool-recovery",
+        "-ObservatoryGroup",
+        "D:\\DSV2\\native94-excel-crash-recovery-1082-20261203\\observatory",
+        "-OperationTimeoutSeconds",
+        "90",
+        "-CaptureIdleTimeoutSeconds",
+        "180"
+      ],
+      "launcher_pid": 45772,
+      "launcher_birth": 1796303019.818437,
+      "returncode": 0,
+      "elapsed_seconds": 19.315603256225586,
+      "job_counters": {
+        "peak_job_committed_bytes": 1697341440,
+        "peak_process_committed_bytes": 453496832,
+        "cpu_user_seconds": 18.59375,
+        "cpu_kernel_seconds": 12.15625,
+        "active_processes": 0
+      },
+      "report_sha256": "42e68d43a12d659688d0d706f6fa8d6ab1a24b8545f7841e9c5c33ae6592c0f6",
+      "capture_counts": {
+        "OR": 6,
+        "OR:charts": 0,
+        "SDR": 6,
+        "SDR:charts": 0
+      }
+    }
+  ],
+  "scope": "One opened owned Excel crash and exact same two-profile pool recovery. Not a complete fault matrix, corpus result, state-leakage test, or48hclaim.",
+  "forced_excel_exit": {
+    "pid": 30736,
+    "birth": 1796303004.6975691,
+    "owner_pid": 53800,
+    "owner_birth": 1796303002.4348533,
+    "profile_leases": [
+      {
+        "lease_id": "408ee737-5492-41cb-9944-0a170d7c3f78",
+        "owner_pid": 53800,
+        "owner_started_ms": 1796303002434,
+        "session": "D:\\DSV2\\native94-excel-crash-recovery-1082-20261203\\excel-crash\\resident-O-d033bd94-a6c6-45b0-89b6-021649899c66\\session",
+        "version": 1
+      },
+      {
+        "lease_id": "18a5b42e-3984-4cd9-9232-16cc26619d3f",
+        "owner_pid": 53800,
+        "owner_started_ms": 1796303002434,
+        "session": "D:\\DSV2\\native94-excel-crash-recovery-1082-20261203\\excel-crash\\resident-SD-cb9bb4cf-d1c5-43ce-a6c0-c0d0519dde49\\session",
+        "version": 1
+      }
+    ],
+    "opened_lane": "O",
+    "telemetry_revision": 30
+  },
+  "finished": 1796303039.1326716
+}
