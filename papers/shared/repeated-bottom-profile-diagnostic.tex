@@ -1,0 +1,26 @@
+\paragraph{Repeated lower-edge evidence}
+Image-size differences need not change pixels inside the common rectangle.
+In Enron workbook \texttt{53909a46\ldots fbbae3b.xlsx}, \emph{Deal Sheet}
+produced 1170-by-667 and 1170-by-666 native images. Their common RGBA pixels
+are identical; the additional bottom scanline repeats the last shared scanline,
+including opaque yellow and white pixels. The independent native measurement
+still records row~34 at 13.5 versus 12.75 points. This observation does not
+justify discarding the geometry result or declaring the workbook invariant.
+
+A local development diagnostic describes this image property without requiring
+the entire image to be uniform. During fingerprinting it records the number of
+nonrepeated prefix rows and SHA-256 digests of that prefix and the final scanline.
+Equal image widths, matching measured origins, an identical prefix and an
+identical opaque final profile permit the descriptive hint. Only constant-size
+metadata per image survives decoding. Changed prefix pixels, a new tail mark,
+partial alpha and a displaced measured origin reject the hint in controlled
+tests. Neither pixel equality, geometry equality nor capture coverage is waived.
+
+An isolated replay of the retained native images generated and packaged this
+diagnostic without changing the original pixel flags or height checks. The
+local Atlas displays \emph{Repeated lower edge---cause unclassified} together
+with \emph{Visual review required}; a bound researcher classification takes
+priority. The replay is explicitly separate from new native execution and
+corpus coverage. It establishes an observed image pattern, not semantic
+blankness, an exclusive cause or a harmless change. Bound records are retained
+in the local \texttt{repeated-bottom-profile} evidence packet (2026-12-04).
