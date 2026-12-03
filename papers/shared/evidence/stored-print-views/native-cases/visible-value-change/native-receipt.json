@@ -1,0 +1,35 @@
+{
+  "command": [
+    "powershell.exe",
+    "-STA",
+    "-NoProfile",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "D:\\DSV2\\runtime-stored-print-metadata-v83-20261203\\office-capture\\run-targeted-comparison.ps1",
+    "-Binary",
+    "D:\\DSV2\\runtime-stored-print-metadata-v83-20261203\\deltasieve.exe",
+    "-Original",
+    "G:\\deltasieve-work\\post-icde2027\\stored-print-native-fixtures-410-20261203\\visible-value-change-original.xlsx",
+    "-Default",
+    "G:\\deltasieve-work\\post-icde2027\\stored-print-native-fixtures-410-20261203\\visible-value-change-candidate.xlsx",
+    "-Output",
+    "G:\\deltasieve-work\\post-icde2027\\stored-print-native-qualification-412-20261203\\visible-value-change\\comparison",
+    "-ObservatoryGroup",
+    "G:\\deltasieve-work\\post-icde2027\\stored-print-native-qualification-412-20261203\\observatory",
+    "-OperationTimeoutSeconds",
+    "180",
+    "-CaptureIdleTimeoutSeconds",
+    "600"
+  ],
+  "started": 1796260475.5437567,
+  "finished": 1796260491.559785,
+  "returncode": 0,
+  "job_counters": {
+    "peak_job_committed_bytes": 1619537920,
+    "peak_process_committed_bytes": 430551040,
+    "cpu_user_seconds": 15.84375,
+    "cpu_kernel_seconds": 10.671875,
+    "active_processes": 0
+  }
+}

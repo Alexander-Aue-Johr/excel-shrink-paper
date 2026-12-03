@@ -1,0 +1,107 @@
+{
+  "at": 1796255831.5330312,
+  "status": "focused_tests_passed",
+  "results": [
+    {
+      "label": "stored-views",
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "G:\\deltasieve-work\\post-icde2027\\stored-print-metadata-source-400-20261203\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "regression::targeted_comparison::stored_views::tests",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 99.07891702651978,
+      "job_counters": {
+        "peak_job_committed_bytes": 4453363712,
+        "peak_process_committed_bytes": 4405891072,
+        "cpu_user_seconds": 109.453125,
+        "cpu_kernel_seconds": 11.09375,
+        "active_processes": 0
+      },
+      "owned_job_residual_cleanup": [
+        {
+          "pid": 59924,
+          "birth": 1796255810.7916777,
+          "name": "vctip.exe"
+        }
+      ],
+      "log": "G:\\deltasieve-work\\post-icde2027\\stored-print-metadata-tests-401-20261203\\stored-views.log",
+      "log_sha256": "b6d38963952654e5df79d0bddf77dee324eedea51c8cf3a5ae516e8c3e2d8ba3",
+      "passed": true
+    },
+    {
+      "label": "active-and-stored-layout",
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "G:\\deltasieve-work\\post-icde2027\\stored-print-metadata-source-400-20261203\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "regression::targeted_comparison::xml_changes::tests::stored_views_do_not_replace_active_layout_or_unknown_metadata",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 2.0139081478118896,
+      "job_counters": {
+        "peak_job_committed_bytes": 51208192,
+        "peak_process_committed_bytes": 46727168,
+        "cpu_user_seconds": 0.140625,
+        "cpu_kernel_seconds": 0.296875,
+        "active_processes": 0
+      },
+      "owned_job_residual_cleanup": [],
+      "log": "G:\\deltasieve-work\\post-icde2027\\stored-print-metadata-tests-401-20261203\\active-and-stored-layout.log",
+      "log_sha256": "bf0cc3fdcba719c55df9f9c2baacca8a77340cd1742d63b3973d42afdd661484",
+      "passed": true
+    },
+    {
+      "label": "background-guards",
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "G:\\deltasieve-work\\post-icde2027\\stored-print-metadata-source-400-20261203\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "regression::targeted_comparison::xml_changes::tests::background_band_sampling_requires_supported_views_and_blank_inactive_cf",
+        "--quiet"
+      ],
+      "returncode": 0,
+      "seconds": 2.0113167762756348,
+      "job_counters": {
+        "peak_job_committed_bytes": 51470336,
+        "peak_process_committed_bytes": 46919680,
+        "cpu_user_seconds": 0.15625,
+        "cpu_kernel_seconds": 0.234375,
+        "active_processes": 0
+      },
+      "owned_job_residual_cleanup": [],
+      "log": "G:\\deltasieve-work\\post-icde2027\\stored-print-metadata-tests-401-20261203\\background-guards.log",
+      "log_sha256": "e6bd90e808da17924a8eab9bb1e1961bc7ee5053b6e56edc2df3363e5edeae5e",
+      "passed": true
+    }
+  ],
+  "source_stage_sha256": "b673f15e0086027039a1ed394ace27e7e1e2a277804bcbe88e2cfc7b9d970a54",
+  "scope": "Stored print metadata parser, active-view integration and existing background guard tests only. No Excel execution, paired visual coverage, new runtime admission, or48h claim."
+}

@@ -1,0 +1,123 @@
+{
+  "at": 1796252506.63432,
+  "case": 18568,
+  "name": "e11610ba4cfa958ae0057df79fa4ba30cc39c78fcfdbac6ed4cb77a6c5f4c134.xlsx",
+  "original_sha256": "de9d8d807ad90071fcfd197c680ead5ea431e43febb31e4c2c81592c56e89db1",
+  "candidate_sha256": "88da8daf86c3c846a37460d56cd55597cb87b63547f3f50bc99a547d65a330c0",
+  "receipt": "G:\\deltasieve-work\\post-icde2027\\production-v80-worker2-batch0010-next191-20261201\\case-018568\\receipt.json",
+  "receipt_sha256": "4753365c36b4384aa8c6afe789c119ffa803c66ab46d3c3f2bfb2c54f2bdb43d",
+  "report": "G:\\deltasieve-work\\post-icde2027\\production-v80-worker2-batch0010-next191-20261201\\case-018568\\retained\\report.json",
+  "report_sha256": "0bac08a97eed52c623428d81e814a18a5dc038e8110825e72d251998604489e7",
+  "status": "completed_with_findings",
+  "paired_capture_regions": 399,
+  "capture_region_counts": {
+    "End_of_Month_Reports": 1,
+    "Imbalances": 1,
+    "MAHOMET PIPELINE GRAPHICS": 1,
+    "NPGL_Forecast": 1,
+    "NSG_6_Day_Report": 1,
+    "NSG_Gas_Summary": 1,
+    "NSG_Midcon_Form": 1,
+    "NSG_Requirements": 1,
+    "NSG_Supplies": 1,
+    "Nine_to_Nine": 1,
+    "PGL_6_Day_Report": 384,
+    "PGL_Deliveries": 1,
+    "PGL_Gas_Summary": 1,
+    "PGL_Requirements": 1,
+    "PGL_Supplies": 1,
+    "Weather_Input": 1
+  },
+  "pixel_or_geometry_findings": [
+    {
+      "blank_margin_ignored": false,
+      "capture_extent_ignored": false,
+      "cell": "A1:K51",
+      "empty_geometry_ignored": false,
+      "geometry_differs": false,
+      "left_geometry": {
+        "comparison_core": {
+          "height": 813.75,
+          "left": 0.0,
+          "top": 0.0,
+          "width": 595.5
+        },
+        "height": 813.75,
+        "left": 0.0,
+        "top": 0.0,
+        "width": 653.25
+      },
+      "left_png": "evidence/a7a0670ea0200efa705ce763e87a6e0f82ee9873f92b9a95675ebeeaaccc6fbb.png",
+      "left_rendering": "captured",
+      "pixels_compared": true,
+      "pixels_differ": true,
+      "rendering_differs": false,
+      "right_geometry": {
+        "comparison_core": {
+          "height": 813.75,
+          "left": 0.0,
+          "top": 0.0,
+          "width": 595.5
+        },
+        "height": 813.75,
+        "left": 0.0,
+        "top": 0.0,
+        "width": 653.25
+      },
+      "right_png": "evidence/b7633b58ccb1a2ea2f667ea268bab0fa97579298b4af7acae0aeb33fe241d2c3.png",
+      "right_rendering": "captured",
+      "sheet": "NSG_Midcon_Form"
+    }
+  ],
+  "native_row_height_findings": [
+    {
+      "checked_spans": [
+        [
+          65,
+          65
+        ]
+      ],
+      "complete": true,
+      "differences": [
+        {
+          "after": 15.0,
+          "before": 15.75,
+          "end_row": 65,
+          "start_row": 65
+        }
+      ],
+      "height_only_row_metadata_exclusions": [],
+      "left": "OR",
+      "right": "SDR",
+      "sheet": "PGL_6_Day_Report",
+      "unchanged_fixed_rows": 0
+    }
+  ],
+  "timings_ms": {
+    "capture_selection_and_transport": 153124,
+    "image_comparisons": 759
+  },
+  "wall_seconds_including_retention": 178.21227192878723,
+  "observed_source_cause": "PGL_6_Day_Report sheet9.xml: cell-free trailing row65 ht15.75 thickTop1 removed; native height65 changes15.75 to15.0. All16384 columns retain style88 (Arial12, solid indexed9 white, no cell border). Conservative row-height candidate spans full width;384 paired regions on this sheet show no differences. One separate NSG_Midcon_Form pixel finding remains to inspect.",
+  "decision": "Preserve measured row-height finding and separate pixel finding. No omission rule or researcher review. Current solid-empty-tail rule rejects thick row metadata; any optimization needs independent counterexamples.",
+  "native": {
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 1903198208,
+      "peak_process_committed_bytes": 472723456,
+      "cpu_user_seconds": 181.5,
+      "cpu_kernel_seconds": 85.0,
+      "active_processes": 0
+    }
+  },
+  "retention": {
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 275476480,
+      "peak_process_committed_bytes": 274210816,
+      "cpu_user_seconds": 1.546875,
+      "cpu_kernel_seconds": 0.53125,
+      "active_processes": 0
+    }
+  }
+}

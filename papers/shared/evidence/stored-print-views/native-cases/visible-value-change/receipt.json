@@ -1,0 +1,96 @@
+{
+  "label": "visible-value-change",
+  "original_sha256": "58c082a85c5a666f84bc8d76e817f7ffae68afdd3bb558319ac68d9654d83691",
+  "candidate_sha256": "bdf398746c9ab4f6c59683769516a748faa2fa7dab1291a0e7aeaf30e14797e7",
+  "native": {
+    "command": [
+      "powershell.exe",
+      "-STA",
+      "-NoProfile",
+      "-ExecutionPolicy",
+      "Bypass",
+      "-File",
+      "D:\\DSV2\\runtime-stored-print-metadata-v83-20261203\\office-capture\\run-targeted-comparison.ps1",
+      "-Binary",
+      "D:\\DSV2\\runtime-stored-print-metadata-v83-20261203\\deltasieve.exe",
+      "-Original",
+      "G:\\deltasieve-work\\post-icde2027\\stored-print-native-fixtures-410-20261203\\visible-value-change-original.xlsx",
+      "-Default",
+      "G:\\deltasieve-work\\post-icde2027\\stored-print-native-fixtures-410-20261203\\visible-value-change-candidate.xlsx",
+      "-Output",
+      "G:\\deltasieve-work\\post-icde2027\\stored-print-native-qualification-412-20261203\\visible-value-change\\comparison",
+      "-ObservatoryGroup",
+      "G:\\deltasieve-work\\post-icde2027\\stored-print-native-qualification-412-20261203\\observatory",
+      "-OperationTimeoutSeconds",
+      "180",
+      "-CaptureIdleTimeoutSeconds",
+      "600"
+    ],
+    "started": 1796260475.5437567,
+    "finished": 1796260491.559785,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 1619537920,
+      "peak_process_committed_bytes": 430551040,
+      "cpu_user_seconds": 15.84375,
+      "cpu_kernel_seconds": 10.671875,
+      "active_processes": 0
+    }
+  },
+  "retention": {
+    "command": [
+      "D:\\DSV2\\runtime-stored-print-metadata-v83-20261203\\deltasieve.exe",
+      "retain-comparison",
+      "G:\\deltasieve-work\\post-icde2027\\stored-print-native-qualification-412-20261203\\visible-value-change\\comparison",
+      "G:\\deltasieve-work\\post-icde2027\\stored-print-native-qualification-412-20261203\\visible-value-change\\retained"
+    ],
+    "started": 1796260491.560765,
+    "finished": 1796260493.5666318,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 5767168,
+      "peak_process_committed_bytes": 4521984,
+      "cpu_user_seconds": 0.015625,
+      "cpu_kernel_seconds": 0.015625,
+      "active_processes": 0
+    }
+  },
+  "elapsed_native_and_retention_seconds": 18.026840448379517,
+  "report": "G:\\deltasieve-work\\post-icde2027\\stored-print-native-qualification-412-20261203\\visible-value-change\\retained\\report.json",
+  "report_sha256": "1eb349b75c9bd171ac09608acc449f63e19bf01c7b1ea473458bc0d4b8e53339",
+  "different_regions": 1,
+  "captures_per_side": 1,
+  "content_coverage": [
+    {
+      "background_tail_sampling": true,
+      "bounded_active_filter": false,
+      "cf_blank_tail_excluded": false,
+      "clipped_to_content": 0,
+      "content_envelope_with_one_cell_margin": {
+        "bottom": 65,
+        "left": 1,
+        "right": 3,
+        "top": 1
+      },
+      "custom_properties_background_qualified": false,
+      "inactive_empty_data_consolidation": false,
+      "inactive_list_validation_extensions": false,
+      "inactive_standard_list_validations": false,
+      "inactive_stored_views": true,
+      "reason": "outside-content-envelope",
+      "redundant_inherited_rows": false,
+      "requested_candidates": 1,
+      "selected_capture_regions": 1,
+      "selected_grid_tiles": 1,
+      "sheet": "BlankFormat",
+      "skipped_outside_content": 0,
+      "solid_empty_row_tail_excluded": false,
+      "unpainted_blank_row_tail_excluded": false,
+      "width_only_column_tail_excluded": false
+    }
+  ],
+  "timings_ms": {
+    "capture_selection_and_transport": 261,
+    "image_comparisons": 19
+  }
+}

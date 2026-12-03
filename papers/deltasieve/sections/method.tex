@@ -284,6 +284,18 @@ and extend the relevant frontier even without cells or styles. The report's
 \texttt{solid\_empty\_row\_tail\_excluded} flag records a planning exclusion,
 not observed pixel equality beyond the envelope~\cite{solidemptybackgroundtail}.
 
+Recognized inactive print views must not prevent this finite-bound proof.
+For stored \texttt{customSheetView} records, the parser accepts the known
+Boolean \texttt{fitToPage} attribute and the six standard header/footer text
+leaves only inside their supported \texttt{headerFooter} container. The active
+worksheet view is checked separately. Wrong namespaces, unknown options,
+misplaced text and unsupported nesting retain the conservative path. Stored
+print text remains in the XML fingerprint and rebuild obligations; this rule
+qualifies the current worksheet rendering, not applying an alternate view or
+printing. The report's \texttt{inactive\_stored\_views} and
+\texttt{background\_tail\_sampling} flags identify the distinct metadata and
+background decisions. Cell, height and chart obligations remain independent~\cite{storedprintviews}.
+
 A closed metadata case avoids rejecting that existing background proof:
 an attribute-free, empty, unprefixed \texttt{dataConsolidate} element in the standard
 worksheet namespace, directly below the worksheet root, contains no source
