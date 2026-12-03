@@ -1,0 +1,37 @@
+\paragraph{Original-only chart counterfactuals.}
+Further development controls reproduce differences that are more than faint
+antialiasing. In Enron workbook \texttt{3ff710d0\ldots e6a.xlsx},
+\emph{Chart1} changes its title from ``Rate \%'' to ``\% Rate'' in 313 RGBA
+pixels. Two independent original-only controls reproduce the exact ordered
+image pair (Fig.~\ref{fig:original-only-title-control}). Each partner contains
+the original OOXML member payloads; only the ZIP comment differs to avoid the
+identical-input shortcut. In Data.gov's UofU GNS-2-H Triaxial workbook
+(filename suffix \texttt{81695f7cbb0b}), two such controls also reproduce the
+exact \emph{Chart1} image pair, differing in 10,377 RGBA pixels at equal
+977-by-638 dimensions. For all four controls, both the native and retention
+jobs closed successfully.
+
+These observations show that SheetShrink is not necessary for these particular
+image changes. They establish neither randomness nor an exclusive internal
+rendering cause, and do not exempt other chart differences from investigation.
+The raw findings retain \emph{Visual review required}; no researcher review is
+inferred. Full native images, input-payload checks and receipts are retained in
+the local evidence packet \texttt{original-only-chart-counterfactuals}
+(2026-12-03). These development controls are separate from the frozen Top49
+evaluation.
+
+\begin{figure}[t]
+\centering
+\begin{minipage}{0.46\linewidth}
+\centering\footnotesize Original-only partner A\\[2pt]
+\includegraphics[width=\linewidth]{../shared/figures/rate-title-control-a.png}
+\end{minipage}\hfill
+\begin{minipage}{0.46\linewidth}
+\centering\footnotesize Original-only partner B\\[2pt]
+\includegraphics[width=\linewidth]{../shared/figures/rate-title-control-b.png}
+\end{minipage}
+\caption{Native title crops from two original-only partners reproduce the
+recorded word-order change without SheetShrink. Crops preserve the original
+pixels; complete chart images remain in the evidence packet.}
+\label{fig:original-only-title-control}
+\end{figure}

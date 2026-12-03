@@ -1,0 +1,41 @@
+{
+  "at": 1796333048.6704068,
+  "status": "two_original_only_controls_reproduce_exact_rate_title_image_pair",
+  "workbook": "3ff710d0e774d69a342181cf0d7e3c4c90146475720957c58e392233f4682e6a.xlsx",
+  "source_sha256": "f66aa12b503ddb41f73f6f4e0300cd6447ab99e273137c7a8ca89ba00d36d73c",
+  "source_zip_parts": 40,
+  "source_payload_map_sha256": "a9024e101b21947871c065c19024eb80de7b30a039c53f5327e913bfb4d05e4d",
+  "actual_receipt_sha256": "9c4cfdc3a90c067225eb8d5c27c8238bf20a1583424db51d4c98a1f632a43d49",
+  "ordered_actual_image_sha256": [
+    "893a71bad56c472c12bc3250f91d7d0caf8f452541db3933ffd8301ce992373c",
+    "102852f9e7cf6252e7a9d3bd7a29056fed02b411df3a308e69f6eff157640fcb"
+  ],
+  "controls": [
+    {
+      "receipt": "V:\\deltasieve-work\\post-icde2027\\production-v94-worker2-batch0033-next2-20261203\\case-058795\\receipt.json",
+      "receipt_sha256": "1753e05c28f3558bd1f725a80c4944e6518ddba478e7865625dc9a15b68ba533",
+      "report_sha256": "f8b2b5934679b51902059c2e989f3783b603ccdd064729c6a0cce8f442a3a84f",
+      "ordered_image_sha256": [
+        "893a71bad56c472c12bc3250f91d7d0caf8f452541db3933ffd8301ce992373c",
+        "102852f9e7cf6252e7a9d3bd7a29056fed02b411df3a308e69f6eff157640fcb"
+      ],
+      "original_sha256": "f66aa12b503ddb41f73f6f4e0300cd6447ab99e273137c7a8ca89ba00d36d73c",
+      "candidate_sha256": "0de68303f712299b543a8abb3b89c4ebad07aea899f8512c8305a77c23456af4"
+    },
+    {
+      "receipt": "V:\\deltasieve-work\\post-icde2027\\production-v94-worker2-batch0033-next2-20261203\\case-068795\\receipt.json",
+      "receipt_sha256": "52c3570c469c878aaa711177441675f379d016926d048876c51221072d2c0af8",
+      "report_sha256": "8e7db8d485aefec9951d867900510cedd0d7dd97030c59369b88578b0184d314",
+      "ordered_image_sha256": [
+        "893a71bad56c472c12bc3250f91d7d0caf8f452541db3933ffd8301ce992373c",
+        "102852f9e7cf6252e7a9d3bd7a29056fed02b411df3a308e69f6eff157640fcb"
+      ],
+      "original_sha256": "f66aa12b503ddb41f73f6f4e0300cd6447ab99e273137c7a8ca89ba00d36d73c",
+      "candidate_sha256": "e860f4ef8c55dc98484a60735c5a08b5798aa2036342bc6edddddf38e230e867"
+    }
+  ],
+  "assistant_visually_inspected_both_control_images": true,
+  "review_label": "Visual review required",
+  "researcher_reviewed": false,
+  "scope": "Both control input packages have exactly the original ZIP-part payloads; neither was processed by SheetShrink. Both reproduce the exact ordered Rate % versus % Rate PNG pair of the actual finding. Therefore this pair can arise without the SheetShrink transformation. The control does not establish randomness or distinguish Excel recalculation/export sequencing from renderer behavior; no universal harmless-chart exemption or human review inferred. The copied control summary says enron27, but its SHA-bound queue and actual receipts contain exactly two controls; this packet reports actual scope."
+}
