@@ -48,6 +48,22 @@ The source-bound diagnostics and decoded-pixel checks are retained in the local
 \texttt{storage-chart-counterfactuals} evidence packet (2026-12-04), separately
 from the frozen Top49 evaluation.
 
+\paragraph{Candidate appearances reproduced without transformation.}
+A further development check covers nine chart findings in Enron workbooks
+\texttt{45cd8cbc\ldots}, \texttt{4c6ff157\ldots} and
+\texttt{a2400b45\ldots}. The actual pairs differ in 21--109 pixels per chart.
+Two original-only comparisons per workbook produce four images of each chart
+that exactly match its initial candidate image after independent RGBA decoding;
+none matches the initial original image. All six native/retention workflows
+close successfully. Chart XML matches across four saved states, as do the
+inspected explicit source-cell payloads and format components. Missing explicit
+source cells in the first workbook leave inheritance unresolved. These controls
+show that the candidate appearance can occur without SheetShrink; they neither
+prove randomness nor establish an exclusive cause. All nine findings retain
+\emph{Visual review required}. The local
+\texttt{nine-chart-original-counterfactuals} evidence packet (2026-12-04)
+records these controls separately from the frozen Top49 study.
+
 \begin{figure}[t]
 \centering
 \begin{minipage}{0.46\linewidth}

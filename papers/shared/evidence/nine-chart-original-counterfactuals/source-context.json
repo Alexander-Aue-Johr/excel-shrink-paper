@@ -1,0 +1,57 @@
+{
+  "status": "source_context_and_assistant_image_observations_retained_not_causally_classified",
+  "pixel_audit": "V:\\deltasieve-work\\post-icde2027\\pending-chart-pixels-1838-20261204\\proof.json",
+  "pixel_audit_sha256": "93de4598b25873a06911d7ae43a7157c46df3c3eff940902a4451b67e6a171c4",
+  "workbooks": [
+    {
+      "case": 9517,
+      "workbook": "45cd8cbc92148a566f0189411da1fab2fa6a0b8643dea496347518d8b305248e.xlsx",
+      "original_sha256": "8aa134ff26a7419a1d2146464964f8167e0333e5d0d1d2f92b6d4fc92045cd2f",
+      "candidate_sha256": "0f7d2588e9226f60e93e6f097308b7b75ed5855c5b42981bcedeeb8016130dbc",
+      "receipt_sha256": "269be9849c874b95341589e51f4e2ef9a59654f2fc3430470e0770b35f8e0169",
+      "chart_part_count": 3,
+      "all_source_chart_parts_byte_equal": true,
+      "changed_zip_parts": [
+        "xl/worksheets/sheet1.xml",
+        "xl/worksheets/sheet3.xml",
+        "xl/worksheets/sheet4.xml"
+      ],
+      "source_style_part_equal": true,
+      "source_shared_strings_equal": true
+    },
+    {
+      "case": 10294,
+      "workbook": "4c6ff157373e3f67c2268c502bf008b8a860a84f1d5c519bb8dfa23d1b2aa1fa.xlsx",
+      "original_sha256": "4298d6acffdf0a87328b98be15e0ef4c04fa0f07e78fb8c1c344d73e66e48749",
+      "candidate_sha256": "15c4b8caebdcd354badfc5606189c153417fe6d74a3851f511f5fb43e9fee0a0",
+      "receipt_sha256": "3b9e070c2bd8916a71e33e4d4e213aa908e83dda72df83adc17750750e4f0448",
+      "chart_part_count": 2,
+      "all_source_chart_parts_byte_equal": true,
+      "changed_zip_parts": [
+        "xl/worksheets/sheet1.xml"
+      ],
+      "source_style_part_equal": true,
+      "source_shared_strings_equal": true
+    },
+    {
+      "case": 20335,
+      "workbook": "a2400b453736cc7ac8c82020f2e6f2d31a1fb3c70d4e4ed279b002e3b6a65607.xlsx",
+      "original_sha256": "6e33fcdc08f465212c683f393cc0f08178395d9e3bf3a260150f3cac8ab993e8",
+      "candidate_sha256": "7bb82d0d1a1e4d77d769890d4fd5ec3f31ddc4f00600c75cf0fd248ad961a30a",
+      "receipt_sha256": "846fea8bbd410d0e88f8ebfcc3220239de47f61afef044aed266c852c397f7e2",
+      "chart_part_count": 7,
+      "all_source_chart_parts_byte_equal": true,
+      "changed_zip_parts": [
+        "xl/worksheets/sheet1.xml",
+        "xl/worksheets/sheet3.xml",
+        "xl/worksheets/sheet4.xml"
+      ],
+      "source_style_part_equal": true,
+      "source_shared_strings_equal": true
+    }
+  ],
+  "assistant_observation": "All nine side-by-side native chart pairs were inspected. No obvious changed label text, numeric format, curve data or object geometry was visible at these native image scales. Pixel changes alone and chart-part identity cannot exclude a producer regression through dependencies; no finding is cleared.",
+  "visual_review_required": true,
+  "researcher_reviewed": false,
+  "pending": "Resolve changed source cell/format dependencies or run bound source/candidate controls before any causal classification."
+}
