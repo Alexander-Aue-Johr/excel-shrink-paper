@@ -1,0 +1,46 @@
+"""Create private error-CF equality and visible counterexample fixtures."""
+import hashlib
+import json
+from pathlib import Path
+import zipfile
+
+BASE=Path(__file__).parent
+ROOT=Path('I:/deltasieve-work/post-icde2027/inactive-error-cf-native-fixtures-2384-20261205')
+OUT=BASE/'inactive-error-cf-native-fixtures-2384-20261205.json'
+NS='http://schemas.openxmlformats.org/spreadsheetml/2006/main'
+REL='http://schemas.openxmlformats.org/officeDocument/2006/relationships'
+
+
+def workbook(path, *, dxf_color='FFFF0000', expression='#DIV/0!', extent='A1:D1048576', value=7, blank_format=0):
+    styles=f'''<styleSheet xmlns="{NS}"><fonts count="1"><font><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="2" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles><dxfs count="2"><dxf><fill><patternFill patternType="solid"><fgColor rgb="{dxf_color}"/><bgColor rgb="{dxf_color}"/></patternFill></fill></dxf><dxf><fill><patternFill patternType="solid"><fgColor rgb="FFFFFF00"/><bgColor rgb="FFFFFF00"/></patternFill></fill></dxf></dxfs></styleSheet>'''
+    sheet=f'''<worksheet xmlns="{NS}"><dimension ref="A1:D5"/><sheetViews><sheetView workbookViewId="0"/></sheetViews><sheetFormatPr defaultRowHeight="15"/><cols><col min="1" max="4" width="22" customWidth="1"/></cols><sheetData><row r="1"><c r="A1" t="inlineStr"><is><t>Error expression CF</t></is></c></row><row r="2"><c r="A2"><v>{value}</v></c><c r="B2" s="{blank_format}"/></row><row r="5"><c r="D5" t="inlineStr"><is><t>Finite sentinel</t></is></c></row></sheetData><conditionalFormatting sqref="{extent}"><cfRule type="expression" dxfId="0" priority="1" stopIfTrue="1"><formula>{expression}</formula></cfRule></conditionalFormatting><conditionalFormatting sqref="A2:A5"><cfRule type="cellIs" operator="greaterThan" dxfId="1" priority="2"><formula>4</formula></cfRule></conditionalFormatting></worksheet>'''
+    parts={
+        '[Content_Types].xml':f'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>',
+        '_rels/.rels':f'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="{REL}/officeDocument" Target="xl/workbook.xml"/></Relationships>',
+        'xl/workbook.xml':f'<workbook xmlns="{NS}" xmlns:r="{REL}"><bookViews><workbookView/></bookViews><sheets><sheet name="Data" sheetId="1" r:id="rId1"/></sheets><calcPr calcMode="auto"/></workbook>',
+        'xl/_rels/workbook.xml.rels':f'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="{REL}/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="{REL}/styles" Target="styles.xml"/></Relationships>',
+        'xl/styles.xml':styles,'xl/worksheets/sheet1.xml':sheet,
+    }
+    with zipfile.ZipFile(path,'x',compression=zipfile.ZIP_DEFLATED) as archive:
+        for name,text in parts.items():archive.writestr(name,text)
+    return dict(path=str(path),sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+
+
+def main():
+    assert not ROOT.exists() and not OUT.exists()
+    ROOT.mkdir()
+    fixtures=[]
+    for name,options,expected in [
+        ('inactive-error-dxf-change',dict(dxf_color='FF00FF00',blank_format=1),'no_differences'),
+        ('actual-cell-value-change',dict(dxf_color='FF00FF00',blank_format=1,value=8),'visual_difference'),
+        ('error-rule-becomes-active',dict(dxf_color='FF00FF00',blank_format=1,expression='1',extent='A1:D5'),'visual_difference'),
+        ('wrapped-error-is-not-inactive',dict(dxf_color='FF00FF00',blank_format=1,expression='IFERROR(#DIV/0!,1)',extent='A1:D5'),'visual_difference'),
+    ]:
+        directory=ROOT/name;directory.mkdir()
+        left=workbook(directory/'original.xlsx')
+        right=workbook(directory/'candidate.xlsx',**options)
+        fixtures.append(dict(name=name,files=[left,right],expected=expected,scope='Private synthetic comparison; candidate was not generated by SheetShrink.'))
+    OUT.write_text(json.dumps(dict(fixtures=fixtures,scope='Synthetic input fixtures only. Native opening, observed pixels, conditional-format activation and current runtime qualification remain unverified.'),indent=2),encoding='utf-8');print('fixtures',len(fixtures))
+
+
+if __name__=='__main__':main()

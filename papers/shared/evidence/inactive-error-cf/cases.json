@@ -1,0 +1,68 @@
+[
+  {
+    "label": "inactive-error-dxf-change",
+    "receipt": "cases/inactive-error-dxf-change/receipt.json",
+    "report": "cases/inactive-error-dxf-change/report.json",
+    "expected": "no_differences",
+    "binary_sha256": "92c7c3e5969d5842d05b13613f006f91c703f0756aca351e11e448102af00fb2",
+    "inputs": {
+      "original": "inputs/inactive-error-dxf-change/original.xlsx",
+      "sheetshrink": "inputs/inactive-error-dxf-change/sheetshrink.xlsx"
+    }
+  },
+  {
+    "label": "actual-cell-value-change",
+    "receipt": "cases/actual-cell-value-change/receipt.json",
+    "report": "cases/actual-cell-value-change/report.json",
+    "expected": "visual_difference",
+    "binary_sha256": "92c7c3e5969d5842d05b13613f006f91c703f0756aca351e11e448102af00fb2",
+    "inputs": {
+      "original": "inputs/actual-cell-value-change/original.xlsx",
+      "sheetshrink": "inputs/actual-cell-value-change/sheetshrink.xlsx"
+    }
+  },
+  {
+    "label": "error-rule-becomes-active",
+    "receipt": "cases/error-rule-becomes-active/receipt.json",
+    "report": "cases/error-rule-becomes-active/report.json",
+    "expected": "visual_difference",
+    "binary_sha256": "92c7c3e5969d5842d05b13613f006f91c703f0756aca351e11e448102af00fb2",
+    "inputs": {
+      "original": "inputs/error-rule-becomes-active/original.xlsx",
+      "sheetshrink": "inputs/error-rule-becomes-active/sheetshrink.xlsx"
+    }
+  },
+  {
+    "label": "wrapped-error-is-not-inactive",
+    "receipt": "cases/wrapped-error-is-not-inactive/receipt.json",
+    "report": "cases/wrapped-error-is-not-inactive/report.json",
+    "expected": "visual_difference",
+    "binary_sha256": "92c7c3e5969d5842d05b13613f006f91c703f0756aca351e11e448102af00fb2",
+    "inputs": {
+      "original": "inputs/wrapped-error-is-not-inactive/original.xlsx",
+      "sheetshrink": "inputs/wrapped-error-is-not-inactive/sheetshrink.xlsx"
+    }
+  },
+  {
+    "label": "real-fiber-pair",
+    "receipt": "cases/real-fiber-pair/receipt.json",
+    "report": "cases/real-fiber-pair/report.json",
+    "expected": "no_differences",
+    "binary_sha256": "92c7c3e5969d5842d05b13613f006f91c703f0756aca351e11e448102af00fb2",
+    "inputs": {
+      "original": "inputs/real-fiber-pair/original.xlsx",
+      "sheetshrink": "inputs/real-fiber-pair/sheetshrink.xlsx"
+    }
+  },
+  {
+    "label": "baseline",
+    "receipt": "cases/baseline/receipt.json",
+    "report": "cases/baseline/report.json",
+    "expected": "no_differences",
+    "binary_sha256": "972b5f3aa63ded4d4b5152b86d1f1d5959ac431543c207f098342c5002f32fa8",
+    "inputs": {
+      "original": "inputs/baseline/original.xlsx",
+      "sheetshrink": "inputs/baseline/sheetshrink.xlsx"
+    }
+  }
+]

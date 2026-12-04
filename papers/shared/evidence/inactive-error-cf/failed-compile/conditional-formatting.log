@@ -1,0 +1,27 @@
+   Compiling corpus-runner v0.1.0 (I:\deltasieve-work\post-icde2027\inactive-error-cf-candidate-2373-20261204\source\crates\corpus-runner)
+   Compiling excel-shrink-core v0.1.0 (I:\deltasieve-work\post-icde2027\inactive-error-cf-candidate-2373-20261204\source\excel-shrink-core)
+   Compiling excel-automation v0.1.0 (I:\deltasieve-work\post-icde2027\inactive-error-cf-candidate-2373-20261204\source\crates\excel-automation)
+   Compiling deltasieve-engine v0.1.0 (I:\deltasieve-work\post-icde2027\inactive-error-cf-candidate-2373-20261204\source\crates\deltasieve-engine)
+   Compiling excel-shrink-cli v0.1.0 (I:\deltasieve-work\post-icde2027\inactive-error-cf-candidate-2373-20261204\source\excel-shrink-cli)
+error[E0004]: non-exhaustive patterns: `targeted_comparison::conditional_formatting::Proof::InactiveErrors` not covered
+   --> excel-shrink-cli\src\regression\targeted_comparison\conditional_formatting\inventory_audit.rs:133:38
+    |
+133 |                     let kind = match mode {
+    |                                      ^^^^ pattern `targeted_comparison::conditional_formatting::Proof::InactiveErrors` not covered
+    |
+note: `targeted_comparison::conditional_formatting::Proof` defined here
+   --> excel-shrink-cli\src\regression\targeted_comparison\conditional_formatting\mod.rs:101:6
+    |
+101 | enum Proof {
+    |      ^^^^^
+102 |     InactiveErrors,
+    |     -------------- not covered
+    = note: the matched value is of type `targeted_comparison::conditional_formatting::Proof`
+help: ensure that all possible cases are being handled by adding a match arm with a wildcard pattern or an explicit pattern as shown
+    |
+140 ~                         Proof::Fallback(_) => unreachable!(),
+141 ~                         targeted_comparison::conditional_formatting::Proof::InactiveErrors => todo!(),
+    |
+
+For more information about this error, try `rustc --explain E0004`.
+error: could not compile `excel-shrink-cli` (lib test) due to 1 previous error

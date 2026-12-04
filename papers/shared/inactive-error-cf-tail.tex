@@ -1,0 +1,40 @@
+\paragraph{Inactive error expressions and finite worksheet extent.}
+Input independence does not imply that a formatting rule is inactive: row parity,
+for example, can still paint empty cells. We distinguish a narrower family of
+conditional-formatting expressions consisting only of \texttt{\#REF!} or
+\texttt{\#DIV/0!}, with optional leading equality sign and whitespace.
+Such an error does not activate a differential format or stop a later
+rule~\cite{microsoftconditionalformattingerrors}. The parser accepts only a closed
+expression-rule shape and supported namespaces; unknown attributes, operators,
+extensions, truncated formulas and CDATA retain their fallback. Expressions such
+as \texttt{IFERROR(\#DIV/0!,1)} are not in this family.
+
+For unchanged rule catalogues, an inactive error rule contributes neither a CF
+capture nor an unbounded CF display extent, even if the global format or workbook
+context differs. This does not suppress actual cell or layout changes, ordinary
+formatting, other active rules, or existing column and background guards. Finite
+non-error rules retain their own complete application areas. Both selection and
+extent construction must apply this distinction; changing only one leaves the
+other source of excessive captures intact.
+
+In Data.gov's \texttt{Figure 4 three month exp lung fiber data Gavett 2016
+PFT\_}\allowbreak\texttt{73f1cde76dfa.xlsx}, the \emph{fibers per tissue}
+worksheet has serialized cells through row 193, but an unchanged
+\texttt{\#DIV/0!} rule reaches row 1,048,576. The earlier global-context fallback
+exports 3,075 regions per partner and completes in 2,349.4\,s, including retention.
+The qualified repeat on identical input hashes exports three per partner in
+24.1\,s. Both complete without pixel differences. The baseline was fully awaited;
+these are observed case times during concurrent corpus and build activity,
+not an isolated or repeated scaling benchmark.
+
+Four native controls retain paired images. Changing the inactive rule's format
+and an empty cell's number format leaves the images equal; a real numeral change
+still yields 49 different pixels. Activating the rule, or wrapping its error in
+\texttt{IFERROR}, yields 61,470 pixels in each counterexample. A lower-priority
+yellow rule remains visible under the inactive error rule. The first fixture set
+is retained separately because a black fill hid the intended numeral difference;
+it is not accepted as a visible negative control. The local evidence packet ships
+the complete baseline and repeat bundles, the corrected controls, and a verifier
+that independently decodes all 3,082 retained image pairs. The omitted tail is
+not re-exported by the optimized run: its exclusion is a planning argument,
+not an additional pixel observation or human review~\cite{inactiveerrorcf}.

@@ -1,0 +1,85 @@
+   Compiling corpus-runner v0.1.0 (I:\deltasieve-work\post-icde2027\inactive-error-cf-candidate-2376-20261204\source\crates\corpus-runner)
+   Compiling excel-shrink-core v0.1.0 (I:\deltasieve-work\post-icde2027\inactive-error-cf-candidate-2376-20261204\source\excel-shrink-core)
+   Compiling excel-automation v0.1.0 (I:\deltasieve-work\post-icde2027\inactive-error-cf-candidate-2376-20261204\source\crates\excel-automation)
+   Compiling deltasieve-engine v0.1.0 (I:\deltasieve-work\post-icde2027\inactive-error-cf-candidate-2376-20261204\source\crates\deltasieve-engine)
+   Compiling excel-shrink-cli v0.1.0 (I:\deltasieve-work\post-icde2027\inactive-error-cf-candidate-2376-20261204\source\excel-shrink-cli)
+warning: variant `SkippedNoRebuild` is never constructed
+  --> excel-shrink-cli\src\regression\targeted_comparison\execution_plan.rs:70:5
+   |
+67 | pub(super) enum StateDecision {
+   |                 ------------- variant in this enum
+...
+70 |     SkippedNoRebuild { source: LaneId },
+   |     ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: variant `KeepInactiveProtectionCellsInDataRange` is never constructed
+   --> excel-shrink-cli\src\visual_profile.rs:297:5
+    |
+291 | pub enum VisualProfile {
+    |          ------------- variant in this enum
+...
+297 |     KeepInactiveProtectionCellsInDataRange,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `VisualProfile` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+
+warning: `excel-shrink-cli` (lib test) generated 2 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 31s
+     Running unittests src\main.rs (I:/deltasieve-work/post-icde2027/column-override-build-cache\debug\deps\excel_shrink_cli-32351110eef196a0.exe)
+
+running 50 tests
+test regression::targeted_comparison::conditional_formatting::inventory_audit::audit_inventory_with_current_selector ... ignored, Requires CF_INVENTORY and a new CF_AUDIT_OUTPUT; scans retained CF sheets without Excel
+test regression::targeted_comparison::conditional_formatting::inventory_audit::rank_fallbacks_with_source_visual_extents ... ignored, Requires CF_INVENTORY, CF_AUDIT_INPUT and a new CF_COST_OUTPUT; no Excel
+test regression::targeted_comparison::conditional_formatting::references::tests::million_row_targets_remain_rectangles_and_clip_at_the_grid_boundary ... ok
+test regression::targeted_comparison::conditional_formatting::references::tests::inverse_mapping_respects_both_dollar_axes ... ok
+test regression::targeted_comparison::conditional_formatting::formulas::tests::only_the_fixed_same_coordinate_template_is_recognized ... ok
+test regression::targeted_comparison::conditional_formatting::expression::tests::simple_formulas_collect_only_real_cell_tokens ... ok
+test regression::targeted_comparison::conditional_formatting::formulas::tests::ranking_rules_reject_unknown_parameters_and_formula_payloads ... ok
+test regression::targeted_comparison::conditional_formatting::references::tests::range_inversion_matches_forward_mapping_for_mixed_and_reversed_endpoints ... ok
+test regression::targeted_comparison::conditional_formatting::tests::defined_name_catalogue_includes_local_hidden_names_and_rejects_uncertain_encodings ... ok
+test regression::targeted_comparison::conditional_formatting::inactive_error::tests::only_closed_error_expressions_are_always_inactive ... ok
+test regression::targeted_comparison::conditional_formatting::tests::blank_tail_extent_proof_accepts_only_nonempty_strings_or_true_equality ... ok
+test regression::targeted_comparison::conditional_formatting::tests::color_scale_display_extent_keeps_formula_inputs_and_deleted_values ... ok
+test regression::targeted_comparison::conditional_formatting::tests::blank_zero_empty_string_and_deleted_values_are_never_collapsed ... ok
+test regression::targeted_comparison::conditional_formatting::tests::custom_theme_parts_invalidate_the_literal_input_proof ... ok
+test regression::targeted_comparison::conditional_formatting::tests::equal_native_height_removes_only_the_height_metadata_capture ... ok
+test regression::targeted_comparison::conditional_formatting::tests::color_scale_display_extent_rejects_external_data_packages ... ok
+test regression::targeted_comparison::conditional_formatting::tests::formula_inputs_and_changed_row_formats_are_not_proven_by_equal_cached_values ... ok
+test regression::targeted_comparison::conditional_formatting::tests::constant_rules_ignore_unapplied_templates_but_keep_changed_inputs_and_formats ... ok
+test regression::targeted_comparison::conditional_formatting::tests::entity_encoded_constants_are_decoded_but_cdata_is_never_double_decoded ... ok
+test regression::targeted_comparison::conditional_formatting::tests::cross_sheet_changes_and_uncertain_formulas_select_the_target_sheet ... ok
+test regression::targeted_comparison::conditional_formatting::tests::missing_ranges_and_extension_namespaces_remain_capture_fallbacks ... ok
+test regression::targeted_comparison::conditional_formatting::tests::context_rule_or_range_changes_force_capture_of_the_old_and_new_scope ... ok
+test regression::targeted_comparison::conditional_formatting::tests::retained_cell_is_errors_are_supported_but_the_external_reference_is_not ... ignored, Requires CF_INVENTORY with retained Data.gov rule metadata; no Excel
+test regression::targeted_comparison::conditional_formatting::tests::retained_dummy_workbook_keeps_its_missing_target_proof_after_shrinking ... ignored, requires CF_ORIGINAL and CF_SHRUNK paths to local corpus copies
+test regression::targeted_comparison::conditional_formatting::tests::retained_extrahaushalte_unused_number_format_avoids_tail ... ignored, Requires XML_DIAG_LEFT and XML_DIAG_RIGHT retained Extrahaushalte rebuilds
+test regression::targeted_comparison::conditional_formatting::tests::retained_maize_fixed_width_flags_avoid_conditional_tail ... ignored, Requires XML_DIAG_LEFT and XML_DIAG_RIGHT retained maize rebuilds
+test regression::targeted_comparison::conditional_formatting::tests::pivot_flags_do_not_turn_constant_thresholds_into_an_unchanged_input_proof ... ok
+test regression::targeted_comparison::conditional_formatting::tests::missing_dummy_targets_are_proven_only_when_absent_on_both_sides ... ok
+test regression::targeted_comparison::conditional_formatting::tests::color_scale_display_extent_does_not_clip_other_rule_families_or_changed_catalogues ... ok
+test regression::targeted_comparison::conditional_formatting::tests::color_scale_display_extent_rejects_unmodeled_formula_outputs ... ok
+test regression::targeted_comparison::conditional_formatting::tests::later_columns_do_not_expand_an_unchanged_conditional_area ... ok
+test regression::targeted_comparison::conditional_formatting::tests::unchanged_inputs_exclude_a_million_row_rule_but_changed_cells_remain ... ok
+test regression::targeted_comparison::conditional_formatting::tests::bare_isblank_requires_proven_name_absence_in_both_states ... ok
+test regression::targeted_comparison::conditional_formatting::xml::name_package_tests::retained_pcc_sources_prove_isblank_absent_without_table_ambiguity ... ignored, Requires CF_INVENTORY with retained PCC sources 8036/8037; reads metadata only
+test regression::targeted_comparison::conditional_formatting::tests::inactive_error_tail_keeps_finite_rules_real_changes_and_unknown_rules ... ok
+test regression::targeted_comparison::conditional_formatting::tests::removing_untyped_blank_styles_does_not_change_duplicate_rule_inputs ... ok
+test regression::targeted_comparison::conditional_formatting::xml::name_package_tests::tables_and_missing_package_metadata_cannot_prove_a_name_absent ... ok
+test regression::targeted_comparison::conditional_formatting::tests::unused_number_format_table_removal_keeps_duplicate_rule_bounded ... ok
+test regression::targeted_comparison::conditional_formatting::tests::namespace_uncertainty_is_local_to_its_cf_block_and_scopes_are_restored ... ok
+test regression::targeted_comparison::conditional_formatting::tests::len_trim_dependencies_capture_targets_outside_the_changed_input ... ok
+test regression::targeted_comparison::conditional_formatting::tests::simple_formulas_select_every_reference_and_reject_unknown_dependencies ... ok
+test regression::targeted_comparison::conditional_formatting::tests::value_reference_rules_ignore_unused_fonts_but_keep_changed_inputs_and_rendering ... ok
+test regression::targeted_comparison::conditional_formatting::tests::x14_expression_adapter_requires_known_namespaces_and_static_format_content ... ok
+test regression::targeted_comparison::conditional_formatting::tests::linked_and_x14_data_bars_keep_whole_area_dependencies ... ok
+test regression::targeted_comparison::conditional_formatting::tests::aggregate_rules_keep_changed_applied_formats_and_inherited_row_formats ... ok
+test regression::targeted_comparison::conditional_formatting::tests::cell_is_ref_error_operands_preserve_operator_and_context_guards ... ok
+test regression::targeted_comparison::conditional_formatting::tests::row_parity_has_no_value_dependency_but_retains_geometry_and_rule_guards ... ok
+test regression::targeted_comparison::conditional_formatting::tests::mixed_blocks_union_known_dependencies_and_keep_unknown_members_conservative ... ok
+test regression::targeted_comparison::conditional_formatting::tests::constant_ref_errors_have_no_value_dependency_but_keep_rule_and_context_guards ... ok
+test regression::targeted_comparison::conditional_formatting::tests::whole_area_rules_exclude_equal_inputs_but_capture_every_dependent_cell ... ok
+
+test result: ok. 43 passed; 0 failed; 7 ignored; 0 measured; 1242 filtered out; finished in 0.97s
+

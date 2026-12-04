@@ -1,0 +1,43 @@
+warning: variant `SkippedNoRebuild` is never constructed
+  --> excel-shrink-cli\src\regression\targeted_comparison\execution_plan.rs:70:5
+   |
+67 | pub(super) enum StateDecision {
+   |                 ------------- variant in this enum
+...
+70 |     SkippedNoRebuild { source: LaneId },
+   |     ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: variant `KeepInactiveProtectionCellsInDataRange` is never constructed
+   --> excel-shrink-cli\src\visual_profile.rs:297:5
+    |
+291 | pub enum VisualProfile {
+    |          ------------- variant in this enum
+...
+297 |     KeepInactiveProtectionCellsInDataRange,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `VisualProfile` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+
+warning: `excel-shrink-cli` (lib test) generated 2 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.26s
+     Running unittests src\main.rs (I:/deltasieve-work/post-icde2027/column-override-build-cache\debug\deps\excel_shrink_cli-32351110eef196a0.exe)
+
+running 13 tests
+test regression::targeted_comparison::content_bounds::tests::captures_and_height_checks_stop_at_the_last_content_row ... ok
+test regression::targeted_comparison::content_bounds::tests::full_grid_request_is_clipped_before_compaction ... ok
+test regression::targeted_comparison::content_bounds::tests::stored_view_decisions_remain_reported_without_capture_candidates ... ok
+test regression::targeted_comparison::content_bounds::tests::bounded_filter_decisions_remain_reported_without_capture_candidates ... ok
+test regression::targeted_comparison::content_bounds::tests::selection_inputs_describe_full_grid_without_expanding_it ... ok
+test regression::targeted_comparison::content_bounds::tests::rectangles_are_intersected_and_empty_sheets_are_explicitly_skipped ... ok
+test regression::targeted_comparison::content_bounds::tests::wanderungen_zero_width_region_excludes_only_rows_below_the_union_content ... ok
+test regression::targeted_comparison::content_bounds::tests::row_height_candidates_reach_content_starting_far_from_column_a ... ok
+test regression::targeted_comparison::content_bounds::tests::empty_solid_tail_proof_is_reported_without_claiming_pixel_coverage ... ok
+test regression::targeted_comparison::content_bounds::tests::coverage_reports_empty_consolidation_qualification ... ok
+test regression::targeted_comparison::content_bounds::tests::full_grid_union_does_not_materialize_millions_of_tiles ... ok
+test regression::targeted_comparison::content_bounds::tests::dense_changes_share_tiles_without_dropping_grid_boundary_neighbors ... ok
+test regression::targeted_comparison::content_bounds::tests::deleted_blank_tail_does_not_expand_captures ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 1279 filtered out; finished in 0.27s
+

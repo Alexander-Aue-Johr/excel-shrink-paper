@@ -1,0 +1,39 @@
+{
+  "status": "saved_state_selection_replayed_without_native_capture_changes",
+  "preservation_sha256": "3baf6b05bce3a87b3bf3d887ce29c97e3dfddf0ec07499b83f34c4490b06c78b",
+  "source_stage_sha256": "5e769730f62a2845572222f2f6ed773f494310b1d5237c79f44638ec05b2927f",
+  "result": {
+    "command": [
+      "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "I:\\deltasieve-work\\post-icde2027\\chartsheet-static-candidate-2366-20261204\\source\\Cargo.toml",
+      "-p",
+      "excel-shrink-cli",
+      "--lib",
+      "--jobs",
+      "2",
+      "regression::targeted_comparison::xml_changes::tests::inspect_retained_state_selection",
+      "--",
+      "--ignored",
+      "--exact",
+      "--nocapture"
+    ],
+    "started": 1796424970.9280207,
+    "finished": 1796424972.9375815,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 51642368,
+      "peak_process_committed_bytes": 47017984,
+      "cpu_user_seconds": 1.03125,
+      "cpu_kernel_seconds": 0.203125,
+      "active_processes": 0
+    },
+    "owned_vctip_residual_cleanup": []
+  },
+  "selection": "I:\\deltasieve-work\\post-icde2027\\fiber-cf-tail-selection-2372-20261204\\selection.json",
+  "selection_sha256": "e9032151dfe0b075219ae083a7037e69baf9cb2974c126af3cfa21b7a69de06e",
+  "scope": "The private source differs from runtime108 only in static chart-sheet handling. XML/CF/bounds/layout selection is unchanged; this fixture has no charts. Offline candidate selection is not measured native geometry or visual validation."
+}
