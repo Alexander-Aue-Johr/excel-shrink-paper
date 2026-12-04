@@ -1,7 +1,9 @@
 # Saved empty-declaration scope evidence
 
-This local post-submission packet documents a limited metadata reconciliation,
-not a new native Excel execution or a harmlessness decision for visual findings.
+This local post-submission packet documents a limited metadata reconciliation
+and its later native-property follow-up. The initial saved-state reconciliation
+adds no native Excel execution; the follow-up includes one ordinary repeat.
+Neither experiment makes a harmlessness decision for visual findings.
 
 The R7 matrix has 159 workbooks with initially unbound, very-hidden sheet
 declarations. A read-only census found 37 retained four-state observations.
@@ -49,3 +51,24 @@ validation, researcher review, completed stability window or publication is
 claimed by this packet. A failed replay preparation2224 referenced an incorrect
 receipt directory; its original source/log/closed receipt remain externally
 preserved. Corrected2225/2226 completed without changing workbook evidence.
+
+
+## Follow-up native-property requalification
+
+The initial R8 figures above are a historical snapshot. The follow-up directory
+records resolution of its 124 declaration obligations: 123 already-completed
+observations pass the unchanged pre-save Office.js property qualifier; one
+historical diagnostic-corpus receipt fails its input binding. A separate
+ordinary Enron repeat takes 26.061961 seconds and retains one finding. The raw
+repeat receipt is included; its full native bundle, source workbooks, runtime
+admissions and all matrix/ledger prerequisites remain at the external paths in
+the checksum-bound proofs. This packet does not replace those prerequisites
+with a smaller sample.
+
+The follow-up includes the unchanged property helpers, 21 independent negative
+property controls, the 40,600-row integration audit with 1,044 binding mutations,
+and a stale-bridge refresh preserving the old declaration proof. The latter
+contains three wrong-binding controls. No visual finding or researcher-review
+requirement is cleared. The 27 identity-only original rebuilds reported by the
+native snapshot remain distinct from paired observations and are not admitted
+by this declaration integration.
