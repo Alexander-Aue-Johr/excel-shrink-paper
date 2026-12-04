@@ -932,6 +932,32 @@ the remaining cell images. This is a conditional constant-throughput projection
 under the observed concurrent workload, not a measured completed baseline or
 an end-to-end speedup ratio. The interrupted evidence remains retained.
 
+\paragraph{Content bands around materialized gaps}
+In \texttt{HSI\_YB\_BayClams\_f9da6d3f909e.xlsx}, worksheet \emph{Data Dictionary},
+the two raw inputs share the same unwrapped column-A default. After matched
+Excel saves, the saved original has a wrapped default, whereas the candidate
+has an unwrapped default and 1,030,922 additional canonical empty cells.
+The existing 1,292 input rows occupy 64 separated bands through row 1,032,214;
+one merge and six validation rules contribute 384 application areas per state.
+The rule retains those bands, including text cells \texttt{A20:A27} without
+explicit styles, and checks equal native heights over the complete row span.
+Both completed native comparisons report no differences: the earlier plan took
+812.6 seconds with 1,664 captures per partner; the new plan took 58.1 seconds with
+64, including retention. The inputs are identical between these runs. These
+sequential case observations are not a controlled throughput benchmark or a
+corpus-wide speedup claim.
+
+A small designed font-change control produces 4,648 differing RGBA pixels despite
+unchanged fixed-height row metadata; the new omission rule is declined. Exact
+crops show both a larger label and displaced neighboring text. A short-label
+control is invariant. A long-text wrap probe also remains invariant and does not
+activate the new rule, so it is not counted as a negative control. Three earlier
+fixtures required opening repair because namespace bindings were inconsistent;
+they remain failed attempts and no repair was accepted. The corrected fixtures,
+327 passing targeted tests, native reports and 34 rejected method-receipt mutations
+support the guarded local rule; they establish neither researcher review nor a
+completed multi-day stability test~\cite{columnwrapbands}.
+
 \paragraph{Merge order and effective row height}
 In Data.gov's \texttt{CyanoPhyto\_qPCR\_dataset\_87a55675e15a.xlsx}, the
 Original--Check Performance comparison selected the full grid

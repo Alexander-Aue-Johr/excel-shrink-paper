@@ -1,0 +1,167 @@
+{
+  "status": "prepared_not_run",
+  "source": "I:\\deltasieve-work\\post-icde2027\\hsi-yb-saved-controls-2073-20261204\\OR-rebuilt.xlsx",
+  "source_sha256": "9ee1ba1034d8480d8f94ce317574b072f426e29ec3ed220d01ac33c012c95395",
+  "fixtures": [
+    {
+      "kind": "equal",
+      "files": [
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2099-20261204\\equal-original.xlsx",
+          "sha256": "48e6df21a52d28ffcd69fdcf2c2e9a6c937885a739e14a7e630fd785b335ebd0"
+        },
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2099-20261204\\equal-candidate.xlsx",
+          "sha256": "f054fd112a54988586a8c472d801461ac92d1b0a0406608defdc8ac382a2e840"
+        }
+      ],
+      "expected": "no_differences"
+    },
+    {
+      "kind": "wrap-probe",
+      "files": [
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2099-20261204\\wrap-probe-original.xlsx",
+          "sha256": "b0a595c0c61bb044b429f6240bd7f8cf7cb1e1191aa190bb7c26005dd7dc3414"
+        },
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2099-20261204\\wrap-probe-candidate.xlsx",
+          "sha256": "b751bf76b533a38655189f606ae143c44a2ed7ac5366b6a5de7caccdcba2d65a"
+        }
+      ],
+      "expected": "probe_wrap_semantics_not_yet_established"
+    },
+    {
+      "kind": "font-negative",
+      "files": [
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2099-20261204\\font-negative-original.xlsx",
+          "sha256": "05bac30743a0fd10a819d398d463f3f972a57ec044956f2cb04a3d0f79b644a2"
+        },
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2099-20261204\\font-negative-candidate.xlsx",
+          "sha256": "14326ed92b4bb163daef58079f11f3b0c716f7ed4a7665c8a06f674afb41fa9c"
+        }
+      ],
+      "expected": "visible_difference"
+    }
+  ],
+  "prior_fixture_manifest_sha256": "63cf5ed2859c213d8ac1b14cf248a0b0bdc76f987a62ed65e46a658a1f154b80",
+  "namespace_repairs": [
+    {
+      "file": "equal-original.xlsx",
+      "part": "xl/styles.xml",
+      "added_namespace_attributes": [
+        "xmlns:mc",
+        "xmlns:x16r2",
+        "xmlns:xr"
+      ]
+    },
+    {
+      "file": "equal-original.xlsx",
+      "part": "xl/worksheets/sheet1.xml",
+      "added_namespace_attributes": [
+        "xmlns:mc",
+        "xmlns:xr",
+        "xmlns:xr2",
+        "xmlns:xr3"
+      ]
+    },
+    {
+      "file": "equal-candidate.xlsx",
+      "part": "xl/styles.xml",
+      "added_namespace_attributes": [
+        "xmlns:mc",
+        "xmlns:x16r2",
+        "xmlns:xr"
+      ]
+    },
+    {
+      "file": "equal-candidate.xlsx",
+      "part": "xl/worksheets/sheet1.xml",
+      "added_namespace_attributes": [
+        "xmlns:mc",
+        "xmlns:xr",
+        "xmlns:xr2",
+        "xmlns:xr3"
+      ]
+    },
+    {
+      "file": "wrap-probe-original.xlsx",
+      "part": "xl/styles.xml",
+      "added_namespace_attributes": [
+        "xmlns:mc",
+        "xmlns:x16r2",
+        "xmlns:xr"
+      ]
+    },
+    {
+      "file": "wrap-probe-original.xlsx",
+      "part": "xl/worksheets/sheet1.xml",
+      "added_namespace_attributes": [
+        "xmlns:mc",
+        "xmlns:xr",
+        "xmlns:xr2",
+        "xmlns:xr3"
+      ]
+    },
+    {
+      "file": "wrap-probe-candidate.xlsx",
+      "part": "xl/styles.xml",
+      "added_namespace_attributes": [
+        "xmlns:mc",
+        "xmlns:x16r2",
+        "xmlns:xr"
+      ]
+    },
+    {
+      "file": "wrap-probe-candidate.xlsx",
+      "part": "xl/worksheets/sheet1.xml",
+      "added_namespace_attributes": [
+        "xmlns:mc",
+        "xmlns:xr",
+        "xmlns:xr2",
+        "xmlns:xr3"
+      ]
+    },
+    {
+      "file": "font-negative-original.xlsx",
+      "part": "xl/styles.xml",
+      "added_namespace_attributes": [
+        "xmlns:mc",
+        "xmlns:x16r2",
+        "xmlns:xr"
+      ]
+    },
+    {
+      "file": "font-negative-original.xlsx",
+      "part": "xl/worksheets/sheet1.xml",
+      "added_namespace_attributes": [
+        "xmlns:mc",
+        "xmlns:xr",
+        "xmlns:xr2",
+        "xmlns:xr3"
+      ]
+    },
+    {
+      "file": "font-negative-candidate.xlsx",
+      "part": "xl/styles.xml",
+      "added_namespace_attributes": [
+        "xmlns:mc",
+        "xmlns:x16r2",
+        "xmlns:xr"
+      ]
+    },
+    {
+      "file": "font-negative-candidate.xlsx",
+      "part": "xl/worksheets/sheet1.xml",
+      "added_namespace_attributes": [
+        "xmlns:mc",
+        "xmlns:xr",
+        "xmlns:xr2",
+        "xmlns:xr3"
+      ]
+    }
+  ],
+  "scope": "New fixture copies restore original namespace bindings used by markup-compatibility prefix values. Prior invalid fixture inputs and failed native attempts remain preserved. Native opening and semantic controls still require verification."
+}

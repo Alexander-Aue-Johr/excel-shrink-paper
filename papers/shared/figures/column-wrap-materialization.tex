@@ -1,0 +1,23 @@
+\begin{figure}[t]
+\centering
+\begingroup\scriptsize\ttfamily
+\begin{tabular}{@{}l@{}}
+\normalfont Original after Excel save: column A uses XF1\\[2pt]
+\detokenize{<col min="1" max="1" style="1" .../>}\\
+\textcolor{blue!60!black}{\detokenize{<alignment horizontal="left" wrapText="1"/>}}\\
+\normalfont A33 is absent; the format is inherited.\\[5pt]
+\normalfont Candidate after save: column A still uses index1\\[2pt]
+\detokenize{<col min="1" max="1" style="1" .../>}\\
+\textcolor{orange!70!black}{\detokenize{<alignment horizontal="left"/>}}\\
+\normalfont New empty A33 uses XF2, matching original XF1:\\[2pt]
+\textcolor{green!40!black}{\detokenize{<row r="33"><c r="A33" s="2"/></row>}}\\
+\textcolor{green!40!black}{\detokenize{<alignment horizontal="left" wrapText="1"/>}}
+\end{tabular}
+\endgroup
+\caption{Abbreviated saved-state XML from BayClams. Alignment lines belong to
+separate cell-XF records; common font, number-format, fill, border and other
+attributes are omitted. Equal numeric indices alone do not imply equal resolved
+formats. The validator proves empty-gap formatting while retaining content and
+metadata bands for native comparison; it does not edit either saved file.}
+\label{fig:column-wrap-materialization}
+\end{figure}

@@ -272,6 +272,27 @@ irrelevant. This extension is separate from the pinned producer used for the
 earlier corpus-distribution totals~\cite{fontusagepreservation}.
 \input{../shared/figures/font-usage-preservation}
 
+\paragraph{Distinguishing save-time materialization from cleanup changes}
+In the Data.gov BayClams workbook (filename suffix \texttt{f9da6d3f909e}), worksheet
+\emph{Data Dictionary}, both raw inputs have the same column-A default. Their
+matched Excel saves diverge: the original's default becomes wrapped, whereas
+the candidate retains an unwrapped default and materializes 1,030,922 empty cells.
+This observation does not identify the exact internal save trigger or establish
+a direct column edit by SheetShrink. We retain the actual cleanup output rather
+than rewriting it to force XML identity.
+
+A validator refinement proves the added empties equal to the original inherited
+format while retaining all input rows, merge/list-validation areas and neighboring
+row halos. It requires equal native heights throughout the row span and preserves
+all other format and package dependencies. The complete comparison then uses 64
+captures per state instead of 1,664, with no reported differences; observed case
+time falls from 812.6 to 58.1 seconds including retention. This single case is not
+a corpus-wide equivalence or throughput claim. Eight text cells without explicit
+formats remain captured, and a designed font-change control is still detected.
+Figure~\ref{fig:column-wrap-materialization} distinguishes the saved forms; this
+is a validation-planning refinement, not another cleanup transformation~\cite{columnwrapbands}.
+\input{../shared/figures/column-wrap-materialization}
+
 \subsection{Preserving explicit row visibility}
 With \texttt{sheetFormatPr zeroHeight="1"}, an unstored row is hidden;
 a stored row without an enabled \texttt{hidden} attribute is a visible

@@ -1,0 +1,121 @@
+{
+  "status": "combined_column_candidate_tests_passed_pending_native_fixtures",
+  "stage": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\column-override-source-stage-2094-20261204.json",
+  "stage_sha256": "fb4c4a5748eca84b2282cfb52aac1a1f244beca434fe0f316d0f72aef780a64f",
+  "results": [
+    {
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "I:\\deltasieve-work\\post-icde2027\\column-override-candidate-2094-20261204\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "regression::targeted_comparison::column_overrides",
+        "--",
+        "--nocapture",
+        "--test-threads=2"
+      ],
+      "started": 1796397281.78405,
+      "finished": 1796397380.8701055,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 4466810880,
+        "peak_process_committed_bytes": 4419031040,
+        "cpu_user_seconds": 118.21875,
+        "cpu_kernel_seconds": 13.203125,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": [
+        {
+          "pid": 8200,
+          "birth": 1796397375.5303128,
+          "name": "vctip.exe"
+        }
+      ]
+    },
+    {
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "I:\\deltasieve-work\\post-icde2027\\column-override-candidate-2094-20261204\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "retained_dense_dictionary_column_matches_sparse_inheritance",
+        "--",
+        "--ignored",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "started": 1796397380.8711934,
+      "finished": 1796397482.9172804,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1057316864,
+        "peak_process_committed_bytes": 1042829312,
+        "cpu_user_seconds": 94.375,
+        "cpu_kernel_seconds": 1.046875,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    },
+    {
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "I:\\deltasieve-work\\post-icde2027\\column-override-candidate-2094-20261204\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "2",
+        "regression::targeted_comparison",
+        "--",
+        "--test-threads=2"
+      ],
+      "started": 1796397482.9182293,
+      "finished": 1796397506.9339383,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 92004352,
+        "peak_process_committed_bytes": 71196672,
+        "cpu_user_seconds": 19.765625,
+        "cpu_kernel_seconds": 2.046875,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    }
+  ],
+  "fixture_record": {
+    "status": "input_and_bundle_verified",
+    "corpus": "datagov",
+    "name": "HSI_YB_BayClams_f9da6d3f909e.xlsx",
+    "original_sha256": "f9da6d3f909e3b7bf06e440ca0b9e6dd36a7d6294f5433f290d28de994d6b65d",
+    "candidate_sha256": "2a64ba1fd6c43f389b8f6510916c2c011d1276700b26bdb2525b622d5160ebe9",
+    "receipt": "I:\\deltasieve-work\\post-icde2027\\production-v107-worker2-batch0006-resume-20261204\\case-034350\\receipt.json",
+    "receipt_sha256": "6195545bbd7859f7846eaecdf763a751d4393eb2535da8ee061c3c7d49b629a2",
+    "report": "I:\\deltasieve-work\\post-icde2027\\production-v107-worker2-batch0006-resume-20261204\\case-034350\\retained\\report.json",
+    "report_sha256": "a9a8f4e8c97d9fa6358b65eff4302372c718f5dc5107ab8b144c22060ca96909",
+    "bundle_sha256": "a5e559b2d8b2454eb4483eacfa5d6bb776912acaf095875b06ddd5277742c8e0",
+    "capture_policy": "targeted-content-grid-v70",
+    "different_regions": 0,
+    "rebuilt_comparison_present": true,
+    "researcher_reviewed": false
+  },
+  "source_files": 622,
+  "scope": "Combined column proof and retained input/metadata selection replay. No new native rendering fixtures, native speedup or production admission is claimed."
+}

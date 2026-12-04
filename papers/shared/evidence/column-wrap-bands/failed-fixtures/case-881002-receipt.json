@@ -1,0 +1,40 @@
+{
+  "corpus": "diagnostic",
+  "name": "font-negative.xlsx",
+  "original": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2097-20261204\\font-negative-original.xlsx",
+  "original_sha256": "dcbec2dca2f814a5c615b49cbbc9ada7dcbec94f2a39a8383c9d91662456ea6d",
+  "sheetshrink": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2097-20261204\\font-negative-candidate.xlsx",
+  "sheetshrink_sha256": "cb6bd5c85d79d372e19e5e17bc8cfe887fd7d36a26dd760f6f0b018fa8db6724",
+  "diagnostic_provenance": {
+    "control_type": "column_override_font-negative",
+    "fixture_manifest": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\column-native-fixtures-2097-20261204.json",
+    "fixture_manifest_sha256": "63cf5ed2859c213d8ac1b14cf248a0b0bdc76f987a62ed65e46a658a1f154b80",
+    "expected": "visible_difference",
+    "scope": "Private native method qualification only; no corpus credit or researcher review."
+  },
+  "queue_index": 881002,
+  "started": 1796398106.9499915,
+  "directory": "I:\\deltasieve-work\\post-icde2027\\qualification-v108-worker1-batch0001-next4-20261204\\case-881002",
+  "binary_hashes": {
+    "I:\\deltasieve-work\\post-icde2027\\combined-column-runtime-v108-2095-20261204\\runtime\\deltasieve.exe": "972b5f3aa63ded4d4b5152b86d1f1d5959ac431543c207f098342c5002f32fa8"
+  },
+  "native": {
+    "returncode": 1,
+    "job_counters": {
+      "peak_job_committed_bytes": 867258368,
+      "peak_process_committed_bytes": 193347584,
+      "cpu_user_seconds": 6.125,
+      "cpu_kernel_seconds": 4.390625,
+      "active_processes": 0
+    }
+  },
+  "status": "incomplete_requires_investigation",
+  "error": "Native comparison failed; inspect native.log and comparison/failure.json",
+  "failure": {
+    "error": "Excel host: \"Targeted Excel blocked [repair_required] during opening; no prompt was accepted (Excel exit confirmed: True; resident exit confirmed: True). Inspect I:\\\\deltasieve-work\\\\post-icde2027\\\\qualification-v108-worker1-batch0001-next4-20261204\\\\case-881002\\\\comparison\\\\resident-O-f8fda6be-38ed-4571-ae56-8655f62b7314\\\\session\\\\blocking-dialog.json at Test-TargetedWorkbookBlocker, I:\\\\deltasieve-work\\\\post-icde2027\\\\combined-column-runtime-v108-2095-20261204\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 177\\r\\nat Wait-TargetedWorkbook, I:\\\\deltasieve-work\\\\post-icde2027\\\\combined-column-runtime-v108-2095-20261204\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 208\\r\\nat Open-TargetedWorkbooks, I:\\\\deltasieve-work\\\\post-icde2027\\\\combined-column-runtime-v108-2095-20261204\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 260\\r\\nat <ScriptBlock>, I:\\\\deltasieve-work\\\\post-icde2027\\\\combined-column-runtime-v108-2095-20261204\\\\runtime\\\\office-capture\\\\targeted-comparison-host.ps1: line 22\"",
+    "kind": "comparison_failed",
+    "status": "failed",
+    "stop_queue": false
+  },
+  "finished": 1796398120.9719903
+}

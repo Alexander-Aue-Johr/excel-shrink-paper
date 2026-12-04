@@ -1,0 +1,50 @@
+{
+  "status": "prepared_not_run",
+  "source": "I:\\deltasieve-work\\post-icde2027\\hsi-yb-saved-controls-2073-20261204\\OR-rebuilt.xlsx",
+  "source_sha256": "9ee1ba1034d8480d8f94ce317574b072f426e29ec3ed220d01ac33c012c95395",
+  "fixtures": [
+    {
+      "kind": "equal",
+      "files": [
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2097-20261204\\equal-original.xlsx",
+          "sha256": "b9934f4007843d3f04dd2bcaa7ce7a9cdfcb13f3091b22f6c917f666adc622b2"
+        },
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2097-20261204\\equal-candidate.xlsx",
+          "sha256": "4416f7a5c5cdcd980acf01b22480def800e7cb1bbecad268a5368fe0e5f7bbea"
+        }
+      ],
+      "expected": "no_differences"
+    },
+    {
+      "kind": "wrap-probe",
+      "files": [
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2097-20261204\\wrap-probe-original.xlsx",
+          "sha256": "ba2df676120a480056e0d37d1a8279661dbdd208a150f8e6f62ca5880a1dfc9a"
+        },
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2097-20261204\\wrap-probe-candidate.xlsx",
+          "sha256": "1260b4e08962e1036056bd1c88d25640ea1b8a5cd37af934855929bbd07337d1"
+        }
+      ],
+      "expected": "probe_wrap_semantics_not_yet_established"
+    },
+    {
+      "kind": "font-negative",
+      "files": [
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2097-20261204\\font-negative-original.xlsx",
+          "sha256": "dcbec2dca2f814a5c615b49cbbc9ada7dcbec94f2a39a8383c9d91662456ea6d"
+        },
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\column-native-fixtures-2097-20261204\\font-negative-candidate.xlsx",
+          "sha256": "cb6bd5c85d79d372e19e5e17bc8cfe887fd7d36a26dd760f6f0b018fa8db6724"
+        }
+      ],
+      "expected": "visible_difference"
+    }
+  ],
+  "scope": "Private native controls, not corpus outputs or researcher-reviewed results. Fixed input rows; no cell formulas. Wrap probe must show an actual retained-region difference to qualify as a negative control."
+}
