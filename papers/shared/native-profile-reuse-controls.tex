@@ -17,3 +17,19 @@ Windows-locked leases, with a successful unlocked-file negative control.
 These establish the tested lifecycle and capacity boundaries, not additional
 corpus preservation results, exhaustive state isolation, or a completed
 48-hour stability demonstration~\cite{nativeprofilereusecontrols}.
+
+
+\paragraph{Bounded owner teardown after job drain}
+A later storage-guard interruption exposed a narrower supervisor race: zero
+active job members did not yet imply a signaled owner process. Two failed
+production attempts retained that refusal rather than freeing their leases.
+A contained Python-process control reproduced the ordering; after job drain,
+one additional 50-ms polling step established exit. The supervisor now validates
+the exact job, lease and owner identity before polling with a two-second
+monotonic deadline. A still-live owner is refused; changed markers and conflicting
+certificates remain rejected. Twelve isolated tests cover delayed exit, PID
+reuse, identity-query failure, job membership and idempotent publication. Two
+real owned-process controls additionally check delayed exit, a live-owner timeout
+and exit recognition while another process handle remains open. These qualify
+the bounded supervisor wait, not end-to-end Excel exhaustion recovery or a
+completed 48-hour stability observation~\cite{profileownerteardown}.

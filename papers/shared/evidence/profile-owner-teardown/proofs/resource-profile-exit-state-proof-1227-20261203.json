@@ -1,0 +1,39 @@
+{
+  "at": 1796318765.3965402,
+  "status": "held_process_handle_exit_state_and_ownership_controls_passed",
+  "old_source_sha256": "9e6a6876265527724a1af104a7b6286b34cbe21968d97adb33950c4654d6bbb1",
+  "source_sha256": "00165559b363b780f30b44c658e564e063fe5f568b00cce79fe7a53618f7fac1",
+  "actual_process_tests": [
+    {
+      "pid": 45376,
+      "exit_code": 0,
+      "birth_ms": 1796318762854,
+      "original_probe_after_exit": 1796318762854,
+      "corrected_probe_after_exit": null,
+      "process_handle_still_held": true
+    },
+    {
+      "pid": 39852,
+      "exit_code": 1,
+      "birth_ms": 1796318763705,
+      "original_probe_after_exit": 1796318763705,
+      "corrected_probe_after_exit": null,
+      "process_handle_still_held": true
+    },
+    {
+      "pid": 52200,
+      "exit_code": 259,
+      "birth_ms": 1796318764554,
+      "original_probe_after_exit": 1796318764554,
+      "corrected_probe_after_exit": null,
+      "process_handle_still_held": true
+    }
+  ],
+  "rejected_ownership_controls": [
+    "wrong_birth",
+    "foreign_owner",
+    "foreign_case",
+    "job_not_drained"
+  ],
+  "scope": "Three actual child processes, including exit259, remained queryable through retained Windows handles after exit. WaitForSingleObject distinguishes termination without weakening PID/birth/job/session checks. No Excel process or profile was modified; native resource-stop recovery and affected corpus retries remain separate requirements."
+}
