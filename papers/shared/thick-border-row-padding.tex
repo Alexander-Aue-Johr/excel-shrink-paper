@@ -1,0 +1,54 @@
+\paragraph{Preserving thick-border row padding}
+A later Enron case, workbook \texttt{edc22ce6\ldots78f99.xlsx}, exposed
+another empty-row dependency on nineteen worksheets. On \texttt{Oakridge} (stored with a leading space),
+row~34 has \texttt{ht="13.5" thickTop="1"}, without
+\texttt{customHeight}; row~33 has \texttt{thickBot="1"}.
+Removing row~34 reduced its measured height from 13.5 to 12.75 points after
+rebuild. All shared image pixels matched, but the original retained one extra
+scanline: 1,169 pale-yellow pixels and one white pixel. DeltaSieve preserved this
+geometry/pixel finding and reported a repeated bottom profile; it did not
+classify the difference as harmless or automatically explain its cause.
+
+Three private native counterfactuals separate the stored height from the
+padding flag. Restoring the complete empty row header cleared all nineteen
+height and image findings. Restoring only \texttt{ht="13.5"} retained all
+nineteen findings; restoring only \texttt{thickTop="1"} cleared them.
+Independent RGBA decoding confirmed 38 equal restored-padding image pairs and
+nineteen height-only pairs differing solely by the extra scanline. The restored
+controls select \texttt{A1:P35}, whereas the height-only and earlier comparisons
+select \texttt{A1:S35}; equality is asserted for each actual captured rectangle,
+not an identical cross-experiment pixel denominator.
+
+The local candidate producer now retains stored row headers through the last
+enabled \texttt{thickTop} or \texttt{thickBot} flag, while continuing cell
+cleanup. Explicit false flags do not extend that boundary; malformed flag values
+preserve the stored layout conservatively. This guard feeds both the initial
+range split and subsequent tail trimming. The newly generated output changed
+only the nineteen affected worksheet parts relative to the prior producer.
+Its native repetition had nineteen unchanged height checks and nineteen exactly
+equal RGBA image pairs. This qualifies the concrete case; full-corpus
+regeneration and qualification of affected outputs remain outstanding.
+The local \texttt{row-padding-controls} evidence packet binds the complete
+workbook identity, private controls, source changes and producer/output hashes.
+No researcher-review label is inferred from these automated tests.
+
+\begin{figure}[t]
+\centering
+\begingroup\footnotesize\ttfamily
+\begin{tabular}{@{}l@{}}
+\normalfont Original and corrected row header\\[2pt]
+\textcolor{green!40!black}{\detokenize{<row r="34" ht="13.5" thickTop="1" .../>}}\\[4pt]
+\normalfont Earlier unsafe deletion\\[2pt]
+\textcolor{red!70!black}{\detokenize{- <row r="34" .../>}}\\[4pt]
+\normalfont Height-only control: insufficient\\[2pt]
+\detokenize{<row r="34" ht="13.5"/>}\\[4pt]
+\normalfont Padding-only control: native height restored\\[2pt]
+\detokenize{<row r="34" thickTop="1"/>}
+\end{tabular}
+\endgroup
+\caption{Abbreviated original/corrected XML and controlled row-header
+restorations from the Enron case. Empty cells and unrelated attributes are
+omitted. A stored height without a fixed-height declaration does not replace
+the thick-border padding flag in this native experiment.}
+\label{fig:thick-border-row-padding}
+\end{figure}

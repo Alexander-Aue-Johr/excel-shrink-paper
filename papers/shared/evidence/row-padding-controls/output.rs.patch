@@ -1,0 +1,25 @@
+--- producer1232/excel-shrink-core/src/sheet/output.rs
++++ producer1919/excel-shrink-core/src/sheet/output.rs
+@@ -2254,6 +2254,22 @@
+     }
+ 
+     #[test]
++    fn build_clean_sheet_keeps_empty_tail_border_padding() {
++        let params = params_with_styles(&[]);
++        for flag in ["thickTop", "thickBot"] {
++            let rows = format!(
++                r#"<row r="1"><c r="A1"><v>1</v></c></row><row r="34" ht="13.5" {flag}="1"/><row r="35"/>"#
++            );
++            let sheet = preprocessed_with_sheet_data(rows.as_bytes(), None);
++            let cleaned = build_clean_sheet_xml(sheet, &params, false).unwrap();
++            let output = String::from_utf8_lossy(&cleaned.xml);
++            assert!(output.contains(r#"<row r="34" ht="13.5""#), "{output}");
++            assert!(output.contains(&format!(r#"{flag}="1""#)), "{output}");
++            assert!(!output.contains(r#"r="35""#), "{output}");
++        }
++    }
++
++    #[test]
+     fn build_clean_sheet_keeps_cell_free_tail_height_with_column_borders() {
+         let border = Xf::builder()
+             .border_id(Some(10))

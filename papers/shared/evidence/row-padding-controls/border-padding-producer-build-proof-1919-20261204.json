@@ -1,0 +1,75 @@
+{
+  "status": "isolated_producer_built_pending_native_qualification",
+  "stage": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\border-padding-producer-source-stage-1919-20261204.json",
+  "stage_sha256": "b7319e27edeca3e19551f65bd900755f1ea3104416ccbdaad54fce8c165a71f0",
+  "binary": "V:\\deltasieve-work\\post-icde2027\\border-padding-producer-1919-20261204\\runtime\\deltasieve.exe",
+  "binary_sha256": "cbf3e3d9e3eb9bd83d1ae26b23d0ce062e36ee612dd1235efffca1cf91e75133",
+  "tests": {
+    "command": [
+      "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "V:\\deltasieve-work\\post-icde2027\\border-padding-producer-1919-20261204\\source\\Cargo.toml",
+      "--jobs",
+      "2",
+      "-p",
+      "excel-shrink-core",
+      "--",
+      "--quiet"
+    ],
+    "started": 1796377860.6984398,
+    "finished": 1796377879.7465994,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 749555712,
+      "peak_process_committed_bytes": 441618432,
+      "cpu_user_seconds": 18.0,
+      "cpu_kernel_seconds": 4.84375,
+      "active_processes": 0
+    },
+    "owned_vctip_residual_cleanup": [
+      {
+        "pid": 37540,
+        "birth": 1796377873.9986556,
+        "name": "vctip.exe"
+      }
+    ]
+  },
+  "build": {
+    "command": [
+      "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+      "build",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "V:\\deltasieve-work\\post-icde2027\\border-padding-producer-1919-20261204\\source\\Cargo.toml",
+      "--jobs",
+      "2",
+      "--release",
+      "-p",
+      "excel-shrink-cli",
+      "--bin",
+      "deltasieve",
+      "--message-format=json-render-diagnostics"
+    ],
+    "started": 1796377879.747362,
+    "finished": 1796378106.8699486,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 2555559936,
+      "peak_process_committed_bytes": 2504495104,
+      "cpu_user_seconds": 359.8125,
+      "cpu_kernel_seconds": 7.609375,
+      "active_processes": 0
+    },
+    "owned_vctip_residual_cleanup": [
+      {
+        "pid": 57756,
+        "birth": 1796378101.6426384,
+        "name": "vctip.exe"
+      }
+    ]
+  }
+}

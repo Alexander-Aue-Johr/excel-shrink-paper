@@ -1,0 +1,91 @@
+--- producer1232/excel-shrink-core/src/sheet/row_visibility.rs
++++ producer1919/excel-shrink-core/src/sheet/row_visibility.rs
+@@ -1,11 +1,11 @@
+-//! Preserve explicit rows whose visibility differs from the worksheet default.
++//! Preserve explicit row visibility and thick-border padding exceptions.
+ use super::streaming::PreprocessedSheetXml;
+ use crate::xml::attributes::Attributes;
+ 
+ const LAST_ROW: u32 = 1_048_576;
+ 
+-/// Keep stored row headers through the last visibility exception. Cell cleanup
+-/// remains enabled; preserving an empty row does not require preserving its cells.
++/// Keep stored row headers through the last visibility or border-padding exception.
++/// Cell cleanup remains enabled; an empty row can still affect native row geometry.
+ pub(super) fn boundary(sheet: &PreprocessedSheetXml) -> Option<u32> {
+     let mut hidden_by_default = false;
+     for chunk in [
+@@ -40,6 +40,7 @@
+         }
+         let mut number = None;
+         let mut hidden = false;
++        let mut border_padding = false;
+         for attribute in Attributes::new(attributes) {
+             let attribute = attribute.map_err(|_| ())?;
+             match attribute.name {
+@@ -51,13 +52,22 @@
+                         _ => return Err(()),
+                     }
+                 }
++                b"thickTop" | b"thickBot" => {
++                    // Excel reserves vertical space for these border flags even
++                    // on a cell-free row without an explicit custom height.
++                    match attribute.value {
++                        b"1" | b"true" => border_padding = true,
++                        b"0" | b"false" => {}
++                        _ => return Err(()),
++                    }
++                }
+                 _ => {}
+             }
+         }
+         let number = number
+             .filter(|row| (1..=LAST_ROW).contains(row))
+             .ok_or(())?;
+-        if hidden != hidden_by_default {
++        if hidden != hidden_by_default || border_padding {
+             maximum = Some(maximum.unwrap_or(0).max(number));
+         }
+         Ok(())
+@@ -117,6 +127,41 @@
+     use super::*;
+ 
+     #[test]
++    fn thick_border_padding_keeps_cell_free_rows() {
++        for attribute in ["thickTop", "thickBot"] {
++            for value in ["1", "true"] {
++                let sheet = PreprocessedSheetXml {
++                    sheet_data: format!("<row r='34' {attribute}='{value}'/><row r='35'/>")
++                        .into_bytes(),
++                    ..Default::default()
++                };
++                assert_eq!(boundary(&sheet), Some(34));
++            }
++        }
++    }
++
++    #[test]
++    fn disabled_border_padding_does_not_keep_empty_rows() {
++        for value in ["0", "false"] {
++            let sheet = PreprocessedSheetXml {
++                sheet_data: format!("<row r='34' thickTop='{value}' thickBot='{value}'/>")
++                    .into_bytes(),
++                ..Default::default()
++            };
++            assert_eq!(boundary(&sheet), None);
++        }
++    }
++
++    #[test]
++    fn unknown_border_padding_preserves_stored_layout() {
++        let sheet = PreprocessedSheetXml {
++            sheet_data: b"<row r='34' thickTop='unknown'/>".to_vec(),
++            ..Default::default()
++        };
++        assert_eq!(boundary(&sheet), Some(LAST_ROW));
++    }
++
++    #[test]
+     fn hidden_empty_rows_override_visible_default() {
+         for flag in ["1", "true"] {
+             let sheet = PreprocessedSheetXml {
