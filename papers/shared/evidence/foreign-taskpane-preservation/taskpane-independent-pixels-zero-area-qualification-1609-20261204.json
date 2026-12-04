@@ -1,0 +1,47 @@
+{
+  "at": 1796354341.2116306,
+  "status": "forty_six_image_pairs_equal_one_equal_zero_area_observation_separate",
+  "independent_image_audit_sha256": "18fb9035a079d4b9e7687d1cf1be6f59c69642d61606aa52b1cf1e1e311c280e",
+  "independent_decoding_job_receipt_sha256": "98fd05e4c40a8cd1ca6a8306e04b975816b0d7a0212bde16740fd73fa0ff5de1",
+  "image_pairs": 46,
+  "zero_area_observations": 1,
+  "zero_area_report_sha256": "1ccd0b76b02db6e9c1b46d62d5ad7f607e62f804003bd5beca5238efcdaf376b",
+  "zero_area_finding": {
+    "blank_margin_ignored": false,
+    "capture_extent_ignored": false,
+    "cell": "A129:P256",
+    "empty_geometry_ignored": false,
+    "geometry_differs": false,
+    "left_geometry": {
+      "height": 0.0,
+      "left": 0.0,
+      "top": 195.0,
+      "width": 1028.25
+    },
+    "left_png": null,
+    "left_rendering": "zero-area-range",
+    "pixels_compared": false,
+    "pixels_differ": false,
+    "rendering_differs": false,
+    "right_geometry": {
+      "height": 0.0,
+      "left": 0.0,
+      "top": 195.0,
+      "width": 1028.25
+    },
+    "right_png": null,
+    "right_rendering": "zero-area-range",
+    "sheet": "Fish Calcs"
+  },
+  "rejected_counterexamples": [
+    "positive_area",
+    "one_image",
+    "geometry_change",
+    "pixel_flag",
+    "pixels_compared",
+    "rendering",
+    "boolean_width",
+    "nonfinite_width"
+  ],
+  "scope": "The earlier audit exited nonzero because its blanket no-missing-image assertion did not distinguish a measured zero-height range. Its46 decoded full RGBA comparisons all agreed. This follow-up validates the existing zero-area observation, creates no pixels for it, preserves that failure record, and grants no unobserved-area equality, production admission or researcher review."
+}

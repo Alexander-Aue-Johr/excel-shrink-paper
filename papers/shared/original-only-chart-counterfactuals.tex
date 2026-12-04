@@ -11,13 +11,23 @@ exact \emph{Chart1} image pair, differing in 10,377 RGBA pixels at equal
 977-by-638 dimensions. For all four controls, both the native and retention
 jobs closed successfully.
 
+The same ordered title-image pair later appears in Enron workbook
+\texttt{f3360727\ldots}. Its input archive and member payloads differ from the
+first source, so that earlier counterfactual is not transferred. Two further
+original-only controls using this current source reproduce the exact pair;
+both native and retention jobs close. The control containers differ only in
+their ZIP comment length and comment bytes. In the actual comparison, the chart
+part is byte-identical across all four saved states; its title has an RTL
+paragraph flag but no explicit text run. These facts do not prove an exclusive
+internal cause.
+
 These observations show that SheetShrink is not necessary for these particular
 image changes. They establish neither randomness nor an exclusive internal
 rendering cause, and do not exempt other chart differences from investigation.
 The raw findings retain \emph{Visual review required}; no researcher review is
 inferred. Full native images, input-payload checks and receipts are retained in
 the local evidence packet \texttt{original-only-chart-counterfactuals}
-(2026-12-03). These development controls are separate from the frozen Top49
+(2026-12-03 and 2026-12-04). These development controls are separate from the frozen Top49
 evaluation.
 
 \begin{figure}[t]
