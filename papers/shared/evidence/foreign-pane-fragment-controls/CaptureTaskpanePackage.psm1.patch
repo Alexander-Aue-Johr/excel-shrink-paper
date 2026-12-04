@@ -1,0 +1,32 @@
+--- runtime106/excel-shrink-cli/office-capture/CaptureTaskpanePackage.psm1
++++ runtime107/excel-shrink-cli/office-capture/CaptureTaskpanePackage.psm1
+@@ -29,13 +29,14 @@
+     } finally { $reader.Dispose(); $stream.Dispose() }
+ }
+ 
+-function Resolve-PackageTarget([string]$Source, $Relation) {
++function Resolve-PackageTarget([string]$Source, $Relation, [switch]$AllowFragment) {
+     if ($Relation.GetAttribute('TargetMode')) { throw 'External taskpane relationships are not supported.' }
+     $target = $Relation.GetAttribute('Target')
+     if (-not $target -or $target.Contains('\')) { throw 'Invalid taskpane relationship target.' }
+     $base = [Uri]::new('http://package.invalid/' + $Source)
+     $resolved = [Uri]::new($base, $target)
+-    if ($resolved.Host -ne 'package.invalid' -or $resolved.Scheme -ne 'http' -or $resolved.Query -or $resolved.Fragment) {
++    if ($resolved.Host -ne 'package.invalid' -or $resolved.Scheme -ne 'http' -or $resolved.Query -or
++        ($resolved.Fragment -and -not $AllowFragment)) {
+         throw 'Taskpane target leaves the package.'
+     }
+     return [Uri]::UnescapeDataString($resolved.AbsolutePath).TrimStart('/')
+@@ -247,7 +248,11 @@
+             $relations = Read-PackageXml $archive $entry.FullName
+             foreach ($node in $relations.DocumentElement.ChildNodes) {
+                 if ($node.NodeType -ne [Xml.XmlNodeType]::Element -or $node.GetAttribute('TargetMode')) { continue }
+-                if ((Resolve-PackageTarget $source $node) -eq $ownedPart) { throw 'Another package part references the owned extension.' }
++                # Hyperlinks may address a fragment in their source part. For
++                # this ownership scan, compare the part independently of that
++                # fragment; a reference into the owned part must still reject
++                # deletion. Actual taskpane targets retain the strict resolver.
++                if ((Resolve-PackageTarget $source $node -AllowFragment) -eq $ownedPart) { throw 'Another package part references the owned extension.' }
+             }
+         }
+         $id = $owned[0].relation.GetAttribute('Id')

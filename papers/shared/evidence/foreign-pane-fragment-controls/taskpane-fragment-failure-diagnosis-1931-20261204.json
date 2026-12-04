@@ -1,0 +1,91 @@
+{
+  "status": "cleanup_reference_scan_rejects_unrelated_fragment_targets",
+  "name": "463908da4ebc2e9c753182e2aeea600c8a93fb288ec7ed685549bacbd1e7af8d.xlsx",
+  "source_receipt": "V:\\deltasieve-work\\post-icde2027\\production-v106-worker2-batch0004-resume-20261204\\case-009569\\receipt.json",
+  "source_receipt_sha256": "56f1573a849ae834a3144842370186fc20dd574bbf823de086603e573ebc4438",
+  "failure": {
+    "error": "Excel host: \"Taskpane target leaves the package. at Resolve-PackageTarget, V:\\\\deltasieve-work\\\\post-icde2027\\\\color-scale-extent-runtime-v106-1804-20261204\\\\runtime\\\\office-capture\\\\CaptureTaskpanePackage.psm1: line 39\\r\\nat Remove-OwnedCaptureTaskpane, V:\\\\deltasieve-work\\\\post-icde2027\\\\color-scale-extent-runtime-v106-1804-20261204\\\\runtime\\\\office-capture\\\\CaptureTaskpanePackage.psm1: line 250\\r\\nat Remove-TargetedTaskpane, V:\\\\deltasieve-work\\\\post-icde2027\\\\color-scale-extent-runtime-v106-1804-20261204\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 512\\r\\nat Resolve-TargetedResponse, V:\\\\deltasieve-work\\\\post-icde2027\\\\color-scale-extent-runtime-v106-1804-20261204\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 371\\r\\nat Invoke-TargetedJobs, V:\\\\deltasieve-work\\\\post-icde2027\\\\color-scale-extent-runtime-v106-1804-20261204\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 453\\r\\nat Invoke-TargetedJob, V:\\\\deltasieve-work\\\\post-icde2027\\\\color-scale-extent-runtime-v106-1804-20261204\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 492\\r\\nat <ScriptBlock>, V:\\\\deltasieve-work\\\\post-icde2027\\\\color-scale-extent-runtime-v106-1804-20261204\\\\runtime\\\\office-capture\\\\targeted-comparison-host.ps1: line 28\"",
+    "kind": "comparison_failed",
+    "status": "failed",
+    "stop_queue": false
+  },
+  "records": [
+    {
+      "role": "original",
+      "input_sha256": "639cc7f52c13b9dd298fc02b94b0554ae024f521cab1538752eeaa808e6741fd",
+      "part": "xl/drawings/_rels/drawing1.xml.rels",
+      "part_sha256": "221d049cb6837ef5a4edef9610caee59938e0df77fa9e052764ae5aad9501364",
+      "fragment_relationships": [
+        {
+          "Id": "rId13",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+          "Target": "#vwHHHHQJKLHIx"
+        },
+        {
+          "Id": "rId7",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+          "Target": "#vwQHJNQHKLHIx"
+        },
+        {
+          "Id": "rId17",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+          "Target": "#vwIJOHHHLLHIx"
+        },
+        {
+          "Id": "rId11",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+          "Target": "#vwMJHONQJLHIx"
+        },
+        {
+          "Id": "rId15",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+          "Target": "#vwQLPOKPJLHIx"
+        },
+        {
+          "Id": "rId19",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+          "Target": "#vwNQMLQILLHIx"
+        }
+      ]
+    },
+    {
+      "role": "sheetshrink",
+      "input_sha256": "327e854b3c84bb25c384725201258cbb3790b85303d99dd15cfdc50f9dd5e706",
+      "part": "xl/drawings/_rels/drawing1.xml.rels",
+      "part_sha256": "221d049cb6837ef5a4edef9610caee59938e0df77fa9e052764ae5aad9501364",
+      "fragment_relationships": [
+        {
+          "Id": "rId13",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+          "Target": "#vwHHHHQJKLHIx"
+        },
+        {
+          "Id": "rId7",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+          "Target": "#vwQHJNQHKLHIx"
+        },
+        {
+          "Id": "rId17",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+          "Target": "#vwIJOHHHLLHIx"
+        },
+        {
+          "Id": "rId11",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+          "Target": "#vwMJHONQJLHIx"
+        },
+        {
+          "Id": "rId15",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+          "Target": "#vwQLPOKPJLHIx"
+        },
+        {
+          "Id": "rId19",
+          "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+          "Target": "#vwNQMLQILLHIx"
+        }
+      ]
+    }
+  ],
+  "scope": "Both raw corpus inputs have the same six drawing hyperlink fragment targets. Native failure occurs during owned-taskpane removal while scanning unrelated package relationships. This is not a SheetShrink-specific payload difference, a visual verdict, or an unsupported-input classification. Candidate resolver tests are separate from runtime/native qualification."
+}
