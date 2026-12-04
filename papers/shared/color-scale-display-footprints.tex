@@ -1,0 +1,39 @@
+\paragraph{Separating aggregate dependencies from display footprints.}
+An extended development experiment exposes a different source of excessive
+captures. In Data.gov's peanut-genotype workbook (filename suffix
+\texttt{e4991f9db33d.xlsx}), the worksheets \emph{matrix - A order} and
+\emph{matrix - B order} contain color scales over ranges such as
+\texttt{AS3:AS1048576 AS1}. Formula-input uncertainty selects the aggregate
+rule's full application area even when the rebuilt worksheet parts are
+byte-identical. That identity alone does not establish nonvolatile inputs.
+
+The candidate retains the full application range for dependency analysis but
+bounds the display footprint of an unchanged, supported color-scale-only block
+to the union of serialized values and formulas in both states, with a one-cell
+margin. It does not evaluate arbitrary formulas or waive their input
+uncertainty. Merged cells, array or data-table formulas, rich cell metadata,
+unfamiliar attributes or namespaces, and packages containing external-link,
+connection or query-table parts retain conservative scopes. Other conditional
+formatting and ordinary layout changes have independent capture obligations.
+Cell-stream interning must preserve these display-extent guards even when the
+serialized cell records match.
+
+The completed baseline exports 2,377 worksheet regions per partner and takes
+1,865.1\,s including retention. An initial candidate exports 73 per partner in
+242.7\,s; a stricter candidate repeats the same inputs in 236.8\,s with the
+same 73 regions. Both repeats report no differences, and all 73 retained image
+pairs from each repeat are independently decoded and pixel-exact. The omitted
+tails were not re-exported: their exclusion is a planning argument, not a
+measured pixel-equality result. Concurrent corpus work ran throughout, so these
+are observed case times rather than an isolated scaling benchmark.
+
+Native fixtures separately compare full and bounded color-scale scopes over
+missing cells, empty text, empty-string formula results, zeros, text, errors and
+ordinary formulas. Three pairs remain pixel-exact, including a formatted empty
+tail and an overlapping blank-cell rule whose painted tail remains present.
+A changed aggregate maximum still produces 4,525 differing pixels. Both
+candidate versions also retain a visible changed-maximum control. All cited
+native and retention jobs close successfully. These source-bound development
+controls, recorded in the local \texttt{color-scale-display-footprints}
+evidence packet (2026-12-04), are separate from the frozen Top49 evaluation and
+do not establish completed corpus validation or general production admission.

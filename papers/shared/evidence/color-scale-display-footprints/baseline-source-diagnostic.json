@@ -1,0 +1,138 @@
+{
+  "status": "passive_snapshot_retained_for_planning_investigation",
+  "retained_states": [
+    {
+      "source": "V:\\deltasieve-work\\post-icde2027\\production-v97-worker1-batch0011-resume-20261204\\case-037582\\comparison\\original.before-save.xlsx",
+      "path": "V:\\deltasieve-work\\post-icde2027\\peanut-matrix-capture-1770-20261204\\original.before-save.xlsx",
+      "sha256": "e4991f9db33d7a838ff24befa3f6be18bcd8f85ce98f83984d2e83d6d4c7d35d"
+    },
+    {
+      "source": "V:\\deltasieve-work\\post-icde2027\\production-v97-worker1-batch0011-resume-20261204\\case-037582\\comparison\\default.before-save.xlsx",
+      "path": "V:\\deltasieve-work\\post-icde2027\\peanut-matrix-capture-1770-20261204\\default.before-save.xlsx",
+      "sha256": "a447ac9ee010db4773819e383e4677c5f2c7e5431a9d1ffff44415da1605cfc8"
+    },
+    {
+      "source": "V:\\deltasieve-work\\post-icde2027\\production-v97-worker1-batch0011-resume-20261204\\case-037582\\comparison\\original.xlsx",
+      "path": "V:\\deltasieve-work\\post-icde2027\\peanut-matrix-capture-1770-20261204\\original.xlsx",
+      "sha256": "82a3f3e3e612c5a481f116eb9c76fe530b4d07ac1d6374fe89ffd93c4a72f296"
+    },
+    {
+      "source": "V:\\deltasieve-work\\post-icde2027\\production-v97-worker1-batch0011-resume-20261204\\case-037582\\comparison\\default.xlsx",
+      "path": "V:\\deltasieve-work\\post-icde2027\\peanut-matrix-capture-1770-20261204\\default.xlsx",
+      "sha256": "2c83f92cce6ae0b09462cb0c49d280d6bcf84eb97110126cc5e454a4dfcc3039"
+    },
+    {
+      "source": "V:\\deltasieve-work\\post-icde2027\\production-v97-worker1-batch0011-resume-20261204\\case-037582\\comparison\\OR-rebuilt.xlsx",
+      "path": "V:\\deltasieve-work\\post-icde2027\\peanut-matrix-capture-1770-20261204\\OR-rebuilt.xlsx",
+      "sha256": "186c18ce645d6a44fac21d146b21bf2d86bb4c02d5654023d6429cf767fab0c1"
+    },
+    {
+      "source": "V:\\deltasieve-work\\post-icde2027\\production-v97-worker1-batch0011-resume-20261204\\case-037582\\comparison\\SDR-rebuilt.xlsx",
+      "path": "V:\\deltasieve-work\\post-icde2027\\peanut-matrix-capture-1770-20261204\\SDR-rebuilt.xlsx",
+      "sha256": "b060fd783c4566c905957d4f29654a6843bfbfd1a7c17220f171336865249970"
+    }
+  ],
+  "byte_equal_rebuilt_worksheet_parts": [
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "bytes": 12361735,
+      "sha256": "885a5b09af60e7a90ac039e37d6d592b1c4bada86a1d5ab42c39be54533705b3"
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "bytes": 17183643,
+      "sha256": "9b809fe3935fe88d6380abacf51d021810555449de1a975ae62eb8205aeba0b5"
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "bytes": 34442025,
+      "sha256": "8457385803feccd45081150e7c79699beedea09fe4d6af42c902a001b0e3919b"
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "bytes": 34444361,
+      "sha256": "17804acf25ef677484ec53cc46fafbb41272899183d24cfdd5aef1b4d0c0367f"
+    }
+  ],
+  "different_rebuilt_parts": [
+    {
+      "part": "xl/workbook.xml",
+      "original_bytes": 2958,
+      "candidate_bytes": 2958
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "original_bytes": 2878,
+      "candidate_bytes": 2648
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "original_bytes": 16013,
+      "candidate_bytes": 14321
+    },
+    {
+      "part": "docProps/core.xml",
+      "original_bytes": 629,
+      "candidate_bytes": 629
+    }
+  ],
+  "xml_audits": [
+    {
+      "change_count": 2229195,
+      "label": "original opening/saving control",
+      "timings_ms": {
+        "attribution": 2574,
+        "differences": 3222,
+        "read_snapshots": 5807,
+        "total": 17451,
+        "write_evidence": 5788
+      }
+    },
+    {
+      "change_count": 24,
+      "label": "default input versus original input",
+      "timings_ms": {
+        "attribution": 0,
+        "differences": 18,
+        "read_snapshots": 3084,
+        "total": 3112,
+        "write_evidence": 2
+      }
+    },
+    {
+      "change_count": 2229171,
+      "label": "default opening/saving control",
+      "timings_ms": {
+        "attribution": 2316,
+        "differences": 3191,
+        "read_snapshots": 2702,
+        "total": 13978,
+        "write_evidence": 5758
+      }
+    },
+    {
+      "change_count": 2,
+      "label": "O in-place rebuild and save",
+      "timings_ms": {
+        "attribution": 0,
+        "differences": 103,
+        "read_snapshots": 2714,
+        "total": 2832,
+        "write_evidence": 4
+      }
+    },
+    {
+      "change_count": 2,
+      "label": "SD in-place rebuild and save",
+      "timings_ms": {
+        "attribution": 0,
+        "differences": 95,
+        "read_snapshots": 2576,
+        "total": 2682,
+        "write_evidence": 3
+      }
+    }
+  ],
+  "capture_candidate_count": 2377,
+  "scope": "No capture exclusion, equivalence verdict, or production change. Cross-sheet dependencies and opening/saving obligations remain to be examined."
+}
