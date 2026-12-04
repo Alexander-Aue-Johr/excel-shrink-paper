@@ -30,9 +30,31 @@ canonicalization that preserves text. Stored pane flags describe three inactive
 panes and one auto-show pane; flags alone do not prove that foreign WebViews
 loaded. Eight negative controls reject incorrect zero-area qualifications.
 
+Private active-extension controls add evidence beyond stored pane flags.
+A nonce-bound Office.js beacon records 22 callbacks from eight foreign sessions
+across four paired workflows, with correct session-to-workbook labels and no
+observed cross-case attribution. Two changed-label controls each retain 709
+changed pixels; two payload-identical controls record no captures rather than
+claiming compared-image equality. The foreign extension payload remains equal
+in all sixteen saved states, but Excel renames parts, rewrites relationships
+and changes docking row 4 to 0. Two source-only full-rebuild saves, without
+capture instrumentation, reproduce all five corresponding canonical metadata
+components; those short COM controls emit no foreign callbacks. Thus capture
+injection is not necessary for these concrete metadata rewrites. We retain the
+rewrites rather than normalizing them away. Fresh manifest registration is
+restored and every owned job closes. These controls are retained in the local
+\texttt{foreign-pane-active-controls} evidence packet (2026-12-04).
+
+A subsequently qualified local comparison runtime repeats the four actual
+foreign-pane pairs: all 46 retained image pairs remain pixel-exact, with the
+zero-height observation kept separate, and all sixteen saved-state metadata
+checks agree with their respective inputs. This runtime combines selective
+pane handling with the bounded color-scale display rule; its source and method
+checks do not transfer earlier executions to the new binary.
+
 These observations support selective package cleanup for the tested cases.
 They do not prove arbitrary third-party add-in behavior, foreign WebView
-lifecycle isolation, or multi-day stability. The frozen corpus runtimes remain
-separate from this local source integration. Hash-bound records are retained in
+lifecycle isolation, or multi-day stability. These development controls remain
+separate from the frozen Top49 evaluation. Hash-bound records are retained in
 the local \texttt{foreign-taskpane-preservation} evidence packet (2026-12-04);
 no researcher review is inferred.
