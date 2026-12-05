@@ -1,0 +1,272 @@
+{
+  "corpus": "diagnostic",
+  "name": "contained-merge-far-value-change.xlsx",
+  "queue_index": 899003,
+  "original": "I:\\deltasieve-work\\post-icde2027\\bounded-merge-native-fixtures-2601-20261205\\contained-merge-far-value-change\\original.xlsx",
+  "original_sha256": "e7f82f52921bd2b1b654b3b70dafb5a8b824f239988097f0b2518cfb57f151e7",
+  "sheetshrink": "I:\\deltasieve-work\\post-icde2027\\bounded-merge-native-fixtures-2601-20261205\\contained-merge-far-value-change\\candidate.xlsx",
+  "sheetshrink_sha256": "d6c36c17f35486b869355f9425ae33e8e57d56dc68224e4a51c4fba062af3c08",
+  "diagnostic_provenance": {
+    "control_type": "contained-merge-far-value-change",
+    "expected": "visual_difference",
+    "fixture_manifest": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\bounded-merge-native-fixtures-2601-20261205.json",
+    "fixture_manifest_sha256": "f2850e33af196a96609f10819e2ade10be30c2f629f9b13f8241a50834b24092",
+    "scope": "Synthetic qualification only, not a SheetShrink output or corpus credit."
+  },
+  "started": 1796443011.2673316,
+  "directory": "I:\\deltasieve-work\\post-icde2027\\qualification-v111-worker1-contained-merge-20261205\\case-899003",
+  "binary_hashes": {
+    "I:\\deltasieve-work\\post-icde2027\\bounded-merge-runtime-v111-2600-20261205\\runtime\\deltasieve.exe": "750c469d8eefe34b4442e2ce63ef0a0e7658380ae29c6ac51c4b34aa5e9f7da2"
+  },
+  "native": {
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 1764548608,
+      "peak_process_committed_bytes": 478724096,
+      "cpu_user_seconds": 23.25,
+      "cpu_kernel_seconds": 14.75,
+      "active_processes": 0
+    }
+  },
+  "retention": {
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 23248896,
+      "peak_process_committed_bytes": 21995520,
+      "cpu_user_seconds": 0.0,
+      "cpu_kernel_seconds": 0.03125,
+      "active_processes": 0
+    }
+  },
+  "status": "completed_with_findings",
+  "differences": 1,
+  "retained_report": "I:\\deltasieve-work\\post-icde2027\\qualification-v111-worker1-contained-merge-20261205\\case-899003\\retained\\report.json",
+  "capture_counts": {
+    "OR": 1,
+    "OR:charts": 0,
+    "SDR": 1,
+    "SDR:charts": 0
+  },
+  "researcher_reviewed": false,
+  "performance_observation": {
+    "run_id": "1796443011640-00cf32c7-a751-451f-a77c-53cac2724cde",
+    "started_at": 1796443011640,
+    "updated_at": 1796443039365,
+    "finished_at": 1796443039362,
+    "status": "completed_with_limitations",
+    "operation_timings": [
+      {
+        "lane": null,
+        "sheet": null,
+        "operation": "open_batch",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 23185,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "O",
+        "sheet": null,
+        "operation": "worksheet_inventory",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 1569,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SD",
+        "sheet": null,
+        "operation": "worksheet_inventory",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 33,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "O",
+        "sheet": null,
+        "operation": "save",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 191,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SD",
+        "sheet": null,
+        "operation": "save",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 62,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "O",
+        "sheet": null,
+        "operation": "move_lane",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 22,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": null,
+        "operation": "recalculate",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 117,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SD",
+        "sheet": null,
+        "operation": "move_lane",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 18,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": null,
+        "operation": "recalculate",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 136,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": null,
+        "operation": "charts",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 57,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": null,
+        "operation": "charts",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 56,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "Data",
+        "operation": "heights",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 19,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": "Data",
+        "operation": "heights",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 20,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "Data",
+        "operation": "measure_batch",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 40,
+        "geometry_ms": 25.399999976158146,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": "Data",
+        "operation": "measure_batch",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 37,
+        "geometry_ms": 23.799999952316284,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "Data",
+        "operation": "capture_many",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 179,
+        "geometry_ms": 111.80000001192091,
+        "render_ms": 36.39999997615814,
+        "upload_ms": 5.800000011920929
+      },
+      {
+        "lane": "SDR",
+        "sheet": "Data",
+        "operation": "capture_many",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 175,
+        "geometry_ms": 107.0999999642372,
+        "render_ms": 37.5,
+        "upload_ms": 6.599999964237213
+      },
+      {
+        "lane": "SDR",
+        "sheet": null,
+        "operation": "close",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 428,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": null,
+        "operation": "close",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 504,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      }
+    ],
+    "telemetry_sha256": "5e0f5b632d3972957824f1f7f3fa27bb3459dceadc6615b137e5d58f76f4f194",
+    "scope": "Aggregate operation times can overlap across lanes; they are not additive wall time or a visual verdict."
+  },
+  "finished": 1796443043.3198893
+}

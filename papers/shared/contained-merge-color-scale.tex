@@ -1,0 +1,37 @@
+\paragraph{Contained merges need not force a full-column color-scale capture.}
+When DeltaSieve validates a workbook, a merged heading can conservatively
+invalidate a display footprint inferred from serialized cells, even though
+it cannot extend that footprint. We distinguish an unknown output extent
+from fully parsed standard merge rectangles. A color scale can use the
+existing finite display envelope only if every merge in both saved states
+lies entirely inside the serialized content bounds. Unknown attributes,
+malformed or exterior merges, rich/dynamic cell metadata, array/data-table
+outputs, and package-level external data retain fallback. Cell-stream
+interning still refuses merged worksheets: identical cell fingerprints do
+not erase worksheet-specific layout guards. This changes neither the
+whole-area aggregate inputs nor the treatment of uncertain formulas;
+ordinary cell and layout candidates remain independent.
+
+The Data.gov workbook
+\texttt{NIST1036\_auSTR\_Seq\_SuppTables\_}\allowbreak
+\texttt{4139c18d5856.xlsx}, sheet \emph{S8 -- Pairwise Fst}, contains a
+merged \texttt{A1:D1} heading and five color-scale blocks. Three blocks
+already have unchanged whole-area inputs. Two retain captures because of
+54 uncertain formula-input observations, although no serialized input
+value changed. The previous merge guard expanded their display coverage
+through row 1,048,576. The contained-merge proof keeps the finite heatmap
+and its context without discarding those formula observations.
+
+A completed native baseline takes 824.2\,s, including retention, and exports
+1,158 worksheet regions per partner, 1,152 on this sheet. The exact-input
+repeat takes 40.1\,s and seven regions per partner, one on this sheet.
+All 1,169 retained image pairs across the baseline, repeat and four synthetic
+controls were independently decoded and compared as full RGBA images.
+The baseline, real repeat and blank-number-format control are equal;
+changing a numeric source value, inserting a remote numeric input, or
+enlarging the merged-heading font still produces differences. Fifty-one
+focused tests pass, with four existing fixtures ignored. These are
+sequential observed case times under concurrent activity, not a randomized
+throughput benchmark or a corpus-wide equivalence claim. The local evidence
+packet retains the complete captures, saved states and bounded workflow
+controls; no researcher review is inferred~\cite{containedmergecolorscale}.

@@ -1,0 +1,80 @@
+{
+  "fixtures": [
+    {
+      "name": "contained-merge-blank-format",
+      "files": [
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\bounded-merge-native-fixtures-2601-20261205\\contained-merge-blank-format\\original.xlsx",
+          "sha256": "e7f82f52921bd2b1b654b3b70dafb5a8b824f239988097f0b2518cfb57f151e7"
+        },
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\bounded-merge-native-fixtures-2601-20261205\\contained-merge-blank-format\\candidate.xlsx",
+          "sha256": "834ccf571909ff61b13719d427770ecf1c82cec71a74775aa5943a18ba1e271d"
+        }
+      ],
+      "expected": "no_differences",
+      "scope": "Synthetic native control, not a SheetShrink output or corpus credit."
+    },
+    {
+      "name": "contained-merge-value-change",
+      "files": [
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\bounded-merge-native-fixtures-2601-20261205\\contained-merge-value-change\\original.xlsx",
+          "sha256": "e7f82f52921bd2b1b654b3b70dafb5a8b824f239988097f0b2518cfb57f151e7"
+        },
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\bounded-merge-native-fixtures-2601-20261205\\contained-merge-value-change\\candidate.xlsx",
+          "sha256": "a9ee93d9c5a1c23583a0c048ada855bec9c35f962acb62101f7d45eb96a99c01"
+        }
+      ],
+      "expected": "visual_difference",
+      "scope": "Synthetic native control, not a SheetShrink output or corpus credit."
+    },
+    {
+      "name": "contained-merge-far-value-change",
+      "files": [
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\bounded-merge-native-fixtures-2601-20261205\\contained-merge-far-value-change\\original.xlsx",
+          "sha256": "e7f82f52921bd2b1b654b3b70dafb5a8b824f239988097f0b2518cfb57f151e7"
+        },
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\bounded-merge-native-fixtures-2601-20261205\\contained-merge-far-value-change\\candidate.xlsx",
+          "sha256": "d6c36c17f35486b869355f9425ae33e8e57d56dc68224e4a51c4fba062af3c08"
+        }
+      ],
+      "expected": "visual_difference",
+      "scope": "Synthetic native control, not a SheetShrink output or corpus credit."
+    },
+    {
+      "name": "contained-merge-heading-font-change",
+      "files": [
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\bounded-merge-native-fixtures-2601-20261205\\contained-merge-heading-font-change\\original.xlsx",
+          "sha256": "e7f82f52921bd2b1b654b3b70dafb5a8b824f239988097f0b2518cfb57f151e7"
+        },
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\bounded-merge-native-fixtures-2601-20261205\\contained-merge-heading-font-change\\candidate.xlsx",
+          "sha256": "4e389a808e1bb33200b4e8026ee37a8058fd9d8d88540b53f14fbe94dddf6392"
+        }
+      ],
+      "expected": "visual_difference",
+      "scope": "Synthetic native control, not a SheetShrink output or corpus credit."
+    },
+    {
+      "name": "actual-nist-input-pair",
+      "files": [
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\bounded-merge-native-fixtures-2601-20261205\\actual-nist-input-pair\\original.xlsx",
+          "sha256": "4139c18d58562805dab2731dd5df16801396034886ebf2a35c99a7a067a6523a"
+        },
+        {
+          "path": "I:\\deltasieve-work\\post-icde2027\\bounded-merge-native-fixtures-2601-20261205\\actual-nist-input-pair\\candidate.xlsx",
+          "sha256": "fd4f44f8f14999027b83ce1f63d3507737cba584bc3a85d043507133d0395590"
+        }
+      ],
+      "expected": "no_differences",
+      "scope": "Exact original/current SheetShrink input bytes; diagnostic qualification pending, no new corpus credit."
+    }
+  ],
+  "scope": "Prepared only; native execution, actual planning and pixel results remain required."
+}
