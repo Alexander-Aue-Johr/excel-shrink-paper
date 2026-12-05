@@ -37,3 +37,25 @@ The controls test concrete cached-data and label changes, not all external
 link or rendering behavior. Small differences are not waived, no researcher
 review is inferred, and the new helper starts its own multi-day observation
 window~\cite{logchartwarningrecovery}.
+
+\paragraph{Readiness recovery does not relax comparison.}
+A later Enron comparison (\texttt{4fb02836\ldots 8a3a.xlsx}) failed when
+the monitor's published readiness JSON was temporarily unreadable because
+of a Windows sharing violation. The reader now retries only sharing or lock
+violations within its existing eight-second startup budget. Invalid JSON,
+an exited helper, and foreign process or desktop identities still fail.
+Five focused controls exercise a released exclusive lock, a persistent lock,
+an exited helper, malformed JSON, and missing publication; the existing
+owned-helper lifecycle controls also pass.
+
+Three bounded native controls preserve the comparison behavior: the known
+E4 format-source deletion still changes the chart's axis precision and
+1,585 pixels, whereas the actual corrected output has no differences.
+The formerly failed workbook also completes without differences. These
+controls take 42.1, 46.1, and 38.1\,s, respectively, under concurrent activity;
+they are not a throughput benchmark. Independent full-RGBA decoding checks
+all 20 retained pairs, and 39 altered invalid workflows are rejected.
+The binary, capture planning, pixel verdicts, and resource limits are
+unchanged. This is a bounded coordination fix, not evidence of completed
+multi-day stability; its observation window remains open
+\cite{chartreadinesssharinglock}.

@@ -1,0 +1,60 @@
+{
+  "at": 1796455127.0671375,
+  "status": "focused_readiness_and_existing_ownership_controls_passed",
+  "source_sha256": "5366167f1a5e982bb58af86dbe7d4ffa4057026a85afb8ccd046d5a64bb85212",
+  "baseline_backup_sha256": "d138a1cc333351a769113fc461442779c5ad81f881af85f8e01a7e3cdff6530d",
+  "test_sha256": "ec8027e5c4f1d0ad18c89304476bae36c56266cebfeb1cbfeb7c6d2bade03303",
+  "receipts": [
+    {
+      "path": "I:\\deltasieve-work\\post-icde2027\\chart-readiness-test-job-2739-20261205\\targeted-chart-readiness.receipt.json",
+      "sha256": "e3fcacaef374dfa16edebe746d493bac5d3ab6502314d0548905cef4892d7fab",
+      "result": {
+        "command": [
+          "powershell",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\targeted-chart-readiness.tests.ps1"
+        ],
+        "started": 1796455097.833442,
+        "finished": 1796455099.8506172,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 80203776,
+          "peak_process_committed_bytes": 78925824,
+          "cpu_user_seconds": 0.21875,
+          "cpu_kernel_seconds": 0.21875,
+          "active_processes": 0
+        }
+      },
+      "log": "Five readiness controls passed: released lock, persistent lock, exited helper, malformed JSON, missing publication.\nEvidence directory: I:\\deltasieve-work\\post-icde2027\\chart-readiness-test-job-2739-20261205\\temp\\chart-readiness-tests-7ed41f68306a41438e75d4987b800f53\n"
+    },
+    {
+      "path": "I:\\deltasieve-work\\post-icde2027\\chart-readiness-test-job-2739-20261205\\targeted-chart-warning-monitor.receipt.json",
+      "sha256": "6dfee995919c3b48837a054927bfa11cc16160585351daac2260040977e2b2d8",
+      "result": {
+        "command": [
+          "powershell",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\targeted-chart-warning-monitor.tests.ps1"
+        ],
+        "started": 1796455099.8518033,
+        "finished": 1796455103.8654857,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 216543232,
+          "peak_process_committed_bytes": 88449024,
+          "cpu_user_seconds": 0.5625,
+          "cpu_kernel_seconds": 0.421875,
+          "active_processes": 0
+        }
+      },
+      "log": "Unrelated owner rejected; four foreign warning bindings rejected; owned helper drained; other helper preserved; repeated stop safe.\nEvidence directory: I:\\deltasieve-work\\post-icde2027\\chart-readiness-test-job-2739-20261205\\temp\\chart-monitor-tests-fc551f40b5e84de4bba5f1fdd7d740f6\n"
+    }
+  ],
+  "scope": "Maintained source candidate only. Live runtime111 assets untouched. Retry only Win32 sharing32/lock33 within existing8second startup window; JSON and identity validation remain strict. Native failed-case replay not yet done."
+}

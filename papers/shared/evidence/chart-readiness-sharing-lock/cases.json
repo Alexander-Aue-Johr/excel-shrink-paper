@@ -1,0 +1,56 @@
+{
+  "cases": [
+    {
+      "index": 899501,
+      "report": "cases/899501/report.json",
+      "receipt": "cases/899501/receipt.json",
+      "inputs": {
+        "original": {
+          "path": "inputs/71c00d77d2872554f3f861fab56a2479a4d568a4f246b5ac1ac14c73b6d420d9.xlsx",
+          "sha256": "71c00d77d2872554f3f861fab56a2479a4d568a4f246b5ac1ac14c73b6d420d9"
+        },
+        "sheetshrink": {
+          "path": "inputs/41eb081d75d3458b8fd8c73855157ec8b20b16cbf986276421a73ec6199f8954.xlsx",
+          "sha256": "41eb081d75d3458b8fd8c73855157ec8b20b16cbf986276421a73ec6199f8954"
+        }
+      },
+      "expected_status": "completed_with_findings",
+      "purpose": "E4 missing-format negative"
+    },
+    {
+      "index": 899502,
+      "report": "cases/899502/report.json",
+      "receipt": "cases/899502/receipt.json",
+      "inputs": {
+        "original": {
+          "path": "inputs/71c00d77d2872554f3f861fab56a2479a4d568a4f246b5ac1ac14c73b6d420d9.xlsx",
+          "sha256": "71c00d77d2872554f3f861fab56a2479a4d568a4f246b5ac1ac14c73b6d420d9"
+        },
+        "sheetshrink": {
+          "path": "inputs/7cda7644feeeead1cdc608148f7b1b51ed46277761c8d17d489c46b862163bf4.xlsx",
+          "sha256": "7cda7644feeeead1cdc608148f7b1b51ed46277761c8d17d489c46b862163bf4"
+        }
+      },
+      "expected_status": "completed_no_differences",
+      "purpose": "actual corrected E4 output"
+    },
+    {
+      "index": 899503,
+      "report": "cases/899503/report.json",
+      "receipt": "cases/899503/receipt.json",
+      "inputs": {
+        "original": {
+          "path": "inputs/34e02d2d6a807bba96ead42f10f1a79cace6d8f194b7bbcd4d430ec1245ca6ca.xlsx",
+          "sha256": "34e02d2d6a807bba96ead42f10f1a79cace6d8f194b7bbcd4d430ec1245ca6ca"
+        },
+        "sheetshrink": {
+          "path": "inputs/d934b962fca4f553366b6d022de6a693aa6b3467956d67cfcaa855be165699eb.xlsx",
+          "sha256": "d934b962fca4f553366b6d022de6a693aa6b3467956d67cfcaa855be165699eb"
+        }
+      },
+      "expected_status": "completed_no_differences",
+      "purpose": "actual formerly failed readiness-lock pair"
+    }
+  ],
+  "scope": "Private native controls, no corpus credit or researcher review. Original machine paths in raw audits are historical provenance; portable verification uses packet-relative paths."
+}

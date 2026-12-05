@@ -1,0 +1,12 @@
+[excel-shrink] run log: logs\runs\excel-shrink-run-1796454934646-41724.log
+Error: Excel host: "Exception calling \"ReadAllText\" with \"1\" argument(s): \"The process cannot access the file 'I:\\deltasieve-work\\post-icde2027\\production-v111-worker1-batch0007-resume-20261205\\case-010651\\comparison\\resident-SD-5f2d66a4-a941-4c05-9e53-56513ec958bd\\session\\chart-warning-monitor\\ready.json' because it is being used by another process.\" at Start-TargetedChartWarningMonitor, I:\\deltasieve-work\\post-icde2027\\bounded-merge-runtime-v111-2600-20261205\\runtime\\office-capture\\TargetedChartWarningMonitor.psm1: line 44\r\nat Enter-TargetedChartWarningScope, I:\\deltasieve-work\\post-icde2027\\bounded-merge-runtime-v111-2600-20261205\\runtime\\office-capture\\TargetedChartWarningMonitor.psm1: line 66\r\nat Invoke-OwnedChartOperation, I:\\deltasieve-work\\post-icde2027\\bounded-merge-runtime-v111-2600-20261205\\runtime\\office-capture\\TargetedChartSheets.psm1: line 18\r\nat Get-TargetedChartSheets, I:\\deltasieve-work\\post-icde2027\\bounded-merge-runtime-v111-2600-20261205\\runtime\\office-capture\\TargetedChartSheets.psm1: line 77\r\nat Resolve-TargetedResponse, I:\\deltasieve-work\\post-icde2027\\bounded-merge-runtime-v111-2600-20261205\\runtime\\office-capture\\TargetedResident.psm1: line 364\r\nat Invoke-TargetedJobs, I:\\deltasieve-work\\post-icde2027\\bounded-merge-runtime-v111-2600-20261205\\runtime\\office-capture\\TargetedResident.psm1: line 454\r\nat Invoke-TargetedJob, I:\\deltasieve-work\\post-icde2027\\bounded-merge-runtime-v111-2600-20261205\\runtime\\office-capture\\TargetedResident.psm1: line 493\r\nat <ScriptBlock>, I:\\deltasieve-work\\post-icde2027\\bounded-merge-runtime-v111-2600-20261205\\runtime\\office-capture\\targeted-comparison-host.ps1: line 28"
+Targeted comparison failed; inspect 
+I:\deltasieve-work\post-icde2027\production-v111-worker1-batch0007-resume-20261205\case-010651\comparison/failure.json.
+At I:\deltasieve-work\post-icde2027\bounded-merge-runtime-v111-2600-20261205\runtime\office-capture\run-targeted-compar
+ison.ps1:99 char:9
++         throw "Targeted comparison failed; inspect $Output/failure.js ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Targeted compar...n/failure.json.:String) [], RuntimeException
+    + FullyQualifiedErrorId : Targeted comparison failed; inspect I:\deltasieve-work\post-icde2027\production-v111-wor 
+   ker1-batch0007-resume-20261205\case-010651\comparison/failure.json.
+ 

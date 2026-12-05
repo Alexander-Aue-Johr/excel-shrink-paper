@@ -1,0 +1,513 @@
+{
+  "corpus": "diagnostic",
+  "name": "removed-E4-only.xlsx",
+  "queue_index": 899501,
+  "original": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+  "original_sha256": "71c00d77d2872554f3f861fab56a2479a4d568a4f246b5ac1ac14c73b6d420d9",
+  "sheetshrink": "I:\\deltasieve-work\\post-icde2027\\e4-format-negative-inputs-2733-20261205\\removed-E4-only.xlsx",
+  "sheetshrink_sha256": "41eb081d75d3458b8fd8c73855157ec8b20b16cbf986276421a73ec6199f8954",
+  "diagnostic_provenance": {
+    "fixture": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\e4-format-negative-fixture-2733-20261205.json",
+    "fixture_sha256": "8a5f330df16c9fbd5ec6b874b1f2fd4273422dcb647a42bc3fd7bc2dc535032e",
+    "expected": "chart source-format difference",
+    "scope": "Private negative control, not an actual new SheetShrink output or corpus credit. Ordinary deterministic workflow, no forced reference plan or chart activation."
+  },
+  "started": 1796455265.6386256,
+  "directory": "I:\\deltasieve-work\\post-icde2027\\qualification-worker1-chart-ready-2741-20261205\\case-899501",
+  "binary_hashes": {
+    "I:\\deltasieve-work\\post-icde2027\\chart-readiness-runtime-candidate-2740-20261205\\runtime\\deltasieve.exe": "750c469d8eefe34b4442e2ce63ef0a0e7658380ae29c6ac51c4b34aa5e9f7da2"
+  },
+  "native": {
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 2037530624,
+      "peak_process_committed_bytes": 481271808,
+      "cpu_user_seconds": 27.6875,
+      "cpu_kernel_seconds": 19.34375,
+      "active_processes": 0
+    }
+  },
+  "retention": {
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 203694080,
+      "peak_process_committed_bytes": 202424320,
+      "cpu_user_seconds": 1.0625,
+      "cpu_kernel_seconds": 0.109375,
+      "active_processes": 0
+    }
+  },
+  "status": "completed_with_findings",
+  "differences": 2,
+  "retained_report": "I:\\deltasieve-work\\post-icde2027\\qualification-worker1-chart-ready-2741-20261205\\case-899501\\retained\\report.json",
+  "capture_counts": {
+    "OR": 7,
+    "OR:charts": 2,
+    "SDR": 7,
+    "SDR:charts": 2
+  },
+  "researcher_reviewed": false,
+  "performance_observation": {
+    "run_id": "1796455266421-ecdd7aaa-9e8c-4793-a4e0-305264870e97",
+    "started_at": 1796455266421,
+    "updated_at": 1796455305549,
+    "finished_at": 1796455305545,
+    "status": "completed_with_limitations",
+    "operation_timings": [
+      {
+        "lane": null,
+        "sheet": null,
+        "operation": "open_batch",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 17818,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "O",
+        "sheet": null,
+        "operation": "worksheet_inventory",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 1522,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SD",
+        "sheet": null,
+        "operation": "worksheet_inventory",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 55,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "O",
+        "sheet": null,
+        "operation": "save",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 227,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SD",
+        "sheet": null,
+        "operation": "save",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 117,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "O",
+        "sheet": null,
+        "operation": "move_lane",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 25,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": null,
+        "operation": "recalculate",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 222,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SD",
+        "sheet": null,
+        "operation": "move_lane",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 20,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": null,
+        "operation": "recalculate",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 157,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": null,
+        "operation": "charts",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 1305,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": null,
+        "operation": "charts",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 617,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "Gas Analysis",
+        "operation": "heights",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 27,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": "Gas Analysis",
+        "operation": "heights",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 35,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "JD Analysis",
+        "operation": "heights",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 47,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": "JD Analysis",
+        "operation": "heights",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 35,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "Oil Analysis",
+        "operation": "heights",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 37,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": "Oil Analysis",
+        "operation": "heights",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 45,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "Payoffs & MR Analysis",
+        "operation": "heights",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 234,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": "Payoffs & MR Analysis",
+        "operation": "heights",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 224,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "Payoffs & MR Analysis",
+        "operation": "capture_chart",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 95,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 4.800000011920929
+      },
+      {
+        "lane": "OR",
+        "sheet": "sigF(T) plot",
+        "operation": "capture_chart",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 7480,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": "Payoffs & MR Analysis",
+        "operation": "capture_chart",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 79,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 4.800000011920929
+      },
+      {
+        "lane": "SDR",
+        "sheet": "sigF(T) plot",
+        "operation": "capture_chart",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 3105,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "Payoffs & MR Analysis",
+        "operation": "measure_batch",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 42,
+        "geometry_ms": 24.200000047683716,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": "Payoffs & MR Analysis",
+        "operation": "measure_batch",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 38,
+        "geometry_ms": 23.30000001192093,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "Oil Analysis",
+        "operation": "measure_batch",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 31,
+        "geometry_ms": 18.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": "Oil Analysis",
+        "operation": "measure_batch",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 28,
+        "geometry_ms": 15.799999952316284,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "JD Analysis",
+        "operation": "measure_batch",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 48,
+        "geometry_ms": 32.90000003576279,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": "JD Analysis",
+        "operation": "measure_batch",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 45,
+        "geometry_ms": 31.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "Gas Analysis",
+        "operation": "measure_batch",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 32,
+        "geometry_ms": 17.400000035762787,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "SDR",
+        "sheet": "Gas Analysis",
+        "operation": "measure_batch",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 30,
+        "geometry_ms": 19.5,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "Gas Analysis",
+        "operation": "capture_many",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 674,
+        "geometry_ms": 146.0999999642372,
+        "render_ms": 473.300000011921,
+        "upload_ms": 30.19999998807907
+      },
+      {
+        "lane": "SDR",
+        "sheet": "Gas Analysis",
+        "operation": "capture_many",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 669,
+        "geometry_ms": 146.0,
+        "render_ms": 474.10000002384186,
+        "upload_ms": 29.69999998807907
+      },
+      {
+        "lane": "OR",
+        "sheet": "JD Analysis",
+        "operation": "capture_many",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 207,
+        "geometry_ms": 95.0999999642372,
+        "render_ms": 90.19999998807909,
+        "upload_ms": 5.900000035762787
+      },
+      {
+        "lane": "SDR",
+        "sheet": "JD Analysis",
+        "operation": "capture_many",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 204,
+        "geometry_ms": 93.5999999642372,
+        "render_ms": 90.10000002384186,
+        "upload_ms": 6.600000023841858
+      },
+      {
+        "lane": "OR",
+        "sheet": "Oil Analysis",
+        "operation": "capture_many",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 636,
+        "geometry_ms": 146.0,
+        "render_ms": 454.2999999523163,
+        "upload_ms": 20.69999998807907
+      },
+      {
+        "lane": "SDR",
+        "sheet": "Oil Analysis",
+        "operation": "capture_many",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 746,
+        "geometry_ms": 144.20000004768372,
+        "render_ms": 452.5999999642372,
+        "upload_ms": 23.0
+      },
+      {
+        "lane": "OR",
+        "sheet": "Payoffs & MR Analysis",
+        "operation": "capture_many",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 287,
+        "geometry_ms": 93.9000000357628,
+        "render_ms": 156.5,
+        "upload_ms": 13.899999976158142
+      },
+      {
+        "lane": "SDR",
+        "sheet": "Payoffs & MR Analysis",
+        "operation": "capture_many",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 280,
+        "geometry_ms": 92.30000001192091,
+        "render_ms": 154.89999997615814,
+        "upload_ms": 14.700000047683716
+      },
+      {
+        "lane": "SDR",
+        "sheet": null,
+        "operation": "close",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 555,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      },
+      {
+        "lane": "OR",
+        "sheet": null,
+        "operation": "close",
+        "calls": 1,
+        "failed": 0,
+        "elapsed_ms": 455,
+        "geometry_ms": 0.0,
+        "render_ms": 0.0,
+        "upload_ms": 0.0
+      }
+    ],
+    "telemetry_sha256": "f4cf9f5548b007f5fe22c62c0685275eb3361bb34d8a5a0c62d531a3dc9faf24",
+    "scope": "Aggregate operation times can overlap across lanes; they are not additive wall time or a visual verdict."
+  },
+  "finished": 1796455307.7169983
+}
