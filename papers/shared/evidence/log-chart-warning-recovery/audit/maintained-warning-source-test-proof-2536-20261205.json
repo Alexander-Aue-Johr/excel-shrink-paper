@@ -1,0 +1,90 @@
+{
+  "status": "maintained_warning_source_five_control_jobs_passed_no_production_rollout",
+  "at": 1796436991.5679605,
+  "integration": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\warning-monitor-source-integration-2532-20261205.json",
+  "integration_sha256": "c6f581b56f685b5fa4b28b9075128b7b1e36de883d0f462420bb07d09a223efe",
+  "source_hashes": {
+    "excel-shrink-cli/office-capture/TargetedChartSheets.psm1": "188c06089c5f01eab9fab36dd5b4b8afd564d17a13dc769a0d0000001e3a0445",
+    "excel-shrink-cli/office-capture/TargetedResident.psm1": "f48f5f527c98e77972ae56ac9c65a0c500f933b6576361f0516fc95ee2435d3f",
+    "excel-shrink-cli/src/regression/targeted_comparison/charts.rs": "703e29d01718a9578e3e61c13931bbbd8d581e0532f61f538bd636ad91cd5a89",
+    "excel-shrink-cli/office-capture/acknowledge-targeted-chart-warning.ps1": "5d56d87af7a944327ae8033558fec51774c91e85a138ebf635702d7f9daf0dd2",
+    "excel-shrink-cli/office-capture/watch-targeted-chart-warnings.ps1": "6f6769d440792e82ae56901d5278b8e1676eb30a9a727922ddbb9be018d38492",
+    "excel-shrink-cli/office-capture/TargetedChartWarningMonitor.psm1": "d138a1cc333351a769113fc461442779c5ad81f881af85f8e01a7e3cdff6530d",
+    "excel-shrink-cli/office-capture/tests/targeted-chart-warning-monitor.tests.ps1": "a96ae170907f7aa11db6c7b8119d5a618a3c569698ff1ba832f917e25d03215b",
+    "excel-shrink-cli/office-capture/tests/targeted-embedded-chart.tests.ps1": "ddc23ecdb3eb6d3e4c7b1423b35c87c5ff41b545c29ddb8fdf70826dcc5d9362",
+    "excel-shrink-cli/office-capture/tests/targeted-chart-acquisition.tests.ps1": "efbc9edd4a4ad95177b78f3a06b75a118fdd115088b0d20c5b4d0e06621a92dd"
+  },
+  "results": [
+    {
+      "receipt": "I:\\deltasieve-work\\post-icde2027\\maintained-warning-tests-2534-20261205\\targeted-chart-acquisition.receipt.json",
+      "sha256": "8586c3a13a6bba963884878bd5b8dfac7bf5653cef45c28767b27a0a71db2f82",
+      "log_sha256": "563f7e4bea50983678859400cac4952ce42da5703ee14405d558e785517ab391",
+      "command": [
+        "powershell",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\targeted-chart-acquisition.tests.ps1"
+      ]
+    },
+    {
+      "receipt": "I:\\deltasieve-work\\post-icde2027\\maintained-warning-tests-2534-20261205\\targeted-chart-warning-monitor.receipt.json",
+      "sha256": "060e6c0e19e151ad0587ea0f6a4b119840483f92397701e11d1cad6218b0a456",
+      "log_sha256": "1e4fc40ce63009bba5a941133df81dea15c4a2129fa16651516584c2942c5917",
+      "command": [
+        "powershell",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\targeted-chart-warning-monitor.tests.ps1"
+      ]
+    },
+    {
+      "receipt": "I:\\deltasieve-work\\post-icde2027\\maintained-warning-tests-2534-20261205\\targeted-chart-warning.receipt.json",
+      "sha256": "d19a4273867538281992ebae4a3a4e305a65afbeb15ef47366f59feba314f647",
+      "log_sha256": "92226640467162d67dd2e2ad3044f85d590d5606d48861905f9f5574af986785",
+      "command": [
+        "powershell",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\targeted-chart-warning.tests.ps1"
+      ]
+    },
+    {
+      "receipt": "I:\\deltasieve-work\\post-icde2027\\maintained-warning-tests-2534-20261205\\targeted-embedded-chart.receipt.json",
+      "sha256": "eb906534125e46e917b8f1aeefa017b67021770dc00f5520085644a0c473334d",
+      "log_sha256": "3cb460bf73184356883d1e5f35561ea39f9472584035f90affc328b24fb3da61",
+      "command": [
+        "powershell",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\targeted-embedded-chart.tests.ps1"
+      ]
+    },
+    {
+      "receipt": "I:\\deltasieve-work\\post-icde2027\\maintained-warning-tests-2535-20261205\\native-borrow-helper.receipt.json",
+      "sha256": "f57ad05292e4de12fa4abdae421abb0929104a545eccfc5dc59af9b41ccbed73",
+      "log_sha256": "7d8081b278c0441a51faeb963dc8ccf19f2630db47de833abb9d41e13d407595",
+      "command": [
+        "powershell",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\targeted-chart-acquisition.tests.ps1",
+        "-NativeHelper"
+      ]
+    }
+  ],
+  "rust_chart_module_identical_to_eight_test_private_candidate": true,
+  "previous_rust_tests": "integrated-log-warning-test-proof-2504-20261205.json",
+  "previous_rust_tests_sha256": "e8f92451d28d5bb23b9dfabce1345762e389d164bc00f9ab7e1bc2011cf16981",
+  "initial_failed_fixture": "I:/deltasieve-work/post-icde2027/maintained-warning-tests-2533-20261205/targeted-chart-acquisition.receipt.json",
+  "scope": "Initial acquisition stand-in lacked the separately tested warning boundary. The corrected test isolates COM borrowing and verifies all three warning scopes close. Actual private-desktop helper lifecycle tested separately. No global current-worktree build, production admission, public update, human review or multi-day stability claim."
+}

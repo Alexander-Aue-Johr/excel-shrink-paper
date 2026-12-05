@@ -1,0 +1,39 @@
+\paragraph{Owned chart-warning recovery preserves pixel findings.}
+A native chart export can block on an informational modal even when both
+workbook versions have identical chart XML. In Data.gov's
+\texttt{Glassmeyer et al Geo Health Figures \_}\allowbreak
+\texttt{e04dac9ee465.xlsx}, \emph{Figure 4 / Chart 1} has a logarithmic
+vertical axis and 31 zero values among 230 cached vertical coordinates.
+Excel warns that nonpositive values cannot be plotted on that axis.
+The chart part is byte-identical in the original and SheetShrink input;
+this warning is not itself a producer regression.
+
+A synchronous COM call can prevent the host's ordinary polling loop from
+handling the warning. A session-owned helper therefore observes only active
+native chart operations on the owned private desktop. It validates the Excel
+PID and process birth, the exact complete warning text, and a unique enabled
+OK button; unknown dialogs remain errors. The helper and its probes have
+bounded owned-job lifetimes, and cleanup waits for the held process handle,
+not merely a zero job-process count. Both participants use the same truncated
+Unix-millisecond birth representation. Direct export avoids chart-object
+activation and explicit Refresh; primary export and restoration errors are
+preserved separately.
+
+The retained no-handler control times out after a 180\,s command budget
+(208.2\,s including setup and cleanup); it is an incomplete attempt, not a
+completed baseline. The qualified integrated repeat completes in 50.1\,s,
+with 29 chart captures and one worksheet capture per partner. Independent
+full-image RGBA decoding finds all 30 pairs identical. A subsequent regular
+queue repeat completes in 44.1\,s without differences. These are observed
+case times under concurrent activity, not an isolated throughput benchmark.
+
+The report retains warning observations separately from geometry and pixel
+verdicts. An axis-title mutation still yields one differing chart despite
+the same warning on both sides. A separate Cook16 control changes
+\emph{TEP-AR L!C7} from approximately 1.0734 to 9 while leaving all four
+input chart parts unchanged. Native rebuild updates the relevant cache;
+direct export then exposes the changed bar and worksheet values.
+The controls test concrete cached-data and label changes, not all external
+link or rendering behavior. Small differences are not waived, no researcher
+review is inferred, and the new helper starts its own multi-day observation
+window~\cite{logchartwarningrecovery}.
