@@ -1,0 +1,37 @@
+{
+  "command": [
+    "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+    "-STA",
+    "-NoProfile",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "I:\\deltasieve-work\\post-icde2027\\shared-local-policy-20261212-1306\\runtime-release\\office-capture\\run-targeted-comparison.ps1",
+    "-Binary",
+    "I:\\deltasieve-work\\post-icde2027\\shared-local-policy-20261212-1306\\runtime-release\\deltasieve.exe",
+    "-Original",
+    "\\\\?\\V:\\excel-shrink-paper\\external\\excel-shrink-rust\\.tmp\\validation-temp\\profile-study-20261109\\originals\\bautaetigkeit-2050100227005.xlsx",
+    "-Default",
+    "F:\\deltasieve-work\\post-icde2027\\production-v118-worker1-producer-snowshoe-streamed-4269-20261207\\changed\\destatis\\bautaetigkeit-2050100227005.xlsx",
+    "-Output",
+    "G:\\deltasieve-work\\post-icde2027\\sg-bautaetigkeit2022-1324\\comparison",
+    "-ObservatoryGroup",
+    "G:\\deltasieve-work\\post-icde2027\\sg-bautaetigkeit2022-1324\\observatory",
+    "-ChartCaptureMode",
+    "deterministic",
+    "-OperationTimeoutSeconds",
+    "180",
+    "-CaptureIdleTimeoutSeconds",
+    "600"
+  ],
+  "started": 1797068663.521715,
+  "finished": 1797068723.5905526,
+  "returncode": 0,
+  "job_counters": {
+    "peak_job_committed_bytes": 2174709760,
+    "peak_process_committed_bytes": 542183424,
+    "cpu_user_seconds": 64.390625,
+    "cpu_kernel_seconds": 28.828125,
+    "active_processes": 0
+  }
+}

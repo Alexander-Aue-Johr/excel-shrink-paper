@@ -1,0 +1,91 @@
+{
+  "status": "closed_native_positive_control_recovered_after_test_assertion",
+  "at": 1797047131.3132784,
+  "case": {
+    "id": "unbound_label",
+    "original": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\632d959be36ff9610d832c34b55c60ae4691f09d727f7f575c3c467e27b5ac0d.xlsx",
+    "original_sha256": "b5c4f631e32a405bb822a589c277f0ec1a10c88cedc5f648531b2ca2455c642b",
+    "candidate": "I:\\deltasieve-work\\post-icde2027\\unbound-visible-witness-20261212-1024\\changed-B1.xlsx",
+    "candidate_sha256": "af4a09fadb8a1e306fe0c9a3f3cd528ca59b3369cf1195bb9ca51019809fa2e4",
+    "expect_difference": true,
+    "must_prepare_unbound_ids": true,
+    "must_qualify_shared_append": true
+  },
+  "stage_sha256": "0c6201a385c14fc9e86e12094f8f8eb17be57e72f6a8e393e01977289541727a",
+  "report": "G:\\deltasieve-work\\post-icde2027\\sa-unbound_label-1098\\retained\\report.json",
+  "report_sha256": "13d61d6332323046f0ee20c84659af2341b29b773a4bfb7d1e83449f1c6a2ebe",
+  "receipts": [
+    {
+      "path": "G:\\deltasieve-work\\post-icde2027\\sa-unbound_label-1098\\native-control.receipt.json",
+      "sha256": "f021c2ef31b3bbc98cd77b37b9c302d8b8dc3bd81c284645dc7de29c3ac95fce",
+      "seconds": 697.038524389267,
+      "job_counters": {
+        "peak_job_committed_bytes": 2207559680,
+        "peak_process_committed_bytes": 518017024,
+        "cpu_user_seconds": 865.25,
+        "cpu_kernel_seconds": 314.4375,
+        "active_processes": 0
+      }
+    },
+    {
+      "path": "G:\\deltasieve-work\\post-icde2027\\sa-unbound_label-1098\\retention\\native-control.receipt.json",
+      "sha256": "101a4e7e6269bd2d1f12159dcdc0274efec148e4171a855959a310f3007568d4",
+      "seconds": 62.09221029281616,
+      "job_counters": {
+        "peak_job_committed_bytes": 464199680,
+        "peak_process_committed_bytes": 462880768,
+        "cpu_user_seconds": 65.5625,
+        "cpu_kernel_seconds": 1.65625,
+        "active_processes": 0
+      }
+    }
+  ],
+  "visible_worksheets": 30,
+  "qualified_visible_worksheets": 28,
+  "conservative_visible_worksheets": [
+    "C.Input",
+    "G.Peso Financials"
+  ],
+  "hidden_not_pixel_captured": [
+    "CFMACROS",
+    "Module1",
+    "Module2",
+    "Module3"
+  ],
+  "regions_per_lane": 940,
+  "paired_images": 1880,
+  "different_regions": 1,
+  "positive_region": {
+    "sheet": "A.Summary",
+    "cell": "A1:AF48",
+    "pixels_differ": true,
+    "pixels_compared": true
+  },
+  "visually_inspected_native_images": [
+    {
+      "path": "G:\\deltasieve-work\\post-icde2027\\sa-unbound_label-1098\\comparison\\evidence-OR/2d217f3a1c0ed83341aaa1b78049a7edd28f8230bf35f8254ad01b7380644465.png",
+      "sha256": "1073059b1cfe61bbea953635eddddb403a821352d8c868955f459aa2e26489fc"
+    },
+    {
+      "path": "G:\\deltasieve-work\\post-icde2027\\sa-unbound_label-1098\\comparison\\evidence-SDR/2d217f3a1c0ed83341aaa1b78049a7edd28f8230bf35f8254ad01b7380644465.png",
+      "sha256": "8141a6f84de22ed677f107667c0fb184409bc5048a22377bb0ea21f1c3eed489"
+    }
+  ],
+  "llm_visual_observation": "The first-line PROJECT NAME label is visibly replaced by VISIBLE CONTROL LABEL. No researcher-review label was assigned.",
+  "old_projection": {
+    "scope": "Linear projection from two live samples, not a measured full capture duration or speedup claim.",
+    "observed_window_seconds": 86.39445185661316,
+    "observed_additional_images": 342,
+    "images_per_second": 3.9585875325374986,
+    "planned_regions": 5801,
+    "planned_paired_images": 11602,
+    "images_at_stop_request": 1152,
+    "estimated_remaining_seconds_at_observed_rate": 2639.8304733965133,
+    "actual_aborted_native_seconds": 434.5379078388214,
+    "actual_job_closed": true,
+    "baseline_completed_regions": 46,
+    "baseline_different_regions": 0
+  },
+  "planning_region_reduction_fraction": 0.8379589725909327,
+  "scope": "Exact controlled input pair, not a SheetShrink regression or corpus coverage. Controller1098 stopped only after both closed jobs because it expected all34serialized sheets instead of30visible snapshot sheets. Existing default rendering scope excludes4hidden sheets; their dependency XML remains inspected. This is not a full hidden-sheet pixel validation or a measured completed-old-baseline speedup."
+}

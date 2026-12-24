@@ -1,0 +1,39 @@
+{
+  "at": 1797242635.1025524,
+  "plan_sha256": "13d9182f965612395743a5f1b1557ee5035345438bdee637048acb04b770aa64",
+  "checker_sha256": "e2e78b824964399ad6709cf8a1f8b49d0de366fccea72996bab728f62df6a250",
+  "verified_cases": [
+    "full-graph-calcid-only",
+    "full-graph-force-load"
+  ],
+  "rejected_mutations": [
+    {
+      "mutation": "missing-exp",
+      "rejected": true,
+      "reason": "Formula, cache or numeric-input mismatch"
+    },
+    {
+      "mutation": "altered-shared-ref",
+      "rejected": true,
+      "reason": "Formula, cache or numeric-input mismatch"
+    },
+    {
+      "mutation": "missing-chain-entry",
+      "rejected": true,
+      "reason": "Changed source chain"
+    },
+    {
+      "mutation": "unexpected-force-flag",
+      "rejected": true,
+      "reason": "Wrong calculation flags"
+    },
+    {
+      "mutation": "external-relationship",
+      "rejected": true,
+      "reason": "External relationship"
+    }
+  ],
+  "native_executed": false,
+  "coverage_credit": false,
+  "scope": "Independent source formula/cache/numeric input inventory, exact chain, sheet IDs and closed package relationships; five negative mutations rejected. Presentation and source text deliberately omitted. No native result or causal timeout claim."
+}

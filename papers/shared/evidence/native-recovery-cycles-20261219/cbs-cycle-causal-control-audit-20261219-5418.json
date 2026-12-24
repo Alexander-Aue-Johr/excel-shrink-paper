@@ -1,0 +1,61 @@
+{
+  "status": "matched_cycle_reference_counterfactual_changes_native_pending_to_done",
+  "records": [
+    {
+      "case": "chain-only",
+      "completed": false,
+      "final_state": 2,
+      "dispatch_ms": 15,
+      "last_observation_ms": 15119,
+      "pid": 9528,
+      "exact_owned_exit_confirmed": true,
+      "replies_sha256": "b9462821271d4828f7bad7db4f9a504e21650513403883b37cfce94123c821f9",
+      "receipt_sha256": "6fc67f6654ad2f05b84c27caadfe300ac98bbe702c0d9a821dd7f2196ce825dc"
+    },
+    {
+      "case": "scalar-control",
+      "completed": false,
+      "final_state": 2,
+      "dispatch_ms": 16,
+      "last_observation_ms": 15114,
+      "pid": 30256,
+      "exact_owned_exit_confirmed": true,
+      "replies_sha256": "ba519807a155eb42694f005ec96129c093a45a74baa653e4da2693570b8df0e9",
+      "receipt_sha256": "6fc67f6654ad2f05b84c27caadfe300ac98bbe702c0d9a821dd7f2196ce825dc"
+    },
+    {
+      "case": "cycle-constants",
+      "completed": true,
+      "final_state": 0,
+      "dispatch_ms": 11,
+      "last_observation_ms": 13,
+      "pid": 8008,
+      "exact_owned_exit_confirmed": true,
+      "replies_sha256": "1967dcb9246d2fc153764705ecde7d35dd9a20b76d62e8d58777e4d628f0cc68",
+      "receipt_sha256": "6fc67f6654ad2f05b84c27caadfe300ac98bbe702c0d9a821dd7f2196ce825dc"
+    },
+    {
+      "case": "edge-cut",
+      "completed": true,
+      "final_state": 0,
+      "dispatch_ms": 13,
+      "last_observation_ms": 15,
+      "pid": 29280,
+      "exact_owned_exit_confirmed": true,
+      "replies_sha256": "7990832e1aed68ac8c39343da39d946928eefd9638bd4e69057a0383e5245877",
+      "receipt_sha256": "8dde305469d125bac394384f3a9160d77610e1fc876a157393a790b37dcc0dd4"
+    }
+  ],
+  "edge_footprint": {
+    "formulas_retained": 473,
+    "formula_texts_changed": 395,
+    "all_attributes_and_nonformula_xml_preserved": true,
+    "changed_parts": [
+      "xl/worksheets/sheet1.xml",
+      "xl/worksheets/sheet3.xml"
+    ]
+  },
+  "edge_preparation_sha256": "73ca14ca15c844be268ffe247974b3f01840b105febf426afaddd84899c941d1",
+  "source_sha256": "c630ba8296f6c5afd874f3cc8d8afe5b055052ececd68a2fdc6fd927d092bbfa",
+  "scope": "Controlled diagnosis under preservediteration100/.001: chain removal/shared encoding retainPending; cutting395cycleedgeswithall473formulas/caattributesretainedproducesDone. Deliberate formula-semantic changes, not a permissible raw-workbook preparation, producerfix, fullvisualvalidation or general proof about all iterative workbooks. Original corpus case remains open."
+}

@@ -1,0 +1,93 @@
+{
+  "at": 1796566268.214548,
+  "status": "two_storage_lifecycle_tests_one_cache_test_and_launcher_path_controls_passed",
+  "source_manifest": "E:\\deltasieve-work\\post-icde2027\\xml-scratch-root-tests-3504-20261206\\source-manifest.json",
+  "source_manifest_sha256": "46841cdd3b95306416ca86287f947ee30139c9401ec43fbab75409e4b5a67174",
+  "results": [
+    {
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "E:\\deltasieve-work\\post-icde2027\\xml-scratch-root-tests-3504-20261206\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "1",
+        "regression::targeted_comparison::workbooks::scratch_storage_tests",
+        "--",
+        "--test-threads=1"
+      ],
+      "started": 1796566139.0005665,
+      "finished": 1796566264.0782905,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 4202024960,
+        "peak_process_committed_bytes": 4155097088,
+        "cpu_user_seconds": 105.21875,
+        "cpu_kernel_seconds": 11.328125,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": [
+        {
+          "pid": 34588,
+          "birth": 1796566256.856588,
+          "name": "vctip.exe"
+        }
+      ]
+    },
+    {
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "E:\\deltasieve-work\\post-icde2027\\xml-scratch-root-tests-3504-20261206\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "1",
+        "regression::targeted_comparison::candidates::tests::snapshot_cache_reuses_copies_but_reanalyses_a_saved_path_and_releases_scratch",
+        "--",
+        "--test-threads=1"
+      ],
+      "started": 1796566264.0843968,
+      "finished": 1796566266.0899742,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 51613696,
+        "peak_process_committed_bytes": 46985216,
+        "cpu_user_seconds": 0.078125,
+        "cpu_kernel_seconds": 0.1875,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    },
+    {
+      "command": [
+        "C:\\Users\\Johr\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\test-xml-scratch-launch-3495-20261206.py",
+        "E:\\deltasieve-work\\post-icde2027\\xml-scratch-root-tests-3504-20261206\\source\\excel-shrink-cli\\office-capture\\run-targeted-comparison.ps1",
+        "E:\\deltasieve-work\\post-icde2027\\xml-scratch-root-tests-3504-20261206\\launch-control"
+      ],
+      "started": 1796566266.0964167,
+      "finished": 1796566268.1137846,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 19603456,
+        "peak_process_committed_bytes": 19603456,
+        "cpu_user_seconds": 0.03125,
+        "cpu_kernel_seconds": 0.078125,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    }
+  ],
+  "launcher_result_sha256": "8ebb58286c86edfa20127c55688166ae869ad5005f30a8e1cea52cbf7d640e8d",
+  "scope": "Fresh actual file I/O tests cover default placement, shared external root, independent cleanup, continued value-delta detection and rejection of a file as scratch root without fallback. Pure launcher transport checks include spaces, Unicode and trailing drive-root separator. Native3501 exposed an additional drawing-reanalysis scratch path; this candidate centralizes the directory selection there too. No successful full native placement qualification or production admission yet."
+}

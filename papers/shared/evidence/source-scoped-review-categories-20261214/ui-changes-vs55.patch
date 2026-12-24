@@ -1,0 +1,339 @@
+--- before/model.js
++++ after/model.js
+@@ -392,7 +392,8 @@
+           const left = finding.left_png || finding.left_image;
+           const right = finding.right_png || finding.right_image;
+           const capture = { ...bounds, id: `${observation.id}:${pair.left}:${pair.right}:${kind}:${index}`,
+-            variant: observation.variant, range: finding.cell || finding.range || finding.chart || 'Chart',
++            variant: observation.variant, sourceReportSha256: observation.report_sha256,
++            range: finding.cell || finding.range || finding.chart || 'Chart',
+             state: `${pair.left} → ${pair.right}`, finding, observationContext,
+             original: left ? assetUrl(payload.image_base + left) : null,
+             candidate: right ? assetUrl(payload.image_base + right) : null,
+@@ -480,6 +481,7 @@
+   }
+   return { sheet: { ...sheet, width, height, nativeCaptures: captures },
+     change: { ...change, x: 0, y: 0, w: width, h: height, native: true },
++    sourceReportSha256s: [...new Set(matching.map(capture => capture.sourceReportSha256))],
+     variants: Object.keys(captures), names, notes, outcomes, contextOptions, contextIndex,
+     changes: [], motion: true };
+ }
+@@ -515,29 +517,10 @@
+     && (filter.exclusiveMax ? value < filter.max : value <= filter.max));
+ }
+ 
+-function reviewMatchesExplicitViews(annotation, book, sheet, selectedVariantIds = []) {
+-  const selected = new Set(selectedVariantIds);
+-  const views = (book.observations || []).filter(observation => {
+-    if (selected.size && !selected.has(observation.variant)) return false;
+-    const view = observation.observation_view;
+-    if (view == null) return false;
+-    if (recognizedGroupedObservationView(view)) {
+-      return view.worksheets.some(target => target.name === sheet.name);
+-    }
+-    if (recognizedObservationView(view)) return view.worksheet === sheet.name;
+-    return true;
+-  });
+-  if (!views.length) return true;
+-  // Reviewing a different report does not review a new explicit visibility context.
+-  const source = annotation?.source_report_sha256;
+-  return typeof source === 'string' && /^[a-f0-9]{64}$/.test(source)
+-    && views.every(observation => observation.report_sha256 === source);
+-}
+-
+-function explanationMatchesSelectedSources(annotation, book, sheet, selectedVariantIds = []) {
++function annotationMatchesSelectedSources(annotation, book, sheet, evidence) {
+   const source = annotation?.source_report_sha256;
+   if (typeof source !== 'string' || !/^[a-f0-9]{64}$/.test(source)) return false;
+-  const selected = new Set(selectedVariantIds);
++  const selected = new Set(evidence.selectedVariantIds || []);
+   const relevant = [];
+   for (const observation of book.observations || []) {
+     if (selected.size && !selected.has(observation.variant)) continue;
+@@ -554,15 +537,31 @@
+     }
+     if (includesSheet) relevant.push(observation);
+   }
+-  return relevant.length > 0 && relevant.every(observation => observation.report_sha256 === source);
++  if (!relevant.length) return false;
++  if (relevant.every(observation => observation.report_sha256 === source)) return true;
++  if (!(evidence.differences > 0)) return false;
++  // An identified report with zero recorded differences adds no finding to
++  // review. Unknown identities/counts or additional differing sources do.
++  const identifiedCounts = relevant.every(observation => {
++    const count = observation.sheets?.[sheet.name]?.differences;
++    return typeof observation.report_sha256 === 'string'
++      && /^[a-f0-9]{64}$/.test(observation.report_sha256)
++      && Number.isSafeInteger(count) && count >= 0;
++  });
++  if (!identifiedCounts) return false;
++  const differing = relevant.filter(observation => observation.sheets[sheet.name].differences > 0);
++  return differing.length > 0 && differing.every(observation => observation.report_sha256 === source);
+ }
+ 
+ export function reviewAppearance(book, sheet, evidence) {
+   const currentCandidate = book.reduction?.candidate_sha256;
+   const candidateAnnotation = currentCandidate && book.review?.candidate_sha256 === currentCandidate
+     ? book.review.sheets?.[sheet.name] : null;
+-  const annotation = reviewMatchesExplicitViews(
+-    candidateAnnotation, book, sheet, evidence.selectedVariantIds)
++  const sourceMatches = annotationMatchesSelectedSources(
++    candidateAnnotation, book, sheet, evidence);
++  // Legacy metadata-only callers have no observation inventory. Real catalogues
++  // must bind categories and review labels to their selected source reports.
++  const annotation = book.observations == null || sourceMatches
+     ? candidateAnnotation : null;
+   const reviewed = annotation?.review_status === 'researcher_reviewed';
+   let category = evidence.differences ? 'review_required' : evidence.captures ? 'unchanged' : 'unavailable';
+@@ -599,9 +598,7 @@
+   };
+   const label = category === 'deterministic_exclusion' && evidence.inputIdentityVerified
+     ? 'Byte-identical inputs · no paired pixels' : appearances[category].label;
+-  const explanation = evidence.differences > 0
+-    && explanationMatchesSelectedSources(annotation, book, sheet, evidence.selectedVariantIds)
+-    ? annotation : null;
++  const explanation = evidence.differences > 0 && sourceMatches ? annotation : null;
+   const suspectedCategories = ['rendering_suspected', 'formula_suspected', 'empty_clip_suspected'];
+   const secondaryCategories = Array.isArray(explanation?.secondary_categories)
+     ? [...new Set(explanation.secondary_categories)] : [];
+@@ -615,3 +612,20 @@
+     secondaryIndicators,
+   };
+ }
++
++
++// A clicked finding has a narrower source scope than the worksheet overview.
++export function reviewForComparison(book, sheet, context) {
++  const variants = context.variants.filter(variant => variant !== 'original');
++  const sources = new Set(context.sourceReportSha256s || []);
++  const observations = (book.observations || []).filter(observation =>
++    variants.includes(observation.variant) && sources.has(observation.report_sha256));
++  const comparisonBook = { ...book, observations };
++  const summaries = observations.map(observation => observation.sheets?.[sheet.name]).filter(Boolean);
++  const evidence = sheetEvidence(summaries, comparisonBook, variants);
++  // openFinding only opens recorded changes. Missing summary metadata must not
++  // turn that difference into an unavailable/unchanged or inherited review.
++  const findingEvidence = evidence.differences > 0 ? evidence
++    : { ...evidence, differences: 1, captures: 1 };
++  return reviewAppearance(comparisonBook, sheet, findingEvidence);
++}
+--- before/app.js
++++ after/app.js
+@@ -1,7 +1,10 @@
+ import { AtlasGallery } from './gallery.js';
+ import { verifiedInputIdentity, boundValidationException, recordedFindingGroups, observationContextLabel } from './model.js';
+ import { ComparisonView } from './comparison.js';
+-import { readCatalog, assetUrl, loadSheet, comparisonContext, sheetSummary, sheetEvidence, catalogCollections, booksMatchingReduction, reviewAppearance } from './model.js';
++import {
++  readCatalog, assetUrl, loadSheet, comparisonContext, sheetSummary, sheetEvidence,
++  catalogCollections, booksMatchingReduction, reviewAppearance, reviewForComparison,
++} from './model.js';
+ 
+ const $ = id => document.getElementById(id);
+ // Rendering updates the address bar; keep the incoming deep link for startup.
+@@ -161,7 +164,7 @@
+         $('comparison-host').replaceChildren();
+         comparison = new ComparisonView($('comparison-host'), { onBack: back });
+       }
+-      if (contextIndex === 0) context.review = reviewAppearance(book, sheet, sheetEvidence(summaries(book, sheet), book, [...selectedVariants()]));
++      if (contextIndex === 0) context.review = reviewForComparison(book, sheet, context);
+       comparison.setContext(context);
+     }
+     const unavailable = [...selectedVariants()].filter(id => !context.variants.includes(id)).map(id => names[id]);
+--- before/tests/model.test.mjs
++++ after/tests/model.test.mjs
+@@ -659,16 +659,20 @@
+ });
+ 
+ test('unselected variants and unrelated explicit target sheets do not erase existing reviews', () => {
++  const source = 'b'.repeat(64);
+   const book = {
+     reduction: {candidate_sha256: 'candidate'},
+     review: {candidate_sha256: 'candidate', sheets: {Target: {
+-      review_status: 'researcher_reviewed', category: 'regression',
++      review_status: 'researcher_reviewed', category: 'regression', source_report_sha256: source,
+     }}},
+-    observations: [{variant: 'other', observation_view: {version: 99}}],
++    observations: [
++      {variant: 'tool', report_sha256: source, sheets: {Target: {differences: 1}}},
++      {variant: 'other', observation_view: {version: 99}},
++    ],
+   };
+   const evidence = {differences: 1, captures: 1, selectedVariantIds: ['tool']};
+   assert.equal(reviewAppearance(book, {name: 'Target'}, evidence).category, 'regression');
+-  book.observations[0] = {
++  book.observations[1] = {
+     variant: 'tool', observation_view: {
+       version: 1, policy: 'explicit-hidden-worksheet-view-v1',
+       worksheet: 'Other target', stored_visibility: 'hidden',
+@@ -676,9 +680,9 @@
+     },
+   };
+   assert.equal(reviewAppearance(book, {name: 'Target'}, evidence).category, 'regression');
+-  book.observations[0].observation_view.worksheet = 'Target';
++  book.observations[1].observation_view.worksheet = 'Target';
+   assert.equal(reviewAppearance(book, {name: 'Target'}, evidence).category, 'review_required');
+-  book.observations[0].observation_view = {version: 99};
++  book.observations[1].observation_view = {version: 99};
+   assert.equal(reviewAppearance(book, {name: 'Target'}, evidence).category, 'review_required');
+ });
+ 
+@@ -757,3 +761,158 @@
+   delete book.observations[0].report_sha256;
+   assert.equal(appearance().note, '');
+ });
++
++
++test('default-view review categories require the selected report identity', () => {
++  const book = bookWithMixedAssessment();
++  const observation = book.observations[0];
++  delete observation.observation_view;
++  observation.sheets = {Target: {differences: 1}};
++  const annotation = book.review.sheets.Target;
++  annotation.category = 'rendering';
++  annotation.review_status = 'researcher_reviewed';
++  const evidence = {differences: 1, captures: 1, selectedVariantIds: ['tool']};
++  const appearance = () => reviewAppearance(book, {name: 'Target'}, evidence);
++
++  observation.report_sha256 = 'c'.repeat(64);
++  assert.equal(appearance().category, 'review_required');
++  assert.equal(appearance().reviewLabel, 'Visual review required');
++  observation.report_sha256 = annotation.source_report_sha256;
++  assert.equal(appearance().category, 'rendering');
++  assert.equal(appearance().reviewLabel, 'Researcher reviewed');
++
++  book.observations.push({variant: 'other', report_sha256: 'a'.repeat(64),
++    sheets: {Target: {differences: 1}}});
++  evidence.selectedVariantIds = ['tool', 'other'];
++  assert.equal(appearance().category, 'review_required');
++  assert.equal(appearance().reviewLabel, 'Visual review required');
++  evidence.selectedVariantIds = ['tool'];
++  assert.equal(appearance().category, 'rendering');
++  delete observation.report_sha256;
++  assert.equal(appearance().category, 'review_required');
++  observation.report_sha256 = annotation.source_report_sha256;
++  delete observation.sheets;
++  assert.equal(appearance().category, 'review_required');
++  observation.sheets = {Target: {differences: 1}};
++  delete annotation.source_report_sha256;
++  assert.equal(appearance().category, 'review_required');
++});
++
++test('mismatched default reviews cannot label an unchanged or uncaptured selection', () => {
++  const book = bookWithMixedAssessment();
++  const observation = book.observations[0];
++  delete observation.observation_view;
++  observation.sheets = {Target: {differences: 1}};
++  const annotation = book.review.sheets.Target;
++  annotation.source_report_sha256 = 'c'.repeat(64);
++  const evidence = {differences: 1, captures: 1, selectedVariantIds: ['tool']};
++  assert.equal(reviewAppearance(book, {name: 'Target'}, evidence).category, 'review_required');
++  assert.equal(reviewAppearance(book, {name: 'Target'},
++    {...evidence, formulaDependencySuspected: true}).category, 'formula_suspected');
++
++  annotation.category = 'deterministic_exclusion';
++  assert.equal(reviewAppearance(book, {name: 'Target'},
++    {...evidence, differences: 0, captures: 0}).category, 'unavailable');
++  annotation.category = 'regression';
++  annotation.review_status = 'researcher_reviewed';
++  const equalSelection = reviewAppearance(book, {name: 'Target'},
++    {...evidence, differences: 0, captures: 2});
++  assert.equal(equalSelection.category, 'unchanged');
++  assert.equal(equalSelection.reviewLabel, '');
++
++  annotation.category = 'rendering_suspected';
++  annotation.review_status = 'visual_review_required';
++  observation.report_sha256 = annotation.source_report_sha256;
++  assert.equal(reviewAppearance(book, {name: 'Target'}, evidence).category, 'rendering_suspected');
++});
++
++
++test('identified zero-difference sources add no unreviewed finding to a mixed selection', () => {
++  const book = bookWithMixedAssessment();
++  book.observations[0].sheets = {Target: {differences: 1}};
++  const other = {variant: 'tool', report_sha256: 'c'.repeat(64),
++    sheets: {Target: {differences: 0, captures: 5}}};
++  book.observations.push(other);
++  const evidence = {differences: 1, captures: 6, selectedVariantIds: ['tool']};
++  const appearance = () => reviewAppearance(book, {name: 'Target'}, evidence);
++  assert.equal(appearance().category, 'empty_clip_suspected');
++  assert.equal(appearance().note, book.review.sheets.Target.note);
++  assert.equal(appearance().reviewLabel, 'Visual review required');
++
++  for (const differences of [1, undefined, -1, 0.5, NaN]) {
++    other.sheets.Target.differences = differences;
++    assert.equal(appearance().category, 'review_required');
++    assert.equal(appearance().note, '');
++  }
++  other.sheets.Target.differences = 0;
++  delete other.report_sha256;
++  assert.equal(appearance().category, 'review_required');
++  other.report_sha256 = 'c'.repeat(64);
++  book.review.sheets.Target.review_status = 'researcher_reviewed';
++  book.review.sheets.Target.category = 'rendering';
++  assert.equal(appearance().category, 'rendering');
++  assert.equal(appearance().reviewLabel, 'Researcher reviewed');
++  other.sheets.Target.differences = 1;
++  assert.equal(appearance().category, 'review_required');
++  assert.equal(appearance().reviewLabel, 'Visual review required');
++});
++
++
++test('a clicked comparison reviews its source without reviewing another differing context', async () => {
++  const {reviewForComparison} = await import('../model.js');
++  const book = bookWithMixedAssessment();
++  const source = book.review.sheets.Target.source_report_sha256;
++  book.observations[0].sheets = {Target: {differences: 1, captures: 1}};
++  book.observations.push({variant: 'tool', report_sha256: 'c'.repeat(64),
++    sheets: {Target: {differences: 3, captures: 5}}});
++  const context = {variants: ['original', 'tool'], sourceReportSha256s: [source]};
++  const sheet = {name: 'Target'};
++  assert.equal(reviewAppearance(book, sheet,
++    {differences: 4, captures: 6, selectedVariantIds: ['tool']}).category, 'review_required');
++  assert.equal(reviewForComparison(book, sheet, context).category, 'empty_clip_suspected');
++  assert.equal(reviewForComparison(book, sheet, context).note, book.review.sheets.Target.note);
++  context.sourceReportSha256s = ['c'.repeat(64)];
++  assert.equal(reviewForComparison(book, sheet, context).category, 'review_required');
++  assert.equal(reviewForComparison(book, sheet, context).note, '');
++  context.sourceReportSha256s = [];
++  assert.equal(reviewForComparison(book, sheet, context).category, 'review_required');
++  book.review.sheets.Target.review_status = 'researcher_reviewed';
++  book.review.sheets.Target.category = 'rendering';
++  context.sourceReportSha256s = [source];
++  assert.equal(reviewForComparison(book, sheet, context).reviewLabel, 'Researcher reviewed');
++  context.sourceReportSha256s = [source, 'c'.repeat(64)];
++  assert.equal(reviewForComparison(book, sheet, context).category, 'review_required');
++  assert.equal(reviewForComparison(book, sheet, context).reviewLabel, 'Visual review required');
++});
++
++test('loaded capture contexts carry their own report identity into the comparison', async () => {
++  const {loadSheet, comparisonContext} = await import('../model.js');
++  const savedFetch = globalThis.fetch;
++  const view = {version: 2, policy: 'explicit-hidden-worksheet-group-view-v2',
++    displayed_visibility: 'visible', capture_scope: 'requested_worksheets',
++    request_sha256: 'c'.repeat(64),
++    worksheets: [{name: 'Target', stored_visibility: 'hidden', index: 2}],
++    original: {source_sha256: 'd'.repeat(64), prepared_sha256: 'e'.repeat(64)},
++    default: {source_sha256: 'f'.repeat(64), prepared_sha256: 'a'.repeat(64)}};
++  globalThis.fetch = async input => new Response(JSON.stringify({schema: 1,
++    image_base: 'pairs/source-context-test/', report: {
++      ...(String(input).includes('explicit-source-context') ? {observation_view: view} : {}),
++      comparisons: [{left: 'OR', right: 'SDR', findings: [{sheet: 'Target', cell: 'A1:C1',
++        rendering_differs: true, left_geometry: {left: 0, top: 0, width: 20, height: 20},
++        right_geometry: {left: 0, top: 0, width: 20, height: 20}}]}]}}));
++  try {
++    const detail = await loadSheet({id: 'source-context-test', observations: [
++      {id: 'default-source-context', variant: 'tool', report_sha256: 'a'.repeat(64),
++        detail: 'atlas-data/default-source-context-3008.json.gz', page: 'pairs/default/index.html'},
++      {id: 'explicit-source-context', variant: 'tool', report_sha256: 'b'.repeat(64),
++        detail: 'atlas-data/explicit-source-context-3008.json.gz', page: 'pairs/explicit/index.html'},
++    ]}, {id: 'target', name: 'Target'}, new Set(['tool']));
++    assert.deepEqual(detail.captures.map(capture => capture.sourceReportSha256),
++      ['a'.repeat(64), 'b'.repeat(64)]);
++    const explicit = detail.changes.find(change => change.observationContext);
++    const context = await comparisonContext(detail, explicit, {tool: 'Tool'});
++    assert.deepEqual(context.sourceReportSha256s, ['b'.repeat(64)]);
++  } finally {
++    globalThis.fetch = savedFetch;
++  }
++});

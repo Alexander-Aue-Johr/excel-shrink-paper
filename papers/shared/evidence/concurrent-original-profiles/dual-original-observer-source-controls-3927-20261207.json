@@ -1,0 +1,16 @@
+{
+  "at": 1796605381.8229792,
+  "status": "actual_lease_observer_and_claim_branch_fixture_controls_passed",
+  "source_sha256": "6bfa2de09c0d3126e9a3d1e418ff6e484eb1e2e29211df6dd9a61df1db04355e",
+  "checks": [
+    "distinct live owners and tokens across two birth-bound controller families accepted",
+    "reused parent PID rejected",
+    "reused lease-owner PID rejected",
+    "foreign owner is not assigned invented membership",
+    "two profiles in one workflow are not two independent workflows",
+    "duplicate lease token rejected by actual claim branch",
+    "unreadable markers produce no positive ownership claim"
+  ],
+  "harness_setup_note": "Initial inline import lacked BASE on sys.path and failed before tests; this run supplies it explicitly, as direct script execution does.",
+  "scope": "Pure mocked process and in-memory marker fixtures. Actual observer and positive-claim AST executed. No alternative WebView pool, native process, production marker mutation or live concurrency/stability proof."
+}

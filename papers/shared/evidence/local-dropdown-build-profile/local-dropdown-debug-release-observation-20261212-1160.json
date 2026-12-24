@@ -1,0 +1,162 @@
+{
+  "at": 1797053639.6863065,
+  "status": "single_pair_build_profile_observation_not_production_admission",
+  "source_manifest_identical": true,
+  "observations": [
+    {
+      "root": "G:\\deltasieve-work\\post-icde2027\\ld-9632bf8d-1153",
+      "different_regions": 1,
+      "native_seconds": 224.29201483726501,
+      "retention_seconds": 10.015246391296387,
+      "worksheet_regions": 9,
+      "chart_count": 5,
+      "selected_ranges": [
+        [
+          "Front",
+          "A1:P128"
+        ],
+        [
+          "Opt",
+          "A1:AL128"
+        ],
+        [
+          "Opt",
+          "A257:AL384"
+        ],
+        [
+          "Opt",
+          "A385:AF640"
+        ],
+        [
+          "Skew3",
+          "A1:AF123"
+        ],
+        [
+          "Swap",
+          "A1:BL128"
+        ],
+        [
+          "Swap",
+          "A257:BU370"
+        ],
+        [
+          "Swap",
+          "AG129:BL256"
+        ],
+        [
+          "Swaption",
+          "A1:J30"
+        ]
+      ],
+      "phase_timings": {},
+      "timings_ms": {
+        "capture_selection_and_transport": 4129,
+        "image_comparisons": 17819
+      }
+    },
+    {
+      "root": "G:\\deltasieve-work\\post-icde2027\\lr-9632bf8d-1158",
+      "different_regions": 0,
+      "native_seconds": 38.05559825897217,
+      "retention_seconds": 2.0052506923675537,
+      "worksheet_regions": 9,
+      "chart_count": 5,
+      "selected_ranges": [
+        [
+          "Front",
+          "A1:P128"
+        ],
+        [
+          "Opt",
+          "A1:AL128"
+        ],
+        [
+          "Opt",
+          "A257:AL384"
+        ],
+        [
+          "Opt",
+          "A385:AF640"
+        ],
+        [
+          "Skew3",
+          "A1:AF123"
+        ],
+        [
+          "Swap",
+          "A1:BL128"
+        ],
+        [
+          "Swap",
+          "A257:BU370"
+        ],
+        [
+          "Swap",
+          "AG129:BL256"
+        ],
+        [
+          "Swaption",
+          "A1:J30"
+        ]
+      ],
+      "phase_timings": {},
+      "timings_ms": {
+        "capture_selection_and_transport": 3806,
+        "image_comparisons": 456
+      }
+    }
+  ],
+  "reference_image_comparisons": [
+    {
+      "left": "ld-9632bf8d-1153/O",
+      "right": "lr-9632bf8d-1158/O",
+      "changed_pixels": [
+        {
+          "x": 30,
+          "y": 59,
+          "before": [
+            195,
+            195,
+            195,
+            255
+          ],
+          "after": [
+            167,
+            167,
+            167,
+            255
+          ]
+        },
+        {
+          "x": 30,
+          "y": 107,
+          "before": [
+            195,
+            195,
+            195,
+            255
+          ],
+          "after": [
+            167,
+            167,
+            167,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "left": "ld-9632bf8d-1153/SD",
+      "right": "lr-9632bf8d-1158/SD",
+      "changed_pixels": []
+    },
+    {
+      "left": "lr-9632bf8d-1158/O",
+      "right": "lr-9632bf8d-1158/SD",
+      "changed_pixels": []
+    }
+  ],
+  "native_wall_ratio": 5.893798155817584,
+  "repetitions_per_build": 1,
+  "scope": "Same frozen source and exact inputs; debug/release runs sequential on same machine. Native Excel/image variability is not controlled by one pair. Both raw reports, including the first pixel difference, remain retained. No researcher review or automatic suppression."
+}

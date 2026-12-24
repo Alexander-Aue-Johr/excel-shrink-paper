@@ -1,0 +1,458 @@
+{
+  "status": "closed_diagnostic_evidence_inspected",
+  "lanes": [
+    {
+      "lane": "resident-O-7a43dba1-8fe2-485c-b1ca-eb7ffa47eecb",
+      "events_sha256": "11e6e9e221f7c02b9f8584ca7161a102107ae5b9415eaf5ae1e42edb11f887aa",
+      "event_kinds": {
+        "host_ready": 1,
+        "opening_started": 1,
+        "client_activity": 180,
+        "error_indicators_disabled": 1,
+        "addin_ready_sampled": 1,
+        "session_cancelled": 1,
+        "owned_cleanup_started": 1,
+        "owned_cleanup_completed": 1
+      },
+      "last_active_command": "targeted-3",
+      "heartbeat_count": 36,
+      "last_heartbeat_at": "2026-12-11T13:06:41.985Z",
+      "completed_commands": 2,
+      "progress_events": [
+        {
+          "at": "2026-12-11T13:03:41.984Z",
+          "details": {
+            "document_id": "81629c57-d0ed-4ee1-b383-65368227f4e4",
+            "outcome": "new_document",
+            "request_id": "9ed7a71b-2ad1-4ea7-b68a-0d7b4892b524",
+            "run_id": "a69ac2b9-4b48-4cfa-ba37-6f10947c7d05"
+          },
+          "kind": "configuration_request",
+          "message": "Taskpane configuration request: new_document.",
+          "sequence": 1
+        },
+        {
+          "at": "2026-12-11T13:03:41.984Z",
+          "kind": "state_changed",
+          "message": "Add-in configured; verifying the workbook through Office.js.",
+          "sequence": 2,
+          "state": "verifying_workbook",
+          "wait_reason": "excel"
+        },
+        {
+          "at": "2026-12-11T13:03:41.984Z",
+          "kind": "addin_configured",
+          "message": "Add-in configuration completed.",
+          "sequence": 3
+        },
+        {
+          "at": "2026-12-11T13:03:42.005Z",
+          "kind": "state_changed",
+          "message": "Workbook verified; waiting for the launcher's memory sample.",
+          "sequence": 4,
+          "state": "waiting_for_startup_sample",
+          "wait_reason": "launcher"
+        },
+        {
+          "at": "2026-12-11T13:03:42.005Z",
+          "kind": "addin_ready",
+          "message": "Office.js synchronized and verified the staged workbook identity.",
+          "sequence": 5
+        },
+        {
+          "at": "2026-12-11T13:03:42.194Z",
+          "kind": "state_changed",
+          "message": "Waiting for the startup quiet period.",
+          "sequence": 6,
+          "state": "settling",
+          "wait_reason": "startup_quiet_period"
+        },
+        {
+          "at": "2026-12-11T13:03:43.987Z",
+          "kind": "state_changed",
+          "message": "Office.js received diagnosis command.",
+          "sequence": 7,
+          "state": "capturing",
+          "wait_reason": null
+        },
+        {
+          "at": "2026-12-11T13:03:43.987Z",
+          "details": {
+            "id": "targeted-1",
+            "kind": "diagnosis",
+            "locations": [],
+            "operation_kind": "worksheet_inventory",
+            "range_count": 0,
+            "sheet_count": 0,
+            "tile_count": 0
+          },
+          "kind": "job_dispatched",
+          "message": "Command delivered to the add-in.",
+          "sequence": 8
+        },
+        {
+          "at": "2026-12-11T13:03:44.009Z",
+          "details": {
+            "id": "targeted-1",
+            "kind": "diagnosis",
+            "locations": [],
+            "operation_kind": "worksheet_inventory",
+            "range_count": 0,
+            "sheet_count": 0,
+            "tile_count": 0
+          },
+          "kind": "job_completed",
+          "message": "Office.js command completed successfully.",
+          "sequence": 9
+        },
+        {
+          "at": "2026-12-11T13:03:44.009Z",
+          "kind": "state_changed",
+          "message": "Waiting for the next coordinator command.",
+          "sequence": 10,
+          "state": "waiting_for_job",
+          "wait_reason": "coordinator"
+        },
+        {
+          "at": "2026-12-11T13:03:44.136Z",
+          "kind": "state_changed",
+          "message": "Office.js received diagnosis command.",
+          "sequence": 11,
+          "state": "capturing",
+          "wait_reason": null
+        },
+        {
+          "at": "2026-12-11T13:03:44.136Z",
+          "details": {
+            "id": "targeted-2",
+            "kind": "diagnosis",
+            "locations": [],
+            "operation_kind": "save",
+            "range_count": 0,
+            "sheet_count": 0,
+            "tile_count": 0
+          },
+          "kind": "job_dispatched",
+          "message": "Command delivered to the add-in.",
+          "sequence": 12
+        },
+        {
+          "at": "2026-12-11T13:03:44.281Z",
+          "details": {
+            "id": "targeted-2",
+            "kind": "diagnosis",
+            "locations": [],
+            "operation_kind": "save",
+            "range_count": 0,
+            "sheet_count": 0,
+            "tile_count": 0
+          },
+          "kind": "job_completed",
+          "message": "Office.js command completed successfully.",
+          "sequence": 13
+        },
+        {
+          "at": "2026-12-11T13:03:44.281Z",
+          "kind": "state_changed",
+          "message": "Waiting for the next coordinator command.",
+          "sequence": 14,
+          "state": "waiting_for_job",
+          "wait_reason": "coordinator"
+        },
+        {
+          "at": "2026-12-11T13:03:44.793Z",
+          "kind": "state_changed",
+          "message": "Office.js received diagnosis command.",
+          "sequence": 15,
+          "state": "capturing",
+          "wait_reason": null
+        },
+        {
+          "at": "2026-12-11T13:03:44.793Z",
+          "details": {
+            "id": "targeted-3",
+            "kind": "diagnosis",
+            "locations": [],
+            "operation_kind": "recalculate",
+            "range_count": 0,
+            "sheet_count": 0,
+            "tile_count": 0
+          },
+          "kind": "job_dispatched",
+          "message": "Command delivered to the add-in.",
+          "sequence": 16
+        }
+      ],
+      "last_pane_resources": {
+        "active_batch_pixels": 0,
+        "active_batch_tiles": 0,
+        "geometry_cache_entries": 0,
+        "geometry_rows": 0,
+        "js_heap_limit_bytes": 4395630592,
+        "js_heap_used_bytes": 10070420,
+        "peak_pending_encoded_bytes": 0,
+        "pending_encoded_bytes": 0,
+        "pending_png_characters": 0,
+        "pipeline_overlap_count": 0,
+        "retained_capture_plans": 0,
+        "retained_image_bytes": 0,
+        "retained_image_tiles": 0,
+        "retained_tiles": 0,
+        "sampled_at": "2026-12-11T13:06:41.985Z",
+        "script_evaluations": 1,
+        "targeted_progress": {
+          "calculation": {
+            "calculation_elapsed_ms": 175885,
+            "calculation_state": "Pending",
+            "last_sync_ms": 17,
+            "max_sync_ms": 34,
+            "observation_count": 4044
+          },
+          "command_id": "targeted-3",
+          "stage": "rebuild_waiting_for_calculation",
+          "updated_unix_ms": 1796994400719
+        }
+      },
+      "profile_job_exit_confirmed": true
+    },
+    {
+      "lane": "resident-SD-c538efce-fd89-4a2a-9082-78af99cb64cd",
+      "events_sha256": "4c34d07ac75449c9494e2bc64a848fcf244cc874a7ab89f761b1ffb9078c77b9",
+      "event_kinds": {
+        "host_ready": 1,
+        "opening_started": 1,
+        "client_activity": 180,
+        "error_indicators_disabled": 1,
+        "addin_ready_sampled": 1,
+        "session_cancelled": 1,
+        "owned_cleanup_started": 1,
+        "owned_cleanup_completed": 1
+      },
+      "last_active_command": null,
+      "heartbeat_count": 37,
+      "last_heartbeat_at": "2026-12-11T13:06:42.491Z",
+      "completed_commands": 2,
+      "progress_events": [
+        {
+          "at": "2026-12-11T13:03:37.490Z",
+          "details": {
+            "document_id": "21a19151-5f85-4421-b417-8c2d6f3d4d8f",
+            "outcome": "new_document",
+            "request_id": "3f37f11f-9554-421c-a760-58df06a59b8d",
+            "run_id": "33c59309-8a22-41e5-ad18-1ffe7becf84d"
+          },
+          "kind": "configuration_request",
+          "message": "Taskpane configuration request: new_document.",
+          "sequence": 1
+        },
+        {
+          "at": "2026-12-11T13:03:37.490Z",
+          "kind": "state_changed",
+          "message": "Add-in configured; verifying the workbook through Office.js.",
+          "sequence": 2,
+          "state": "verifying_workbook",
+          "wait_reason": "excel"
+        },
+        {
+          "at": "2026-12-11T13:03:37.490Z",
+          "kind": "addin_configured",
+          "message": "Add-in configuration completed.",
+          "sequence": 3
+        },
+        {
+          "at": "2026-12-11T13:03:37.510Z",
+          "kind": "state_changed",
+          "message": "Workbook verified; waiting for the launcher's memory sample.",
+          "sequence": 4,
+          "state": "waiting_for_startup_sample",
+          "wait_reason": "launcher"
+        },
+        {
+          "at": "2026-12-11T13:03:37.510Z",
+          "kind": "addin_ready",
+          "message": "Office.js synchronized and verified the staged workbook identity.",
+          "sequence": 5
+        },
+        {
+          "at": "2026-12-11T13:03:37.725Z",
+          "kind": "state_changed",
+          "message": "Waiting for the startup quiet period.",
+          "sequence": 6,
+          "state": "settling",
+          "wait_reason": "startup_quiet_period"
+        },
+        {
+          "at": "2026-12-11T13:03:39.493Z",
+          "kind": "state_changed",
+          "message": "Waiting for the next coordinator command.",
+          "sequence": 7,
+          "state": "waiting_for_job",
+          "wait_reason": "coordinator"
+        },
+        {
+          "at": "2026-12-11T13:03:44.059Z",
+          "kind": "state_changed",
+          "message": "Office.js received diagnosis command.",
+          "sequence": 8,
+          "state": "capturing",
+          "wait_reason": null
+        },
+        {
+          "at": "2026-12-11T13:03:44.059Z",
+          "details": {
+            "id": "targeted-1",
+            "kind": "diagnosis",
+            "locations": [],
+            "operation_kind": "worksheet_inventory",
+            "range_count": 0,
+            "sheet_count": 0,
+            "tile_count": 0
+          },
+          "kind": "job_dispatched",
+          "message": "Command delivered to the add-in.",
+          "sequence": 9
+        },
+        {
+          "at": "2026-12-11T13:03:44.087Z",
+          "details": {
+            "id": "targeted-1",
+            "kind": "diagnosis",
+            "locations": [],
+            "operation_kind": "worksheet_inventory",
+            "range_count": 0,
+            "sheet_count": 0,
+            "tile_count": 0
+          },
+          "kind": "job_completed",
+          "message": "Office.js command completed successfully.",
+          "sequence": 10
+        },
+        {
+          "at": "2026-12-11T13:03:44.087Z",
+          "kind": "state_changed",
+          "message": "Waiting for the next coordinator command.",
+          "sequence": 11,
+          "state": "waiting_for_job",
+          "wait_reason": "coordinator"
+        },
+        {
+          "at": "2026-12-11T13:03:44.442Z",
+          "kind": "state_changed",
+          "message": "Office.js received diagnosis command.",
+          "sequence": 12,
+          "state": "capturing",
+          "wait_reason": null
+        },
+        {
+          "at": "2026-12-11T13:03:44.442Z",
+          "details": {
+            "id": "targeted-2",
+            "kind": "diagnosis",
+            "locations": [],
+            "operation_kind": "save",
+            "range_count": 0,
+            "sheet_count": 0,
+            "tile_count": 0
+          },
+          "kind": "job_dispatched",
+          "message": "Command delivered to the add-in.",
+          "sequence": 13
+        },
+        {
+          "at": "2026-12-11T13:03:44.578Z",
+          "details": {
+            "id": "targeted-2",
+            "kind": "diagnosis",
+            "locations": [],
+            "operation_kind": "save",
+            "range_count": 0,
+            "sheet_count": 0,
+            "tile_count": 0
+          },
+          "kind": "job_completed",
+          "message": "Office.js command completed successfully.",
+          "sequence": 14
+        },
+        {
+          "at": "2026-12-11T13:03:44.578Z",
+          "kind": "state_changed",
+          "message": "Waiting for the next coordinator command.",
+          "sequence": 15,
+          "state": "waiting_for_job",
+          "wait_reason": "coordinator"
+        }
+      ],
+      "last_pane_resources": {
+        "active_batch_pixels": 0,
+        "active_batch_tiles": 0,
+        "geometry_cache_entries": 0,
+        "geometry_rows": 0,
+        "js_heap_limit_bytes": 4395630592,
+        "js_heap_used_bytes": 6677520,
+        "peak_pending_encoded_bytes": 0,
+        "pending_encoded_bytes": 0,
+        "pending_png_characters": 0,
+        "pipeline_overlap_count": 0,
+        "retained_capture_plans": 0,
+        "retained_image_bytes": 0,
+        "retained_image_tiles": 0,
+        "retained_tiles": 0,
+        "sampled_at": "2026-12-11T13:06:42.491Z",
+        "script_evaluations": 1,
+        "targeted_progress": {
+          "command_id": "targeted-2",
+          "stage": "workbook_saved",
+          "updated_unix_ms": 1796994224576
+        }
+      },
+      "profile_job_exit_confirmed": true
+    }
+  ],
+  "workbooks": [
+    {
+      "path": "G:\\deltasieve-work\\post-icde2027\\eurodiag-counterfactual-356\\comparison\\original.before-save.xlsx",
+      "sha256": "8dad0a8e358fd4d21caec68145cfe0b784daa053943c64a49aaf51f7be83d488",
+      "formulas": 5859,
+      "ca_1": 209,
+      "euro_formulas": 1925,
+      "euro_ca_1": 0,
+      "cached_formula_errors": {
+        "#NAME?": 2134
+      }
+    },
+    {
+      "path": "G:\\deltasieve-work\\post-icde2027\\eurodiag-counterfactual-356\\comparison\\original.xlsx",
+      "sha256": "7c103931d8cb62431b8ba9cf535b0c51f47ba019619e59d068136801bf651e55",
+      "formulas": 5859,
+      "ca_1": 209,
+      "euro_formulas": 1925,
+      "euro_ca_1": 0,
+      "cached_formula_errors": {
+        "#NAME?": 2134
+      }
+    },
+    {
+      "path": "G:\\deltasieve-work\\post-icde2027\\eurodiag-counterfactual-356\\comparison\\default.before-save.xlsx",
+      "sha256": "b7ea7d01130be54b4c9f989a6c4d4a2d41000ac0856b1791974a0e1617e322da",
+      "formulas": 5859,
+      "ca_1": 209,
+      "euro_formulas": 1925,
+      "euro_ca_1": 0,
+      "cached_formula_errors": {
+        "#NAME?": 2134
+      }
+    },
+    {
+      "path": "G:\\deltasieve-work\\post-icde2027\\eurodiag-counterfactual-356\\comparison\\default.xlsx",
+      "sha256": "93ada7becb6f172714446e2f8fed56450f2a39aef1f72eb3b9f4e4ba909ecd7c",
+      "formulas": 5859,
+      "ca_1": 209,
+      "euro_formulas": 1925,
+      "euro_ca_1": 0,
+      "cached_formula_errors": {
+        "#NAME?": 2134
+      }
+    }
+  ],
+  "scope": "No corpus credit. Heartbeats prove pane responsiveness, not completion of Excel calculation. Absence of dialog events is not proof of no modal dialog."
+}

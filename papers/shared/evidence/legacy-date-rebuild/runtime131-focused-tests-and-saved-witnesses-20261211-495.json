@@ -1,0 +1,119 @@
+{
+  "at": 1797001410.2609463,
+  "status": "frozen_tests_and_actual_rebuilt_saved_witnesses_verified",
+  "stage_sha256": "287d1210c21c23e1f4ff0af1de12c1bdc5d14662c5ef083baaba598d96fa0525",
+  "qualification_sha256": "e2b047e67ad6c1dc659dbed15d51f7871f2f571374c43a164ed98822f89c24b4",
+  "results": [
+    {
+      "path": "G:\\deltasieve-work\\post-icde2027\\runtime131-formula-reference-notice-20261211-479\\runtime\\office-capture\\tests\\formula-reference-notice.tests.ps1",
+      "sha256": "02f83d27adca7782f5c22c4d3a07cd3d67a8e02ac1c1e5a460d2bc6cfce1a400",
+      "returncode": 0,
+      "stdout": "Formula-reference notice classification and helper syntax passed; no dialog was acknowledged.\n",
+      "stderr": ""
+    },
+    {
+      "path": "G:\\deltasieve-work\\post-icde2027\\runtime131-formula-reference-notice-20261211-479\\runtime\\office-capture\\tests\\external-range-layout-notice.tests.ps1",
+      "sha256": "549a82609ff4e10b12802d21528cf2858e841af644f96c07dc438f6dab956d3c",
+      "returncode": 0,
+      "stdout": "External-range notice classification passed; no dialog was acknowledged.\n",
+      "stderr": ""
+    },
+    {
+      "path": "G:\\deltasieve-work\\post-icde2027\\runtime131-formula-reference-notice-20261211-479\\runtime\\office-capture\\tests\\legacy-date-error-hints.tests.ps1",
+      "sha256": "65db3813787a05a48b217f7483019178388a4aff76f47a52ee2b90fb65d1e3fe",
+      "returncode": 0,
+      "stdout": "Arithmetic error-hint fixtures passed (33 cases). FullRebuild remains independently required.\nPASS: 21 legacy date package cases; only two exact local expressions, no native calculation claim.\n",
+      "stderr": ""
+    },
+    {
+      "path": "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\xll-recalculation-hints.tests.ps1",
+      "sha256": "3bbee037de8ddb615f6bda615c1b0476f478c8107535bea216af5daa79e64f35",
+      "returncode": 0,
+      "stdout": "XLL recalculation-hint package tests passed (no native Excel claim).\n",
+      "stderr": ""
+    }
+  ],
+  "saved_witnesses": [
+    {
+      "case": "ref_value",
+      "lane": "OR",
+      "path": "G:\\deltasieve-work\\post-icde2027\\ref131-ref_value-486\\comparison\\OR-rebuilt.xlsx",
+      "sha256": "c091c2ec887b39ed167ac9ae2b11f9176ac6b05acadb688dc96dbae3cd06cea4",
+      "part": "sheet1",
+      "cell": "C10",
+      "value": 1000.0,
+      "formula": null
+    },
+    {
+      "case": "ref_value",
+      "lane": "SDR",
+      "path": "G:\\deltasieve-work\\post-icde2027\\ref131-ref_value-486\\comparison\\SDR-rebuilt.xlsx",
+      "sha256": "e86133338745817ec78795fef27060c93c1727511da48ec6beed9679318dd789",
+      "part": "sheet1",
+      "cell": "C10",
+      "value": 2000.0,
+      "formula": null
+    },
+    {
+      "case": "date_value",
+      "lane": "OR",
+      "path": "G:\\deltasieve-work\\post-icde2027\\ref131-date_value-486\\comparison\\OR-rebuilt.xlsx",
+      "sha256": "031cd4e75e455542caf18f9af2a480a1c67511d43831057c8799270a47c42683",
+      "part": "sheet4",
+      "cell": "C6",
+      "value": 321312.5,
+      "formula": "25*Volumes!B4*Curves!F5"
+    },
+    {
+      "case": "date_value",
+      "lane": "SDR",
+      "path": "G:\\deltasieve-work\\post-icde2027\\ref131-date_value-486\\comparison\\SDR-rebuilt.xlsx",
+      "sha256": "cb38a1a19922ba105d5cc61378a9f758e922c750c48f98db5b8f197ca037f9ba",
+      "part": "sheet4",
+      "cell": "C6",
+      "value": 1321312.5,
+      "formula": "25*Volumes!B4*Curves!F5+1000000"
+    },
+    {
+      "case": "errorcache",
+      "lane": "OR",
+      "path": "G:\\deltasieve-work\\post-icde2027\\ref131-errorcache-486\\comparison\\OR-rebuilt.xlsx",
+      "sha256": "f10bcccd7a525730931c80e4ee11a3582df3e2449b891e05c8e3f5724e4214c3",
+      "part": "sheet5",
+      "cell": "C4",
+      "value": 0.19,
+      "formula": "B4-0.01"
+    },
+    {
+      "case": "errorcache",
+      "lane": "SDR",
+      "path": "G:\\deltasieve-work\\post-icde2027\\ref131-errorcache-486\\comparison\\SDR-rebuilt.xlsx",
+      "sha256": "7dc638ba1b6c210f9333b48d1be083e49edc856a20755e67db51c5844c0c5193",
+      "part": "sheet5",
+      "cell": "C4",
+      "value": 0.19,
+      "formula": "B4-0.01"
+    },
+    {
+      "case": "volatile",
+      "lane": "OR",
+      "path": "G:\\deltasieve-work\\post-icde2027\\ref131-volatile-487\\comparison\\OR-rebuilt.xlsx",
+      "sha256": "3587b1a47471477d783978a2bec0f10d7479b25f94fc599c5f86f7acd5a3099a",
+      "part": "sheet5",
+      "cell": "C4",
+      "value": 0.19,
+      "formula": "B4-0.01"
+    },
+    {
+      "case": "volatile",
+      "lane": "SDR",
+      "path": "G:\\deltasieve-work\\post-icde2027\\ref131-volatile-487\\comparison\\SDR-rebuilt.xlsx",
+      "sha256": "f65b901a7230674d226456c92e0abfb584f841b16c5d8dab815fad82963f8053",
+      "part": "sheet5",
+      "cell": "C4",
+      "value": 0.19425058115833116,
+      "formula": "RAND()"
+    }
+  ],
+  "scope": "Three frozen tests; local XLL test uses byte-identical frozen/current CaptureWorkbook.cs. Actual rebuilt files, not pre-rebuild staged default.xlsx. No corpus credit or production admission yet."
+}

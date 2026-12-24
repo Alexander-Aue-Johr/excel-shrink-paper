@@ -1,0 +1,48 @@
+{
+  "results": {
+    "corrected-red": {
+      "returncode": 1,
+      "counts": {
+        "tests": 57,
+        "pass": 55,
+        "fail": 2
+      },
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "R:\\deltasieve-work\\post-icde2027\\default-review-source-binding-controls-20261214-2999\\corrected-red-source\\tests\\findings.test.mjs",
+        "R:\\deltasieve-work\\post-icde2027\\default-review-source-binding-controls-20261214-2999\\corrected-red-source\\tests\\gallery.test.mjs",
+        "R:\\deltasieve-work\\post-icde2027\\default-review-source-binding-controls-20261214-2999\\corrected-red-source\\tests\\model.test.mjs",
+        "R:\\deltasieve-work\\post-icde2027\\default-review-source-binding-controls-20261214-2999\\corrected-red-source\\tests\\reduction-view.test.mjs"
+      ],
+      "log": "R:\\deltasieve-work\\post-icde2027\\default-review-source-binding-controls-20261214-2999\\corrected-red.log",
+      "log_sha256": "aa599cad4bdb90517885b729e2134680e3d75d28f5a246c1f4d4e24a4b107c24"
+    },
+    "corrected-green": {
+      "returncode": 0,
+      "counts": {
+        "tests": 57,
+        "pass": 57,
+        "fail": 0
+      },
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\sheet-atlas\\tests\\findings.test.mjs",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\sheet-atlas\\tests\\gallery.test.mjs",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\sheet-atlas\\tests\\model.test.mjs",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\sheet-atlas\\tests\\reduction-view.test.mjs"
+      ],
+      "log": "R:\\deltasieve-work\\post-icde2027\\default-review-source-binding-controls-20261214-2999\\corrected-green.log",
+      "log_sha256": "94dc27e157336382a962148c3b99d3730a973dd14f7ffabde89e429a02219f8f"
+    }
+  },
+  "baseline_binding_sha256": "16f3618076877b4bc61353c20e10a8f6a33d9b6f68475f69095d59bc33787fdf",
+  "main_files": {
+    "model.js": "abbfcef76ef7225cc54f1f8b4f2d462a9bef7b0f59a669398f5782dd201d45fb",
+    "tests/model.test.mjs": "0fafedc25a9f582cfd8f75c0c1ec14a60bce976c64cd62a0eea46b40ab344abd"
+  },
+  "scope": "Two corrected source-report counterexamples fail on the original UTF8 model and pass after the source gate. Initial before.log includes an extra test-fixture encoding failure; it is preserved but not used as the semantic two-failure control. Current non-ASCII characters match the original baseline. No researcher review or browser interaction."
+}

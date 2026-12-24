@@ -1,0 +1,188 @@
+{
+  "sheets": [
+    "Sheet1",
+    "24241-02",
+    "O'Brien",
+    "A B"
+  ],
+  "references": [
+    {
+      "expression": "Sheet1!A1",
+      "expected": true
+    },
+    {
+      "expression": "'24241-02'!$B$9",
+      "expected": true
+    },
+    {
+      "expression": "'O''Brien'!B$9",
+      "expected": true
+    },
+    {
+      "expression": "'A B'!$XFD1048576",
+      "expected": true
+    },
+    {
+      "expression": "sheet1!$A1",
+      "expected": true
+    },
+    {
+      "expression": "Unknown!A1",
+      "expected": false
+    },
+    {
+      "expression": "[1]Sheet1!A1",
+      "expected": false
+    },
+    {
+      "expression": "'[1]Sheet1'!A1",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1!A1:B2",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1!A1,Sheet1!B2",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1!#REF!",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1!A1+1",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1:Sheet2!A1",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1A1",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1!A1,",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1!XFE1",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1!A0",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1!A1048577",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1!A1Name",
+      "expected": false
+    },
+    {
+      "expression": "SUM(Sheet1!A1)",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1!Print_Area",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1!$A$$1",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1!A1$",
+      "expected": false
+    },
+    {
+      "expression": "Sheet1!A:A",
+      "expected": false
+    }
+  ],
+  "absolute": [
+    {
+      "expression": "D$35+1",
+      "expected": true
+    },
+    {
+      "expression": "$D35+1",
+      "expected": true
+    },
+    {
+      "expression": "$D$35+1",
+      "expected": true
+    },
+    {
+      "expression": "SUM($A$1:$B2)",
+      "expected": true
+    },
+    {
+      "expression": "#REF!+$A$1",
+      "expected": true
+    },
+    {
+      "expression": "$XFD$1048576",
+      "expected": true
+    },
+    {
+      "expression": "$TRUE",
+      "expected": false
+    },
+    {
+      "expression": "TR$UE",
+      "expected": false
+    },
+    {
+      "expression": "A1$",
+      "expected": false
+    },
+    {
+      "expression": "$XFE$1",
+      "expected": false
+    },
+    {
+      "expression": "$A$1048577",
+      "expected": false
+    },
+    {
+      "expression": "$$A1",
+      "expected": false
+    },
+    {
+      "expression": "$A$$1",
+      "expected": false
+    },
+    {
+      "expression": "SUM$($A1)",
+      "expected": false
+    },
+    {
+      "expression": "'Sheet1'!$A1",
+      "expected": false
+    },
+    {
+      "expression": "Print_Area",
+      "expected": false
+    },
+    {
+      "expression": "INDIRECT(\"$A1\")",
+      "expected": false
+    },
+    {
+      "expression": "#REF!$A1",
+      "expected": false
+    },
+    {
+      "expression": "$A1Name",
+      "expected": false
+    },
+    {
+      "expression": "$A1Print_Area",
+      "expected": false
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "at": 1796595703.8395946,
+  "status": "four_readonly_sdk_diagnostics_closed",
+  "sdk_pins_sha256": "82deb8167cf29bd847fba178128136646d861a3c9b49c5566898f941ca6e7dba",
+  "bindings": [
+    {
+      "role": "original",
+      "source": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\9632bf8d4ebca0af7eab93d4b3ee61595b4fa9df3e2a448c585f577adf0191b6.xlsx",
+      "sha256": "0565d16f4598592bcb0d5ca0c92f6157df8ec9d4bfa2022ef44d2edbba534e3f",
+      "copy": "G:\\deltasieve-work\\post-icde2027\\enron9632-sdk-comparison-3834-20261206\\inputs\\original.xlsx"
+    },
+    {
+      "role": "old_candidate",
+      "source": "V:\\deltasieve-work\\post-icde2027\\border-padding-reclean-1940\\outputs\\enron-01\\9632bf8d4ebca0af7eab93d4b3ee61595b4fa9df3e2a448c585f577adf0191b6.xlsx",
+      "sha256": "9c9795b8bc154f369507a391a39760ea77b7bdb09a5d060008db580ee9c18923",
+      "copy": "G:\\deltasieve-work\\post-icde2027\\enron9632-sdk-comparison-3834-20261206\\inputs\\old_candidate.xlsx"
+    },
+    {
+      "role": "chain_restored",
+      "source": "G:\\deltasieve-work\\post-icde2027\\enron-9632-calcchain-control-inputs-3737-20261206\\sheetshrink-original-calcchain-restored.xlsx",
+      "sha256": "bbc6d8a7387fd2a6a90c42594a4ac662bfc8069d3fda86760fa539c43cba3276",
+      "copy": "G:\\deltasieve-work\\post-icde2027\\enron9632-sdk-comparison-3834-20261206\\inputs\\chain_restored.xlsx"
+    },
+    {
+      "role": "guarded_producer",
+      "source": "G:\\deltasieve-work\\post-icde2027\\enron9632-corrected-producer-output-3742-20261206\\outputs\\9632bf8d4ebca0af7eab93d4b3ee61595b4fa9df3e2a448c585f577adf0191b6.xlsx",
+      "sha256": "5781a92da763f9bf37819aeb3950405a96d4481e2b500265f75e941962ec720d",
+      "copy": "G:\\deltasieve-work\\post-icde2027\\enron9632-sdk-comparison-3834-20261206\\inputs\\guarded_producer.xlsx"
+    }
+  ],
+  "output": "G:\\deltasieve-work\\post-icde2027\\enron9632-sdk-comparison-3834-20261206\\schema-audit.json",
+  "output_sha256": "43dcf30a55aa43ca73441940e2aa77b8e6c4a797e71a6c385b55b93672e14d1c",
+  "observations": [
+    {
+      "role": "original",
+      "state": "schema_errors_reported",
+      "issues": 2,
+      "limit_reached": false
+    },
+    {
+      "role": "old_candidate",
+      "state": "schema_errors_reported",
+      "issues": 1,
+      "limit_reached": false
+    },
+    {
+      "role": "chain_restored",
+      "state": "schema_errors_reported",
+      "issues": 1,
+      "limit_reached": false
+    },
+    {
+      "role": "guarded_producer",
+      "state": "schema_errors_reported",
+      "issues": 1,
+      "limit_reached": false
+    }
+  ],
+  "scope": "SDK schema/semantic diagnostics only. No Excel session, native opening result, corpus credit, producer admission or repaired source workbook."
+}

@@ -1,0 +1,3 @@
+# Complete linear shared-formula source evidence
+
+Selective local evidence packet, not a self-contained reproduction bundle. Referenced inputs, previous catalogues, full native reports, unchanged runtime161assets and old receipts remain at bound local paths. Independent source gate checks bounded one-dimensional groups and narrow local operands. Actual Stipendien comparison:16regions per side, zero differences,30.05seconds guarded native elapsed. Previous regression/reference controls are preserved and requalified, not rerun in this data-only extension. No binary/helper change, capture skip, human-review clearance or corpus-completion claim. Nothing published.

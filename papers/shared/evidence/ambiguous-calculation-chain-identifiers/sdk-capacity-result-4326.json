@@ -1,0 +1,72 @@
+{
+  "at": 1796638690.7331333,
+  "status": "seven_readonly_sdk_diagnostics_without_capacity_exception",
+  "preparation_sha256": "2d416f1d383d05960632a1bb225c5f8ab50b2ecafb448890469aaafae69066de",
+  "result": "D:\\deltasieve-work\\post-icde2027\\sdk-capacity-control-4324-20261207\\schema-audit.json",
+  "result_sha256": "65b7859973ea700c69f1bd3dbae905b5a7907f0100bb902a8d1b3008e53d608a",
+  "application_sha256": "dc98435d8b72c9aa2b573423e9eef782a5f732ea975d949f42ecd108a9f18946",
+  "sdk_version": "3.5.1",
+  "max_characters_in_part": 100663296,
+  "error_limit": 200,
+  "per_document_timeout_seconds": 30,
+  "observations": [
+    {
+      "label": "original",
+      "state": "schema_errors_reported",
+      "issue_ids": [
+        "Sem_UniqueAttributeValue"
+      ],
+      "elapsed_seconds": 14.820793
+    },
+    {
+      "label": "old_candidate",
+      "state": "schema_errors_reported",
+      "issue_ids": [
+        "Sem_UniqueAttributeValue"
+      ],
+      "elapsed_seconds": 0.4152065
+    },
+    {
+      "label": "chain_restored",
+      "state": "schema_errors_reported",
+      "issue_ids": [
+        "Sem_UniqueAttributeValue"
+      ],
+      "elapsed_seconds": 0.3963482
+    },
+    {
+      "label": "guarded_producer",
+      "state": "schema_errors_reported",
+      "issue_ids": [
+        "Sem_UniqueAttributeValue"
+      ],
+      "elapsed_seconds": 0.4033049
+    },
+    {
+      "label": "fixture-valid",
+      "state": "no_errors_in_checked_scope",
+      "issue_ids": [],
+      "elapsed_seconds": 0.0010718
+    },
+    {
+      "label": "fixture-invalid",
+      "state": "schema_errors_reported",
+      "issue_ids": [
+        "Sch_AttributeValueDataTypeDetailed"
+      ],
+      "elapsed_seconds": 0.0011318
+    },
+    {
+      "label": "fixture-duplicate",
+      "state": "schema_errors_reported",
+      "issue_ids": [
+        "Sem_UniqueAttributeValue"
+      ],
+      "elapsed_seconds": 0.0005872
+    }
+  ],
+  "inputs_and_prior_artifacts_unchanged": true,
+  "canonical_credit": false,
+  "native_excel_started": false,
+  "scope": "Completes this SDK checked scope beyond the previous64MiB quota. Semantic issues are not a proven cause of the native repair prompt; no input exclusion or visual-preservation claim."
+}

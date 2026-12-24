@@ -1,0 +1,33 @@
+{
+  "at": 1797004732.486741,
+  "status": "reference_semantics_research_not_normalization_admission",
+  "census_summary": {
+    "records": 128,
+    "workbook_xml_equal": 128,
+    "tabs_names_relationships_equal": 128,
+    "calc_chain_both_present": 127
+  },
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/dotnet/api/documentformat.openxml.spreadsheet.sheet",
+      "finding": "The workbook sheet element sheetId is an internal tab identifier required to be unique."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/openspecs/office_standards/ms-oe376/ddfb7406-8921-4540-a4ed-8516b3d7d583",
+      "finding": "Office uses definedName localSheetId as the sheet-local scope index. Tab order is a distinct concept from the internal sheetId value."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.externalsheetdata?view=openxml-2.8.1",
+      "finding": "External sheetData sheetId selects a sheet in the supporting external workbook; it is not the local workbook tab identifier."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/openspecs/office_standards/ms-oi29500/ea6eca83-ef44-428c-8d91-968009edc496",
+      "finding": "Microsoft documents Office-specific acceptance of external sheetData sheetId values from0through65533, despite standard prose describing a1-based index. Preserve these values; do not reinterpret or reject0 by the standard prose alone."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.calculationcell?view=openxml-2.9.1",
+      "finding": "Calculation-chain c.i carries a sheet identifier and omitted values inherit the previous entry. Duplicate old IDs cannot be mapped unambiguously by a dictionary."
+    }
+  ],
+  "scope": "Research and observed typed-token distinctions only. No complete binary/extension reference closure, native production admission or corpus credit. Future rule must preserve index fields and full-rebuild after removing a chain; unknown own-ID bindings remain blockers."
+}

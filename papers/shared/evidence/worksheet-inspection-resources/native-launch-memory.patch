@@ -1,0 +1,39 @@
+--- before/Opening.ps1
++++ after/Opening.ps1
+@@ -289,6 +289,28 @@
+     return @{ path=$book; registration=$guid }
+ }
+ 
++function Release-ResidentPreparationMemory {
++    <# .SYNOPSIS
++    Reclaim temporary large XML graphs before starting another native process.
++    #>
++    param([string]$id)
++    if ([long]$metrics.clients[$id].unused_print_alias_preparation.inspected_xml_bytes -le 16MB) { return }
++    # Preparation has returned: only its small evidence record is retained.
++    # Waiting for the machine-wide GC threshold otherwise overlaps discarded
++    # XML graphs with Excel's live workbook and can exhaust the owned job.
++    $clock = [Diagnostics.Stopwatch]::StartNew()
++    $before = [GC]::GetTotalMemory($false)
++    [GC]::Collect()
++    [GC]::WaitForPendingFinalizers()
++    [GC]::Collect()
++    $metrics.clients[$id].preparation_memory_cleanup = [ordered]@{
++        policy = 'large-xml-prelaunch-collection-v1'
++        managed_bytes_before = $before
++        managed_bytes_after = [GC]::GetTotalMemory($false)
++        elapsed_ms = $clock.ElapsedMilliseconds
++    }
++}
++
+ function Start-ResidentClientExcel {
+     <# .SYNOPSIS
+     Start the owned Excel process and begin its launch-to-add-in-ready measurement.
+@@ -297,6 +319,7 @@
+     # Each group starts independently. An add-in that never registers must
+     # not prevent other groups from launching their own Excel processes.
+     if (Test-Path -LiteralPath (Join-Path $session 'finish.json')) { throw 'Resident session finished before workbook startup.' }
++    Release-ResidentPreparationMemory $id
+     Add-SessionEvent 'opening_started' $id $null
+     $arguments = '/x ' + (Quote-Argument $workbook.path)
+     # Freeze visibility for this process. Study groups use their immutable

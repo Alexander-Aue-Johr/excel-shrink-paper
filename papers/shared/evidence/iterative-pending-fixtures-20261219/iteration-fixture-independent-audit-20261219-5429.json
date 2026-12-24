@@ -1,0 +1,79 @@
+{
+  "status": "all_five_native_fixture_controls_verified",
+  "receipt_sha256": "24c5f4df8d9f8301a40fb56e181511f983e5c1c3569ac101295814ea85f7a233",
+  "proof_sha256": "637b426f40544a1799f14c35b0ee1ebe7183af9f6701f2bce2fd99970054afd7",
+  "results": [
+    {
+      "case": "acyclic-stale-cache",
+      "final_state": 0,
+      "before": {
+        "A1": 999,
+        "B1": 999
+      },
+      "after": {
+        "A1": 2,
+        "B1": 4
+      },
+      "sample_count": 1,
+      "owned_excel_exit_confirmed": true
+    },
+    {
+      "case": "self-fixed-point",
+      "final_state": 2,
+      "before": {
+        "A1": 5,
+        "B1": null
+      },
+      "after": {
+        "A1": 5,
+        "B1": null
+      },
+      "sample_count": 61,
+      "owned_excel_exit_confirmed": true
+    },
+    {
+      "case": "self-convergent",
+      "final_state": 2,
+      "before": {
+        "A1": 0,
+        "B1": null
+      },
+      "after": {
+        "A1": 1.99951171875,
+        "B1": null
+      },
+      "sample_count": 61,
+      "owned_excel_exit_confirmed": true
+    },
+    {
+      "case": "self-divergent",
+      "final_state": 2,
+      "before": {
+        "A1": 0,
+        "B1": null
+      },
+      "after": {
+        "A1": 200,
+        "B1": null
+      },
+      "sample_count": 61,
+      "owned_excel_exit_confirmed": true
+    },
+    {
+      "case": "reversible-pair",
+      "final_state": 2,
+      "before": {
+        "A1": 123,
+        "B1": 456
+      },
+      "after": {
+        "A1": 912,
+        "B1": 456
+      },
+      "sample_count": 61,
+      "owned_excel_exit_confirmed": true
+    }
+  ],
+  "coverage_credit": false,
+  "scope": "Iterative examples recompute while remaining Pending, including convergent and divergent cases. Pending alone cannot distinguish these; no production completion guard changed."
+}

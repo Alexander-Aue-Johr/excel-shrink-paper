@@ -1,0 +1,109 @@
+{
+  "at": 1797443040.6839843,
+  "status": "real_typed_chart_sheet_positive_and18_negative_controls_passed",
+  "positive": {
+    "declared_tabs": 7,
+    "officejs_worksheets": 6,
+    "native_visible_chartsheet_exports": 1
+  },
+  "controls": [
+    {
+      "label": "native worksheet missing",
+      "rejected": true,
+      "reason": "Native worksheet count differs"
+    },
+    {
+      "label": "wrong native position after chart-sheet gap",
+      "rejected": true,
+      "reason": "Native worksheet names, tab positions or visibility differ"
+    },
+    {
+      "label": "wrong native visibility",
+      "rejected": true,
+      "reason": "Native worksheet names, tab positions or visibility differ"
+    },
+    {
+      "label": "native collection changed",
+      "rejected": true,
+      "reason": "Unexpected native collection"
+    },
+    {
+      "label": "native count is boolean",
+      "rejected": true,
+      "reason": "Native worksheet count differs"
+    },
+    {
+      "label": "incomplete native inventory",
+      "rejected": true,
+      "reason": "Incomplete native worksheet inventory"
+    },
+    {
+      "label": "candidate type differs",
+      "rejected": true,
+      "reason": "Raw source tab inventories differ"
+    },
+    {
+      "label": "visible chart-sheet observation missing",
+      "rejected": true,
+      "reason": "Visible chart-sheet observation missing"
+    },
+    {
+      "label": "visible chart has no pixels",
+      "rejected": true,
+      "reason": "Visible chart sheet has no paired pixels"
+    },
+    {
+      "label": "visible chart export unavailable",
+      "rejected": true,
+      "reason": "Visible native chart export unavailable"
+    },
+    {
+      "label": "wrong export method",
+      "rejected": true,
+      "reason": "Unexpected chart export method"
+    },
+    {
+      "label": "wrong chart visibility",
+      "rejected": true,
+      "reason": "Native chart visibility differs"
+    },
+    {
+      "label": "invalid chart dimensions",
+      "rejected": true,
+      "reason": "Invalid native chart dimensions"
+    },
+    {
+      "label": "unknown raw source family",
+      "rejected": true,
+      "reason": "Unknown tab family"
+    },
+    {
+      "label": "unresolved visible binding not hidden worksheet",
+      "rejected": true,
+      "reason": "Unresolved tab needs a separate binding audit"
+    },
+    {
+      "label": "explicit view cannot substitute for normal view",
+      "rejected": true,
+      "reason": "Explicit view cannot stand in for normal scope"
+    },
+    {
+      "label": "unknown declared capture target",
+      "rejected": true,
+      "reason": "Capture refers to unknown declared tab"
+    },
+    {
+      "label": "excluded worksheet visits",
+      "rejected": true,
+      "reason": "Worksheet visits excluded"
+    }
+  ],
+  "bindings": {
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\test-typed-normal-scope-20261216-4067.py": "2ccbcea17a418b718b8c66678d9e6d954e0334883ce515bf92eddc45a9dfb98c",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\inventory-prior157-pending-sources-20261216-3800.py": "95c0da7ef19acd9a7bc235c179643216869ed0604dabf6db419df2f2c7597d03",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\typed_normal_capture_scope_v1.py": "09174356ab05ad6d7d2a4f25ff08cb2d49b994c7f0935ab1ec41e7357653dc69",
+    "G:\\deltasieve-work\\post-icde2027\\ns3961-40081e0a520bcb223c6f2fd589845b3187700bcf85ea9f84cb6feabab7fb08a6\\retained\\report.json": "b528526f193f870f5e76f23c499b8f238ce840df8680a4d9b5a8c930a422ba86",
+    "G:\\deltasieve-work\\post-icde2027\\ns3961-40081e0a520bcb223c6f2fd589845b3187700bcf85ea9f84cb6feabab7fb08a6\\start-binding.json": "de0965d59dde61e231af90a078c43fe440db0b9b21a4749c8c565592a19c7c91"
+  },
+  "scope": "Tests the scope verifier, not Excel rendering or new source admission. Real chart tab remains distinct from six Office.js worksheets. Mutants reject missing/wrong identities, family, visibility, positions, exports, dimensions, exclusions and observation-view substitution. No hidden or empty-context credit."
+}

@@ -1,0 +1,103 @@
+{
+  "status": "all_three_affected_sheet_maxima_added_to_disposable_inputs",
+  "at": 1797505150.5245137,
+  "raw_case": {
+    "id": "ddcbe582fdbd05fd",
+    "corpus": "enron",
+    "name": "9f205b7ee2f8656ed6873131f7d1ddf8a1ba05e11f9c3d1c1b468024e35611b3.xlsx",
+    "original": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\9f205b7ee2f8656ed6873131f7d1ddf8a1ba05e11f9c3d1c1b468024e35611b3.xlsx",
+    "candidate": "V:\\deltasieve-work\\post-icde2027\\border-padding-reclean-1940\\outputs\\enron-01\\9f205b7ee2f8656ed6873131f7d1ddf8a1ba05e11f9c3d1c1b468024e35611b3.xlsx",
+    "original_sha256": "d780d01d5f58ee953453fec3f47d98a9869f7679909d568970d9c39ba7341325",
+    "candidate_sha256": "c5bcc0557ef71499ca0364703262ccfa0ddfd9ed9296fbdd12bab499b5908eb1"
+  },
+  "case": {
+    "id": "all-sheet-break-maxima",
+    "corpus": "fixture",
+    "name": "9f205-all-sheet-break-maxima.xlsx",
+    "original": "G:\\deltasieve-work\\post-icde2027\\all-sheet-break-maxima-20261217-4995\\original.xlsx",
+    "original_sha256": "19815e5db82d758b970710363b35ef92c43d3aa63b8a0f162eeb856e4e6ad477",
+    "candidate": "G:\\deltasieve-work\\post-icde2027\\all-sheet-break-maxima-20261217-4995\\candidate.xlsx",
+    "candidate_sha256": "0c4b3e66615bfa8279ab23eacee5d0034d455f653c2a0236953b79786b0ca780"
+  },
+  "records": [
+    {
+      "role": "original",
+      "source": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\9f205b7ee2f8656ed6873131f7d1ddf8a1ba05e11f9c3d1c1b468024e35611b3.xlsx",
+      "source_sha256": "d780d01d5f58ee953453fec3f47d98a9869f7679909d568970d9c39ba7341325",
+      "output": "G:\\deltasieve-work\\post-icde2027\\all-sheet-break-maxima-20261217-4995\\original.xlsx",
+      "output_sha256": "19815e5db82d758b970710363b35ef92c43d3aa63b8a0f162eeb856e4e6ad477",
+      "changed_parts": [
+        "xl/worksheets/sheet1.xml",
+        "xl/worksheets/sheet2.xml",
+        "xl/worksheets/sheet3.xml"
+      ],
+      "maxima_added": 3,
+      "existing_breaks": 6,
+      "sheets": [
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "break_id": "37",
+          "minimum": 73,
+          "maximum_added": 16383,
+          "other_break_byte_exact": true
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "break_id": "37",
+          "minimum": 73,
+          "maximum_added": 16383,
+          "other_break_byte_exact": true
+        },
+        {
+          "part": "xl/worksheets/sheet3.xml",
+          "break_id": "37",
+          "minimum": 73,
+          "maximum_added": 16383,
+          "other_break_byte_exact": true
+        }
+      ]
+    },
+    {
+      "role": "candidate",
+      "source": "V:\\deltasieve-work\\post-icde2027\\border-padding-reclean-1940\\outputs\\enron-01\\9f205b7ee2f8656ed6873131f7d1ddf8a1ba05e11f9c3d1c1b468024e35611b3.xlsx",
+      "source_sha256": "c5bcc0557ef71499ca0364703262ccfa0ddfd9ed9296fbdd12bab499b5908eb1",
+      "output": "G:\\deltasieve-work\\post-icde2027\\all-sheet-break-maxima-20261217-4995\\candidate.xlsx",
+      "output_sha256": "0c4b3e66615bfa8279ab23eacee5d0034d455f653c2a0236953b79786b0ca780",
+      "changed_parts": [
+        "xl/worksheets/sheet1.xml",
+        "xl/worksheets/sheet2.xml",
+        "xl/worksheets/sheet3.xml"
+      ],
+      "maxima_added": 3,
+      "existing_breaks": 6,
+      "sheets": [
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "break_id": "37",
+          "minimum": 73,
+          "maximum_added": 16383,
+          "other_break_byte_exact": true
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "break_id": "37",
+          "minimum": 73,
+          "maximum_added": 16383,
+          "other_break_byte_exact": true
+        },
+        {
+          "part": "xl/worksheets/sheet3.xml",
+          "break_id": "37",
+          "minimum": 73,
+          "maximum_added": 16383,
+          "other_break_byte_exact": true
+        }
+      ]
+    }
+  ],
+  "source_sha256": "933494c55a3c85414113a43d80481cfbf4cd95908c0d2dd58d0172eb08c74c0b",
+  "prior_sha256": "9d49f7c33c62e9083f7860bf5febd2426bccbc012c623967002a7b239260b75f",
+  "coverage_credit": false,
+  "correction": "4977 intervened on sheet1 only; sheets2 and3 contained the same malformed span. Its native refusal did not reject the workbook-wide hypothesis.",
+  "scope": "Three missing positive-span maxima per input only. No break removed, source mutation, general validity or visual-equivalence claim."
+}

@@ -1,0 +1,61 @@
+{
+  "at": 1797037042.6375813,
+  "status": "current_native_observations_reconciled",
+  "output": "I:\\deltasieve-work\\post-icde2027\\coverage-ledgers\\coverage-matrix-snowshoe-20261212-r165.jsonl.gz",
+  "output_sha256": "0adbb76902b421455f95eab157184836c8763eb5445be9ad21e3f18f8bd3617a",
+  "input": "I:\\deltasieve-work\\post-icde2027\\coverage-ledgers\\coverage-matrix-snowshoe-20261212-r164.jsonl.gz",
+  "input_sha256": "15012ecb8f48b55e772e74ce2f393708e5d27b4c387bdb213fb7b1273f1ed7e5",
+  "counts_before": {
+    "native_current_workflow_completed_no_differences": 20214,
+    "identity_verified_native_original_rebuilt_duplicate_omitted": 12967,
+    "producer_payload_reused_native_no_differences": 5635,
+    "native_opening_requires_investigation": 149,
+    "native_current_workflow_completed_with_findings": 796,
+    "producer_payload_reused_native_with_findings": 281,
+    "native_attempt_requires_investigation": 64,
+    "no_supported_producer_output": 494
+  },
+  "counts_after": {
+    "native_current_workflow_completed_no_differences": 20217,
+    "identity_verified_native_original_rebuilt_duplicate_omitted": 12967,
+    "producer_payload_reused_native_no_differences": 5635,
+    "native_opening_requires_investigation": 148,
+    "native_current_workflow_completed_with_findings": 796,
+    "producer_payload_reused_native_with_findings": 281,
+    "native_attempt_requires_investigation": 62,
+    "no_supported_producer_output": 494
+  },
+  "updated": [
+    {
+      "corpus": "enron",
+      "name": "0649f31ae0f77029b2b01bcebbf8cc03030e7dd3ee40f7f52520c19fcb543b0a.xlsx",
+      "before": "native_attempt_requires_investigation",
+      "after": "native_current_workflow_completed_no_differences"
+    },
+    {
+      "corpus": "enron",
+      "name": "7542048c3de11401fe4e0764ac7f77a016ee010167555a6bb2769aef689316d4.xlsx",
+      "before": "native_opening_requires_investigation",
+      "after": "native_current_workflow_completed_no_differences"
+    },
+    {
+      "corpus": "enron",
+      "name": "a1c8250d34e57f334adde199cf084bb5b93edc97856ab3706224b26f521699b6.xlsx",
+      "before": "native_attempt_requires_investigation",
+      "after": "native_current_workflow_completed_no_differences"
+    }
+  ],
+  "paired_records": 3,
+  "identity_only_records": 0,
+  "failed_attempts": 0,
+  "declaration_records": 0,
+  "native_ledgers": {
+    "qualified-private-id-three-20261212-970.jsonl.gz": "7a1221db3f207dceaba97446006fc253d33c6813707a1425e1e5ac1c6349861f"
+  },
+  "runtime_admission_sha256": "f8b5deeda6b5c5bb471cde643b0a9cc1583fcb317cfae8cb4137223114150133",
+  "builder_sha256": "466c0728f42625ffe9201c83bd71c139ec6909643f25d3640401a050bcb8e084",
+  "supported_observed": 39896,
+  "supported_total": 40106,
+  "supported_pending": 210,
+  "scope": "Only three qualified raw-cohort comparisons after bounded private ID preparation add coverage. All other rows, histories and producer identities remain unchanged. No pixel waiver or control-fixture coverage inferred."
+}

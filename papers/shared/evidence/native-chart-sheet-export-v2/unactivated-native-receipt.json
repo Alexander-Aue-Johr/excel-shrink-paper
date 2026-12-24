@@ -1,0 +1,37 @@
+{
+  "command": [
+    "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+    "-STA",
+    "-NoProfile",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "F:\\deltasieve-work\\post-icde2027\\chartsheet-schema-candidate-20261213-2183\\runtime\\office-capture\\run-targeted-comparison.ps1",
+    "-Binary",
+    "F:\\deltasieve-work\\post-icde2027\\chartsheet-schema-candidate-20261213-2183\\runtime\\deltasieve.exe",
+    "-Original",
+    "I:\\deltasieve-work\\post-icde2027\\chartsheet-native-fixture-20261213-2191\\active-chartsheet.xlsx",
+    "-Default",
+    "I:\\deltasieve-work\\post-icde2027\\chartsheet-native-fixture-20261213-2191\\active-chartsheet.xlsx",
+    "-Output",
+    "E:\\deltasieve-work\\post-icde2027\\cf2192-active-chartsheet\\comparison",
+    "-ObservatoryGroup",
+    "E:\\deltasieve-work\\post-icde2027\\cf2192-active-chartsheet\\observatory",
+    "-ChartCaptureMode",
+    "deterministic",
+    "-OperationTimeoutSeconds",
+    "180",
+    "-CaptureIdleTimeoutSeconds",
+    "600"
+  ],
+  "started": 1797155448.1997495,
+  "finished": 1797155462.238224,
+  "returncode": 1,
+  "job_counters": {
+    "peak_job_committed_bytes": 999530496,
+    "peak_process_committed_bytes": 432848896,
+    "cpu_user_seconds": 12.59375,
+    "cpu_kernel_seconds": 3.875,
+    "active_processes": 0
+  }
+}

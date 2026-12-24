@@ -1,0 +1,108 @@
+{
+  "at": 1796713512.0429351,
+  "stage_sha256": "bccb5c7254528ee7f741ba8f2da0c4e3bc93ecb507e5da4cb9374f3fdc62c524",
+  "previous_execution": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\xll-hint-candidate-tests-4580-20261208.json",
+  "previous_execution_sha256": "a7ad3157a40772a2f35c0719b3cfd9dc8a3201391d0e6bc5979e10b7feef0998",
+  "compile_only_rust_receipt": {
+    "command": [
+      "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+      "test",
+      "--offline",
+      "--locked",
+      "--release",
+      "--manifest-path",
+      "I:\\deltasieve-work\\post-icde2027\\runtime122-xll-hints-4579-20261208\\source\\Cargo.toml",
+      "-p",
+      "excel-shrink-cli",
+      "--lib",
+      "--jobs",
+      "1",
+      "regression::targeted_comparison::host::tests::retain_",
+      "--",
+      "--nocapture"
+    ],
+    "started": 1796713168.0673354,
+    "finished": 1796713503.2134492,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 3172343808,
+      "peak_process_committed_bytes": 3125805056,
+      "cpu_user_seconds": 324.171875,
+      "cpu_kernel_seconds": 5.140625,
+      "active_processes": 0
+    },
+    "owned_vctip_residual_cleanup": [
+      {
+        "pid": 29064,
+        "birth": 1796713498.693153,
+        "name": "vctip.exe"
+      }
+    ]
+  },
+  "test_binary_sha256": "ffd91e353edfb538476f1a92181efd0b11e161e4ffcd3a0ccb907605eaebb0a4",
+  "compile_log_sha256": "d9c398f01be7c6a6b5ba3250e5d285fdf5e449717cd3a3f45d5c51f5f7cf8827",
+  "rust_tests_executed": 2,
+  "results": [
+    {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-Command",
+        "Import-Module (Join-Path $PSHOME 'Modules/Microsoft.PowerShell.Utility/Microsoft.PowerShell.Utility.psd1') -Force; & 'I:\\deltasieve-work\\post-icde2027\\runtime122-xll-hints-4579-20261208\\source\\excel-shrink-cli\\office-capture\\tests\\xll-recalculation-hints.tests.ps1'"
+      ],
+      "started": 1796713164.0436442,
+      "finished": 1796713166.0552442,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 95645696,
+        "peak_process_committed_bytes": 94339072,
+        "cpu_user_seconds": 0.25,
+        "cpu_kernel_seconds": 0.234375,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    },
+    {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-Command",
+        "Import-Module (Join-Path $PSHOME 'Modules/Microsoft.PowerShell.Utility/Microsoft.PowerShell.Utility.psd1') -Force; & 'I:\\deltasieve-work\\post-icde2027\\runtime122-xll-hints-4579-20261208\\source\\excel-shrink-cli\\office-capture\\tests\\legacy-shared-workbook.tests.ps1'"
+      ],
+      "started": 1796713166.056429,
+      "finished": 1796713168.066525,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 98508800,
+        "peak_process_committed_bytes": 97222656,
+        "cpu_user_seconds": 0.296875,
+        "cpu_kernel_seconds": 0.1875,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    },
+    {
+      "command": [
+        "I:\\deltasieve-work\\post-icde2027\\runtime122-xll-hints-4579-20261208\\actual-contract-tests\\candidate-tests.exe",
+        "regression::targeted_comparison::host::opening_preparation_tests::retain_",
+        "--nocapture"
+      ],
+      "started": 1796713509.5574222,
+      "finished": 1796713511.903693,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 2715648,
+        "peak_process_committed_bytes": 1437696,
+        "cpu_user_seconds": 0.0,
+        "cpu_kernel_seconds": 0.015625,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    }
+  ],
+  "scope": "Two actual Rust preparation tests plus two package scripts. Native qualification remains required; the earlier zero-test selection is preserved as compile-only evidence."
+}

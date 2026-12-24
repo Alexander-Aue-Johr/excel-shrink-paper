@@ -1,0 +1,59 @@
+{
+  "OR": {
+    "styles_payload_same_across_control_runs": true,
+    "sst_payload_same_across_control_runs": true,
+    "hashes": {
+      "raw_632d959b": {
+        "xl/styles.xml": "4f0aa1d9f9f6c619cf8a9b1ca687aeaf70345a688a2ee145424572f32d52258c",
+        "xl/sharedStrings.xml": "8fc672f9a71d788fbcf478a30d55ab90dc50552eb160d9c12b2c60fae79114d0"
+      },
+      "unbound_label": {
+        "xl/styles.xml": "4f0aa1d9f9f6c619cf8a9b1ca687aeaf70345a688a2ee145424572f32d52258c",
+        "xl/sharedStrings.xml": "8fc672f9a71d788fbcf478a30d55ab90dc50552eb160d9c12b2c60fae79114d0"
+      }
+    }
+  },
+  "SDR": {
+    "styles_payload_same_across_control_runs": true,
+    "sst_payload_same_across_control_runs": false,
+    "hashes": {
+      "raw_632d959b": {
+        "xl/styles.xml": "2eb38babde8e9a9e8a4a82995cdd9e35dfe019fa95149c5b108c484f258de860",
+        "xl/sharedStrings.xml": "8fc672f9a71d788fbcf478a30d55ab90dc50552eb160d9c12b2c60fae79114d0"
+      },
+      "unbound_label": {
+        "xl/styles.xml": "2eb38babde8e9a9e8a4a82995cdd9e35dfe019fa95149c5b108c484f258de860",
+        "xl/sharedStrings.xml": "a4164b633674245a45eaaf9b74a09e38ea3f8fa403049b9c6e4c8afd934a575a"
+      }
+    }
+  },
+  "interrupted_telemetry": {
+    "status": "failed",
+    "updated_at": 1797039892852,
+    "capture_success_sequence": 1154,
+    "error": "Excel host: \"Targeted resident exited without a response. Resident comparison ended before successful completion. at Invoke-TargetedJobs, G:\\\\deltasieve-work\\\\post-icde2027\\\\unbound-streaming-guard-20261212-1018\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 476\\r\\nat Invoke-TargetedCaptureBatch, G:\\\\deltasieve-work\\\\post-icde2027\\\\unbound-streaming-guard-20261212-1018\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 532\\r\\nat <ScriptBlock>, G:\\\\deltasieve-work\\\\post-icde2027\\\\unbound-streaming-guard-20261212-1018\\\\runtime\\\\office-capture\\\\targeted-comparison-host.ps1: line 24\"",
+    "current_operation": {
+      "deadline_at": 1797040071995,
+      "id": "74209d58-8383-40d3-b50f-2d7cac6be7e6",
+      "job_count": 2,
+      "jobs": [
+        {
+          "kind": "capture_many",
+          "lane": "OR",
+          "sheet": "C.Input"
+        },
+        {
+          "kind": "capture_many",
+          "lane": "SDR",
+          "sheet": "C.Input"
+        }
+      ],
+      "kind": "capture_batch",
+      "lane": null,
+      "range": null,
+      "sheet": null,
+      "started_at": 1797039891995,
+      "state": "awaiting_host_reply"
+    }
+  }
+}

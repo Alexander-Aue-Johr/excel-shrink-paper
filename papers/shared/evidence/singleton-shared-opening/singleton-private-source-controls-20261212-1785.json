@@ -1,0 +1,1238 @@
+{
+  "status": "private_source_and_footprint_controls_passed_no_native_admission",
+  "controls": [
+    {
+      "name": "singleton",
+      "accepted": true,
+      "helper_accepted": true,
+      "rejection": null
+    },
+    {
+      "name": "explicit-singleton",
+      "accepted": true,
+      "helper_accepted": true,
+      "rejection": null
+    },
+    {
+      "name": "missing-follower",
+      "accepted": false,
+      "helper_accepted": false,
+      "rejection": "Shared singleton range differs from its owner"
+    },
+    {
+      "name": "different-owner",
+      "accepted": false,
+      "helper_accepted": false,
+      "rejection": "Shared singleton range differs from its owner"
+    },
+    {
+      "name": "reversed",
+      "accepted": false,
+      "helper_accepted": false,
+      "rejection": "Shared singleton range differs from its owner"
+    },
+    {
+      "name": "outside-grid",
+      "accepted": false,
+      "helper_accepted": false,
+      "rejection": "Shared singleton range differs from its owner"
+    },
+    {
+      "name": "unknown-attribute",
+      "accepted": false,
+      "helper_accepted": false,
+      "rejection": "Unresolved shared-formula owner"
+    },
+    {
+      "name": "negative-id",
+      "accepted": false,
+      "helper_accepted": false,
+      "rejection": "Invalid shared-group identifier"
+    },
+    {
+      "name": "external-expression",
+      "accepted": false,
+      "helper_accepted": false,
+      "rejection": "Shared expression needs a further dependency proof"
+    },
+    {
+      "name": "indirect-expression",
+      "accepted": false,
+      "helper_accepted": false,
+      "rejection": "Shared expression needs a further dependency proof"
+    },
+    {
+      "name": "malformed-range",
+      "accepted": false,
+      "helper_accepted": false,
+      "rejection": "Shared singleton range differs from its owner"
+    }
+  ],
+  "actual_sources": [
+    {
+      "name": "sonderauswertung-parameterberechnung-2022.xlsx",
+      "side": "original",
+      "source": "\\\\?\\V:\\excel-shrink-paper\\external\\excel-shrink-rust\\.tmp\\validation-temp\\profile-study-20261109\\originals\\sonderauswertung-parameterberechnung-2022.xlsx",
+      "prepared": "I:\\deltasieve-work\\post-icde2027\\singleton-shared-prototype-20261212-1780\\copies\\original.xlsx",
+      "projected_preparation": {
+        "version": 8,
+        "policy": "closed-cache-local-name-dependencies-v8",
+        "reason": "closed-cache-local-name-dependencies-v8",
+        "status": "renamed_unused_aliases",
+        "source_sha256": "16c8d3806fed776b677912e3e40f047509382b9ddf7fe14fa7fcf5ca0f8d5b51",
+        "prepared_sha256": "eb8979f124afedec19454021c3d6795d98748e09d45e95c97361387f4329238e",
+        "inspected_xml_parts": 52,
+        "inspected_xml_bytes": 229804,
+        "independent_external_cache_parts": 8,
+        "renamed_names": 11,
+        "renames": [
+          {
+            "original_name": "_FilterDatabase",
+            "replacement": "_DSV_unused__FilterDatabase_S1_64586806bd4f",
+            "local_sheet_index": 1,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          },
+          {
+            "original_name": "_FilterDatabase",
+            "replacement": "_DSV_unused__FilterDatabase_G_5209a41ddefd",
+            "local_sheet_index": null,
+            "scope": "workbook",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S6_76126a301144",
+            "local_sheet_index": 6,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "98e21b5e367a50e0376c9833dbed54e25c8271b5bbac587bd2bd88806b623a0e"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S7_554695ee2d9d",
+            "local_sheet_index": 7,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "a9a1301b7d20319dd0a794a17675e57a27017fff16517a2882e8e17012c9a1a3"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S8_76d2a86cf88b",
+            "local_sheet_index": 8,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "e18820f28501b466f4e0089829a8f2339c245486720315447c56515ddb61d6f2"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S2_a5587053b00c",
+            "local_sheet_index": 2,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "f9432e1e1fe29e41975751e4534e73d04623ede608df99cdd5ad09a439a0c4ef"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S3_27f588616980",
+            "local_sheet_index": 3,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "bafa056b25d298bcd26fd3368a44c651d923ca6128f96420bb8bf84ffb2d4104"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S5_662edf5b8a9f",
+            "local_sheet_index": 5,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "a213da9d137e30f9cc159e8963211951182e88cba392b5a27a4f89894da6244d"
+          },
+          {
+            "original_name": "Print_Titles",
+            "replacement": "_DSV_unused_Print_Titles_S6_39cf44773cc4",
+            "local_sheet_index": 6,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "77d718e57f6804f6273a2e6201d30d4a15886b6f9a6341355d283725bee64f7f"
+          },
+          {
+            "original_name": "Print_Titles",
+            "replacement": "_DSV_unused_Print_Titles_S1_6ca91c0c5980",
+            "local_sheet_index": 1,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          },
+          {
+            "original_name": "Print_Titles",
+            "replacement": "_DSV_unused_Print_Titles_G_a8dad1d7739c",
+            "local_sheet_index": null,
+            "scope": "workbook",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          }
+        ],
+        "constant_formulas": 0,
+        "independent_conditional_formulas": 0,
+        "independent_local_formulas": 6,
+        "independent_chart_references": 0,
+        "independent_shared_formulas": 1
+      },
+      "source_audit": {
+        "source_sha256": "16c8d3806fed776b677912e3e40f047509382b9ddf7fe14fa7fcf5ca0f8d5b51",
+        "formula_composition": {
+          "source_sha256": "16c8d3806fed776b677912e3e40f047509382b9ddf7fe14fa7fcf5ca0f8d5b51",
+          "inspected_parts": 50,
+          "inspected_bytes": 222395,
+          "boolean_suppression_flags": 0,
+          "counts": {
+            "constant_formulas": 0,
+            "independent_local_formulas": 6,
+            "independent_conditional_formulas": 0,
+            "independent_chart_references": 0,
+            "independent_shared_formulas": 1
+          },
+          "expressions": [
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "55446+1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "5567-1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "242918+1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "38039-1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "118933+1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "1-1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "+B166-SUM(B150:B165)",
+              "category": "independent_shared_formulas"
+            }
+          ],
+          "scope": "literal formulas plus independently closed singleton shared groups; other local/shared/chart forms remain unqualified"
+        },
+        "cache_parts": [
+          {
+            "part": "xl/externalLinks/externalLink1.xml",
+            "sha256": "7e208498d09b6eb5fd056d651f1d64653b101a69f08750547638db6742cbdc4c",
+            "relationships_part": "xl/externalLinks/_rels/externalLink1.xml.rels",
+            "relationships_sha256": "005b62e514ab717abd96e1875c109aafe53cc21ff5b83b5dfb86b45c640e05f0",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 12,
+            "target_sha256": "990e1f0915a2c71e0f2a075d9f3eb55b9d603f709de012be80d7f9d2f8396f45"
+          },
+          {
+            "part": "xl/externalLinks/externalLink2.xml",
+            "sha256": "bfe1b59757ef725e1fbabceff1540a9f560ca558735a713029622d30c56da293",
+            "relationships_part": "xl/externalLinks/_rels/externalLink2.xml.rels",
+            "relationships_sha256": "a7ca558feb9bec2283def5c020a644d3032f28431ada5b20bcc9a4c94b8468fd",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 5,
+            "target_sha256": "9fab33eb985bf144a6574bac57c25b99274134e12d5332f258f2a47304ac9148"
+          },
+          {
+            "part": "xl/externalLinks/externalLink3.xml",
+            "sha256": "ae0a3bf405c0145938b875c8755f67c0544e0fafbc38784d513b620cae6265c5",
+            "relationships_part": "xl/externalLinks/_rels/externalLink3.xml.rels",
+            "relationships_sha256": "ea7a6ae9cc83dbdf6a40d8bcbbc22144f468192d7ccb6792df411ed397206d45",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 161,
+            "target_sha256": "3f5fa2966d612ed506358e0942597f57410425954e93a31ec4ae4c568776b422"
+          },
+          {
+            "part": "xl/externalLinks/externalLink4.xml",
+            "sha256": "23087d4f5d5242c8b08689bcb614bb606bba67b41ccc7cf8d95ff82297982878",
+            "relationships_part": "xl/externalLinks/_rels/externalLink4.xml.rels",
+            "relationships_sha256": "446fb15a1745ab702607e54cce6e760526fd0aaf232197152074b22c61e3a1b0",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 3,
+            "target_sha256": "f85396a1e15392a2f4787a18e33e78095eeb997ff1a698561873984be2a9b723"
+          },
+          {
+            "part": "xl/externalLinks/externalLink5.xml",
+            "sha256": "8b742de9ec9e8276af9b9da99052d7f3ebeb7635763a3d07eaf81c9b14130041",
+            "relationships_part": "xl/externalLinks/_rels/externalLink5.xml.rels",
+            "relationships_sha256": "8ebad841e7085962ca85eda458e76cd0b8f5d62715fb296b53d8a3f3b1a05f7f",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 2,
+            "target_sha256": "fc2c8a48c3ce03ec9e0089f3ea8e5d143b7e6addb286a179c2b55fc4c22db7f8"
+          },
+          {
+            "part": "xl/externalLinks/externalLink6.xml",
+            "sha256": "f4425e9dce7a5919b059204ada4af5c6340f0847183ae3219aa598d4e81e4778",
+            "relationships_part": "xl/externalLinks/_rels/externalLink6.xml.rels",
+            "relationships_sha256": "2aedb430fe96ce6e6cf7b56fa8c43cfe4329a7cc8a0a5bed4ac892ccaef9d770",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 5,
+            "target_sha256": "2b268724983bf221fccd6945d0e050a73de2da053e6610958767823788a0fe0d"
+          },
+          {
+            "part": "xl/externalLinks/externalLink7.xml",
+            "sha256": "e686843344a7d4231cf36a64e6e15fc14d09f04604bf020be5ee91b8c2b224ae",
+            "relationships_part": "xl/externalLinks/_rels/externalLink7.xml.rels",
+            "relationships_sha256": "163bf75ea55ac91ec01a173ec267121b2dac78ff278ffb7ecaa9d1ff4ea35678",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 3,
+            "target_sha256": "ef26682c8ea9daf04064ed96cd7d5284da84e315c426e14b1f5b9a73c0d62a55"
+          },
+          {
+            "part": "xl/externalLinks/externalLink8.xml",
+            "sha256": "bfe1b59757ef725e1fbabceff1540a9f560ca558735a713029622d30c56da293",
+            "relationships_part": "xl/externalLinks/_rels/externalLink8.xml.rels",
+            "relationships_sha256": "cd5fdf64df7d5a4276df6e20b695bc381beaff2bb0b0dd9346d1320e10237386",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 5,
+            "target_sha256": "4aaa0b3c6f7ab7fdbe2766b10ff345d146272b5a58086a610cf2052350dc0449"
+          }
+        ],
+        "defined_name_kinds": {
+          "local_literal_reference": 162,
+          "foreign_literal_or_error": 62,
+          "numeric_literal_product": 1
+        },
+        "renamed_aliases": [
+          [
+            "_filterdatabase",
+            1
+          ],
+          [
+            "_filterdatabase",
+            null
+          ],
+          [
+            "print_area",
+            6
+          ],
+          [
+            "print_area",
+            7
+          ],
+          [
+            "print_area",
+            8
+          ],
+          [
+            "print_area",
+            2
+          ],
+          [
+            "print_area",
+            3
+          ],
+          [
+            "print_area",
+            5
+          ],
+          [
+            "print_titles",
+            6
+          ],
+          [
+            "print_titles",
+            1
+          ],
+          [
+            "print_titles",
+            null
+          ]
+        ],
+        "navigation_relationships": 1
+      }
+    },
+    {
+      "name": "sonderauswertung-parameterberechnung-2022.xlsx",
+      "side": "candidate",
+      "source": "J:\\deltasieve-work\\post-icde2027\\border-padding-reclean-1940\\outputs\\destatis-00\\sonderauswertung-parameterberechnung-2022.xlsx",
+      "prepared": "I:\\deltasieve-work\\post-icde2027\\singleton-shared-prototype-20261212-1780\\copies\\candidate.xlsx",
+      "projected_preparation": {
+        "version": 8,
+        "policy": "closed-cache-local-name-dependencies-v8",
+        "reason": "closed-cache-local-name-dependencies-v8",
+        "status": "renamed_unused_aliases",
+        "source_sha256": "d06001130dc1818760cb58c2da389ffa8e360add0b41e5944f0912abba3c20ea",
+        "prepared_sha256": "065be54f6fa88d95beb2b59ab4c7e209cdae41e217527ff1fde879540ca8750f",
+        "inspected_xml_parts": 52,
+        "inspected_xml_bytes": 205524,
+        "independent_external_cache_parts": 8,
+        "renamed_names": 8,
+        "renames": [
+          {
+            "original_name": "_FilterDatabase",
+            "replacement": "_DSV_unused__FilterDatabase_S1_64586806bd4f",
+            "local_sheet_index": 1,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          },
+          {
+            "original_name": "_FilterDatabase",
+            "replacement": "_DSV_unused__FilterDatabase_G_5209a41ddefd",
+            "local_sheet_index": null,
+            "scope": "workbook",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S7_554695ee2d9d",
+            "local_sheet_index": 7,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "a9a1301b7d20319dd0a794a17675e57a27017fff16517a2882e8e17012c9a1a3"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S8_76d2a86cf88b",
+            "local_sheet_index": 8,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "e18820f28501b466f4e0089829a8f2339c245486720315447c56515ddb61d6f2"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S2_a5587053b00c",
+            "local_sheet_index": 2,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "f9432e1e1fe29e41975751e4534e73d04623ede608df99cdd5ad09a439a0c4ef"
+          },
+          {
+            "original_name": "Print_Titles",
+            "replacement": "_DSV_unused_Print_Titles_S6_39cf44773cc4",
+            "local_sheet_index": 6,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "77d718e57f6804f6273a2e6201d30d4a15886b6f9a6341355d283725bee64f7f"
+          },
+          {
+            "original_name": "Print_Titles",
+            "replacement": "_DSV_unused_Print_Titles_S1_6ca91c0c5980",
+            "local_sheet_index": 1,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          },
+          {
+            "original_name": "Print_Titles",
+            "replacement": "_DSV_unused_Print_Titles_G_a8dad1d7739c",
+            "local_sheet_index": null,
+            "scope": "workbook",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          }
+        ],
+        "constant_formulas": 0,
+        "independent_conditional_formulas": 0,
+        "independent_local_formulas": 6,
+        "independent_chart_references": 0,
+        "independent_shared_formulas": 1
+      },
+      "source_audit": {
+        "source_sha256": "d06001130dc1818760cb58c2da389ffa8e360add0b41e5944f0912abba3c20ea",
+        "formula_composition": {
+          "source_sha256": "d06001130dc1818760cb58c2da389ffa8e360add0b41e5944f0912abba3c20ea",
+          "inspected_parts": 50,
+          "inspected_bytes": 198115,
+          "boolean_suppression_flags": 0,
+          "counts": {
+            "constant_formulas": 0,
+            "independent_local_formulas": 6,
+            "independent_conditional_formulas": 0,
+            "independent_chart_references": 0,
+            "independent_shared_formulas": 1
+          },
+          "expressions": [
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "55446+1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "5567-1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "242918+1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "38039-1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "118933+1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "1-1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "+B166-SUM(B150:B165)",
+              "category": "independent_shared_formulas"
+            }
+          ],
+          "scope": "literal formulas plus independently closed singleton shared groups; other local/shared/chart forms remain unqualified"
+        },
+        "cache_parts": [
+          {
+            "part": "xl/externalLinks/externalLink1.xml",
+            "sha256": "7e208498d09b6eb5fd056d651f1d64653b101a69f08750547638db6742cbdc4c",
+            "relationships_part": "xl/externalLinks/_rels/externalLink1.xml.rels",
+            "relationships_sha256": "005b62e514ab717abd96e1875c109aafe53cc21ff5b83b5dfb86b45c640e05f0",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 12,
+            "target_sha256": "990e1f0915a2c71e0f2a075d9f3eb55b9d603f709de012be80d7f9d2f8396f45"
+          },
+          {
+            "part": "xl/externalLinks/externalLink2.xml",
+            "sha256": "bfe1b59757ef725e1fbabceff1540a9f560ca558735a713029622d30c56da293",
+            "relationships_part": "xl/externalLinks/_rels/externalLink2.xml.rels",
+            "relationships_sha256": "a7ca558feb9bec2283def5c020a644d3032f28431ada5b20bcc9a4c94b8468fd",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 5,
+            "target_sha256": "9fab33eb985bf144a6574bac57c25b99274134e12d5332f258f2a47304ac9148"
+          },
+          {
+            "part": "xl/externalLinks/externalLink3.xml",
+            "sha256": "ae0a3bf405c0145938b875c8755f67c0544e0fafbc38784d513b620cae6265c5",
+            "relationships_part": "xl/externalLinks/_rels/externalLink3.xml.rels",
+            "relationships_sha256": "ea7a6ae9cc83dbdf6a40d8bcbbc22144f468192d7ccb6792df411ed397206d45",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 161,
+            "target_sha256": "3f5fa2966d612ed506358e0942597f57410425954e93a31ec4ae4c568776b422"
+          },
+          {
+            "part": "xl/externalLinks/externalLink4.xml",
+            "sha256": "23087d4f5d5242c8b08689bcb614bb606bba67b41ccc7cf8d95ff82297982878",
+            "relationships_part": "xl/externalLinks/_rels/externalLink4.xml.rels",
+            "relationships_sha256": "446fb15a1745ab702607e54cce6e760526fd0aaf232197152074b22c61e3a1b0",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 3,
+            "target_sha256": "f85396a1e15392a2f4787a18e33e78095eeb997ff1a698561873984be2a9b723"
+          },
+          {
+            "part": "xl/externalLinks/externalLink5.xml",
+            "sha256": "8b742de9ec9e8276af9b9da99052d7f3ebeb7635763a3d07eaf81c9b14130041",
+            "relationships_part": "xl/externalLinks/_rels/externalLink5.xml.rels",
+            "relationships_sha256": "8ebad841e7085962ca85eda458e76cd0b8f5d62715fb296b53d8a3f3b1a05f7f",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 2,
+            "target_sha256": "fc2c8a48c3ce03ec9e0089f3ea8e5d143b7e6addb286a179c2b55fc4c22db7f8"
+          },
+          {
+            "part": "xl/externalLinks/externalLink6.xml",
+            "sha256": "f4425e9dce7a5919b059204ada4af5c6340f0847183ae3219aa598d4e81e4778",
+            "relationships_part": "xl/externalLinks/_rels/externalLink6.xml.rels",
+            "relationships_sha256": "2aedb430fe96ce6e6cf7b56fa8c43cfe4329a7cc8a0a5bed4ac892ccaef9d770",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 5,
+            "target_sha256": "2b268724983bf221fccd6945d0e050a73de2da053e6610958767823788a0fe0d"
+          },
+          {
+            "part": "xl/externalLinks/externalLink7.xml",
+            "sha256": "e686843344a7d4231cf36a64e6e15fc14d09f04604bf020be5ee91b8c2b224ae",
+            "relationships_part": "xl/externalLinks/_rels/externalLink7.xml.rels",
+            "relationships_sha256": "163bf75ea55ac91ec01a173ec267121b2dac78ff278ffb7ecaa9d1ff4ea35678",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 3,
+            "target_sha256": "ef26682c8ea9daf04064ed96cd7d5284da84e315c426e14b1f5b9a73c0d62a55"
+          },
+          {
+            "part": "xl/externalLinks/externalLink8.xml",
+            "sha256": "bfe1b59757ef725e1fbabceff1540a9f560ca558735a713029622d30c56da293",
+            "relationships_part": "xl/externalLinks/_rels/externalLink8.xml.rels",
+            "relationships_sha256": "cd5fdf64df7d5a4276df6e20b695bc381beaff2bb0b0dd9346d1320e10237386",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 5,
+            "target_sha256": "4aaa0b3c6f7ab7fdbe2766b10ff345d146272b5a58086a610cf2052350dc0449"
+          }
+        ],
+        "defined_name_kinds": {
+          "local_literal_reference": 159,
+          "foreign_literal_or_error": 62,
+          "numeric_literal_product": 1
+        },
+        "renamed_aliases": [
+          [
+            "_filterdatabase",
+            1
+          ],
+          [
+            "_filterdatabase",
+            null
+          ],
+          [
+            "print_area",
+            7
+          ],
+          [
+            "print_area",
+            8
+          ],
+          [
+            "print_area",
+            2
+          ],
+          [
+            "print_titles",
+            6
+          ],
+          [
+            "print_titles",
+            1
+          ],
+          [
+            "print_titles",
+            null
+          ]
+        ],
+        "navigation_relationships": 1
+      }
+    },
+    {
+      "name": "singleton",
+      "side": "fixture",
+      "source": "I:\\deltasieve-work\\post-icde2027\\singleton-shared-prototype-20261212-1780\\package-controls-1784\\singleton.xlsx",
+      "prepared": "I:\\deltasieve-work\\post-icde2027\\singleton-shared-prototype-20261212-1780\\package-controls-1784\\singleton-prepared.xlsx",
+      "projected_preparation": {
+        "version": 8,
+        "policy": "closed-cache-local-name-dependencies-v8",
+        "reason": "closed-cache-local-name-dependencies-v8",
+        "status": "renamed_unused_aliases",
+        "source_sha256": "2ecad98880bfdace5d7d43efcdde60df35a7731a77c726a12ad6e75438866be4",
+        "prepared_sha256": "eb8979f124afedec19454021c3d6795d98748e09d45e95c97361387f4329238e",
+        "inspected_xml_parts": 52,
+        "inspected_xml_bytes": 229804,
+        "independent_external_cache_parts": 8,
+        "renamed_names": 11,
+        "renames": [
+          {
+            "original_name": "_FilterDatabase",
+            "replacement": "_DSV_unused__FilterDatabase_S1_64586806bd4f",
+            "local_sheet_index": 1,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          },
+          {
+            "original_name": "_FilterDatabase",
+            "replacement": "_DSV_unused__FilterDatabase_G_5209a41ddefd",
+            "local_sheet_index": null,
+            "scope": "workbook",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S6_76126a301144",
+            "local_sheet_index": 6,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "98e21b5e367a50e0376c9833dbed54e25c8271b5bbac587bd2bd88806b623a0e"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S7_554695ee2d9d",
+            "local_sheet_index": 7,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "a9a1301b7d20319dd0a794a17675e57a27017fff16517a2882e8e17012c9a1a3"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S8_76d2a86cf88b",
+            "local_sheet_index": 8,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "e18820f28501b466f4e0089829a8f2339c245486720315447c56515ddb61d6f2"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S2_a5587053b00c",
+            "local_sheet_index": 2,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "f9432e1e1fe29e41975751e4534e73d04623ede608df99cdd5ad09a439a0c4ef"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S3_27f588616980",
+            "local_sheet_index": 3,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "bafa056b25d298bcd26fd3368a44c651d923ca6128f96420bb8bf84ffb2d4104"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S5_662edf5b8a9f",
+            "local_sheet_index": 5,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "a213da9d137e30f9cc159e8963211951182e88cba392b5a27a4f89894da6244d"
+          },
+          {
+            "original_name": "Print_Titles",
+            "replacement": "_DSV_unused_Print_Titles_S6_39cf44773cc4",
+            "local_sheet_index": 6,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "77d718e57f6804f6273a2e6201d30d4a15886b6f9a6341355d283725bee64f7f"
+          },
+          {
+            "original_name": "Print_Titles",
+            "replacement": "_DSV_unused_Print_Titles_S1_6ca91c0c5980",
+            "local_sheet_index": 1,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          },
+          {
+            "original_name": "Print_Titles",
+            "replacement": "_DSV_unused_Print_Titles_G_a8dad1d7739c",
+            "local_sheet_index": null,
+            "scope": "workbook",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          }
+        ],
+        "constant_formulas": 0,
+        "independent_conditional_formulas": 0,
+        "independent_local_formulas": 6,
+        "independent_chart_references": 0,
+        "independent_shared_formulas": 1
+      },
+      "source_audit": {
+        "source_sha256": "2ecad98880bfdace5d7d43efcdde60df35a7731a77c726a12ad6e75438866be4",
+        "formula_composition": {
+          "source_sha256": "2ecad98880bfdace5d7d43efcdde60df35a7731a77c726a12ad6e75438866be4",
+          "inspected_parts": 50,
+          "inspected_bytes": 222395,
+          "boolean_suppression_flags": 0,
+          "counts": {
+            "constant_formulas": 0,
+            "independent_local_formulas": 6,
+            "independent_conditional_formulas": 0,
+            "independent_chart_references": 0,
+            "independent_shared_formulas": 1
+          },
+          "expressions": [
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "55446+1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "5567-1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "242918+1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "38039-1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "118933+1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "1-1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "+B166-SUM(B150:B165)",
+              "category": "independent_shared_formulas"
+            }
+          ],
+          "scope": "literal formulas plus independently closed singleton shared groups; other local/shared/chart forms remain unqualified"
+        },
+        "cache_parts": [
+          {
+            "part": "xl/externalLinks/externalLink1.xml",
+            "sha256": "7e208498d09b6eb5fd056d651f1d64653b101a69f08750547638db6742cbdc4c",
+            "relationships_part": "xl/externalLinks/_rels/externalLink1.xml.rels",
+            "relationships_sha256": "005b62e514ab717abd96e1875c109aafe53cc21ff5b83b5dfb86b45c640e05f0",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 12,
+            "target_sha256": "990e1f0915a2c71e0f2a075d9f3eb55b9d603f709de012be80d7f9d2f8396f45"
+          },
+          {
+            "part": "xl/externalLinks/externalLink2.xml",
+            "sha256": "bfe1b59757ef725e1fbabceff1540a9f560ca558735a713029622d30c56da293",
+            "relationships_part": "xl/externalLinks/_rels/externalLink2.xml.rels",
+            "relationships_sha256": "a7ca558feb9bec2283def5c020a644d3032f28431ada5b20bcc9a4c94b8468fd",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 5,
+            "target_sha256": "9fab33eb985bf144a6574bac57c25b99274134e12d5332f258f2a47304ac9148"
+          },
+          {
+            "part": "xl/externalLinks/externalLink3.xml",
+            "sha256": "ae0a3bf405c0145938b875c8755f67c0544e0fafbc38784d513b620cae6265c5",
+            "relationships_part": "xl/externalLinks/_rels/externalLink3.xml.rels",
+            "relationships_sha256": "ea7a6ae9cc83dbdf6a40d8bcbbc22144f468192d7ccb6792df411ed397206d45",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 161,
+            "target_sha256": "3f5fa2966d612ed506358e0942597f57410425954e93a31ec4ae4c568776b422"
+          },
+          {
+            "part": "xl/externalLinks/externalLink4.xml",
+            "sha256": "23087d4f5d5242c8b08689bcb614bb606bba67b41ccc7cf8d95ff82297982878",
+            "relationships_part": "xl/externalLinks/_rels/externalLink4.xml.rels",
+            "relationships_sha256": "446fb15a1745ab702607e54cce6e760526fd0aaf232197152074b22c61e3a1b0",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 3,
+            "target_sha256": "f85396a1e15392a2f4787a18e33e78095eeb997ff1a698561873984be2a9b723"
+          },
+          {
+            "part": "xl/externalLinks/externalLink5.xml",
+            "sha256": "8b742de9ec9e8276af9b9da99052d7f3ebeb7635763a3d07eaf81c9b14130041",
+            "relationships_part": "xl/externalLinks/_rels/externalLink5.xml.rels",
+            "relationships_sha256": "8ebad841e7085962ca85eda458e76cd0b8f5d62715fb296b53d8a3f3b1a05f7f",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 2,
+            "target_sha256": "fc2c8a48c3ce03ec9e0089f3ea8e5d143b7e6addb286a179c2b55fc4c22db7f8"
+          },
+          {
+            "part": "xl/externalLinks/externalLink6.xml",
+            "sha256": "f4425e9dce7a5919b059204ada4af5c6340f0847183ae3219aa598d4e81e4778",
+            "relationships_part": "xl/externalLinks/_rels/externalLink6.xml.rels",
+            "relationships_sha256": "2aedb430fe96ce6e6cf7b56fa8c43cfe4329a7cc8a0a5bed4ac892ccaef9d770",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 5,
+            "target_sha256": "2b268724983bf221fccd6945d0e050a73de2da053e6610958767823788a0fe0d"
+          },
+          {
+            "part": "xl/externalLinks/externalLink7.xml",
+            "sha256": "e686843344a7d4231cf36a64e6e15fc14d09f04604bf020be5ee91b8c2b224ae",
+            "relationships_part": "xl/externalLinks/_rels/externalLink7.xml.rels",
+            "relationships_sha256": "163bf75ea55ac91ec01a173ec267121b2dac78ff278ffb7ecaa9d1ff4ea35678",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 3,
+            "target_sha256": "ef26682c8ea9daf04064ed96cd7d5284da84e315c426e14b1f5b9a73c0d62a55"
+          },
+          {
+            "part": "xl/externalLinks/externalLink8.xml",
+            "sha256": "bfe1b59757ef725e1fbabceff1540a9f560ca558735a713029622d30c56da293",
+            "relationships_part": "xl/externalLinks/_rels/externalLink8.xml.rels",
+            "relationships_sha256": "cd5fdf64df7d5a4276df6e20b695bc381beaff2bb0b0dd9346d1320e10237386",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 5,
+            "target_sha256": "4aaa0b3c6f7ab7fdbe2766b10ff345d146272b5a58086a610cf2052350dc0449"
+          }
+        ],
+        "defined_name_kinds": {
+          "local_literal_reference": 162,
+          "foreign_literal_or_error": 62,
+          "numeric_literal_product": 1
+        },
+        "renamed_aliases": [
+          [
+            "_filterdatabase",
+            1
+          ],
+          [
+            "_filterdatabase",
+            null
+          ],
+          [
+            "print_area",
+            6
+          ],
+          [
+            "print_area",
+            7
+          ],
+          [
+            "print_area",
+            8
+          ],
+          [
+            "print_area",
+            2
+          ],
+          [
+            "print_area",
+            3
+          ],
+          [
+            "print_area",
+            5
+          ],
+          [
+            "print_titles",
+            6
+          ],
+          [
+            "print_titles",
+            1
+          ],
+          [
+            "print_titles",
+            null
+          ]
+        ],
+        "navigation_relationships": 1
+      }
+    },
+    {
+      "name": "explicit-singleton",
+      "side": "fixture",
+      "source": "I:\\deltasieve-work\\post-icde2027\\singleton-shared-prototype-20261212-1780\\package-controls-1784\\explicit-singleton.xlsx",
+      "prepared": "I:\\deltasieve-work\\post-icde2027\\singleton-shared-prototype-20261212-1780\\package-controls-1784\\explicit-singleton-prepared.xlsx",
+      "projected_preparation": {
+        "version": 8,
+        "policy": "closed-cache-local-name-dependencies-v8",
+        "reason": "closed-cache-local-name-dependencies-v8",
+        "status": "renamed_unused_aliases",
+        "source_sha256": "c318ba5897d72b90bbbafa04e5a11049be69ea2d6dd30966db80ccca4987726a",
+        "prepared_sha256": "3f27c30fae2d1e7233579c94b1a1e248ae45734277d9af34d78faf9dae1ba733",
+        "inspected_xml_parts": 52,
+        "inspected_xml_bytes": 229809,
+        "independent_external_cache_parts": 8,
+        "renamed_names": 11,
+        "renames": [
+          {
+            "original_name": "_FilterDatabase",
+            "replacement": "_DSV_unused__FilterDatabase_S1_64586806bd4f",
+            "local_sheet_index": 1,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          },
+          {
+            "original_name": "_FilterDatabase",
+            "replacement": "_DSV_unused__FilterDatabase_G_5209a41ddefd",
+            "local_sheet_index": null,
+            "scope": "workbook",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S6_76126a301144",
+            "local_sheet_index": 6,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "98e21b5e367a50e0376c9833dbed54e25c8271b5bbac587bd2bd88806b623a0e"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S7_554695ee2d9d",
+            "local_sheet_index": 7,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "a9a1301b7d20319dd0a794a17675e57a27017fff16517a2882e8e17012c9a1a3"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S8_76d2a86cf88b",
+            "local_sheet_index": 8,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "e18820f28501b466f4e0089829a8f2339c245486720315447c56515ddb61d6f2"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S2_a5587053b00c",
+            "local_sheet_index": 2,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "f9432e1e1fe29e41975751e4534e73d04623ede608df99cdd5ad09a439a0c4ef"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S3_27f588616980",
+            "local_sheet_index": 3,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "bafa056b25d298bcd26fd3368a44c651d923ca6128f96420bb8bf84ffb2d4104"
+          },
+          {
+            "original_name": "Print_Area",
+            "replacement": "_DSV_unused_Print_Area_S5_662edf5b8a9f",
+            "local_sheet_index": 5,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "a213da9d137e30f9cc159e8963211951182e88cba392b5a27a4f89894da6244d"
+          },
+          {
+            "original_name": "Print_Titles",
+            "replacement": "_DSV_unused_Print_Titles_S6_39cf44773cc4",
+            "local_sheet_index": 6,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "77d718e57f6804f6273a2e6201d30d4a15886b6f9a6341355d283725bee64f7f"
+          },
+          {
+            "original_name": "Print_Titles",
+            "replacement": "_DSV_unused_Print_Titles_S1_6ca91c0c5980",
+            "local_sheet_index": 1,
+            "scope": "worksheet",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          },
+          {
+            "original_name": "Print_Titles",
+            "replacement": "_DSV_unused_Print_Titles_G_a8dad1d7739c",
+            "local_sheet_index": null,
+            "scope": "workbook",
+            "original_hidden": null,
+            "expression_sha256": "dc3fa98ab8a856d5bd059139ad57346e77ac447f36308f877bbd4eaf5c066670"
+          }
+        ],
+        "constant_formulas": 0,
+        "independent_conditional_formulas": 0,
+        "independent_local_formulas": 6,
+        "independent_chart_references": 0,
+        "independent_shared_formulas": 1
+      },
+      "source_audit": {
+        "source_sha256": "c318ba5897d72b90bbbafa04e5a11049be69ea2d6dd30966db80ccca4987726a",
+        "formula_composition": {
+          "source_sha256": "c318ba5897d72b90bbbafa04e5a11049be69ea2d6dd30966db80ccca4987726a",
+          "inspected_parts": 50,
+          "inspected_bytes": 222400,
+          "boolean_suppression_flags": 0,
+          "counts": {
+            "constant_formulas": 0,
+            "independent_local_formulas": 6,
+            "independent_conditional_formulas": 0,
+            "independent_chart_references": 0,
+            "independent_shared_formulas": 1
+          },
+          "expressions": [
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "55446+1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "5567-1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "242918+1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "38039-1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "118933+1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "1-1",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet6.xml",
+              "kind": "f",
+              "expression": "+B166-SUM(B150:B165)",
+              "category": "independent_shared_formulas"
+            }
+          ],
+          "scope": "literal formulas plus independently closed singleton shared groups; other local/shared/chart forms remain unqualified"
+        },
+        "cache_parts": [
+          {
+            "part": "xl/externalLinks/externalLink1.xml",
+            "sha256": "7e208498d09b6eb5fd056d651f1d64653b101a69f08750547638db6742cbdc4c",
+            "relationships_part": "xl/externalLinks/_rels/externalLink1.xml.rels",
+            "relationships_sha256": "005b62e514ab717abd96e1875c109aafe53cc21ff5b83b5dfb86b45c640e05f0",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 12,
+            "target_sha256": "990e1f0915a2c71e0f2a075d9f3eb55b9d603f709de012be80d7f9d2f8396f45"
+          },
+          {
+            "part": "xl/externalLinks/externalLink2.xml",
+            "sha256": "bfe1b59757ef725e1fbabceff1540a9f560ca558735a713029622d30c56da293",
+            "relationships_part": "xl/externalLinks/_rels/externalLink2.xml.rels",
+            "relationships_sha256": "a7ca558feb9bec2283def5c020a644d3032f28431ada5b20bcc9a4c94b8468fd",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 5,
+            "target_sha256": "9fab33eb985bf144a6574bac57c25b99274134e12d5332f258f2a47304ac9148"
+          },
+          {
+            "part": "xl/externalLinks/externalLink3.xml",
+            "sha256": "ae0a3bf405c0145938b875c8755f67c0544e0fafbc38784d513b620cae6265c5",
+            "relationships_part": "xl/externalLinks/_rels/externalLink3.xml.rels",
+            "relationships_sha256": "ea7a6ae9cc83dbdf6a40d8bcbbc22144f468192d7ccb6792df411ed397206d45",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 161,
+            "target_sha256": "3f5fa2966d612ed506358e0942597f57410425954e93a31ec4ae4c568776b422"
+          },
+          {
+            "part": "xl/externalLinks/externalLink4.xml",
+            "sha256": "23087d4f5d5242c8b08689bcb614bb606bba67b41ccc7cf8d95ff82297982878",
+            "relationships_part": "xl/externalLinks/_rels/externalLink4.xml.rels",
+            "relationships_sha256": "446fb15a1745ab702607e54cce6e760526fd0aaf232197152074b22c61e3a1b0",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 3,
+            "target_sha256": "f85396a1e15392a2f4787a18e33e78095eeb997ff1a698561873984be2a9b723"
+          },
+          {
+            "part": "xl/externalLinks/externalLink5.xml",
+            "sha256": "8b742de9ec9e8276af9b9da99052d7f3ebeb7635763a3d07eaf81c9b14130041",
+            "relationships_part": "xl/externalLinks/_rels/externalLink5.xml.rels",
+            "relationships_sha256": "8ebad841e7085962ca85eda458e76cd0b8f5d62715fb296b53d8a3f3b1a05f7f",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 2,
+            "target_sha256": "fc2c8a48c3ce03ec9e0089f3ea8e5d143b7e6addb286a179c2b55fc4c22db7f8"
+          },
+          {
+            "part": "xl/externalLinks/externalLink6.xml",
+            "sha256": "f4425e9dce7a5919b059204ada4af5c6340f0847183ae3219aa598d4e81e4778",
+            "relationships_part": "xl/externalLinks/_rels/externalLink6.xml.rels",
+            "relationships_sha256": "2aedb430fe96ce6e6cf7b56fa8c43cfe4329a7cc8a0a5bed4ac892ccaef9d770",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 5,
+            "target_sha256": "2b268724983bf221fccd6945d0e050a73de2da053e6610958767823788a0fe0d"
+          },
+          {
+            "part": "xl/externalLinks/externalLink7.xml",
+            "sha256": "e686843344a7d4231cf36a64e6e15fc14d09f04604bf020be5ee91b8c2b224ae",
+            "relationships_part": "xl/externalLinks/_rels/externalLink7.xml.rels",
+            "relationships_sha256": "163bf75ea55ac91ec01a173ec267121b2dac78ff278ffb7ecaa9d1ff4ea35678",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 3,
+            "target_sha256": "ef26682c8ea9daf04064ed96cd7d5284da84e315c426e14b1f5b9a73c0d62a55"
+          },
+          {
+            "part": "xl/externalLinks/externalLink8.xml",
+            "sha256": "bfe1b59757ef725e1fbabceff1540a9f560ca558735a713029622d30c56da293",
+            "relationships_part": "xl/externalLinks/_rels/externalLink8.xml.rels",
+            "relationships_sha256": "cd5fdf64df7d5a4276df6e20b695bc381beaff2bb0b0dd9346d1320e10237386",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 5,
+            "target_sha256": "4aaa0b3c6f7ab7fdbe2766b10ff345d146272b5a58086a610cf2052350dc0449"
+          }
+        ],
+        "defined_name_kinds": {
+          "local_literal_reference": 162,
+          "foreign_literal_or_error": 62,
+          "numeric_literal_product": 1
+        },
+        "renamed_aliases": [
+          [
+            "_filterdatabase",
+            1
+          ],
+          [
+            "_filterdatabase",
+            null
+          ],
+          [
+            "print_area",
+            6
+          ],
+          [
+            "print_area",
+            7
+          ],
+          [
+            "print_area",
+            8
+          ],
+          [
+            "print_area",
+            2
+          ],
+          [
+            "print_area",
+            3
+          ],
+          [
+            "print_area",
+            5
+          ],
+          [
+            "print_titles",
+            6
+          ],
+          [
+            "print_titles",
+            1
+          ],
+          [
+            "print_titles",
+            null
+          ]
+        ],
+        "navigation_relationships": 1
+      }
+    }
+  ],
+  "scope": "No admitted auditor/runtime or Main changed. Native and full workflow controls still required."
+}

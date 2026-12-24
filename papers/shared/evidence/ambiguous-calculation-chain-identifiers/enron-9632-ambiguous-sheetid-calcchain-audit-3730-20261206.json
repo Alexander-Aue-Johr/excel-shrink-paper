@@ -1,0 +1,148 @@
+{
+  "timestamp": 1796586352.6092577,
+  "inputs": {
+    "corpus": "enron",
+    "name": "9632bf8d4ebca0af7eab93d4b3ee61595b4fa9df3e2a448c585f577adf0191b6.xlsx",
+    "original": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\9632bf8d4ebca0af7eab93d4b3ee61595b4fa9df3e2a448c585f577adf0191b6.xlsx",
+    "original_sha256": "0565d16f4598592bcb0d5ca0c92f6157df8ec9d4bfa2022ef44d2edbba534e3f",
+    "sheetshrink": "V:\\deltasieve-work\\post-icde2027\\border-padding-reclean-1940\\outputs\\enron-01\\9632bf8d4ebca0af7eab93d4b3ee61595b4fa9df3e2a448c585f577adf0191b6.xlsx",
+    "sheetshrink_sha256": "9c9795b8bc154f369507a391a39760ea77b7bdb09a5d060008db580ee9c18923",
+    "queue_index": 18895,
+    "producer_revision": "border-padding-1919",
+    "original_bytes": 9023701,
+    "sheetshrink_bytes": 441874,
+    "workbook_reduction_percent": 95.10318438077681,
+    "diagnostic_provenance": {
+      "source_matrix_sha256": "333ce8569effef9f1157c0e2d6e0e84071e71994101b6e3e8e3101125ba3aa11",
+      "source_row_sha256": "91319ca47f4a777bfeef37d1840a6b1195254e34ef907f4ca2af8071330efd99",
+      "prior_status": "native_opening_requires_investigation",
+      "scope": "Planning binding only. This plan uses the frozen inventory ordinal as its own queue index, not as the index of earlier queues. Recheck both complete input hashes before execution."
+    }
+  },
+  "sheet_records": [
+    {
+      "name": "Swaption",
+      "sheetId": "1",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+    },
+    {
+      "name": "phone",
+      "sheetId": "2",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId2"
+    },
+    {
+      "name": "Skew3",
+      "sheetId": "5568",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId3"
+    },
+    {
+      "name": "Opt",
+      "sheetId": "124",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4"
+    },
+    {
+      "name": "Sheet1",
+      "sheetId": "111",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId5"
+    },
+    {
+      "name": "Swap",
+      "sheetId": "109",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId6"
+    },
+    {
+      "name": "Front",
+      "sheetId": "109",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId7"
+    }
+  ],
+  "removed_calcchain_entries": 1119,
+  "removed_entries_sheet_ids": {
+    "109": 1119
+  },
+  "removed_entries_still_formula_in_original_and_current_swap": 1119,
+  "examples": [
+    {
+      "i": "109",
+      "r": "AO9"
+    },
+    {
+      "i": "109",
+      "r": "AP9"
+    },
+    {
+      "i": "109",
+      "r": "AQ9"
+    },
+    {
+      "i": "109",
+      "r": "AR9"
+    },
+    {
+      "i": "109",
+      "r": "AS9"
+    },
+    {
+      "i": "109",
+      "r": "AT9"
+    },
+    {
+      "i": "109",
+      "r": "AU9"
+    },
+    {
+      "i": "109",
+      "r": "AV9"
+    },
+    {
+      "i": "109",
+      "r": "AW9"
+    },
+    {
+      "i": "109",
+      "r": "AX9"
+    },
+    {
+      "i": "109",
+      "r": "AY9"
+    },
+    {
+      "i": "109",
+      "r": "AZ9"
+    },
+    {
+      "i": "109",
+      "r": "BA9"
+    },
+    {
+      "i": "109",
+      "r": "BE9"
+    },
+    {
+      "i": "109",
+      "r": "AM11"
+    },
+    {
+      "i": "109",
+      "r": "AN11"
+    },
+    {
+      "i": "109",
+      "r": "AN9",
+      "s": "1"
+    },
+    {
+      "i": "109",
+      "r": "BD11"
+    },
+    {
+      "i": "109",
+      "r": "BF11"
+    },
+    {
+      "i": "109",
+      "r": "AM12"
+    }
+  ],
+  "scope": "Static dependency evidence. Duplicate sheetId 109 binds both Swap and Front; existing producer map overwrites earlier binding. Native causal restoration and corrected-producer controls remain required."
+}

@@ -1,0 +1,1178 @@
+{
+  "run_id": "1797238421376-648735c4-9826-468a-82c2-18e296803354",
+  "workbook": "original.xlsx",
+  "execution_strategy": "paired-inplace-rebuild-v1",
+  "capture_policy": "targeted-content-grid-v79",
+  "report_directory": "C:\\deltasieve-work\\post-icde2027\\nc2949-active-target-chain\\comparison",
+  "status": "completed_with_limitations",
+  "started_at": 1797238421377,
+  "updated_at": 1797238435509,
+  "finished_at": 1797238435505,
+  "revision": 240,
+  "capture_success_sequence": 4,
+  "capture_progress_sequence": 44,
+  "candidate_count": 2,
+  "lanes": [
+    {
+      "id": "O",
+      "label": "Original",
+      "lifecycle": "closed",
+      "resident_session": null,
+      "pid": 33536,
+      "process_started_at": 1797238423857,
+      "process_alive": false,
+      "process_heartbeat_at": 1797238435059,
+      "process_heartbeat_count": 102,
+      "xml_started_at": 1797238432711,
+      "xml_finished_at": 1797238432718,
+      "closed_at": 1797238435446,
+      "steps": {
+        "discover": "done",
+        "open": "done",
+        "save": "done",
+        "inspect_save": "done",
+        "optimize": "skipped",
+        "inspect_optimization": "skipped",
+        "measure_heights": "skipped",
+        "capture_before": "skipped",
+        "recalculate": "skipped",
+        "capture_after": "skipped",
+        "compare": "skipped",
+        "close": "skipped"
+      },
+      "phase_timings": {
+        "discover": {
+          "elapsed_ms": 10,
+          "started_at": null,
+          "calls": 2
+        },
+        "open": {
+          "elapsed_ms": 6864,
+          "started_at": null,
+          "calls": 1
+        },
+        "save": {
+          "elapsed_ms": 221,
+          "started_at": null,
+          "calls": 1
+        },
+        "inspect_save": {
+          "elapsed_ms": 77,
+          "started_at": null,
+          "calls": 1
+        }
+      },
+      "measurements": {
+        "duplicate_sheet_id_preparation": {
+          "calc_chain_removed": false,
+          "changed_parts": [],
+          "duplicate_ids": 0,
+          "elapsed_milliseconds": 10,
+          "external_cache_indices": 0,
+          "inspected_xml_bytes": 546,
+          "inspected_xml_parts": 1,
+          "local_scope_indices": 0,
+          "package_parts": 9,
+          "package_uncompressed_bytes": 0,
+          "policy": "closed-local-sheet-id-normalization-v1",
+          "prepared_sha256": null,
+          "reason": "unique_sheet_ids",
+          "sheet_count": 3,
+          "sheets": [],
+          "source_sha256": null,
+          "status": "not_applicable",
+          "version": 1,
+          "workbook_xml_sha256": "ea0fadd31e52559f9e96657b2c7eb6eaf8f1d66f9ee76c88b10ee1ec068adf61"
+        },
+        "invalid_pivot_selection_preparation": {
+          "changed_parts": [],
+          "decisions": [],
+          "inspected_xml_bytes": 16629,
+          "package_parts": 9,
+          "policy": "closed-invalid-pivot-selection-v1",
+          "prepared_sha256": null,
+          "reason": "no_invalid_saved_pivot_selection",
+          "source_sha256": null,
+          "status": "not_applicable",
+          "version": 1
+        },
+        "legacy_shared_revision_headers_unlinked": false,
+        "machine": "GOTHAM",
+        "marked_final_preparation": {
+          "array_masters": 0,
+          "auxiliary_formulas": 0,
+          "cell_formulas": 0,
+          "changed_parts": [],
+          "inspected_metadata_bytes": 0,
+          "inspected_metadata_parts": 0,
+          "inspected_worksheet_bytes": 0,
+          "inspected_worksheet_parts": 0,
+          "package_parts": 0,
+          "policy": "closed-local-final-flag-v1",
+          "prepared_sha256": null,
+          "reason": "no_true_final_flag",
+          "shared_followers": 0,
+          "shared_masters": 0,
+          "source_sha256": null,
+          "status": "not_applicable",
+          "version": 1
+        },
+        "method": "existing-resident-launcher-snapshot-v1",
+        "opened_at": "2026-12-14T08:53:43.8809209Z",
+        "peak_private_bytes": 430239744,
+        "peak_scope": "observed through sample; not a full-lifetime peak",
+        "peak_working_set_bytes": 485814272,
+        "pid": 33536,
+        "private_bytes": 279863296,
+        "process_started_unix_ms": 1797238423857,
+        "ready_at": "2026-12-14T08:53:47.849Z",
+        "requested_at": "2026-12-14T08:53:43.5721190Z",
+        "sampled_at": "2026-12-14T08:53:48.1958680Z",
+        "startup_measurement_method": "launch-to-addin-ready-v1",
+        "startup_memory_private_bytes": 279863296,
+        "startup_memory_working_set_bytes": 345145344,
+        "startup_sampled_unix_ms": 1797238428098,
+        "startup_seconds": 3.9955399,
+        "startup_worksheet_selection": {
+          "inspected_metadata_bytes": 2528,
+          "inspected_metadata_parts": 3,
+          "policy": "visible-nonpivot-startup-v1",
+          "preferred_index": 1,
+          "preferred_part": "xl/worksheets/sheet2.xml",
+          "reason": "preferred_without_pivot",
+          "selected_index": 1,
+          "selected_part": "xl/worksheets/sheet2.xml",
+          "version": 1
+        },
+        "unused_print_alias_preparation": {
+          "constant_formulas": 0,
+          "inspected_xml_bytes": 546,
+          "inspected_xml_parts": 1,
+          "inspection_limits": {
+            "metadata_part_bytes": 8388608,
+            "package_bytes": 536870912,
+            "policy": "canonical-worksheet-xml-limits-v1",
+            "version": 1,
+            "worksheet_part_bytes": 67108864
+          },
+          "policy": "unused-reserved-print-names-v1",
+          "prepared_sha256": null,
+          "reason": "no_plain_reserved_alias",
+          "renamed_names": 0,
+          "renames": [],
+          "source_sha256": null,
+          "status": "not_applicable",
+          "version": 1
+        },
+        "webview_profile_policy": "pooled-isolated",
+        "working_set_bytes": 345145344,
+        "xll_error_hint_preparation": {
+          "arithmetic_error_hint_preparation": {
+            "cleared_hints": 0,
+            "policy": "local-scalar-arithmetic-error-ca-v1",
+            "version": 1
+          },
+          "budget_skipped_worksheets": 0,
+          "cleared_hints": 0,
+          "inspected_worksheets": 3,
+          "legacy_date_error_hint_preparation": {
+            "cleared_hints": 0,
+            "policy": "exact-legacy-eomonth-error-ca-v1",
+            "version": 1
+          },
+          "policy": "known-xll-error-ca-v1",
+          "version": 1
+        }
+      },
+      "captures_done": 0,
+      "skipped_zero_area_regions": 0,
+      "captures_total": 2,
+      "decision_note": "Same process transferred to OR; pre-state retained as XML only",
+      "capture_selection_complete": false,
+      "current_sheet": null,
+      "recent_captures": [],
+      "current_range": null
+    },
+    {
+      "id": "SD",
+      "label": "Shrink Default",
+      "lifecycle": "closed",
+      "resident_session": null,
+      "pid": 12384,
+      "process_started_at": 1797238423853,
+      "process_alive": false,
+      "process_heartbeat_at": 1797238434582,
+      "process_heartbeat_count": 99,
+      "xml_started_at": 1797238432726,
+      "xml_finished_at": 1797238432733,
+      "closed_at": 1797238434994,
+      "steps": {
+        "discover": "done",
+        "open": "done",
+        "save": "done",
+        "inspect_save": "done",
+        "optimize": "skipped",
+        "inspect_optimization": "skipped",
+        "measure_heights": "skipped",
+        "capture_before": "skipped",
+        "recalculate": "skipped",
+        "capture_after": "skipped",
+        "compare": "skipped",
+        "close": "skipped"
+      },
+      "phase_timings": {
+        "discover": {
+          "elapsed_ms": 10,
+          "started_at": null,
+          "calls": 2
+        },
+        "open": {
+          "elapsed_ms": 6868,
+          "started_at": null,
+          "calls": 1
+        },
+        "save": {
+          "elapsed_ms": 113,
+          "started_at": null,
+          "calls": 1
+        },
+        "inspect_save": {
+          "elapsed_ms": 77,
+          "started_at": null,
+          "calls": 1
+        }
+      },
+      "measurements": {
+        "duplicate_sheet_id_preparation": {
+          "calc_chain_removed": false,
+          "changed_parts": [],
+          "duplicate_ids": 0,
+          "elapsed_milliseconds": 9,
+          "external_cache_indices": 0,
+          "inspected_xml_bytes": 546,
+          "inspected_xml_parts": 1,
+          "local_scope_indices": 0,
+          "package_parts": 9,
+          "package_uncompressed_bytes": 0,
+          "policy": "closed-local-sheet-id-normalization-v1",
+          "prepared_sha256": null,
+          "reason": "unique_sheet_ids",
+          "sheet_count": 3,
+          "sheets": [],
+          "source_sha256": null,
+          "status": "not_applicable",
+          "version": 1,
+          "workbook_xml_sha256": "ea0fadd31e52559f9e96657b2c7eb6eaf8f1d66f9ee76c88b10ee1ec068adf61"
+        },
+        "invalid_pivot_selection_preparation": {
+          "changed_parts": [],
+          "decisions": [],
+          "inspected_xml_bytes": 16628,
+          "package_parts": 9,
+          "policy": "closed-invalid-pivot-selection-v1",
+          "prepared_sha256": null,
+          "reason": "no_invalid_saved_pivot_selection",
+          "source_sha256": null,
+          "status": "not_applicable",
+          "version": 1
+        },
+        "legacy_shared_revision_headers_unlinked": false,
+        "machine": "GOTHAM",
+        "marked_final_preparation": {
+          "array_masters": 0,
+          "auxiliary_formulas": 0,
+          "cell_formulas": 0,
+          "changed_parts": [],
+          "inspected_metadata_bytes": 0,
+          "inspected_metadata_parts": 0,
+          "inspected_worksheet_bytes": 0,
+          "inspected_worksheet_parts": 0,
+          "package_parts": 0,
+          "policy": "closed-local-final-flag-v1",
+          "prepared_sha256": null,
+          "reason": "no_true_final_flag",
+          "shared_followers": 0,
+          "shared_masters": 0,
+          "source_sha256": null,
+          "status": "not_applicable",
+          "version": 1
+        },
+        "method": "existing-resident-launcher-snapshot-v1",
+        "opened_at": "2026-12-14T08:53:43.8789238Z",
+        "peak_private_bytes": 427536384,
+        "peak_scope": "observed through sample; not a full-lifetime peak",
+        "peak_working_set_bytes": 480944128,
+        "pid": 12384,
+        "private_bytes": 277340160,
+        "process_started_unix_ms": 1797238423853,
+        "ready_at": "2026-12-14T08:53:47.794Z",
+        "requested_at": "2026-12-14T08:53:43.5721190Z",
+        "sampled_at": "2026-12-14T08:53:48.2233865Z",
+        "startup_measurement_method": "launch-to-addin-ready-v1",
+        "startup_memory_private_bytes": 277340160,
+        "startup_memory_working_set_bytes": 339243008,
+        "startup_sampled_unix_ms": 1797238427895,
+        "startup_seconds": 3.946039999999999,
+        "startup_worksheet_selection": {
+          "inspected_metadata_bytes": 2528,
+          "inspected_metadata_parts": 3,
+          "policy": "visible-nonpivot-startup-v1",
+          "preferred_index": 1,
+          "preferred_part": "xl/worksheets/sheet2.xml",
+          "reason": "preferred_without_pivot",
+          "selected_index": 1,
+          "selected_part": "xl/worksheets/sheet2.xml",
+          "version": 1
+        },
+        "unused_print_alias_preparation": {
+          "constant_formulas": 0,
+          "inspected_xml_bytes": 546,
+          "inspected_xml_parts": 1,
+          "inspection_limits": {
+            "metadata_part_bytes": 8388608,
+            "package_bytes": 536870912,
+            "policy": "canonical-worksheet-xml-limits-v1",
+            "version": 1,
+            "worksheet_part_bytes": 67108864
+          },
+          "policy": "unused-reserved-print-names-v1",
+          "prepared_sha256": null,
+          "reason": "no_plain_reserved_alias",
+          "renamed_names": 0,
+          "renames": [],
+          "source_sha256": null,
+          "status": "not_applicable",
+          "version": 1
+        },
+        "webview_profile_policy": "pooled-isolated",
+        "working_set_bytes": 339243008,
+        "xll_error_hint_preparation": {
+          "arithmetic_error_hint_preparation": {
+            "cleared_hints": 0,
+            "policy": "local-scalar-arithmetic-error-ca-v1",
+            "version": 1
+          },
+          "budget_skipped_worksheets": 0,
+          "cleared_hints": 0,
+          "inspected_worksheets": 3,
+          "legacy_date_error_hint_preparation": {
+            "cleared_hints": 0,
+            "policy": "exact-legacy-eomonth-error-ca-v1",
+            "version": 1
+          },
+          "policy": "known-xll-error-ca-v1",
+          "version": 1
+        }
+      },
+      "captures_done": 0,
+      "skipped_zero_area_regions": 0,
+      "captures_total": 2,
+      "decision_note": "Same process transferred to SDR; pre-state retained as XML only",
+      "capture_selection_complete": false,
+      "current_sheet": null,
+      "recent_captures": [],
+      "current_range": null
+    },
+    {
+      "id": "CP",
+      "label": "Check Performance",
+      "lifecycle": "unavailable",
+      "resident_session": null,
+      "pid": null,
+      "process_started_at": null,
+      "process_alive": null,
+      "process_heartbeat_at": null,
+      "process_heartbeat_count": 0,
+      "xml_started_at": null,
+      "xml_finished_at": null,
+      "closed_at": null,
+      "steps": {
+        "discover": "unavailable",
+        "open": "unavailable",
+        "save": "unavailable",
+        "inspect_save": "unavailable",
+        "optimize": "unavailable",
+        "inspect_optimization": "unavailable",
+        "measure_heights": "unavailable",
+        "capture_before": "unavailable",
+        "recalculate": "unavailable",
+        "capture_after": "unavailable",
+        "compare": "unavailable",
+        "close": "unavailable"
+      },
+      "phase_timings": {},
+      "measurements": null,
+      "captures_done": 0,
+      "skipped_zero_area_regions": 0,
+      "captures_total": null,
+      "decision_note": null,
+      "capture_selection_complete": false,
+      "current_sheet": null,
+      "recent_captures": [],
+      "current_range": null
+    },
+    {
+      "id": "OR",
+      "label": "Original (rebuilt copy)",
+      "lifecycle": "closed",
+      "resident_session": "C:\\deltasieve-work\\post-icde2027\\nc2949-active-target-chain\\comparison\\resident-O-37433f6e-a651-487c-88de-78cba3ebdfc2\\session",
+      "pid": 33536,
+      "process_started_at": 1797238423857,
+      "process_alive": false,
+      "process_heartbeat_at": 1797238435059,
+      "process_heartbeat_count": 69,
+      "xml_started_at": 1797238432998,
+      "xml_finished_at": 1797238433006,
+      "closed_at": 1797238435446,
+      "steps": {
+        "discover": "done",
+        "open": "skipped",
+        "save": "skipped",
+        "inspect_save": "skipped",
+        "optimize": "skipped",
+        "inspect_optimization": "skipped",
+        "measure_heights": "done",
+        "capture_before": "skipped",
+        "recalculate": "done",
+        "capture_after": "done",
+        "compare": "done",
+        "close": "done"
+      },
+      "phase_timings": {
+        "discover": {
+          "elapsed_ms": 8,
+          "started_at": null,
+          "calls": 1
+        },
+        "measure_heights": {
+          "elapsed_ms": 425,
+          "started_at": null,
+          "calls": 1
+        },
+        "recalculate": {
+          "elapsed_ms": 151,
+          "started_at": null,
+          "calls": 1
+        },
+        "capture_after": {
+          "elapsed_ms": 555,
+          "started_at": null,
+          "calls": 2
+        },
+        "compare": {
+          "elapsed_ms": 23,
+          "started_at": null,
+          "calls": 2
+        },
+        "close": {
+          "elapsed_ms": 449,
+          "started_at": null,
+          "calls": 1
+        }
+      },
+      "measurements": null,
+      "captures_done": 2,
+      "skipped_zero_area_regions": 0,
+      "captures_total": 2,
+      "decision_note": "Rebuilt in the existing Excel process",
+      "capture_selection_complete": true,
+      "current_sheet": "CDS_curves",
+      "recent_captures": [
+        {
+          "at": 1797238434324,
+          "geometry": {
+            "comparison_core": {
+              "height": 645.0,
+              "left": 144.0,
+              "top": 0.0,
+              "width": 480.0
+            },
+            "height": 645.0,
+            "left": 96.0,
+            "top": 0.0,
+            "width": 576.0
+          },
+          "id": "29f5c2f8-74bf-481e-8477-0877c87c5de9",
+          "image": "C:\\deltasieve-work\\post-icde2027\\nc2949-active-target-chain\\comparison\\evidence-OR/70186de817ecc355abeef789bda16b1ad6534bc4df75ca536ce2b94ed516ef21.png",
+          "lane": "OR",
+          "range": "C1:N43",
+          "sheet": "BS_curves"
+        },
+        {
+          "at": 1797238434509,
+          "geometry": {
+            "comparison_core": {
+              "height": 645.0,
+              "left": 144.0,
+              "top": 0.0,
+              "width": 528.0
+            },
+            "height": 645.0,
+            "left": 96.0,
+            "top": 0.0,
+            "width": 624.0
+          },
+          "id": "59de2ce2-1ecf-462f-8ca5-722961835b0a",
+          "image": "C:\\deltasieve-work\\post-icde2027\\nc2949-active-target-chain\\comparison\\evidence-OR/e52e82855214659f8a8c4f35879c6d320a6fe1bcfe42155590c68553a5d71c4e.png",
+          "lane": "OR",
+          "range": "C1:O43",
+          "sheet": "CDS_curves"
+        }
+      ],
+      "current_range": "capture 1 ranges Â· C1:O43"
+    },
+    {
+      "id": "SDR",
+      "label": "Default (rebuilt copy)",
+      "lifecycle": "closed",
+      "resident_session": "C:\\deltasieve-work\\post-icde2027\\nc2949-active-target-chain\\comparison\\resident-SD-14306d8e-a46f-42dc-8828-93b6b694a8d8\\session",
+      "pid": 12384,
+      "process_started_at": 1797238423853,
+      "process_alive": false,
+      "process_heartbeat_at": 1797238434582,
+      "process_heartbeat_count": 56,
+      "xml_started_at": 1797238433200,
+      "xml_finished_at": 1797238433208,
+      "closed_at": 1797238434994,
+      "steps": {
+        "discover": "done",
+        "open": "skipped",
+        "save": "skipped",
+        "inspect_save": "skipped",
+        "optimize": "skipped",
+        "inspect_optimization": "skipped",
+        "measure_heights": "done",
+        "capture_before": "skipped",
+        "recalculate": "done",
+        "capture_after": "done",
+        "compare": "done",
+        "close": "done"
+      },
+      "phase_timings": {
+        "discover": {
+          "elapsed_ms": 8,
+          "started_at": null,
+          "calls": 1
+        },
+        "measure_heights": {
+          "elapsed_ms": 425,
+          "started_at": null,
+          "calls": 1
+        },
+        "recalculate": {
+          "elapsed_ms": 139,
+          "started_at": null,
+          "calls": 1
+        },
+        "capture_after": {
+          "elapsed_ms": 500,
+          "started_at": null,
+          "calls": 2
+        },
+        "compare": {
+          "elapsed_ms": 23,
+          "started_at": null,
+          "calls": 2
+        },
+        "close": {
+          "elapsed_ms": 424,
+          "started_at": null,
+          "calls": 1
+        }
+      },
+      "measurements": null,
+      "captures_done": 2,
+      "skipped_zero_area_regions": 0,
+      "captures_total": 2,
+      "decision_note": "Rebuilt in the existing Excel process",
+      "capture_selection_complete": true,
+      "current_sheet": "CDS_curves",
+      "recent_captures": [
+        {
+          "at": 1797238434324,
+          "geometry": {
+            "comparison_core": {
+              "height": 645.0,
+              "left": 144.0,
+              "top": 0.0,
+              "width": 480.0
+            },
+            "height": 645.0,
+            "left": 96.0,
+            "top": 0.0,
+            "width": 576.0
+          },
+          "id": "173979b4-37ca-4f45-abcb-16d7b251f038",
+          "image": "C:\\deltasieve-work\\post-icde2027\\nc2949-active-target-chain\\comparison\\evidence-SDR/70186de817ecc355abeef789bda16b1ad6534bc4df75ca536ce2b94ed516ef21.png",
+          "lane": "SDR",
+          "range": "C1:N43",
+          "sheet": "BS_curves"
+        },
+        {
+          "at": 1797238434509,
+          "geometry": {
+            "comparison_core": {
+              "height": 645.0,
+              "left": 144.0,
+              "top": 0.0,
+              "width": 528.0
+            },
+            "height": 645.0,
+            "left": 96.0,
+            "top": 0.0,
+            "width": 624.0
+          },
+          "id": "6d1b4962-21fa-42e9-8921-49f76394770d",
+          "image": "C:\\deltasieve-work\\post-icde2027\\nc2949-active-target-chain\\comparison\\evidence-SDR/e52e82855214659f8a8c4f35879c6d320a6fe1bcfe42155590c68553a5d71c4e.png",
+          "lane": "SDR",
+          "range": "C1:O43",
+          "sheet": "CDS_curves"
+        }
+      ],
+      "current_range": "capture 1 ranges Â· C1:O43"
+    },
+    {
+      "id": "CPR",
+      "label": "Check Performance (rebuilt copy)",
+      "lifecycle": "unavailable",
+      "resident_session": null,
+      "pid": null,
+      "process_started_at": null,
+      "process_alive": null,
+      "process_heartbeat_at": null,
+      "process_heartbeat_count": 0,
+      "xml_started_at": null,
+      "xml_finished_at": null,
+      "closed_at": null,
+      "steps": {
+        "discover": "unavailable",
+        "open": "unavailable",
+        "save": "unavailable",
+        "inspect_save": "unavailable",
+        "optimize": "unavailable",
+        "inspect_optimization": "unavailable",
+        "measure_heights": "unavailable",
+        "capture_before": "unavailable",
+        "recalculate": "unavailable",
+        "capture_after": "unavailable",
+        "compare": "unavailable",
+        "close": "unavailable"
+      },
+      "phase_timings": {},
+      "measurements": null,
+      "captures_done": 0,
+      "skipped_zero_area_regions": 0,
+      "captures_total": null,
+      "decision_note": null,
+      "capture_selection_complete": false,
+      "current_sheet": null,
+      "recent_captures": [],
+      "current_range": null
+    }
+  ],
+  "columns": [
+    {
+      "description": "Inspect input XML and content bounds; select captures from the rebuilt comparison partners.",
+      "id": "discover",
+      "label": "Find changes"
+    },
+    {
+      "description": "Open only required states; byte-identical Default inputs need no separate Excel process.",
+      "id": "open",
+      "label": "Open Excel"
+    },
+    {
+      "description": "Observe ordinary Excel save effects before an explicit rebuild.",
+      "id": "save",
+      "label": "Save copies"
+    },
+    {
+      "description": "Audit ordinary Excel save effects for attribution; these controls do not enlarge the capture plan.",
+      "id": "inspect_save",
+      "label": "Inspect saved XML"
+    },
+    {
+      "description": "Run native Check Performance on a separate saved Original copy; require positive completion.",
+      "id": "optimize",
+      "label": "Optimize all"
+    },
+    {
+      "description": "Audit Check Performance changes separately from ordinary save effects; capture selection compares rebuilt partners.",
+      "id": "inspect_optimization",
+      "label": "Inspect optimization"
+    },
+    {
+      "description": "Office.js checks automatic-height spans; retained identical fixed heights are excluded.",
+      "id": "measure_heights",
+      "label": "Check row heights"
+    },
+    {
+      "description": "Capture the same candidate regions in all enabled open copies.",
+      "id": "capture_before",
+      "label": "Capture before"
+    },
+    {
+      "description": "Rebuild only when calculation dependencies require it; unsupported features keep the rebuild path.",
+      "id": "recalculate",
+      "label": "Full rebuild"
+    },
+    {
+      "description": "Capture the same regions after each workbook rebuild.",
+      "id": "capture_after",
+      "label": "Capture after"
+    },
+    {
+      "description": "Compare observed states and geometry; explicit identity and dependency proofs explain omitted states.",
+      "id": "compare",
+      "label": "Compare evidence"
+    },
+    {
+      "description": "Close owned copies and verify the exact Excel processes have exited.",
+      "id": "close",
+      "label": "Close Excel"
+    }
+  ],
+  "report": {
+    "after_differences": 0,
+    "before_differences": null,
+    "cf_capture_decisions": 0,
+    "cf_excluded_decisions": 0,
+    "cf_partial_decisions": 0,
+    "chart_capture_mode": "deterministic",
+    "chart_comparisons": 0,
+    "chart_dependency_exclusions": 0,
+    "chart_differences": 0,
+    "check_performance": "not_requested",
+    "check_performance_cache": null,
+    "check_performance_differences": null,
+    "input_identity": {
+      "status": "different"
+    },
+    "limitations": [
+      "Policy v70 can bound the display footprint of an unchanged, supported color-scale-only block to the union of serialized values/formulas plus a one-cell margin. Aggregate input checks still use the full application range. Merged cells, array/data-table formulas, rich cell metadata, external-data packages, unfamiliar attributes, changed rule catalogues and unsupported contexts retain conservative captures. Other formatting and layout obligations are independent. color_scale_display_extent records capture planning, not pixel equality or a causal verdict.",
+      "Policy v65 qualifies a closed customProperties/customPr worksheet metadata subtree only for finite background-band bounds. It requires the standard worksheet and relationship namespaces, empty customPr leaves with unique nonempty names and relationship IDs, and no unknown attributes, children or text. The original XML, layout fingerprints, package dependencies and rebuild blockers remain significant; no property is removed from capture copies. custom_properties_background_qualified is a planning qualification, not pixel equality or a causal verdict. Unfamiliar shapes retain the conservative background extent.",
+      "Policy v52 keeps only the first saved workbook window visible in private capture copies. Secondary window records and their worksheet views are retained but hidden to prevent competing taskpanes for one resident client. This normalizes capture UI, not source workbook data; window arrangement and opening alternate windows are outside the pixel-comparison claim. Unknown or differing worksheet content, formatting and layout obligations are not excluded by this rule.",
+      "Policy v51 omits defaultColWidth from a supported singleton worksheet-default fingerprint only when resolved, nonoverlapping column records give every one of Excel's 16,384 columns an explicit finite nonnegative width. Recognized bestFit flags retain their serialized widths; actual column-width, cell-input, row-height and other metadata changes remain independent obligations. Gaps, missing widths and unknown width flags retain the default dependency. default_column_width_shadowed is a planning proof, not an image-equality or researcher-review verdict.",
+      "Policy v45 permits a full logical worksheet only when every compared state's measured visible rectangle fits a single bounded image. Oversized full-grid requests fail before partitioning. full_grid_geometry_checks retains the measurement and decision, including rejected plans. This is a conservative full-grid fallback, not an exemption from comparison; actual exported dimensions remain checked.",
+      "Policy v72 extends the closed stored-view printOptions catalogue with the boolean gridLines attribute. This qualifies only unapplied customSheetView metadata for existing background-band planning; active sheet views and print options remain independent, metadata bytes stay in their digest, and unknown attributes, values or nesting retain conservative bounds. Qualification is not a pixel-equality or causal verdict.",
+      "Policy v46 can exclude empty width-only column tails after the last solid-fill transition, only with a known unpainted default and no inherited row or column borders. Explicit cells, finite content/CF areas and painted transitions remain covered. width_only_column_tail_excluded records this planning rule; it is not a pixel-comparison result for the omitted tail.",
+      "Policy v44 extends the closed horizontal-frame family to the native-tested zero-height rectangular textbox template with explicit vertical clipping and no active outline. Its native kind, identity, EMU-equivalent width and left position, zero height and complete object census must match. A two-point padded frame remains captured; unknown effects, overflow, positive height or unrecognized templates retain the conservative fallback.",
+      "Policy v47 preserves full-image and geometry differences when an unequal captured extent contains ink not covered by the exact white-edge proof. Equal shared pixels alone no longer remove exterior evidence. Legacy capture_extent_ignored observations require separate extent review; no causal or human review status is inferred.",
+      "Policy v43 unlinks the internal legacy revisionHeaders relationship only in disposable capture copies, allowing Office.js to access formerly shared workbooks. Source inputs and all cell/revision payloads are preserved during staging. capture_preparation records the observed per-lane action. The comparison observes the subsequently saved and rebuilt exclusive copies, not legacy shared-mode operation.",
+      "Policy v74 removes ca=1 hints only from ordinary cached #NAME? cells containing the closed COD/CODPREM XLL call family in disposable manual-calculation copies. Formula text, cached values and calcChain remain present; explicit full rebuild and its completion checks remain mandatory. Inspection is bounded to 1 MiB per worksheet and 16 MiB per workbook; skipped parts retain their original hints. capture_preparation records actual cleared, inspected and budget-skipped counts per lane. This preparation is not a cache-equality or causal verdict.",
+      "Policy v75 extends the closed unapplied customSheetView catalogue with boolean hiddenColumns and hiddenRows flags. Their bytes remain in the stored metadata digest; active column/row visibility and sheet views remain independent layout obligations. Invalid values, wrong nesting, unknown attributes and unsupported namespaces retain the fallback. This qualification concerns capture planning, not image equality or researcher review.",
+      "Policy v76 may rename unused plain Print_Area/Print_Titles aliases only in disposable manual-calculation copies. Builtin names and every expression remain intact. Qualification requires closed local-reference/constant defined names, numeric constant cell formulas, no executable or opaque name bindings, bounded XML inspection, and recognized static media/printer parts. Document part-title inventories remain metadata; dynamic expressions and actual alias references reject the preparation. capture_preparation records status, reason, hashes, inspection counts and each rename. This is neither a producer modification nor an automatic visual waiver; native save/full rebuild and comparison remain required.",
+      "Policy v77 can capture an embedded chart through its complete parent group when Office.js cannot resolve the chart directly. The owned native chart must have a bounded, visible, unrotated ancestry ending in a root group; the live Office.js root name, type and measured geometry must match. The image covers the whole group, not just the individual chart. Each chart retains its ancestry, process ownership and measured image frame in group_capture evidence. Only process IDs and process birth times are excluded from geometry equality; ancestry and measured geometry remain significant. Unknown ancestry, mismatched live geometry and failed images remain failures. This is a capture method, not a rendering-difference waiver or a causal classification.",
+      "Policy v78 exports native chart sheets directly through the owned workbook's chart reference without activating the sheet or changing/restoring its window, zoom, page chart size or visibility. Reported geometry describes the native ChartArea and the retained image keeps its native pixel dimensions; this method does not impose the older fixed-window viewport. Chart-area geometry, visibility, page-size metadata and exact pixel differences remain comparison evidence. Unsupported or incomplete exports remain failures. Embedded and grouped chart capture rules are independent. This is a capture method, not a rendering-difference waiver.",
+      "Policy v79 may clear the sole typed _MarkAsFinal property only in disposable manual-calculation copies of qualified plain workbooks. Package parts, content types, relationships, builtin literal print/filter names and all worksheet formula constructs must satisfy a closed dependency model; shared followers require a qualified master and a containing finite range. Passive HTTP(S) hyperlinks are distinct from external calculation links. Inspection is bounded to 2 GiB of worksheet XML and 64 MiB of metadata, with 8 MiB per metadata part. Unknown constructs leave the copy unchanged. capture_preparation records per-lane status, reason, inspection/formula counts, source/prepared hashes and the sole changed part, docProps/custom.xml. No password, signature or worksheet protection is removed. Native save/full rebuild and visual comparison remain mandatory; this preparation grants no cache-equality or visual waiver.",
+      "Policy v27 records a captured surface versus measured zero area as empty_geometry_ignored only when every retained pixel is opaque white or fully transparent. Raw image paths, measured geometries and rendering states remain retained. Missing images for positive-area surfaces remain errors; any visible pixel preserves the difference verdict.",
+      "Policy v24 extends the closed PDF-icon template to absolute inch lengths (72 points per inch) and inherited or explicitly disabled frame fills. Relative lengths, unknown fill values and unsupported effects retain conservative coverage. Native identity, geometry and padded containment checks remain mandatory.",
+      "Policy v23 may bound one embedded PDF icon through a closed VML picture template, matched local payload/preview/anchor identities, a hidden DrawingML compatibility representation and an exact complete native object inventory. Every saved/rebuilt state requires its own native geometry check and a two-point padded capture area retained through content clipping. native_drawing_bounds records qualification and rejection evidence. Other background and dependency checks remain applicable.",
+      "Gridlines are disabled consistently. Policy v10 compares only common pixels when measured capture/content origins match and content cores are contained. capture_extent_ignored records omitted right/bottom extent and retains both raw images and geometries. Changed overlapping pixels remain differences. Shifted origins, missing measurements and charts retain conservative verdicts. blank_margin_ignored records the stronger exact white-margin proof.",
+      "Row-height checks cover rows above and within the unpadded union of content envelopes, including potentially visible fill/border/conditional-formatting extents. Policy v12 excludes context rows below the union content boundary from both height dependencies and cell capture rectangles; upper and side context remain. Charts retain independent full-chart observations.",
+      "Strategy paired-inplace-rebuild-v1 compares rebuilt Original against rebuilt Default and optional rebuilt Check Performance. Each reuses its existing Excel process. Pre-rebuild captures are omitted for throughput; XML save/optimization/rebuild controls are retained. Volatility and exclusive causal attribution require follow-up.",
+      "Cell capture regions are intersected with the union of content-bearing cells and potentially visible fill/border/conditional-formatting extents in the compared rebuilt states, plus one row above and one column on either side. Opening/save XML controls retain separate provenance. Exterior regions outside that envelope are intentionally skipped, not visually confirmed identical; content_coverage records selection counts and bounds. Chart exports are independent of this policy.",
+      "Capture partition visible-geometry-v2 merges adjacent internal grid tiles without changing their union. It measures every live state and splits only for image budgets (30,000 pixels per edge, 32 million pixels total), estimating conservatively at two pixels per point plus a rounding margin. Actual exports are checked too. Zero-area ranges retain geometry and explicit non-rendering observations without images or pixel equality claims. Later states can repartition and backfill earlier retained workbooks.",
+      "CF decisions concern rule contributions within the recorded union of comparison extents. Literal cellIs exclusions require identical cell-XML fingerprints and visual context. Formula inputs remain captures; unknown or changed rules retain region captures. This is not a proof of whole-workbook visual equality.",
+      "Chart mode deterministic excludes only embedded charts with complete unchanged package, XML/cache, source-cell/style/layout/CF and live-geometry dependencies. Exclusions are not pixel comparisons. Unknown references, external or unsupported parts, ambiguous names and chart sheets retain full-chart exports. Mode conservative exports every chart. Other drawings and all worksheet geometry effects are not exhaustively discovered.",
+      "Charts with measured zero width or height retain geometry and an explicit zero-area-chart observation without a pixel verdict. A transition between visible and zero-area states is a rendering/geometry difference.",
+      "Disposable targeted copies are staged with calcMode=manual, fullCalcOnLoad=0, forceFullCalc=0 and calcOnSave=0 before Excel opens them. Cached formula values are retained until each resident workbook is explicitly rebuilt. Excel may still autonomously refresh content; observed save/rebuild transitions remain audited. Original inputs and prepared bundles are unchanged. This suppresses unintended open/save recalculation and changes the opening baseline relative to capture policy v4.",
+      "Opening/saving and the in-place SD rebuild are retained as separate XML controls. Exact content/context matches identify overlaps conservatively; absence of a match does not establish exclusive causality.",
+      "Worksheet cells are streamed into temporary fixed-size fingerprints without worksheet-byte or cell-count limits. Exterior empty-cell changes are counted before candidate allocation. Layout metadata and retained change evidence still require memory.",
+      "When content coverage marks background_tail_sampling, supported solid-fill and inherited border bands with known sheet-wide gridline settings are represented through their finite transitions and tail samples. Explicit cells and finite paint/geometry transitions remain within the envelope. When solid_empty_row_tail_excluded is true, wholly cell-free rows beyond the finite content/dependency extent may omit font and auto-height hints only on default-visible worksheets and only if their non-font format matches a known full-width solid column background. Under zeroHeight, stored non-hidden row headers remain visible exceptions and extend the relevant frontier even without cells or styles. Fixed heights, hidden/outline state, unfamiliar attributes and every stored child remain ineligible. Unsupported worksheet or object features retain the existing fallback. Known row-format attributes use the schema default style index zero when s is omitted. Pixels beyond that envelope are not captured; this is not exhaustive whole-grid pixel coverage.",
+      "Bounded background sampling may include recognized list-validation extensions with direct in-workbook A1 sources and application areas outside every recorded active cell. Capture preserves those selections. Validation metadata remains in XML layout comparisons and full rebuilds.",
+      "Standard list validations with a literal #REF! source (optionally preceded by =) may also qualify for bounded background sampling, only when every recorded active cell lies outside their application areas. This does not qualify named, external or expression sources, active dropdowns, input prompts or unknown metadata. Capture application areas and XML/rebuild obligations remain independently recorded; this is a planning proof, not pixel equality.",
+      "When content coverage marks inactive_stored_views, recognized customSheetViews metadata describes stored alternate views. It is excluded from active-view layout selection. Raw XML audit and rebuild blockers are retained. Active sheetView changes and unknown stored-view markup remain capture reasons. The current render does not validate applying alternate views.",
+      "When content coverage marks bounded_active_filter, a finite literal-list AutoFilter contributes its complete application area to the capture envelope. Criteria changes remain layout capture reasons. Hidden-row changes and downstream positions remain subject to native height checks. Unknown filter types, extensions and full-height filter ranges retain the background fallback.",
+      "Observation group: 2 requested worksheets are shown together; captures are restricted to this declared set. This is not the stored default view."
+    ],
+    "original_recalc_drift": null,
+    "state_decisions": {
+      "CP": {
+        "status": "disabled"
+      },
+      "CPR": {
+        "status": "disabled"
+      },
+      "O": {
+        "method": "open-save",
+        "status": "observed"
+      },
+      "OR": {
+        "method": "inplace-rebuild",
+        "status": "observed"
+      },
+      "SD": {
+        "method": "open-save",
+        "status": "observed"
+      },
+      "SDR": {
+        "method": "inplace-rebuild",
+        "status": "observed"
+      }
+    },
+    "status": "completed_with_limitations",
+    "xml_audits": [
+      {
+        "change_count": 450,
+        "label": "original opening/saving control",
+        "timings_ms": {
+          "read_snapshots": 5,
+          "stream_changes": 7,
+          "total": 19
+        }
+      },
+      {
+        "change_count": 1,
+        "label": "default input versus original input",
+        "timings_ms": {
+          "read_snapshots": 1,
+          "stream_changes": 9,
+          "total": 17
+        }
+      },
+      {
+        "change_count": 450,
+        "label": "default opening/saving control",
+        "timings_ms": {
+          "read_snapshots": 3,
+          "stream_changes": 9,
+          "total": 19
+        }
+      },
+      {
+        "change_count": 0,
+        "label": "O in-place rebuild and save",
+        "timings_ms": {
+          "read_snapshots": 3,
+          "stream_changes": 8,
+          "total": 17
+        }
+      },
+      {
+        "change_count": 0,
+        "label": "SD in-place rebuild and save",
+        "timings_ms": {
+          "read_snapshots": 4,
+          "stream_changes": 8,
+          "total": 16
+        }
+      }
+    ]
+  },
+  "error": null,
+  "publication_errors": [],
+  "current_operation": null,
+  "last_successful_operation": {
+    "deadline_at": 1797238615001,
+    "finished_at": 1797238435357,
+    "id": "754411c6-b6d8-4d12-8d33-5d23453c6588",
+    "job_count": null,
+    "jobs": null,
+    "kind": "close",
+    "lane": "OR",
+    "range": null,
+    "sheet": null,
+    "started_at": 1797238435001,
+    "state": "completed"
+  },
+  "operation_timings": [
+    {
+      "lane": null,
+      "sheet": null,
+      "operation": "open_batch",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 6841,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "O",
+      "sheet": null,
+      "operation": "worksheet_inventory",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 3905,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "SD",
+      "sheet": null,
+      "operation": "worksheet_inventory",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 30,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "O",
+      "sheet": null,
+      "operation": "save",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 188,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "SD",
+      "sheet": null,
+      "operation": "save",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 77,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "O",
+      "sheet": null,
+      "operation": "move_lane",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 16,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "OR",
+      "sheet": null,
+      "operation": "recalculate",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 113,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "SD",
+      "sheet": null,
+      "operation": "move_lane",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 13,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "SDR",
+      "sheet": null,
+      "operation": "recalculate",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 108,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "OR",
+      "sheet": null,
+      "operation": "charts",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 50,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "SDR",
+      "sheet": null,
+      "operation": "charts",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 44,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "OR",
+      "sheet": "BS_curves",
+      "operation": "heights",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 29,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "SDR",
+      "sheet": "BS_curves",
+      "operation": "heights",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 33,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "OR",
+      "sheet": "Baseline",
+      "operation": "heights",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 39,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "SDR",
+      "sheet": "Baseline",
+      "operation": "heights",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 26,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "OR",
+      "sheet": "CDS_curves",
+      "operation": "heights",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 22,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "SDR",
+      "sheet": "CDS_curves",
+      "operation": "heights",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 27,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "OR",
+      "sheet": "CDS_curves",
+      "operation": "measure_batch",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 29,
+      "geometry_ms": 19.399999976158146,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "SDR",
+      "sheet": "CDS_curves",
+      "operation": "measure_batch",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 26,
+      "geometry_ms": 17.799999952316284,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "OR",
+      "sheet": "BS_curves",
+      "operation": "measure_batch",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 26,
+      "geometry_ms": 17.600000023841858,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "SDR",
+      "sheet": "BS_curves",
+      "operation": "measure_batch",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 23,
+      "geometry_ms": 15.800000011920927,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "OR",
+      "sheet": "BS_curves",
+      "operation": "capture_many",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 166,
+      "geometry_ms": 101.19999998807909,
+      "render_ms": 32.80000001192093,
+      "upload_ms": 7.899999976158142
+    },
+    {
+      "lane": "SDR",
+      "sheet": "BS_curves",
+      "operation": "capture_many",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 268,
+      "geometry_ms": 99.19999998807909,
+      "render_ms": 34.19999998807907,
+      "upload_ms": 7.299999952316284
+    },
+    {
+      "lane": "OR",
+      "sheet": "CDS_curves",
+      "operation": "capture_many",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 162,
+      "geometry_ms": 92.80000001192091,
+      "render_ms": 47.89999997615814,
+      "upload_ms": 5.100000023841858
+    },
+    {
+      "lane": "SDR",
+      "sheet": "CDS_curves",
+      "operation": "capture_many",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 158,
+      "geometry_ms": 91.4000000357628,
+      "render_ms": 48.20000004768371,
+      "upload_ms": 4.699999988079071
+    },
+    {
+      "lane": "SDR",
+      "sheet": null,
+      "operation": "close",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 333,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    },
+    {
+      "lane": "OR",
+      "sheet": null,
+      "operation": "close",
+      "calls": 1,
+      "failed": 0,
+      "elapsed_ms": 356,
+      "geometry_ms": 0.0,
+      "render_ms": 0.0,
+      "upload_ms": 0.0
+    }
+  ]
+}

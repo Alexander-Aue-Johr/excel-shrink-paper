@@ -1,0 +1,28 @@
+{
+  "status": "candidate_asset_diff_exact",
+  "baseline_sha256": "287d1210c21c23e1f4ff0af1de12c1bdc5d14662c5ef083baaba598d96fa0525",
+  "build_sha256": "b7df6c5a4342895f5727b16d7704215b7feb0ffaa97cd1f88e1106f134ca541c",
+  "changed": [
+    "deltasieve.exe",
+    "office-capture/resident.ps1",
+    "office-capture/TargetedPerformanceCache.psm1",
+    "office-capture/UnusedPrintAliases.cs",
+    "office-capture/resident/Opening.ps1"
+  ],
+  "added": [
+    "office-capture/DuplicateSheetIdCopies.cs",
+    "office-capture/tests/duplicate-sheet-id-copies.tests.ps1",
+    "office-capture/tests/targeted-chart-warning-monitor.tests.ps1",
+    "office-capture/tests/targeted-invalid-png.tests.ps1",
+    "office-capture/tests/unused-print-aliases.tests.ps1",
+    "office-capture/tests/xll-recalculation-hints.tests.ps1"
+  ],
+  "removed": [],
+  "baseline_tests_carried_through": [
+    "office-capture/tests/targeted-chart-warning-monitor.tests.ps1",
+    "office-capture/tests/targeted-invalid-png.tests.ps1",
+    "office-capture/tests/unused-print-aliases.tests.ps1",
+    "office-capture/tests/xll-recalculation-hints.tests.ps1"
+  ],
+  "scope": "Four unchanged baseline source tests additionally packaged. UnusedPrintAliases changes only private to internal and line endings; its method body is unchanged. No registration-owner or local-alias-expansion WIP included."
+}

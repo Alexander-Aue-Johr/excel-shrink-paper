@@ -1,0 +1,78 @@
+{
+  "status": "private_row_break_report_release_built_pending_native_qualification",
+  "at": 1797506363.7048678,
+  "source_seal_sha256": "34fea687a406922853081fa464b3b64358178788fca6438c4a6fa8ef5037ad3e",
+  "source_sha256": "f862267780d786f2f33e91c1e9c71885185c3ad69465984015b26f8cad850328",
+  "binary": "G:\\deltasieve-work\\post-icde2027\\row-break-protocol-build-20261217-5006\\target\\release\\deltasieve.exe",
+  "binary_sha256": "30b035aa16c60201aa1e35cf0d5d2353847b08a0fcb39b71a77549e63c5fab9d",
+  "test_receipt": {
+    "command": [
+      "C:/Users/Johr/.cargo/bin/cargo.exe",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "G:\\deltasieve-work\\post-icde2027\\row-break-protocol-source-20261217-5005\\source\\Cargo.toml",
+      "-p",
+      "excel-shrink-cli",
+      "--lib",
+      "--jobs",
+      "2",
+      "regression::targeted_comparison"
+    ],
+    "started": 1797505995.3323467,
+    "finished": 1797506102.4005716,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 3191205888,
+      "peak_process_committed_bytes": 3102109696,
+      "cpu_user_seconds": 137.859375,
+      "cpu_kernel_seconds": 27.0625,
+      "active_processes": 0
+    },
+    "exact_owned_vctip_cleanup": [
+      {
+        "pid": 28500,
+        "birth": 1797505995.799855,
+        "name": "vctip.exe",
+        "executable": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\vctip.exe"
+      }
+    ]
+  },
+  "receipt": {
+    "command": [
+      "C:/Users/Johr/.cargo/bin/cargo.exe",
+      "build",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "G:\\deltasieve-work\\post-icde2027\\row-break-protocol-source-20261217-5005\\source\\Cargo.toml",
+      "-p",
+      "excel-shrink-cli",
+      "--bin",
+      "deltasieve",
+      "--release",
+      "--jobs",
+      "2"
+    ],
+    "started": 1797506102.4876323,
+    "finished": 1797506363.6201086,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 2661269504,
+      "peak_process_committed_bytes": 2568810496,
+      "cpu_user_seconds": 472.8125,
+      "cpu_kernel_seconds": 38.125,
+      "active_processes": 0
+    },
+    "exact_owned_vctip_cleanup": [
+      {
+        "pid": 34736,
+        "birth": 1797506102.8589249,
+        "name": "vctip.exe",
+        "executable": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\vctip.exe"
+      }
+    ]
+  },
+  "scope": "Distinct binary/source and targeted regression checks only. Native report transport and raw-pair repeat remain required; no corpus admission."
+}

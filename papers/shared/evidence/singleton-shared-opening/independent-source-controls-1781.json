@@ -1,0 +1,144 @@
+{
+  "status": "independent_singleton_source_controls_passed_not_admitted",
+  "expression_positive": 7,
+  "expression_negative": 16,
+  "structure_positive": 2,
+  "structure_rejected": [
+    "different-owner",
+    "missing-follower",
+    "malformed-range",
+    "unknown-attribute",
+    "negative-index",
+    "huge-index",
+    "duplicate-cell",
+    "duplicate-formula",
+    "wrong-row",
+    "follower",
+    "external"
+  ],
+  "actual": [
+    {
+      "side": "original",
+      "audit": {
+        "source_sha256": "16c8d3806fed776b677912e3e40f047509382b9ddf7fe14fa7fcf5ca0f8d5b51",
+        "inspected_parts": 50,
+        "inspected_bytes": 222395,
+        "boolean_suppression_flags": 0,
+        "counts": {
+          "constant_formulas": 0,
+          "independent_local_formulas": 6,
+          "independent_conditional_formulas": 0,
+          "independent_chart_references": 0,
+          "independent_shared_formulas": 1
+        },
+        "expressions": [
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "55446+1",
+            "category": "independent_local_formulas"
+          },
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "5567-1",
+            "category": "independent_local_formulas"
+          },
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "242918+1",
+            "category": "independent_local_formulas"
+          },
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "38039-1",
+            "category": "independent_local_formulas"
+          },
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "118933+1",
+            "category": "independent_local_formulas"
+          },
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "1-1",
+            "category": "independent_local_formulas"
+          },
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "+B166-SUM(B150:B165)",
+            "category": "independent_shared_formulas"
+          }
+        ],
+        "scope": "literal formulas plus independently closed singleton shared groups; other local/shared/chart forms remain unqualified"
+      }
+    },
+    {
+      "side": "candidate",
+      "audit": {
+        "source_sha256": "d06001130dc1818760cb58c2da389ffa8e360add0b41e5944f0912abba3c20ea",
+        "inspected_parts": 50,
+        "inspected_bytes": 198115,
+        "boolean_suppression_flags": 0,
+        "counts": {
+          "constant_formulas": 0,
+          "independent_local_formulas": 6,
+          "independent_conditional_formulas": 0,
+          "independent_chart_references": 0,
+          "independent_shared_formulas": 1
+        },
+        "expressions": [
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "55446+1",
+            "category": "independent_local_formulas"
+          },
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "5567-1",
+            "category": "independent_local_formulas"
+          },
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "242918+1",
+            "category": "independent_local_formulas"
+          },
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "38039-1",
+            "category": "independent_local_formulas"
+          },
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "118933+1",
+            "category": "independent_local_formulas"
+          },
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "1-1",
+            "category": "independent_local_formulas"
+          },
+          {
+            "part": "xl/worksheets/sheet6.xml",
+            "kind": "f",
+            "expression": "+B166-SUM(B150:B165)",
+            "category": "independent_shared_formulas"
+          }
+        ],
+        "scope": "literal formulas plus independently closed singleton shared groups; other local/shared/chart forms remain unqualified"
+      }
+    }
+  ],
+  "scope": "Independent dependency proof only; no native verdict or runtime admission."
+}

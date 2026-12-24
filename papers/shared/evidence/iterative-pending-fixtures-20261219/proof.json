@@ -1,0 +1,1459 @@
+{
+  "status": "private_fixture_observations_closed_pending_independent_audit",
+  "runtime_proof_sha256": "6a1e2498eaccd7d0db5d177841f44e71a3d3214f0bb7cc7f0b0dd3e53a9d8cdf",
+  "controller_sha256": "38994f4d78d910567f1b407b51d2bd3124d135d7b065c493dfaa32953ed146ce",
+  "results": [
+    {
+      "case": {
+        "id": "acyclic-stale-cache",
+        "source": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\acyclic-stale-cache\\source.xlsx",
+        "input": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\acyclic-stale-cache\\input.xlsx",
+        "source_sha256": "5bed636a8efc455bb65ffa51c1222a5624ac9cd819b98c5cd5f2709ff5d5f154",
+        "seed": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\acyclic-stale-cache\\seed.xlsx",
+        "seed_sha256": "eb3b150a30638eb43641c0ea0a6f4924de79576e43aab96e8930f2d64eac04ab"
+      },
+      "settings": [
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4105,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        }
+      ],
+      "before_values": [
+        {
+          "address": "A1",
+          "formula": "=1+1",
+          "value_type": "System.Double",
+          "value": 999
+        },
+        {
+          "address": "B1",
+          "formula": "=A1*2",
+          "value_type": "System.Double",
+          "value": 999
+        }
+      ],
+      "after_values": [
+        {
+          "address": "A1",
+          "formula": "=1+1",
+          "value_type": "System.Double",
+          "value": 2
+        },
+        {
+          "address": "B1",
+          "formula": "=A1*2",
+          "value_type": "System.Double",
+          "value": 4
+        }
+      ],
+      "rebuild": {
+        "observation": {
+          "completed": true,
+          "dispatch_ms": 0,
+          "observation_budget_ms": 15000,
+          "final_state": 0,
+          "observations": [
+            {
+              "elapsed_ms": 1,
+              "state": 0
+            }
+          ],
+          "settings": {
+            "calculation_mode": -4105,
+            "iteration": true,
+            "max_iterations": 100,
+            "max_change": 0.001
+          }
+        },
+        "mode_before": -4135,
+        "mode_during": -4105,
+        "mode_after": -4135,
+        "restored_state": 0
+      },
+      "excel_owner": {
+        "event_type": "process_started",
+        "pid": 27544,
+        "started_utc": "2026-12-19T00:58:22.5811691Z",
+        "desktop": "es-capture-c7b822d728544ba9a04cc9619dcaf2d8"
+      },
+      "excel_exit_confirmed": true,
+      "elapsed_seconds": 1.4631588459014893,
+      "request_sha256": "fb4d33879b4fa681a2fd2ff220445b032a57c020845af0fd49b09fde72d9b1a2",
+      "reply_sha256": "fec18c71b418aea532badc2c3e3f960e4faee20cc2e9b0d604a509a59c3964f8"
+    },
+    {
+      "case": {
+        "id": "self-fixed-point",
+        "source": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\self-fixed-point\\source.xlsx",
+        "input": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\self-fixed-point\\input.xlsx",
+        "source_sha256": "d158cd196020af2c4f8279e48b16ef6c9074e2665eec6e897f6dadf445cdfcca",
+        "seed": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\self-fixed-point\\seed.xlsx",
+        "seed_sha256": "eb3b150a30638eb43641c0ea0a6f4924de79576e43aab96e8930f2d64eac04ab"
+      },
+      "settings": [
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4105,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        }
+      ],
+      "before_values": [
+        {
+          "address": "A1",
+          "formula": "=A1",
+          "value_type": "System.Double",
+          "value": 5
+        },
+        {
+          "address": "B1",
+          "formula": "",
+          "value_type": "null",
+          "value": null
+        }
+      ],
+      "after_values": [
+        {
+          "address": "A1",
+          "formula": "=A1",
+          "value_type": "System.Double",
+          "value": 5
+        },
+        {
+          "address": "B1",
+          "formula": "",
+          "value_type": "null",
+          "value": null
+        }
+      ],
+      "rebuild": {
+        "observation": {
+          "completed": false,
+          "dispatch_ms": 3,
+          "observation_budget_ms": 15000,
+          "final_state": 2,
+          "observations": [
+            {
+              "elapsed_ms": 8,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 258,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 511,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 762,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1014,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1266,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1519,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1770,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2021,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2272,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2524,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2775,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3026,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3277,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3529,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3781,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4033,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4285,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4537,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4788,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5039,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5291,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5543,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5795,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6046,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6297,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6550,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6801,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7054,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7306,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7557,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7808,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8061,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8313,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8565,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8817,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9068,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9319,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9571,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9822,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10074,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10326,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10577,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10829,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11082,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11333,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11585,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11836,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12088,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12341,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12592,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12845,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13097,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13350,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13602,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13854,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14106,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14358,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14611,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14864,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 15116,
+              "state": 2
+            }
+          ],
+          "settings": {
+            "calculation_mode": -4105,
+            "iteration": true,
+            "max_iterations": 100,
+            "max_change": 0.001
+          }
+        },
+        "mode_before": -4135,
+        "mode_during": -4105,
+        "mode_after": -4135,
+        "restored_state": 2
+      },
+      "excel_owner": {
+        "event_type": "process_started",
+        "pid": 23036,
+        "started_utc": "2026-12-19T00:58:24.0516565Z",
+        "desktop": "es-capture-ac0b0604fb5744919b764630de61c9bb"
+      },
+      "excel_exit_confirmed": true,
+      "elapsed_seconds": 16.517980575561523,
+      "request_sha256": "04b621df40125bc0aebfd2232ba155b3a10102b4a0424b02b2cbc88b7863c690",
+      "reply_sha256": "1b4050b85beacd3affa56b0f6c1bcdcf79ac10e250ba51cc5d42f4e42b0abe21"
+    },
+    {
+      "case": {
+        "id": "self-convergent",
+        "source": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\self-convergent\\source.xlsx",
+        "input": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\self-convergent\\input.xlsx",
+        "source_sha256": "a8878473f9d303ba5c0dddd89c9eaee90f57efdb67d5aeb94447c042e0d5d9d9",
+        "seed": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\self-convergent\\seed.xlsx",
+        "seed_sha256": "eb3b150a30638eb43641c0ea0a6f4924de79576e43aab96e8930f2d64eac04ab"
+      },
+      "settings": [
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4105,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        }
+      ],
+      "before_values": [
+        {
+          "address": "A1",
+          "formula": "=(A1+2)/2",
+          "value_type": "System.Double",
+          "value": 0
+        },
+        {
+          "address": "B1",
+          "formula": "",
+          "value_type": "null",
+          "value": null
+        }
+      ],
+      "after_values": [
+        {
+          "address": "A1",
+          "formula": "=(A1+2)/2",
+          "value_type": "System.Double",
+          "value": 1.99951171875
+        },
+        {
+          "address": "B1",
+          "formula": "",
+          "value_type": "null",
+          "value": null
+        }
+      ],
+      "rebuild": {
+        "observation": {
+          "completed": false,
+          "dispatch_ms": 4,
+          "observation_budget_ms": 15000,
+          "final_state": 2,
+          "observations": [
+            {
+              "elapsed_ms": 5,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 257,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 510,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 762,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1014,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1265,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1517,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1769,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2021,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2273,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2524,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2777,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3028,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3280,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3532,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3784,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4036,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4289,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4541,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4792,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5044,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5295,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5548,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5800,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6052,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6303,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6555,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6808,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7060,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7311,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7563,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7814,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8065,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8317,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8568,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8819,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9071,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9324,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9576,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9828,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10080,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10333,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10585,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10837,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11088,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11341,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11592,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11845,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12097,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12349,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12601,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12852,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13104,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13355,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13607,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13859,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14111,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14363,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14614,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14866,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 15118,
+              "state": 2
+            }
+          ],
+          "settings": {
+            "calculation_mode": -4105,
+            "iteration": true,
+            "max_iterations": 100,
+            "max_change": 0.001
+          }
+        },
+        "mode_before": -4135,
+        "mode_during": -4105,
+        "mode_after": -4135,
+        "restored_state": 2
+      },
+      "excel_owner": {
+        "event_type": "process_started",
+        "pid": 20828,
+        "started_utc": "2026-12-19T00:58:40.5866819Z",
+        "desktop": "es-capture-dca972e3735b4796953a3410c3af803d"
+      },
+      "excel_exit_confirmed": true,
+      "elapsed_seconds": 16.556748390197754,
+      "request_sha256": "b8bb9542a5bf21578d5a6148f8089755b014c043ae0db2a7e3115e7a0ec07ff8",
+      "reply_sha256": "4474c84766a0aa9250ffbe966ed27756db110dc765608be06f0fd9401cb99a89"
+    },
+    {
+      "case": {
+        "id": "self-divergent",
+        "source": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\self-divergent\\source.xlsx",
+        "input": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\self-divergent\\input.xlsx",
+        "source_sha256": "b9f9ca9e348ab6bee34a86fe3b30f155da4f5743ecbe9ac796ee20a8b5402f83",
+        "seed": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\self-divergent\\seed.xlsx",
+        "seed_sha256": "eb3b150a30638eb43641c0ea0a6f4924de79576e43aab96e8930f2d64eac04ab"
+      },
+      "settings": [
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4105,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        }
+      ],
+      "before_values": [
+        {
+          "address": "A1",
+          "formula": "=A1+1",
+          "value_type": "System.Double",
+          "value": 0
+        },
+        {
+          "address": "B1",
+          "formula": "",
+          "value_type": "null",
+          "value": null
+        }
+      ],
+      "after_values": [
+        {
+          "address": "A1",
+          "formula": "=A1+1",
+          "value_type": "System.Double",
+          "value": 200
+        },
+        {
+          "address": "B1",
+          "formula": "",
+          "value_type": "null",
+          "value": null
+        }
+      ],
+      "rebuild": {
+        "observation": {
+          "completed": false,
+          "dispatch_ms": 4,
+          "observation_budget_ms": 15000,
+          "final_state": 2,
+          "observations": [
+            {
+              "elapsed_ms": 5,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 258,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 509,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 761,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1012,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1265,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1518,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1770,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2023,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2275,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2527,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2780,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3031,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3283,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3535,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3788,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4040,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4293,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4547,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4799,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5051,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5303,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5555,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5806,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6057,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6310,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6562,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6814,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7066,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7317,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7568,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7819,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8070,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8323,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8574,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8826,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9077,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9329,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9581,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9833,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10085,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10337,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10589,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10840,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11091,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11342,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11593,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11844,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12096,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12347,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12599,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12852,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13103,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13354,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13606,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13858,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14110,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14361,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14613,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14864,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 15116,
+              "state": 2
+            }
+          ],
+          "settings": {
+            "calculation_mode": -4105,
+            "iteration": true,
+            "max_iterations": 100,
+            "max_change": 0.001
+          }
+        },
+        "mode_before": -4135,
+        "mode_during": -4105,
+        "mode_after": -4135,
+        "restored_state": 2
+      },
+      "excel_owner": {
+        "event_type": "process_started",
+        "pid": 24524,
+        "started_utc": "2026-12-19T00:58:57.1657901Z",
+        "desktop": "es-capture-40fce54dd70045cd82567c435df568d0"
+      },
+      "excel_exit_confirmed": true,
+      "elapsed_seconds": 16.55754590034485,
+      "request_sha256": "5f107590f3839a145bd4d47add9c317d3e8003a535ce2273ad30aaa510dd5262",
+      "reply_sha256": "a4e8316be78b6d84058a69c22fa5c455c8060e7467efb4b414ba5eb9793b9cc6"
+    },
+    {
+      "case": {
+        "id": "reversible-pair",
+        "source": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\reversible-pair\\source.xlsx",
+        "input": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\reversible-pair\\input.xlsx",
+        "source_sha256": "c77a01acfce4ede1c2cdef9a57e640b9ba7d709c4dd61576505d1ff0f21fbb6c",
+        "seed": "G:\\deltasieve-work\\post-icde2027\\iteration-fixture-native-controls-20261219-5427\\reversible-pair\\seed.xlsx",
+        "seed_sha256": "eb3b150a30638eb43641c0ea0a6f4924de79576e43aab96e8930f2d64eac04ab"
+      },
+      "settings": [
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4135,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        },
+        {
+          "calculation_mode": -4105,
+          "iteration": true,
+          "max_iterations": 100,
+          "max_change": 0.001
+        }
+      ],
+      "before_values": [
+        {
+          "address": "A1",
+          "formula": "=B1*2",
+          "value_type": "System.Double",
+          "value": 123
+        },
+        {
+          "address": "B1",
+          "formula": "=A1/2",
+          "value_type": "System.Double",
+          "value": 456
+        }
+      ],
+      "after_values": [
+        {
+          "address": "A1",
+          "formula": "=B1*2",
+          "value_type": "System.Double",
+          "value": 912
+        },
+        {
+          "address": "B1",
+          "formula": "=A1/2",
+          "value_type": "System.Double",
+          "value": 456
+        }
+      ],
+      "rebuild": {
+        "observation": {
+          "completed": false,
+          "dispatch_ms": 2,
+          "observation_budget_ms": 15000,
+          "final_state": 2,
+          "observations": [
+            {
+              "elapsed_ms": 3,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 255,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 506,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 757,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1008,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1259,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1512,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 1763,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2016,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2269,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2523,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 2776,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3029,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3281,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3534,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 3786,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4038,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4290,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4542,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 4794,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5046,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5298,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5549,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 5802,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6054,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6305,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6557,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 6808,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7061,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7312,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7563,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 7814,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8065,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8317,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8569,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 8821,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9073,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9324,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9575,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 9828,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10080,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10332,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10584,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 10836,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11088,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11341,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11592,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 11844,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12096,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12348,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12599,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 12851,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13104,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13355,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13607,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 13859,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14111,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14362,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14613,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 14865,
+              "state": 2
+            },
+            {
+              "elapsed_ms": 15117,
+              "state": 2
+            }
+          ],
+          "settings": {
+            "calculation_mode": -4105,
+            "iteration": true,
+            "max_iterations": 100,
+            "max_change": 0.001
+          }
+        },
+        "mode_before": -4135,
+        "mode_during": -4105,
+        "mode_after": -4135,
+        "restored_state": 2
+      },
+      "excel_owner": {
+        "event_type": "process_started",
+        "pid": 22556,
+        "started_utc": "2026-12-19T00:59:13.7899336Z",
+        "desktop": "es-capture-f245ad64fca34533a1d355b2b0f3d6e7"
+      },
+      "excel_exit_confirmed": true,
+      "elapsed_seconds": 16.68602442741394,
+      "request_sha256": "0f65a90e7f132678e182defefd1a911db8c9172c2de9107da7645bd327f03a91",
+      "reply_sha256": "0762709db3767d8f841d89ee6491fcbce33fb84d6595a3efbba79da7943081ca"
+    }
+  ],
+  "coverage_credit": false,
+  "scope": "Synthetic controls only; source iteration true/100/0.001 and temporary automatic mode with restoration. No raw-corpus completion claim."
+}

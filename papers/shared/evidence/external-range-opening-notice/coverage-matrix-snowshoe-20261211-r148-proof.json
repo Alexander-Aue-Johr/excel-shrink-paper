@@ -1,0 +1,47 @@
+{
+  "at": 1796989500.8889198,
+  "status": "current_native_observations_reconciled",
+  "output": "I:\\deltasieve-work\\post-icde2027\\coverage-ledgers\\coverage-matrix-snowshoe-20261211-r148.jsonl.gz",
+  "output_sha256": "02959cfbc7ff134a6961c27dc9995389864d6fed162375482c16e3b10c0b40f3",
+  "input": "I:\\deltasieve-work\\post-icde2027\\coverage-ledgers\\coverage-matrix-snowshoe-20261211-r147.jsonl.gz",
+  "input_sha256": "b557441305d96a6eec74bebffe9515b5b513e07d68787e5535c695bf4c5e760a",
+  "counts_before": {
+    "native_current_workflow_completed_no_differences": 20084,
+    "identity_verified_native_original_rebuilt_duplicate_omitted": 12966,
+    "producer_payload_reused_native_no_differences": 5635,
+    "native_attempt_requires_investigation": 158,
+    "native_opening_requires_investigation": 189,
+    "native_current_workflow_completed_with_findings": 793,
+    "producer_payload_reused_native_with_findings": 281,
+    "no_supported_producer_output": 494
+  },
+  "counts_after": {
+    "native_current_workflow_completed_no_differences": 20085,
+    "identity_verified_native_original_rebuilt_duplicate_omitted": 12966,
+    "producer_payload_reused_native_no_differences": 5635,
+    "native_opening_requires_investigation": 189,
+    "native_current_workflow_completed_with_findings": 793,
+    "native_attempt_requires_investigation": 157,
+    "producer_payload_reused_native_with_findings": 281,
+    "no_supported_producer_output": 494
+  },
+  "updated": [
+    {
+      "corpus": "destatis",
+      "name": "31122003_Auszug_GV.xlsx",
+      "before": "native_attempt_requires_investigation",
+      "after": "native_current_workflow_completed_no_differences"
+    }
+  ],
+  "paired_records": 1,
+  "identity_only_records": 0,
+  "failed_attempts": 0,
+  "declaration_records": 0,
+  "native_ledgers": {
+    "qualified-destatis-notice-20261211-309.jsonl.gz": "fe9399f95aab82fb422cbd5ccf1229387cd90f289f51466fb12ba4f304f8caaf"
+  },
+  "source_merge_job_receipt_sha256": "7049cff0ea3f85b56a7c54cbbdd64756089e1c4499dbc50a9373bdf703a4ee0a",
+  "runtime_admission_sha256": "4f8112ab19c1e2ec64336b8340d240f6ef92436910423b5fc235323767772cb0",
+  "builder_sha256": "466c0728f42625ffe9201c83bd71c139ec6909643f25d3640401a050bcb8e084",
+  "scope": "All40600 cohort identities retained; exactly one complete raw-input/current-producer Destatis comparison added. Every other row and prior attempt history preserved;346 cases remain pending. No new renderer run, pixel waiver, researcher review or public change."
+}

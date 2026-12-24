@@ -1,0 +1,41 @@
+{
+  "status": "private_pre_read_and_catalogue_controls_passed",
+  "controls": [
+    {
+      "name": "oversize-before-entry-read",
+      "rejected": true,
+      "entry_reads": 0
+    },
+    {
+      "name": "doctype",
+      "rejected": true,
+      "parser_entered": false
+    },
+    {
+      "name": "entity",
+      "rejected": true,
+      "parser_entered": false
+    },
+    {
+      "name": "nul-encoding",
+      "rejected": true,
+      "parser_entered": false
+    },
+    {
+      "name": "invalid-utf8",
+      "rejected": true,
+      "parser_entered": false
+    },
+    {
+      "name": "external-looking-known-name",
+      "expression": "'[1]Sheet1'!A1",
+      "rejected": true
+    },
+    {
+      "name": "external-looking-known-name",
+      "expression": "'Sheet[1]'!A1",
+      "rejected": true
+    }
+  ],
+  "coverage_credit": false
+}

@@ -1,0 +1,10 @@
+--- runtime166/UnusedPrintAliases.cs
++++ runtime167/UnusedPrintAliases.cs
+@@ -498,6 +498,7 @@
+                 case "ROUND": minimum = maximum = 2; break;
+                 case "IF": minimum = 2; maximum = 3; break;
+                 case "LEFT": minimum = 1; maximum = 2; break;
++                case "MID": minimum = maximum = 3; break;
+                 case "ISERROR": minimum = maximum = 1; break;
+                 default: return false;
+             }

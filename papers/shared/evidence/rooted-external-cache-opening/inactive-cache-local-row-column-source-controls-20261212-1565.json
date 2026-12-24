@@ -1,0 +1,93 @@
+{
+  "at": 1797095338.911032,
+  "status": "bounded_local_row_column_name_reference_controls_passed",
+  "results": [
+    {
+      "expression": "A!$1:$5",
+      "scope": 0,
+      "accepted": true
+    },
+    {
+      "expression": "A!$A:$B",
+      "scope": 0,
+      "accepted": true
+    },
+    {
+      "expression": "'A'!$A:$B,'A'!$1:$6",
+      "scope": 0,
+      "accepted": true
+    },
+    {
+      "expression": "A!A1:B2",
+      "scope": 0,
+      "accepted": true
+    },
+    {
+      "expression": "#REF!",
+      "scope": 0,
+      "accepted": true
+    },
+    {
+      "expression": "A!$0:$5",
+      "scope": 0,
+      "accepted": false
+    },
+    {
+      "expression": "A!$1:$1048577",
+      "scope": 0,
+      "accepted": false
+    },
+    {
+      "expression": "A!$XFE:$XFE",
+      "scope": 0,
+      "accepted": false
+    },
+    {
+      "expression": "A!$1:$5+Print_Area",
+      "scope": 0,
+      "accepted": false
+    },
+    {
+      "expression": "B!$1:$5",
+      "scope": 0,
+      "accepted": false
+    },
+    {
+      "expression": "'A'!$A:$B,'B'!$1:$5",
+      "scope": 0,
+      "accepted": false
+    },
+    {
+      "expression": "A!$5:$1",
+      "scope": 0,
+      "accepted": false
+    },
+    {
+      "expression": "A!$B:$A",
+      "scope": 0,
+      "accepted": false
+    },
+    {
+      "expression": "A!$1:$5,",
+      "scope": 0,
+      "accepted": false
+    },
+    {
+      "expression": "A!$1",
+      "scope": 0,
+      "accepted": false
+    },
+    {
+      "expression": "A!$A",
+      "scope": 0,
+      "accepted": false
+    },
+    {
+      "expression": "A!$1:$5,INDIRECT(\"Print_Area\")",
+      "scope": 0,
+      "accepted": false
+    }
+  ],
+  "inspector_sha256": "9d4238a81fe2d7a8546546232ff98e1d1c41bb0266f8f15efe6aeedda4515a6c",
+  "scope": "Independent source-auditor grammar extension only. C# already accepted these bounded whole-row/column reference forms. No native admission or coverage credit."
+}

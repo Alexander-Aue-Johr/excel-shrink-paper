@@ -1,0 +1,22 @@
+{
+  "at": 1796596511.2305837,
+  "controls": [
+    {
+      "result": "original_opening_repair_required",
+      "proof": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\enron9632-original-only-native-control-3839-20261206.json",
+      "proof_sha256": "64065f4624d1cbbc1ec317f0511b63c5d81eb6ba39526fa1cb235fd26dbdd1a3",
+      "owned_job_empty": true,
+      "candidate_lane_opened": false
+    },
+    {
+      "result": "original_recalculation_timeout",
+      "proof": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\enron70efd-original-only-native-control-3841-20261206.json",
+      "proof_sha256": "abb8dce2b362b3c6afd74691d2d628f26007af9378ca6b02c92fb74b510f613a",
+      "owned_job_empty": true,
+      "candidate_lane_opened": false
+    }
+  ],
+  "interpretation": "Both failure modes reproduce in a byte-identical Original-only dispatch without opening any SheetShrink output. This establishes existing Original-side failure, not the exact XML/UDF cause and not absence of additional cleanup changes. No successful rebuild or visual validation credit.",
+  "sdk_limit": "The9632 Original SDK audit also reports the64-Mi-character part limit on sheet6. Its schema diagnostic is incomplete for that part; duplicate-ID findings alone do not prove the native prompt cause.",
+  "scope": "No input repaired, result waived, private producer admitted, or researcher review inferred."
+}

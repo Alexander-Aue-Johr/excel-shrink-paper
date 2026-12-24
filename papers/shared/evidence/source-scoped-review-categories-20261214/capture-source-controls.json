@@ -1,0 +1,42 @@
+{
+  "at": 1797240665.1360576,
+  "before": {
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tests\\findings.test.mjs",
+      "tests\\gallery.test.mjs",
+      "tests\\model.test.mjs",
+      "tests\\reduction-view.test.mjs"
+    ],
+    "returncode": 1,
+    "counts": {
+      "tests": 60,
+      "pass": 58,
+      "fail": 2
+    },
+    "log": "R:\\deltasieve-work\\post-icde2027\\capture-specific-review-controls-20261214-3008\\before.log",
+    "log_sha256": "dad98750c895cf11f4c9f6a0a9ea4dd69092cff36f5da4794a95f3de73e9ee3e"
+  },
+  "after": {
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tests\\findings.test.mjs",
+      "tests\\gallery.test.mjs",
+      "tests\\model.test.mjs",
+      "tests\\reduction-view.test.mjs"
+    ],
+    "returncode": 0,
+    "counts": {
+      "tests": 60,
+      "pass": 60,
+      "fail": 0
+    },
+    "log": "R:\\deltasieve-work\\post-icde2027\\capture-specific-review-controls-20261214-3008\\after.log",
+    "log_sha256": "946d310485e26774c6f13d36fcc6c326f8074dc0394f55f70d9225a2268e8148"
+  },
+  "scope": "Two failing/passing controls prove capture-to-context report identity and clicked-source review isolation. Overview keeps other differing sources unreviewed; clicked source does not inherit or grant their review. Descriptor-only mocked transport test does not decode real images or exercise a browser. Actual human statuses remain untouched."
+}

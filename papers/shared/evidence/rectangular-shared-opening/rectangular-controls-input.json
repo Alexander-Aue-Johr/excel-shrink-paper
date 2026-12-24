@@ -1,0 +1,160 @@
+{
+  "groups": [
+    {
+      "name": "complete-rectangle",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><f t=\"shared\" si=\"0\"/></c></row></sheetData></worksheet>",
+      "expected": 4,
+      "independent_observed": 4
+    },
+    {
+      "name": "rectangle-empty-gap",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\" s=\"0\"/></row></sheetData></worksheet>",
+      "expected": 3,
+      "independent_observed": 3
+    },
+    {
+      "name": "rectangle-absent-gap",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c></row></sheetData></worksheet>",
+      "expected": 3,
+      "independent_observed": 3
+    },
+    {
+      "name": "reversed-range",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"B2:A1\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><f t=\"shared\" si=\"0\"/></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    },
+    {
+      "name": "outside-member",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"C2\"><f t=\"shared\" si=\"0\"/></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    },
+    {
+      "name": "wrong-row",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"3\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><f t=\"shared\" si=\"0\"/></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    },
+    {
+      "name": "bad-master",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\">Print_Area</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><f t=\"shared\" si=\"0\"/></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    },
+    {
+      "name": "external-master",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\">[1]Sheet1!A1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><f t=\"shared\" si=\"0\"/></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    },
+    {
+      "name": "two-masters",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\">A5</f></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><f t=\"shared\" si=\"0\"/></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    },
+    {
+      "name": "follower-ref",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\" ref=\"B1\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><f t=\"shared\" si=\"0\"/></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    },
+    {
+      "name": "nested-master",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\"><bad/></f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><f t=\"shared\" si=\"0\"/></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    },
+    {
+      "name": "budget",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:XFD1048576\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><f t=\"shared\" si=\"0\"/></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    },
+    {
+      "name": "bad-id",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"4294967296\" ref=\"A1:B2\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><f t=\"shared\" si=\"0\"/></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    },
+    {
+      "name": "gap-value",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><v>1</v></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    },
+    {
+      "name": "gap-formula",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><f>Print_Area</f></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    },
+    {
+      "name": "gap-inline",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><is/></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    },
+    {
+      "name": "duplicate-member",
+      "xml": "<worksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><sheetData><row r=\"1\"><c r=\"A1\"><f t=\"shared\" si=\"0\" ref=\"A1:B2\">A4+1</f></c><c r=\"B1\"><f t=\"shared\" si=\"0\"/></c><c r=\"A1\"/></row><row r=\"2\"><c r=\"A2\"><f t=\"shared\" si=\"0\"/></c><c r=\"B2\"><f t=\"shared\" si=\"0\"/></c></row></sheetData></worksheet>",
+      "expected": 0,
+      "independent_observed": 0
+    }
+  ],
+  "expressions": [
+    {
+      "expression": "TRUE",
+      "expected": true
+    },
+    {
+      "expression": "FALSE",
+      "expected": true
+    },
+    {
+      "expression": "TRUE1",
+      "expected": false
+    },
+    {
+      "expression": "FALSE1",
+      "expected": false
+    },
+    {
+      "expression": "TRUE.Name",
+      "expected": false
+    },
+    {
+      "expression": "TRUE!A1",
+      "expected": false
+    },
+    {
+      "expression": "TRUE()",
+      "expected": false
+    },
+    {
+      "expression": "FALSE()",
+      "expected": false
+    },
+    {
+      "expression": "_TRUE",
+      "expected": false
+    },
+    {
+      "expression": "Print_Area",
+      "expected": false
+    },
+    {
+      "expression": "[1]Sheet1!A1",
+      "expected": false
+    },
+    {
+      "expression": "true",
+      "expected": false
+    },
+    {
+      "expression": "false",
+      "expected": false
+    }
+  ]
+}

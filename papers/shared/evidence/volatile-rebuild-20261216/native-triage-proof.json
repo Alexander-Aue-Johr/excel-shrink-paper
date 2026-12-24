@@ -1,0 +1,1378 @@
+{
+  "at": 1797436717.4593344,
+  "status": "actual_saved_value_differences_with_random_formula_evidence_review_required",
+  "workbook": "Treatment Wetlands LRV Database_0bdbc8585046.xlsx",
+  "sheet": "Figure 2",
+  "raw_input_value_changes": 0,
+  "raw_input_formula_changes": 0,
+  "rebuilt_changed_value_cells": 7770,
+  "formula_signatures_equal_for_all_changed_values": true,
+  "direct_shared_formula_classes": {
+    "shared_other": 3301,
+    "direct_other": 29,
+    "shared_rand": 4430,
+    "direct_rand": 10
+  },
+  "examples": {
+    "shared_other": {
+      "cell": "AR100",
+      "formula": {
+        "text": null,
+        "attributes": {
+          "t": "shared",
+          "ca": "1",
+          "si": "271"
+        }
+      },
+      "shared_master": {
+        "address": "AR88",
+        "attributes": {
+          "t": "shared",
+          "ref": "AR88:AR133",
+          "ca": "1",
+          "si": "271"
+        },
+        "formula": "AVERAGE(AY88:BJ88)-AVERAGE(BK88:BV88)"
+      }
+    },
+    "direct_other": {
+      "cell": "AR33",
+      "formula": {
+        "text": "AVERAGE(AY33:BJ33)-AVERAGE(BK33:BV33)",
+        "attributes": {
+          "ca": "1"
+        }
+      },
+      "shared_master": null
+    },
+    "shared_rand": {
+      "cell": "AY100",
+      "formula": {
+        "text": null,
+        "attributes": {
+          "t": "shared",
+          "ca": "1",
+          "si": "278"
+        }
+      },
+      "shared_master": {
+        "address": "AY88",
+        "attributes": {
+          "t": "shared",
+          "ref": "AY88:BJ122",
+          "ca": "1",
+          "si": "278"
+        },
+        "formula": "_xlfn.NORM.INV(RAND(),$AH88,$AI88)"
+      }
+    },
+    "direct_rand": {
+      "cell": "AY33",
+      "formula": {
+        "text": "_xlfn.NORM.INV(RAND(),$AH33,$AI33)",
+        "attributes": {
+          "ca": "1"
+        }
+      },
+      "shared_master": null
+    }
+  },
+  "existing_native_formula_diagnostics": [
+    {
+      "sheet": null,
+      "range": null,
+      "diagnosis": {
+        "all_changed_values_have_volatile_dependency": false,
+        "all_changed_values_have_volatile_or_environment_dependency": false,
+        "changed_value_cells": 3990,
+        "coverage_complete": false,
+        "environment_paths": 0,
+        "evidence": "saved_compared_states",
+        "examined_cells": 2968,
+        "examples": [
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR129",
+                "environment_span": null,
+                "formula": "AVERAGE(AY129:BJ129)-AVERAGE(BK129:BV129)",
+                "left_formula": "AVERAGE(AY129:BJ129)-AVERAGE(BK129:BV129)",
+                "left_value": "1.73419593936931",
+                "right_value": "1.5615633577204528",
+                "shared_anchor": "AR88",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY129",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH129,$AI129)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH129,$AI129)",
+                "left_value": "4.2811080037841531",
+                "right_value": "4.2256012218867056",
+                "shared_anchor": "AY123",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR130",
+                "environment_span": null,
+                "formula": "AVERAGE(AY130:BJ130)-AVERAGE(BK130:BV130)",
+                "left_formula": "AVERAGE(AY130:BJ130)-AVERAGE(BK130:BV130)",
+                "left_value": "0.80784361576356156",
+                "right_value": "1.5358459199028682",
+                "shared_anchor": "AR88",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY130",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH130,$AI130)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH130,$AI130)",
+                "left_value": "5.5764037995702367",
+                "right_value": "3.8142117555650703",
+                "shared_anchor": "AY123",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR131",
+                "environment_span": null,
+                "formula": "AVERAGE(AY131:BJ131)-AVERAGE(BK131:BV131)",
+                "left_formula": "AVERAGE(AY131:BJ131)-AVERAGE(BK131:BV131)",
+                "left_value": "1.0697223325082561",
+                "right_value": "1.2675375920129914",
+                "shared_anchor": "AR88",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY131",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH131,$AI131)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH131,$AI131)",
+                "left_value": "5.2178309449929561",
+                "right_value": "6.8531722690581187",
+                "shared_anchor": "AY123",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR132",
+                "environment_span": null,
+                "formula": "AVERAGE(AY132:BJ132)-AVERAGE(BK132:BV132)",
+                "left_formula": "AVERAGE(AY132:BJ132)-AVERAGE(BK132:BV132)",
+                "left_value": "0.56454144263472905",
+                "right_value": "1.3664201811548833",
+                "shared_anchor": "AR88",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY132",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH132,$AI132)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH132,$AI132)",
+                "left_value": "4.3570039272165149",
+                "right_value": "5.269684558415384",
+                "shared_anchor": "AY123",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR133",
+                "environment_span": null,
+                "formula": "AVERAGE(AY133:BJ133)-AVERAGE(BK133:BV133)",
+                "left_formula": "AVERAGE(AY133:BJ133)-AVERAGE(BK133:BV133)",
+                "left_value": "2.312279107508024",
+                "right_value": "2.0765932990015599",
+                "shared_anchor": "AR88",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY133",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH133,$AI133)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH133,$AI133)",
+                "left_value": "4.8867167487050009",
+                "right_value": "4.2844769605078445",
+                "shared_anchor": "AY123",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR134",
+                "environment_span": null,
+                "formula": "AVERAGE(AY134:BJ134)-AVERAGE(BK134:BV134)",
+                "left_formula": "AVERAGE(AY134:BJ134)-AVERAGE(BK134:BV134)",
+                "left_value": "1.6635608710785603",
+                "right_value": "2.060681479566616",
+                "shared_anchor": null,
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY134",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH134,$AI134)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH134,$AI134)",
+                "left_value": "4.093979343312725",
+                "right_value": "5.7605177708614637",
+                "shared_anchor": "AY123",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR135",
+                "environment_span": null,
+                "formula": "AVERAGE(AY135:BJ135)-AVERAGE(BK135:BV135)",
+                "left_formula": "AVERAGE(AY135:BJ135)-AVERAGE(BK135:BV135)",
+                "left_value": "1.545477872821972",
+                "right_value": "1.3232656759024986",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY135",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH135,$AI135)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH135,$AI135)",
+                "left_value": "5.2299071900015717",
+                "right_value": "5.7083913077852859",
+                "shared_anchor": "AY123",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR136",
+                "environment_span": null,
+                "formula": "AVERAGE(AY136:BJ136)-AVERAGE(BK136:BV136)",
+                "left_formula": "AVERAGE(AY136:BJ136)-AVERAGE(BK136:BV136)",
+                "left_value": "2.1438223642393384",
+                "right_value": "2.5027025570718506",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY136",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH136,$AI136)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH136,$AI136)",
+                "left_value": "6.4636624928113253",
+                "right_value": "6.0366569753382349",
+                "shared_anchor": "AY123",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR137",
+                "environment_span": null,
+                "formula": "AVERAGE(AY137:BJ137)-AVERAGE(BK137:BV137)",
+                "left_formula": "AVERAGE(AY137:BJ137)-AVERAGE(BK137:BV137)",
+                "left_value": "0.77499682960302119",
+                "right_value": "1.1395558654830511",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY137",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH137,$AI137)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH137,$AI137)",
+                "left_value": "5.1884051844181212",
+                "right_value": "5.7133495417014304",
+                "shared_anchor": "AY123",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR138",
+                "environment_span": null,
+                "formula": "AVERAGE(AY138:BJ138)-AVERAGE(BK138:BV138)",
+                "left_formula": "AVERAGE(AY138:BJ138)-AVERAGE(BK138:BV138)",
+                "left_value": "1.1976359448071729",
+                "right_value": "1.2763975989082077",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY138",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH138,$AI138)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH138,$AI138)",
+                "left_value": "6.0560370589441117",
+                "right_value": "6.2508433763610602",
+                "shared_anchor": "AY123",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR139",
+                "environment_span": null,
+                "formula": "AVERAGE(AY139:BJ139)-AVERAGE(BK139:BV139)",
+                "left_formula": "AVERAGE(AY139:BJ139)-AVERAGE(BK139:BV139)",
+                "left_value": "2.3621677496133073",
+                "right_value": "2.3629022704124485",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY139",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH139,$AI139)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH139,$AI139)",
+                "left_value": "5.4597643695494806",
+                "right_value": "5.4377771202198995",
+                "shared_anchor": null,
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR140",
+                "environment_span": null,
+                "formula": "AVERAGE(AY140:BJ140)-AVERAGE(BK140:BV140)",
+                "left_formula": "AVERAGE(AY140:BJ140)-AVERAGE(BK140:BV140)",
+                "left_value": "2.7479098941602835",
+                "right_value": "2.997094464843058",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY140",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH140,$AI140)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH140,$AI140)",
+                "left_value": "7.9486525188204222",
+                "right_value": "7.7794136388536792",
+                "shared_anchor": "AY139",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR141",
+                "environment_span": null,
+                "formula": "AVERAGE(AY141:BJ141)-AVERAGE(BK141:BV141)",
+                "left_formula": "AVERAGE(AY141:BJ141)-AVERAGE(BK141:BV141)",
+                "left_value": "2.0319591175426752",
+                "right_value": "2.3268876443854709",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY141",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH141,$AI141)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH141,$AI141)",
+                "left_value": "5.729913172335646",
+                "right_value": "5.7308830313804187",
+                "shared_anchor": "AY139",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR142",
+                "environment_span": null,
+                "formula": "AVERAGE(AY142:BJ142)-AVERAGE(BK142:BV142)",
+                "left_formula": "AVERAGE(AY142:BJ142)-AVERAGE(BK142:BV142)",
+                "left_value": "1.7227399339359519",
+                "right_value": "2.0518754735164761",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY142",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH142,$AI142)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH142,$AI142)",
+                "left_value": "4.442299544392398",
+                "right_value": "5.649621291644026",
+                "shared_anchor": "AY139",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR143",
+                "environment_span": null,
+                "formula": "AVERAGE(AY143:BJ143)-AVERAGE(BK143:BV143)",
+                "left_formula": "AVERAGE(AY143:BJ143)-AVERAGE(BK143:BV143)",
+                "left_value": "2.3539251102283507",
+                "right_value": "2.2105435767152488",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY143",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH143,$AI143)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH143,$AI143)",
+                "left_value": "5.9150571263642613",
+                "right_value": "5.8492688617074942",
+                "shared_anchor": "AY139",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR144",
+                "environment_span": null,
+                "formula": "AVERAGE(AY144:BJ144)-AVERAGE(BK144:BV144)",
+                "left_formula": "AVERAGE(AY144:BJ144)-AVERAGE(BK144:BV144)",
+                "left_value": "1.7097050281657635",
+                "right_value": "1.7192491125311991",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY144",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH144,$AI144)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH144,$AI144)",
+                "left_value": "6.7523794541721882",
+                "right_value": "6.3774438192218454",
+                "shared_anchor": "AY139",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR145",
+                "environment_span": null,
+                "formula": "AVERAGE(AY145:BJ145)-AVERAGE(BK145:BV145)",
+                "left_formula": "AVERAGE(AY145:BJ145)-AVERAGE(BK145:BV145)",
+                "left_value": "2.3365398403463633",
+                "right_value": "2.2379846004444088",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY145",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH145,$AI145)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH145,$AI145)",
+                "left_value": "7.945622135963248",
+                "right_value": "7.8712926900376452",
+                "shared_anchor": "AY139",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR146",
+                "environment_span": null,
+                "formula": "AVERAGE(AY146:BJ146)-AVERAGE(BK146:BV146)",
+                "left_formula": "AVERAGE(AY146:BJ146)-AVERAGE(BK146:BV146)",
+                "left_value": "1.9530257246392559",
+                "right_value": "1.8299892757416547",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY146",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH146,$AI146)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH146,$AI146)",
+                "left_value": "6.0174467457750387",
+                "right_value": "5.830284786603003",
+                "shared_anchor": "AY139",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR147",
+                "environment_span": null,
+                "formula": "AVERAGE(AY147:BJ147)-AVERAGE(BK147:BV147)",
+                "left_formula": "AVERAGE(AY147:BJ147)-AVERAGE(BK147:BV147)",
+                "left_value": "1.5456384028251882",
+                "right_value": "1.6217316556766437",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY147",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH147,$AI147)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH147,$AI147)",
+                "left_value": "5.2092138812808155",
+                "right_value": "5.4277163819153094",
+                "shared_anchor": "AY139",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR148",
+                "environment_span": null,
+                "formula": "AVERAGE(AY148:BJ148)-AVERAGE(BK148:BV148)",
+                "left_formula": "AVERAGE(AY148:BJ148)-AVERAGE(BK148:BV148)",
+                "left_value": "1.7061741032518229",
+                "right_value": "1.6107386954714835",
+                "shared_anchor": "AR134",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY148",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH148,$AI148)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH148,$AI148)",
+                "left_value": "5.4693187074505598",
+                "right_value": "5.889790077391007",
+                "shared_anchor": "AY139",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          }
+        ],
+        "exclusive_cause_proven": false,
+        "note": "A formula dependency is not proof that all visual differences have this cause.",
+        "range": "Q129:CR256",
+        "sheet": "Figure 2",
+        "value_change_classification": "unresolved_saved_value_changes",
+        "version": 1,
+        "volatile_paths": 2967
+      }
+    },
+    {
+      "sheet": null,
+      "range": null,
+      "diagnosis": {
+        "all_changed_values_have_volatile_dependency": false,
+        "all_changed_values_have_volatile_or_environment_dependency": false,
+        "changed_value_cells": 3780,
+        "coverage_complete": false,
+        "environment_paths": 0,
+        "evidence": "saved_compared_states",
+        "examined_cells": 2917,
+        "examples": [
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR33",
+                "environment_span": null,
+                "formula": "AVERAGE(AY33:BJ33)-AVERAGE(BK33:BV33)",
+                "left_formula": "AVERAGE(AY33:BJ33)-AVERAGE(BK33:BV33)",
+                "left_value": "0.11857986130664511",
+                "right_value": "0.16174077338371573",
+                "shared_anchor": null,
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY33",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH33,$AI33)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH33,$AI33)",
+                "left_value": "2.8281017758417324",
+                "right_value": "4.0402703811498997",
+                "shared_anchor": null,
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR34",
+                "environment_span": null,
+                "formula": "AVERAGE(AY34:BJ34)-AVERAGE(BK34:BV34)",
+                "left_formula": "AVERAGE(AY34:BJ34)-AVERAGE(BK34:BV34)",
+                "left_value": "0.42997749781871075",
+                "right_value": "0.56930008040455071",
+                "shared_anchor": null,
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY34",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH34,$AI34)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH34,$AI34)",
+                "left_value": "3.371724927307957",
+                "right_value": "3.6303111039552558",
+                "shared_anchor": null,
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR35",
+                "environment_span": null,
+                "formula": "AVERAGE(AY35:BJ35)-AVERAGE(BK35:BV35)",
+                "left_formula": "AVERAGE(AY35:BJ35)-AVERAGE(BK35:BV35)",
+                "left_value": "1.0501322809971314",
+                "right_value": "1.6592503600948199",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY35",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH35,$AI35)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH35,$AI35)",
+                "left_value": "2.8920704474321663",
+                "right_value": "5.4274269212780997",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR36",
+                "environment_span": null,
+                "formula": "AVERAGE(AY36:BJ36)-AVERAGE(BK36:BV36)",
+                "left_formula": "AVERAGE(AY36:BJ36)-AVERAGE(BK36:BV36)",
+                "left_value": "0.75241406047377746",
+                "right_value": "0.80329621148215669",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY36",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH36,$AI36)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH36,$AI36)",
+                "left_value": "4.0916272438430195",
+                "right_value": "3.918878353407063",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR37",
+                "environment_span": null,
+                "formula": "AVERAGE(AY37:BJ37)-AVERAGE(BK37:BV37)",
+                "left_formula": "AVERAGE(AY37:BJ37)-AVERAGE(BK37:BV37)",
+                "left_value": "1.240244266201135",
+                "right_value": "1.3766389231441232",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY37",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH37,$AI37)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH37,$AI37)",
+                "left_value": "4.0196850209147836",
+                "right_value": "4.4773494566452072",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR38",
+                "environment_span": null,
+                "formula": "AVERAGE(AY38:BJ38)-AVERAGE(BK38:BV38)",
+                "left_formula": "AVERAGE(AY38:BJ38)-AVERAGE(BK38:BV38)",
+                "left_value": "0.43355323032652038",
+                "right_value": "0.19407792372585853",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY38",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH38,$AI38)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH38,$AI38)",
+                "left_value": "3.7107229136765376",
+                "right_value": "3.814435349743881",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR39",
+                "environment_span": null,
+                "formula": "AVERAGE(AY39:BJ39)-AVERAGE(BK39:BV39)",
+                "left_formula": "AVERAGE(AY39:BJ39)-AVERAGE(BK39:BV39)",
+                "left_value": "1.4221653318662466",
+                "right_value": "1.8409532704595848",
+                "shared_anchor": null,
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY39",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH39,$AI39)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH39,$AI39)",
+                "left_value": "3.4372732574189477",
+                "right_value": "2.6993595413883842",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR40",
+                "environment_span": null,
+                "formula": "AVERAGE(AY40:BJ40)-AVERAGE(BK40:BV40)",
+                "left_formula": "AVERAGE(AY40:BJ40)-AVERAGE(BK40:BV40)",
+                "left_value": "0.88939587999374048",
+                "right_value": "0.72259309871292077",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY40",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH40,$AI40)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH40,$AI40)",
+                "left_value": "4.145823044596467",
+                "right_value": "3.7013086788074752",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR41",
+                "environment_span": null,
+                "formula": "AVERAGE(AY41:BJ41)-AVERAGE(BK41:BV41)",
+                "left_formula": "AVERAGE(AY41:BJ41)-AVERAGE(BK41:BV41)",
+                "left_value": "0.59125304457234629",
+                "right_value": "0.60532052573568018",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY41",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH41,$AI41)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH41,$AI41)",
+                "left_value": "3.155935686002266",
+                "right_value": "5.1500698131181082",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR42",
+                "environment_span": null,
+                "formula": "AVERAGE(AY42:BJ42)-AVERAGE(BK42:BV42)",
+                "left_formula": "AVERAGE(AY42:BJ42)-AVERAGE(BK42:BV42)",
+                "left_value": "0.20657270510383174",
+                "right_value": "0.60732427249838983",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY42",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH42,$AI42)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH42,$AI42)",
+                "left_value": "3.789434501464398",
+                "right_value": "3.8951570715767638",
+                "shared_anchor": null,
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR43",
+                "environment_span": null,
+                "formula": "AVERAGE(AY43:BJ43)-AVERAGE(BK43:BV43)",
+                "left_formula": "AVERAGE(AY43:BJ43)-AVERAGE(BK43:BV43)",
+                "left_value": "0.18714201620241466",
+                "right_value": "1.4212380124111634",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY43",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH43,$AI43)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH43,$AI43)",
+                "left_value": "4.2857034462118451",
+                "right_value": "4.6102987681840144",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR44",
+                "environment_span": null,
+                "formula": "AVERAGE(AY44:BJ44)-AVERAGE(BK44:BV44)",
+                "left_formula": "AVERAGE(AY44:BJ44)-AVERAGE(BK44:BV44)",
+                "left_value": "0.69869194201475127",
+                "right_value": "0.95938617201743659",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY44",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH44,$AI44)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH44,$AI44)",
+                "left_value": "3.5468391432305801",
+                "right_value": "2.8719118915792468",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR45",
+                "environment_span": null,
+                "formula": "AVERAGE(AY45:BJ45)-AVERAGE(BK45:BV45)",
+                "left_formula": "AVERAGE(AY45:BJ45)-AVERAGE(BK45:BV45)",
+                "left_value": "1.0379618498764915",
+                "right_value": "0.76571596645770867",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY45",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH45,$AI45)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH45,$AI45)",
+                "left_value": "2.116588203259341",
+                "right_value": "4.0727420302991346",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR46",
+                "environment_span": null,
+                "formula": "AVERAGE(AY46:BJ46)-AVERAGE(BK46:BV46)",
+                "left_formula": "AVERAGE(AY46:BJ46)-AVERAGE(BK46:BV46)",
+                "left_value": "0.57497661933677779",
+                "right_value": "0.55755799204595524",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY46",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH46,$AI46)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH46,$AI46)",
+                "left_value": "3.2777743468482727",
+                "right_value": "3.2652225624266098",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR47",
+                "environment_span": null,
+                "formula": "AVERAGE(AY47:BJ47)-AVERAGE(BK47:BV47)",
+                "left_formula": "AVERAGE(AY47:BJ47)-AVERAGE(BK47:BV47)",
+                "left_value": "1.1722181217143068",
+                "right_value": "1.6218497948496093",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY47",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH47,$AI47)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH47,$AI47)",
+                "left_value": "2.9663279009220656",
+                "right_value": "3.8101324313270655",
+                "shared_anchor": null,
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR48",
+                "environment_span": null,
+                "formula": "AVERAGE(AY48:BJ48)-AVERAGE(BK48:BV48)",
+                "left_formula": "AVERAGE(AY48:BJ48)-AVERAGE(BK48:BV48)",
+                "left_value": "1.7136627842715013",
+                "right_value": "1.6317588142021919",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY48",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH48,$AI48)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH48,$AI48)",
+                "left_value": "5.1535165222550257",
+                "right_value": "4.9378377271352667",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR49",
+                "environment_span": null,
+                "formula": "AVERAGE(AY49:BJ49)-AVERAGE(BK49:BV49)",
+                "left_formula": "AVERAGE(AY49:BJ49)-AVERAGE(BK49:BV49)",
+                "left_value": "1.0509411317431621",
+                "right_value": "1.1584304975115032",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY49",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH49,$AI49)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH49,$AI49)",
+                "left_value": "5.2901469771012772",
+                "right_value": "4.9081967873940586",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR50",
+                "environment_span": null,
+                "formula": "AVERAGE(AY50:BJ50)-AVERAGE(BK50:BV50)",
+                "left_formula": "AVERAGE(AY50:BJ50)-AVERAGE(BK50:BV50)",
+                "left_value": "2.8751775130217858",
+                "right_value": "-0.45871191358894059",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY50",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH50,$AI50)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH50,$AI50)",
+                "left_value": "13.159523902929916",
+                "right_value": "4.4292242549430156",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR51",
+                "environment_span": null,
+                "formula": "AVERAGE(AY51:BJ51)-AVERAGE(BK51:BV51)",
+                "left_formula": "AVERAGE(AY51:BJ51)-AVERAGE(BK51:BV51)",
+                "left_value": "7.2100226873612767",
+                "right_value": "2.9381571755450278",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY51",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH51,$AI51)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH51,$AI51)",
+                "left_value": "9.1191073266186837",
+                "right_value": "9.6207229183679068",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          },
+          {
+            "dependency_kind": "random_time",
+            "path": [
+              {
+                "cell": "AR52",
+                "environment_span": null,
+                "formula": "AVERAGE(AY52:BJ52)-AVERAGE(BK52:BV52)",
+                "left_formula": "AVERAGE(AY52:BJ52)-AVERAGE(BK52:BV52)",
+                "left_value": "3.9999143401055788",
+                "right_value": "3.6345123910134647",
+                "shared_anchor": "AR34",
+                "sheet": "Figure 2",
+                "volatile_span": null
+              },
+              {
+                "cell": "AY52",
+                "environment_span": null,
+                "formula": "_xlfn.NORM.INV(RAND(),$AH52,$AI52)",
+                "left_formula": "_xlfn.NORM.INV(RAND(),$AH52,$AI52)",
+                "left_value": "18.367377124885135",
+                "right_value": "12.949711000730547",
+                "shared_anchor": "AY34",
+                "sheet": "Figure 2",
+                "volatile_span": [
+                  15,
+                  21
+                ]
+              }
+            ],
+            "status": "path_found"
+          }
+        ],
+        "exclusive_cause_proven": false,
+        "note": "A formula dependency is not proof that all visual differences have this cause.",
+        "range": "Q1:CR128",
+        "sheet": "Figure 2",
+        "value_change_classification": "unresolved_saved_value_changes",
+        "version": 1,
+        "volatile_paths": 2916
+      }
+    }
+  ],
+  "source_bindings": {
+    "G:\\deltasieve-work\\post-icde2027\\vc3918-74f918894dbbea1103a91f47a99df3d987a3558f255bee0453fc1d37017551b0\\comparison\\original.before-save.xlsx": "0bdbc85850463fa10a48937904f1a27fd4d4d399f9c4c6fb27f1285582eb3137",
+    "G:\\deltasieve-work\\post-icde2027\\vc3918-74f918894dbbea1103a91f47a99df3d987a3558f255bee0453fc1d37017551b0\\comparison\\default.before-save.xlsx": "8e132db93b55aa513e1dd3617d04296672d5e52277c855e0f4a2540ed41a3796",
+    "G:\\deltasieve-work\\post-icde2027\\vc3918-74f918894dbbea1103a91f47a99df3d987a3558f255bee0453fc1d37017551b0\\comparison\\OR-rebuilt.xlsx": "787f21c94813ab76d10b20aafcc855a32cdc201d24d25683503d9e5b8b36179f",
+    "G:\\deltasieve-work\\post-icde2027\\vc3918-74f918894dbbea1103a91f47a99df3d987a3558f255bee0453fc1d37017551b0\\comparison\\SDR-rebuilt.xlsx": "f4790571abf951f708d55409283123b909038c5783be4ed4536a5701677df872",
+    "G:\\deltasieve-work\\post-icde2027\\vc3918-74f918894dbbea1103a91f47a99df3d987a3558f255bee0453fc1d37017551b0\\retained\\report.json": "dc0f0253fc3455ebe36f6de7814da528bd8e48b6b564aeefcf1d7d883be8657c"
+  },
+  "changed_values_sha256": "187456eadce78877b4bcd5c781728b761e811dc5c1e1f05143af39c513079326",
+  "review_label": "Visual review required",
+  "researcher_reviewed": false,
+  "exclusive_cause_proven": false,
+  "scope": "Numeric values actually change after independent rebuilds; they were unchanged by raw SheetShrink transformation.4440 differing cells use direct/shared RAND formulas; others require dependency tracing. Native optional diagnostic is budget-incomplete. No automatic harmless-rendering label, no pixel suppression and no claim that all visual differences have this sole cause."
+}

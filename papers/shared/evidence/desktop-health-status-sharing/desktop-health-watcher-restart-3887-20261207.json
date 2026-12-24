@@ -1,0 +1,51 @@
+{
+  "at": 1796601332.5052505,
+  "status": "watcher_restarted_current_health_verified",
+  "previous_watcher": {
+    "pid": 32996,
+    "birth": 1796557256.9801023,
+    "last_observed_snapshot_timestamp": 1796600428.0825803,
+    "missing_at_check": true,
+    "exit_cause": "unresolved"
+  },
+  "replacement_watcher": {
+    "pid": 32100,
+    "birth": 1796600837.0548785
+  },
+  "observation_gap_seconds_at_least": 408.9722981452942,
+  "current_health": {
+    "timestamp": 1796601328.9420388,
+    "dwm_one_core_percent": 76.3,
+    "system_cpu_percent": 24.2,
+    "available_ram_gib": 60.75,
+    "disk_free_gib": {
+      "C": 22.13,
+      "D": 33.44,
+      "E": 16.89,
+      "F": 17.27,
+      "G": 101.18,
+      "I": 17.36,
+      "J": 16.14,
+      "V": 32.36
+    },
+    "wsl_pids": [],
+    "active": [
+      {
+        "name": "production-v117-worker1-full-cohort-batch0003-ordinary-20261206",
+        "pid": 436,
+        "queue_index": null,
+        "phase": "cooldown"
+      }
+    ],
+    "sustained_pressure_seconds": 0,
+    "action": null,
+    "controller_roster_sha256": "77dfcafe37d224ba1d50ac57a07837a60a4ebd2537c97e533324faeeeff36baa",
+    "controller_roster_error": null,
+    "controller_roster_unavailable_seconds": 0,
+    "registered_controller_count": 33,
+    "watcher_pid": 32100,
+    "watcher_birth": 1796600837.0548785
+  },
+  "continuous_48_hour_proof_established": false,
+  "scope": "Record actual monitor discontinuity. Existing comparison resource floors stayed in place. No claim of uninterrupted desktop-health monitoring across the gap, no automatic restart of a pressure-stopped queue, no process termination or Origin mutation."
+}

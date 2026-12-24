@@ -1,0 +1,135 @@
+--- before/app.js
++++ after/app.js
+@@ -293,6 +293,9 @@
+   if (state.sheet && state.detail) {
+     $('rail-title').textContent = 'Recorded findings';
+     $('rail-count').textContent = state.detail.changes.length;
++    const review = reviewAppearance(state.book, state.sheet,
++      sheetEvidence(summaries(state.book, state.sheet), state.book, [...selectedVariants()]));
++    appendReviewExplanation(list, review);
+     for (const change of state.detail.changes) {
+       list.append(button(`${names[change.variant]} · ${change.label}`, () => openFinding(state.book, state.sheet, change.id)));
+     }
+@@ -339,6 +342,9 @@
+       if (!['unchanged', 'unavailable', 'review_required'].includes(review.category)) {
+         item.append(element('small', '', `${review.label} · ${review.reviewLabel}`));
+       }
++      for (const indicator of review.secondaryIndicators) {
++        item.append(element('small', '', `Also: ${indicator.label}`));
++      }
+       if (evidence.indirect) item.append(element('small', '', 'I · Conditional-formatting dependency candidate'));
+       if (evidence.conservative) item.append(element('small', '', 'F · Conservative rule capture'));
+       if (evidence.drawingFallback) item.append(element('small', '', 'D · Conservative drawing bounds'));
+@@ -358,6 +364,16 @@
+       list.append(item);
+     }
+   }
++}
++
++function appendReviewExplanation(list, review) {
++  for (const indicator of review.secondaryIndicators) {
++    const label = element('p', 'atlas-capture-note', `Also: ${indicator.label}`);
++    label.style.borderLeft = `3px solid ${indicator.edge}`;
++    label.style.paddingLeft = '8px';
++    list.append(label);
++  }
++  if (review.note) list.append(element('p', 'atlas-capture-note', review.note));
+ }
+ 
+ function appendPlanningDetails(list, observation) {
+--- before/comparison.js
++++ after/comparison.js
+@@ -421,7 +421,9 @@
+       const evidenceNotes = group.variants.map(id => this.notes[id]).filter(Boolean);
+       if (evidenceNotes.length) note += ' · ' + [...new Set(evidenceNotes)].join(' / ');
+       if (outcome === 'different' && this.review) {
+-        note = [...new Set([this.review.label, this.review.reviewLabel].filter(Boolean))].join(' · ');
++        const secondaryLabels = (this.review.secondaryIndicators || []).map(indicator => indicator.label);
++        note = [...new Set([this.review.label, this.review.reviewLabel, ...secondaryLabels].filter(Boolean))].join(' · ');
++        header.title = [note, this.review.note].filter(Boolean).join('\n');
+       }
+       header.append(names, el('div', 'scv-pane-note', note));
+       const stage = el('div', 'scv-stage');
+--- before/model.js
++++ after/model.js
+@@ -576,5 +576,17 @@
+   };
+   const label = category === 'deterministic_exclusion' && evidence.inputIdentityVerified
+     ? 'Byte-identical inputs · no paired pixels' : appearances[category].label;
+-  return { ...appearances[category], label, category, reviewLabel: reviewed ? 'Researcher reviewed' : evidence.differences ? 'Visual review required' : '' };
+-}
++  const explanation = evidence.differences > 0 ? annotation : null;
++  const suspectedCategories = ['rendering_suspected', 'formula_suspected', 'empty_clip_suspected'];
++  const secondaryCategories = Array.isArray(explanation?.secondary_categories)
++    ? [...new Set(explanation.secondary_categories)] : [];
++  const secondaryIndicators = secondaryCategories
++    .filter(value => value !== category && suspectedCategories.includes(value))
++    .map(value => ({ ...appearances[value], category: value }));
++  return {
++    ...appearances[category], label, category,
++    reviewLabel: reviewed ? 'Researcher reviewed' : evidence.differences ? 'Visual review required' : '',
++    note: typeof explanation?.note === 'string' ? explanation.note : '',
++    secondaryIndicators,
++  };
++}
+--- before/tests/model.test.mjs
++++ after/tests/model.test.mjs
+@@ -681,3 +681,58 @@
+   book.observations[0].observation_view = {version: 99};
+   assert.equal(reviewAppearance(book, {name: 'Target'}, evidence).category, 'review_required');
+ });
++
++function bookWithMixedAssessment() {
++  const source = 'b'.repeat(64);
++  return {
++    reduction: {candidate_sha256: 'candidate'},
++    review: {candidate_sha256: 'candidate', sheets: {Target: {
++      category: 'empty_clip_suspected', review_status: 'visual_review_required',
++      source_report_sha256: source,
++      note: 'Filename pixels differ; five additional bottom rows are opaque white.',
++      secondary_categories: ['formula_suspected', 'formula_suspected', 'regression', 'unknown', 'empty_clip_suspected'],
++    }}},
++    observations: [{variant: 'tool', report_sha256: source, observation_view: {
++      version: 2, policy: 'explicit-hidden-worksheet-group-view-v2',
++      displayed_visibility: 'visible', capture_scope: 'requested_worksheets',
++      request_sha256: 'c'.repeat(64),
++      worksheets: [{name: 'Target', stored_visibility: 'hidden', index: 2}],
++      original: {source_sha256: 'd'.repeat(64), prepared_sha256: 'e'.repeat(64)},
++      default: {source_sha256: 'f'.repeat(64), prepared_sha256: 'a'.repeat(64)},
++    }}],
++  };
++}
++
++test('mixed assessment explanations retain independent suspected indicators without granting review', () => {
++  const book = bookWithMixedAssessment();
++  const before = structuredClone(book);
++  const evidence = {differences: 1, captures: 1, selectedVariantIds: ['tool']};
++  const appearance = reviewAppearance(book, {name: 'Target'}, evidence);
++  assert.equal(appearance.category, 'empty_clip_suspected');
++  assert.equal(appearance.note, book.review.sheets.Target.note);
++  assert.deepEqual(appearance.secondaryIndicators.map(indicator => indicator.category), ['formula_suspected']);
++  assert.equal(appearance.secondaryIndicators[0].pattern, 'dots');
++  assert.equal(appearance.reviewLabel, 'Visual review required');
++  assert.deepEqual(book, before);
++  const equalSelection = reviewAppearance(book, {name: 'Target'}, {...evidence, differences: 0});
++  assert.equal(equalSelection.note, '');
++  assert.deepEqual(equalSelection.secondaryIndicators, []);
++});
++
++test('explanations and secondary indicators cannot leak from another source or candidate', () => {
++  const book = bookWithMixedAssessment();
++  const evidence = {differences: 1, captures: 1, selectedVariantIds: ['tool']};
++  const appearance = () => reviewAppearance(book, {name: 'Target'}, evidence);
++  book.observations[0].report_sha256 = 'a'.repeat(64);
++  assert.equal(appearance().note, '');
++  assert.deepEqual(appearance().secondaryIndicators, []);
++  book.observations[0].report_sha256 = 'b'.repeat(64);
++  book.review.candidate_sha256 = 'another-candidate';
++  assert.equal(appearance().note, '');
++  assert.deepEqual(appearance().secondaryIndicators, []);
++  book.review.candidate_sha256 = 'candidate';
++  book.review.sheets.Target.note = {};
++  book.review.sheets.Target.secondary_categories = 'formula_suspected';
++  assert.equal(appearance().note, '');
++  assert.deepEqual(appearance().secondaryIndicators, []);
++});

@@ -1,0 +1,52 @@
+{
+  "status": "both_explicit_repair_snapshots_remove_same_source_CALL_G9_formula",
+  "at": 1797520875.2707648,
+  "records": [
+    {
+      "role": "original",
+      "source_sha256": "b0df23f04d150d0929d7db84523398e1f9f53751f4ee023513cc593c06596796",
+      "formulas_before": 37,
+      "formulas_after": 36,
+      "removed_formula": {
+        "part": "xl/worksheets/sheet1.xml",
+        "cell": "G9",
+        "text": "CALL(N5,N6,N7,E20,H20,E21,H21,E11,E22,H22,E8,E27:E34,H27:H34,E19,H19,E12,E13,E14,E6,E10)",
+        "attributes": {
+          "t": "array",
+          "ref": "G9:J9"
+        }
+      },
+      "other_serialized_formula_changes": []
+    },
+    {
+      "role": "candidate",
+      "source_sha256": "98dd90ad17ba04688221db851ca0422d214a41a06f6741df76de2d35fa58b54a",
+      "formulas_before": 37,
+      "formulas_after": 36,
+      "removed_formula": {
+        "part": "xl/worksheets/sheet1.xml",
+        "cell": "G9",
+        "text": "CALL(N5,N6,N7,E20,H20,E21,H21,E11,E22,H22,E8,E27:E34,H27:H34,E19,H19,E12,E13,E14,E6,E10)",
+        "attributes": {
+          "t": "array",
+          "ref": "G9:J9"
+        }
+      },
+      "other_serialized_formula_changes": []
+    }
+  ],
+  "owned_excel_exit_verified": true,
+  "bindings": {
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\explicit-repair-runtime-candidate-20261217-5259.json": "872b1279e3df574698afe0fb8b8d0edd48f0ad0eae89cc76468d95be6da89444",
+    "G:\\deltasieve-work\\post-icde2027\\explicit-repair-native-20261217-5260\\direct-worker.receipt.json": "186aa8aecb22011215f83f9ae7cbdeadee1dbe388f87b7f53a9425ab4c7e3aa9",
+    "G:\\deltasieve-work\\post-icde2027\\explicit-repair-native-20261217-5260\\worker.stdout": "8584170e7dc5d37dd0a7cc6400e1dff80c5dae8ebf682af574cba9efd05696e3",
+    "G:\\deltasieve-work\\post-icde2027\\explicit-repair-native-20261217-5260\\inputs\\original\\fixture.xlsx": "b0df23f04d150d0929d7db84523398e1f9f53751f4ee023513cc593c06596796",
+    "G:\\deltasieve-work\\post-icde2027\\explicit-repair-native-20261217-5260\\inputs\\original\\explicit-repair-snapshot.xlsx": "938ba7a0e06b367aec86637992c71221d6b0dd6259a1bb426336ef699c278cc4",
+    "G:\\deltasieve-work\\post-icde2027\\explicit-repair-native-20261217-5260\\inputs\\candidate\\fixture.xlsx": "98dd90ad17ba04688221db851ca0422d214a41a06f6741df76de2d35fa58b54a",
+    "G:\\deltasieve-work\\post-icde2027\\explicit-repair-native-20261217-5260\\inputs\\candidate\\explicit-repair-snapshot.xlsx": "78e3c3daabaea9d9e88130632d004c2ae499c73c76b7175841f3f340d3c33714",
+    "G:\\deltasieve-work\\post-icde2027\\explicit-repair-native-20261217-5260\\temp\\error329560_01.xml": "0d521281a628490e5b993eca0b8546ea386d10f25332b9f3a6d54ada864bc38b",
+    "G:\\deltasieve-work\\post-icde2027\\explicit-repair-native-20261217-5260\\temp\\error329560_02.xml": "c78ba714870724da0cb0b9860357400a4656bd768802563d16f9aa453b98fc70"
+  },
+  "coverage_credit": false,
+  "scope": "Diagnostic explicit repair only. Original already exhibits the same issue. No cause-exclusive proof, no valid raw-source comparison, no producer regression attribution or general repair admission."
+}

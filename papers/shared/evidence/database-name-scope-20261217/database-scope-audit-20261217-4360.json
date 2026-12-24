@@ -1,0 +1,49 @@
+{
+  "status": "same_scope_database_name_conflicts_reproduced_with_separate_scope_controls",
+  "records": [
+    {
+      "id": "global-builtin",
+      "outcome": "native_comparison_closed",
+      "native_owned_processes_closed": true
+    },
+    {
+      "id": "global-collision",
+      "outcome": "closed_name_conflict_no_prompt_accepted",
+      "native_owned_processes_closed": true
+    },
+    {
+      "id": "local-collision",
+      "outcome": "closed_name_conflict_no_prompt_accepted",
+      "native_owned_processes_closed": true
+    },
+    {
+      "id": "different-local-scopes",
+      "outcome": "native_comparison_closed",
+      "native_owned_processes_closed": true
+    }
+  ],
+  "bindings": {
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\audit-database-scope-controls-20261217-4360.py": "3b591699209e198ab909dbcdd68eb66bcad168222dc21483f2101add658cd39c",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-controls-20261217-4357\\proof.json": "3d5e1695ceabb90a6e340b19fba1a30076da8d5de8f71e3ef9c42cb403c6964a",
+    "G:\\deltasieve-work\\post-icde2027\\blank-font-inheritance-fixtures-20261216-4179\\seed.xlsx": "f7464e4f6047a92bfa75b3f8b999b35cac2ffc0b690b6842835379fafae677e1",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\proof.json": "b6afe0632db58dc04a519737096845a75cb4284808bb836599574bfffab822bc",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\global-builtin\\start-binding.json": "d50e50c1aca698abf7e69ab8919a0226d9d1118c2f22c3251ec5b46a520eb9ee",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\global-builtin\\native-control.receipt.json": "3232191d909fa395970b14040723a7945afec5d38d3b3393e63a26ae7c3d8a4f",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\global-builtin\\retention\\native-control.receipt.json": "0fe541795ba64aad5c6aa3dd753a7cc0ef480f894fba9a2cfc8c7b957a342617",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\global-builtin\\retained\\report.json": "76bb454f8ad8f7c0f9457594d5ee33ced82c04f67532b5dedc510fbd9204e620",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\global-collision\\start-binding.json": "91f5546440eba97214eaf02f1fab3948391be567e5e6140db6e7c4df275e6ba7",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\global-collision\\native-control.receipt.json": "becd90659173204a398f1f1dd73959717e3d61c6255a260cb808fd1c155137ed",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\global-collision\\comparison\\failure.json": "dd2e0033a105459fe79d399b0a5440eb776dbd21ebc14d3b29db807ce05cd653",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\global-collision\\comparison\\resident-O-5bab5f53-e741-4fd4-8c46-554840d3cf37\\session\\blocking-dialog.json": "403151bd26bc8327128ae9f585a167c32fc0b546515e2d92740be0a7cfc4c05c",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\local-collision\\start-binding.json": "c96553aad94aaa77acbdc27a875089a31044eac4e3eb655d05e08ce78f20f746",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\local-collision\\native-control.receipt.json": "78cac8a91aa70be3f78556c82c2ab44af15933c97d2d0ce42fa9cb7a4931f470",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\local-collision\\comparison\\failure.json": "3d04d0092c3a37c4b9125d25287e00824ba707e89c1911279c84564050a27a69",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\local-collision\\comparison\\resident-O-99578685-e278-40d3-a34f-b88b06b98149\\session\\blocking-dialog.json": "035e642013c2adfe4887a8f07d9532bc82ab07e8dc5f1fdccd403a207e80e2f2",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\different-local-scopes\\start-binding.json": "5f030764715f31fea29bac4e79197d106869cf4b12433c04b42ac90368f02701",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\different-local-scopes\\native-control.receipt.json": "c00f45cf0ac040eead81b81055aac9155f467c5eece9b51c008dd41f1ff37f74",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\different-local-scopes\\retention\\native-control.receipt.json": "dc11ff2128ba3e87b0a0aa2763f365da54ffeb0b367270d82074c11f0268d244",
+    "G:\\deltasieve-work\\post-icde2027\\database-scope-native-20261217-4358\\different-local-scopes\\retained\\report.json": "c06d12040686bb9245841142b6fc19d832f850818e9a155bc2ef9999db8a2a34"
+  },
+  "coverage_credit": false,
+  "scope": "Actual fixture observation: same-scope plain/builtin Database names conflict; builtin alone and different local scopes open. No automatic repair, source renaming, corpus admission, or proof of unused name consumers."
+}

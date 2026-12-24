@@ -1,0 +1,241 @@
+{
+  "status": "standalone_helper_controls_and_lexical_payload_footprint_verified",
+  "helper": "I:\\deltasieve-work\\post-icde2027\\pivot-selection-helper-20261211-842\\InvalidPivotSelectionCopies.cs",
+  "helper_sha256": "3a8531b88a5ca96d9341f6b71e0ce4a74380a17b7a50c7bc89619bbb49663196",
+  "cases": [
+    {
+      "id": "valid_selection",
+      "status": "not_applicable",
+      "reason": "no_invalid_saved_pivot_selection",
+      "before": "fe971bb76d4f0bb9c294518c8f950e6d30a3766f24ecc8d707e34f2f7ec5c32e",
+      "after": "fe971bb76d4f0bb9c294518c8f950e6d30a3766f24ecc8d707e34f2f7ec5c32e"
+    },
+    {
+      "id": "no_selection",
+      "status": "not_applicable",
+      "reason": "no_invalid_saved_pivot_selection",
+      "before": "3086d70646c2702e14933aa5ee5d550933645ba8ce854922f4e2884be29a09a2",
+      "after": "3086d70646c2702e14933aa5ee5d550933645ba8ce854922f4e2884be29a09a2"
+    },
+    {
+      "id": "cache_index_mode",
+      "status": "rejected",
+      "reason": "unsupported_cache_index_selection",
+      "before": "cb18f92bb361c46b39297b8ce7e659a4ced437ec96cc188a8fcd98b6dc10c3ec",
+      "after": "cb18f92bb361c46b39297b8ce7e659a4ced437ec96cc188a8fcd98b6dc10c3ec"
+    },
+    {
+      "id": "positional_mode",
+      "status": "rejected",
+      "reason": "unsupported_positional_selection",
+      "before": "e0f639ae43f6f30732b15fe9afcf52a2f012ab010ac38c9622e4dc568fec83bc",
+      "after": "e0f639ae43f6f30732b15fe9afcf52a2f012ab010ac38c9622e4dc568fec83bc"
+    },
+    {
+      "id": "relative_mode",
+      "status": "rejected",
+      "reason": "unsupported_positional_selection",
+      "before": "83afac6069b55840dae3687aad93475f8c8c7d388672f5e2c5f62840eb850c17",
+      "after": "83afac6069b55840dae3687aad93475f8c8c7d388672f5e2c5f62840eb850c17"
+    },
+    {
+      "id": "future_attribute",
+      "status": "rejected",
+      "reason": "unknown_selection_attribute",
+      "before": "0b8efe77c1580c7e674f4d9f6810e10f0b6d137d56c817d79a5cf40ecf10608f",
+      "after": "0b8efe77c1580c7e674f4d9f6810e10f0b6d137d56c817d79a5cf40ecf10608f"
+    },
+    {
+      "id": "future_namespace_attribute",
+      "status": "rejected",
+      "reason": "unknown_selection_attribute",
+      "before": "cf450bb243a331e97f7a45147cba159916133098650c329ec43c8280c803fee9",
+      "after": "cf450bb243a331e97f7a45147cba159916133098650c329ec43c8280c803fee9"
+    },
+    {
+      "id": "unknown_child",
+      "status": "rejected",
+      "reason": "unknown_selection_node",
+      "before": "3126f5bad5d1b58d0b67ac68a1cdfbbecfdcba43257e97f73406f89f8c2e91db",
+      "after": "3126f5bad5d1b58d0b67ac68a1cdfbbecfdcba43257e97f73406f89f8c2e91db"
+    },
+    {
+      "id": "bad_boolean",
+      "status": "rejected",
+      "reason": "unsupported_selection_boolean",
+      "before": "0a6e103f5a8fef37debb5140a52688da69a9c099bf1bbd0eb8bb3cf8740e7b91",
+      "after": "0a6e103f5a8fef37debb5140a52688da69a9c099bf1bbd0eb8bb3cf8740e7b91"
+    },
+    {
+      "id": "bad_axis",
+      "status": "rejected",
+      "reason": "unsupported_selection_axis",
+      "before": "9dc2c78f3d6f7609397bfb17dce6ccd03bc4b000e2cb00ff6b85fdf665b258e8",
+      "after": "9dc2c78f3d6f7609397bfb17dce6ccd03bc4b000e2cb00ff6b85fdf665b258e8"
+    },
+    {
+      "id": "negative_index",
+      "status": "rejected",
+      "reason": "invalid_unsigned_selection_index",
+      "before": "056a591e8679c2b5d89740c8ad9e661f72f29857c00a64a4a9f0402992ea3f88",
+      "after": "056a591e8679c2b5d89740c8ad9e661f72f29857c00a64a4a9f0402992ea3f88"
+    },
+    {
+      "id": "nested_index",
+      "status": "rejected",
+      "reason": "non_leaf_selection_index",
+      "before": "176e4d140fe86ef8c1dfef073415e644bd62edb6b19fa628891bc08960effea9",
+      "after": "176e4d140fe86ef8c1dfef073415e644bd62edb6b19fa628891bc08960effea9"
+    },
+    {
+      "id": "count_mismatch",
+      "status": "rejected",
+      "reason": "dependency_count_mismatch",
+      "before": "f911421d846f387fac2431498273d42b8ab6abf701ca33cf79ff3b313004bd5a",
+      "after": "f911421d846f387fac2431498273d42b8ab6abf701ca33cf79ff3b313004bd5a"
+    },
+    {
+      "id": "fake_comment_selection",
+      "status": "rejected",
+      "reason": "ambiguous_selection_lexical_shape",
+      "before": "9e63d6269c3a36cc2f49147941d5c55cf2f9c772f1b5fb6b919535ef6b51af32",
+      "after": "9e63d6269c3a36cc2f49147941d5c55cf2f9c772f1b5fb6b919535ef6b51af32"
+    },
+    {
+      "id": "utf8_bom_invalid",
+      "status": "removed_invalid_private_pivot_selection",
+      "reason": "view_item_index_outside_owned_pivot_field",
+      "before": "457609942588292b47014c91e212d3b5d5c835e7bf084f4f2d72f72a3e587d15",
+      "after": "ffc4394b7de5bee197f8dd04f93b563dbe0ab2a2adca278e87e2fa2d0b54fc89"
+    },
+    {
+      "id": "utf16_invalid",
+      "status": "rejected",
+      "reason": "unsupported_metadata_encoding",
+      "before": "b4ae8aa59b53f35337c5d4dac400b51b39fa5919cba7ba957c551ed03108cfd6",
+      "after": "b4ae8aa59b53f35337c5d4dac400b51b39fa5919cba7ba957c551ed03108cfd6"
+    },
+    {
+      "id": "xml_part_budget",
+      "status": "rejected",
+      "reason": "xml_part_budget",
+      "before": "f4ac9d75d0d0f1d4e6916025c50f4abe9aaffc474cd26d259fb250e8c2faa097",
+      "after": "f4ac9d75d0d0f1d4e6916025c50f4abe9aaffc474cd26d259fb250e8c2faa097"
+    },
+    {
+      "id": "external_owner",
+      "status": "rejected",
+      "reason": "unsupported_pivot_owner_relationship",
+      "before": "c8af53be8cd24022b7b38bae547d9ef611e31307aa841842389dd51f0c7788aa",
+      "after": "c8af53be8cd24022b7b38bae547d9ef611e31307aa841842389dd51f0c7788aa"
+    },
+    {
+      "id": "wrong_owner_type",
+      "status": "rejected",
+      "reason": "unsupported_pivot_owner_relationship",
+      "before": "038847b15cf237ef813965231d5fee3c7f59fc97edaffcc9ee109578669b4ad1",
+      "after": "038847b15cf237ef813965231d5fee3c7f59fc97edaffcc9ee109578669b4ad1"
+    },
+    {
+      "id": "missing_owner",
+      "status": "rejected",
+      "reason": "unsupported_pivot_owner_relationship",
+      "before": "43e4cec4f34a687d05f89277935ccf07faa6abd7a48fae5b44e3114de0a29c61",
+      "after": "43e4cec4f34a687d05f89277935ccf07faa6abd7a48fae5b44e3114de0a29c61"
+    },
+    {
+      "id": "duplicate_owner",
+      "status": "rejected",
+      "reason": "duplicate_pivot_owner_relationship",
+      "before": "c7bc23b741623b709794312b5d242a0a89ca9fefcf9f59a5e059fa0f7dd61b71",
+      "after": "c7bc23b741623b709794312b5d242a0a89ca9fefcf9f59a5e059fa0f7dd61b71"
+    },
+    {
+      "id": "duplicate_workbook_owner",
+      "status": "rejected",
+      "reason": "ambiguous_workbook_relationship",
+      "before": "0e864c02f7139a4d4aedccc9840fcf62619a934d5364693f6f36db514edcf01c",
+      "after": "0e864c02f7139a4d4aedccc9840fcf62619a934d5364693f6f36db514edcf01c"
+    },
+    {
+      "id": "unknown_field_attribute",
+      "status": "rejected",
+      "reason": "unknown_pivot_dependency_attribute",
+      "before": "5314b12a23221f1edb137800ba637d7b9235f8b8160d6448715b0c7f5d154d80",
+      "after": "5314b12a23221f1edb137800ba637d7b9235f8b8160d6448715b0c7f5d154d80"
+    },
+    {
+      "id": "unowned_worksheet",
+      "status": "rejected",
+      "reason": "selection_in_unowned_worksheet",
+      "before": "a65722f1c9d74ef1ee39bbbcad4026a9c1e3c95abfa52a37eeb13e77f89e1363",
+      "after": "a65722f1c9d74ef1ee39bbbcad4026a9c1e3c95abfa52a37eeb13e77f89e1363"
+    },
+    {
+      "id": "duplicate_zip_part",
+      "status": "rejected",
+      "reason": "ambiguous_package_part_name",
+      "before": "dfccae47358595134cca599610f2f9bfd887c962ce97fd4092a1952bdc57ff7a",
+      "after": "dfccae47358595134cca599610f2f9bfd887c962ce97fd4092a1952bdc57ff7a"
+    },
+    {
+      "id": "traversal_zip_part",
+      "status": "rejected",
+      "reason": "ambiguous_package_part_name",
+      "before": "5f2a13602c4c9fcd34071e78312f08c701da70cae1cd63962660422e5942d1fa",
+      "after": "5f2a13602c4c9fcd34071e78312f08c701da70cae1cd63962660422e5942d1fa"
+    },
+    {
+      "id": "real-2358264ffeec",
+      "status": "removed_invalid_private_pivot_selection",
+      "reason": "view_item_index_outside_owned_pivot_field",
+      "before": "f8d5e6b6aeea262a4453bd5726701658344420a39c0bcb3eb802aad8be594794",
+      "after": "f6614a18bd9a197a9d1f3514e69e47d9c900f1caee3c3ce6ad3ff38412b8e558"
+    },
+    {
+      "id": "real-55b48b7de600",
+      "status": "removed_invalid_private_pivot_selection",
+      "reason": "view_item_index_outside_owned_pivot_field",
+      "before": "0a635030e5ecbaf5e197b158f826fe13a38ffb0b128e3d4e376ce38c044b22f6",
+      "after": "0d27c0fd556a9804759d474d65627cba3b66de7ab6a8b439f2eed75afcef2209"
+    },
+    {
+      "id": "real-5b403bb7dd0b",
+      "status": "removed_invalid_private_pivot_selection",
+      "reason": "view_item_index_outside_owned_pivot_field",
+      "before": "cdb7a6139a8515b419b00dd0c6317b0c4b55e1590de1411dd18d5419c68c42a7",
+      "after": "a347b61a140a43f727897c7de069b3a46a18bc6d3b7fbcf96ef60e0479ba189d"
+    },
+    {
+      "id": "real-99c7e33e483c",
+      "status": "removed_invalid_private_pivot_selection",
+      "reason": "view_item_index_outside_owned_pivot_field",
+      "before": "3009d88296648ffb38ae9db3f7329652699e3b0505ff5a77b461ef3f35ae88ce",
+      "after": "caf591cfee98327d3cb8536d6f286a58b77cefb3f5c141750ff8b0d451382310"
+    },
+    {
+      "id": "real-c47f3d844f02",
+      "status": "removed_invalid_private_pivot_selection",
+      "reason": "view_item_index_outside_owned_pivot_field",
+      "before": "f1ea576d554470db538dc864fb1171c11d35dc6dc84f4f8c7ec12aef5cf81582",
+      "after": "39105fbbd4b135cb60bccff169cb63ee7fe7c7a1a58a6287744b564cbb75f08b"
+    },
+    {
+      "id": "real-f2344d016933",
+      "status": "removed_invalid_private_pivot_selection",
+      "reason": "view_item_index_outside_owned_pivot_field",
+      "before": "efd5424fa141c61132c96771875be27a1914ed8b083926caa43cd15f1031179a",
+      "after": "0c5f1c08046481afa62977d68d1ae9f01e79cac4e44a2ad6f08b05128dcfc2b0"
+    }
+  ],
+  "status_counts": {
+    "not_applicable": 2,
+    "rejected": 23,
+    "removed_invalid_private_pivot_selection": 7
+  },
+  "native_normal_open_controls": 7,
+  "valid_selection_unchanged_and_normally_opens": true,
+  "coverage_credit": false,
+  "admitted_runtime": false,
+  "scope": "Seven changed positive fixtures remove only saved selection bytes (one UTF8 BOM preserved); all other ZIP payloads match original. Two unchanged cases and23explicit rejections retain exact file SHA. No pipeline integration, typed report binding, visual pair results or corpus coverage yet. Original raw files and admitted137 assets remain untouched."
+}

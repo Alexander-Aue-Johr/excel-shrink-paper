@@ -1,0 +1,71 @@
+{
+  "at": 1797497288.4408119,
+  "status": "private_v10_release_built_pending_native_qualification",
+  "binary": "G:\\deltasieve-work\\post-icde2027\\owned-sheet-cache-protocol-checks-20261217-4875\\target\\release\\deltasieve.exe",
+  "binary_sha256": "e81197df6134195a8da7f0336c00d0b162b789fef5fa1e93a289facda4632ad6",
+  "source_seal_sha256": "63f94fa39056ba44483beda352c759c1f5f7322aa2817a576f0c1e16c0d9e137",
+  "host_checks_sha256": "ef382e23d1e0a06265203486d75c9b5e39d55f2ea9f932ffad0a6c0056f24cf3",
+  "test_receipt": {
+    "command": [
+      "C:/Users/Johr/.cargo/bin/cargo.exe",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "G:\\deltasieve-work\\post-icde2027\\owned-sheet-cache-protocol-source-20261217-4873\\source\\Cargo.toml",
+      "-p",
+      "excel-shrink-cli",
+      "--lib",
+      "--jobs",
+      "2",
+      "regression::targeted_comparison"
+    ],
+    "started": 1797496931.0790033,
+    "finished": 1797496949.0917163,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 108261376,
+      "peak_process_committed_bytes": 70467584,
+      "cpu_user_seconds": 21.6875,
+      "cpu_kernel_seconds": 3.1875,
+      "active_processes": 0
+    },
+    "exact_owned_vctip_cleanup": []
+  },
+  "receipt": {
+    "command": [
+      "C:/Users/Johr/.cargo/bin/cargo.exe",
+      "build",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "G:\\deltasieve-work\\post-icde2027\\owned-sheet-cache-protocol-source-20261217-4873\\source\\Cargo.toml",
+      "-p",
+      "excel-shrink-cli",
+      "--bin",
+      "deltasieve",
+      "--release",
+      "--jobs",
+      "2"
+    ],
+    "started": 1797496949.183138,
+    "finished": 1797497288.354426,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 2695049216,
+      "peak_process_committed_bytes": 2602536960,
+      "cpu_user_seconds": 622.375,
+      "cpu_kernel_seconds": 45.234375,
+      "active_processes": 0
+    },
+    "exact_owned_vctip_cleanup": [
+      {
+        "pid": 1636,
+        "birth": 1797496949.5777228,
+        "name": "vctip.exe",
+        "executable": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\vctip.exe"
+      }
+    ]
+  },
+  "scope": "Actual frozen source, full targeted tests and release build only. No native protocol/oracle, corpus admission, whole-grid equality or48h claim."
+}

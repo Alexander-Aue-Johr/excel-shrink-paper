@@ -1,0 +1,43 @@
+{
+  "at": 1797253910.0944402,
+  "host_operation": {
+    "deadline_at": 1797253584714,
+    "id": "5d604b83-0141-4d23-84df-9837596a8be7",
+    "job_count": null,
+    "jobs": null,
+    "kind": "recalculate",
+    "lane": "OR",
+    "range": null,
+    "sheet": null,
+    "started_at": 1797253404714,
+    "state": "awaiting_host_reply"
+  },
+  "last_calculation_progress": {
+    "calculation": {
+      "calculation_elapsed_ms": 175782,
+      "calculation_state": "Pending",
+      "last_sync_ms": 18,
+      "max_sync_ms": 45,
+      "observation_count": 3982
+    },
+    "command_id": "targeted-3",
+    "stage": "rebuild_waiting_for_calculation",
+    "updated_unix_ms": 1797253580546
+  },
+  "inferred_addin_calculation_started_ms": 1797253404764,
+  "configured_addin_budget_ms": 180000,
+  "inferred_addin_deadline_ms": 1797253584764,
+  "addin_deadline_after_host_deadline_ms": 50,
+  "response_file_present": false,
+  "job_drained": true,
+  "bindings": {
+    "C:\\deltasieve-work\\post-icde2027\\nc3182-chart-three-only\\comparison\\telemetry.json": "d1641dc0c3c89e806a02badf6eed1aedf7b49ebbccf17f77249fa6c3629913d4",
+    "C:\\deltasieve-work\\post-icde2027\\nc3182-chart-three-only\\comparison\\resident-O-654053ee-889a-47be-87cb-8fd26db40e8f\\session\\metrics.json": "5398daff076bb41c336cbf1740720228c1f80b0f9b54be274c3049ccfa649986",
+    "C:\\deltasieve-work\\post-icde2027\\nc3182-chart-three-only\\comparison\\resident-O-654053ee-889a-47be-87cb-8fd26db40e8f\\session\\commands\\one\\targeted-3.json": "17e470d931573279217dac7b877a0a87755c7efbfebf5143c90dd02a30366366",
+    "C:\\deltasieve-work\\post-icde2027\\nc3182-chart-three-only\\native-control.receipt.json": "343d0ac8d549c0fdad107769ceda3d13f7b6bd2873129e595448720e8925c2a9",
+    "I:\\deltasieve-work\\post-icde2027\\grouped-view-source-frozen-20261213-2467\\source\\excel-shrink-cli\\src\\regression\\targeted_comparison\\host.rs": "4665095dc2001f321923f35240492e9721542b9317cb6fb0d82ba4633d579477",
+    "F:\\deltasieve-work\\post-icde2027\\grouped-view-release-runtime-20261213-2470\\runtime\\office-capture\\web\\targeted-diagnosis.js": "5fce63c407ac614216a41cb15eb501b89ed5e384ea20f93a828830cd3cd17b7d"
+  },
+  "coverage_credit": false,
+  "scope": "Source and timestamp witness: Rust overall command timeout and Office.js calculation wait each use180s, while the inner wait begins after dispatch/calculate sync. For this Pending case the inferred inner deadline is later than the host deadline. This establishes a competing-deadline window, not the cause of Excel Pending or proof that chart3 alone is the exclusive trigger. Missing native response still fails the unchanged strict predicate; no retry, runtime change or timeout waiver."
+}

@@ -1,0 +1,36 @@
+{
+  "at": 1796995881.5164063,
+  "status": "focused_package_tests_passed",
+  "stage_sha256": "09a2a6932d8eac9348d336ebbb296e1e1ad5780248b20faa348ff563a9eba348",
+  "results": [
+    {
+      "command": [
+        "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "G:\\deltasieve-work\\post-icde2027\\runtime129b-arithmetic-hints-20261211-390\\runtime\\office-capture\\tests\\arithmetic-error-hints.tests.ps1"
+      ],
+      "test_sha256": "e2b44c4b900c56524b25d5be3a9bf67409f0c9825c29e03e72cfffaf3599b128",
+      "returncode": 0,
+      "stdout": "Arithmetic error-hint fixtures passed (33 cases). FullRebuild remains independently required.\r\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\xll-recalculation-hints.tests.ps1"
+      ],
+      "test_sha256": "3bbee037de8ddb615f6bda615c1b0476f478c8107535bea216af5daa79e64f35",
+      "returncode": 0,
+      "stdout": "XLL recalculation-hint package tests passed (no native Excel claim).\r\n",
+      "stderr": ""
+    }
+  ],
+  "scope": "33 arithmetic package cases plus existing XLL package tests; no new native Excel claim. Worktree C# matches frozen stage byte-for-byte."
+}

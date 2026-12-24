@@ -1,0 +1,69 @@
+{
+  "at": 1797067462.2130866,
+  "status": "fresh_frozen_source_image_equal_except_parsed_nonexecuting_debug_metadata",
+  "old_binary": "I:\\deltasieve-work\\post-icde2027\\local-expression-policy-20261212-1259\\runtime-release\\deltasieve.exe",
+  "old_sha256": "c1d68f5919ab0509f78c10cb0e8e73e0a7799430912ace3bcc95e87a086208dd",
+  "fresh_binary": "G:\\deltasieve-work\\post-icde2027\\isolated-runtime146-build-cache-20261212-1297\\release\\deltasieve.exe",
+  "fresh_sha256": "80f4ba469065a3f4b1297cec4b43d8a703d81b0e4f2e4feb74f906c6ba1f8559",
+  "normalized_sha256": "3549a6d6a9dac40f8346540cf14eb9239fba964f4ca3c15c116989761c2aaf42",
+  "different_raw_bytes": 24,
+  "normalized_fields": [
+    {
+      "kind": "PE_COFF_TimeDateStamp",
+      "offset": 264,
+      "bytes": 4
+    },
+    {
+      "kind": "IMAGE_DEBUG_DIRECTORY_TimeDateStamp",
+      "offset": 32568772,
+      "bytes": 4
+    },
+    {
+      "kind": "CodeView_RSDS_PDB_GUID",
+      "offset": 32569916,
+      "bytes": 16
+    },
+    {
+      "kind": "IMAGE_DEBUG_DIRECTORY_TimeDateStamp",
+      "offset": 32568800,
+      "bytes": 4
+    },
+    {
+      "kind": "IMAGE_DEBUG_DIRECTORY_TimeDateStamp",
+      "offset": 32568828,
+      "bytes": 4
+    }
+  ],
+  "debug_entries": [
+    {
+      "type": 2,
+      "bytes": 39,
+      "rva": 32574520,
+      "pointer": 32569912
+    },
+    {
+      "type": 12,
+      "bytes": 20,
+      "rva": 32574560,
+      "pointer": 32569952
+    },
+    {
+      "type": 13,
+      "bytes": 816,
+      "rva": 32574580,
+      "pointer": 32569972
+    }
+  ],
+  "source_manifest_sha256": "5c48a64f9959704a3ab265ec5f1a98a7c8f3bcc68aace4863500452b940951b1",
+  "closed_receipts": [
+    {
+      "path": "I:\\deltasieve-work\\post-icde2027\\isolated-runtime146-build-20261212-1297\\host-evidence-tests-receipt.json",
+      "sha256": "321177825eb73c3416dd193528a4bde2e2bc3fa420623a835d547ba54b48fbbe"
+    },
+    {
+      "path": "I:\\deltasieve-work\\post-icde2027\\isolated-runtime146-build-20261212-1297\\runtime-build-receipt.json",
+      "sha256": "d6da1194169f607cf72aa1b1c0d2faad1bc519a48ab26ed6471e7ca6405c8924"
+    }
+  ],
+  "scope": "Every byte outside parsed PE/debug timestamps and the RSDS PDB GUID is identical. No code/data section masking, binary replacement, native observation rewrite or blanket audit of older runtimes. Separate source targets remain required."
+}

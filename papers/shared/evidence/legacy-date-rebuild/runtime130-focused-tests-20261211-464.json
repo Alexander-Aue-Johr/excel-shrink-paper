@@ -1,0 +1,36 @@
+{
+  "at": 1796999777.4451218,
+  "status": "frozen_legacy_date_and_existing_xll_package_tests_passed",
+  "stage_sha256": "1f24788c661a82a22b32510447b211c0eb4ece0a0508229f84df92edad1452ba",
+  "results": [
+    {
+      "command": [
+        "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "G:\\deltasieve-work\\post-icde2027\\runtime130-legacy-date-hints-20261211-451\\runtime\\office-capture\\tests\\legacy-date-error-hints.tests.ps1"
+      ],
+      "test_sha256": "65db3813787a05a48b217f7483019178388a4aff76f47a52ee2b90fb65d1e3fe",
+      "returncode": 0,
+      "stdout": "Arithmetic error-hint fixtures passed (33 cases). FullRebuild remains independently required.\r\nPASS: 21 legacy date package cases; only two exact local expressions, no native calculation claim.\r\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\xll-recalculation-hints.tests.ps1"
+      ],
+      "test_sha256": "3bbee037de8ddb615f6bda615c1b0476f478c8107535bea216af5daa79e64f35",
+      "returncode": 0,
+      "stdout": "XLL recalculation-hint package tests passed (no native Excel claim).\r\n",
+      "stderr": ""
+    }
+  ],
+  "scope": "33 arithmetic plus21 exact legacy-date cases and existing XLL package tests; no new native claim."
+}

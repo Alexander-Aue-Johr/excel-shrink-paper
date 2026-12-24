@@ -1,0 +1,64 @@
+{
+  "at": 1797420025.5238702,
+  "status": "complete_ledger_audited",
+  "ledger_sha256": "f7f2a708b7ada1a220eb7eb6252b68596059f6853ffc74b3286b890a79abeb03",
+  "binary_sha256": {
+    "before": "199e230f8f088bab535c67174fbe13f21bdbd35b71613f777b392a2e1502c7a7",
+    "after": "982da07a9e9263fd60643e387b4d51bed1849398fc21793dcffd5825a35276f0"
+  },
+  "results": {
+    "datagov": {
+      "workbooks": 8623,
+      "before_seconds": 5033.198,
+      "after_seconds": 4994.318,
+      "aggregate_time_ratio": 0.992275288991214,
+      "median_before_ms": 14,
+      "median_after_ms": 14,
+      "before_bytes": 22974194959,
+      "after_bytes": 22974269147,
+      "different_output_hashes": 1334,
+      "larger_outputs": 30,
+      "smaller_outputs": 2
+    },
+    "destatis": {
+      "workbooks": 1182,
+      "before_seconds": 446.154,
+      "after_seconds": 451.229,
+      "aggregate_time_ratio": 1.0113749960775875,
+      "median_before_ms": 149.0,
+      "median_after_ms": 151.0,
+      "before_bytes": 2112733757,
+      "after_bytes": 2112735663,
+      "different_output_hashes": 617,
+      "larger_outputs": 6,
+      "smaller_outputs": 0
+    },
+    "enron": {
+      "workbooks": 30301,
+      "before_seconds": 683.348,
+      "after_seconds": 684.661,
+      "aggregate_time_ratio": 1.0019214221743533,
+      "median_before_ms": 9,
+      "median_after_ms": 9,
+      "before_bytes": 2761118729,
+      "after_bytes": 2763595088,
+      "different_output_hashes": 4581,
+      "larger_outputs": 184,
+      "smaller_outputs": 3
+    },
+    "all": {
+      "workbooks": 40106,
+      "before_seconds": 6162.7,
+      "after_seconds": 6130.208,
+      "aggregate_time_ratio": 0.99472763561426,
+      "median_before_ms": 10.0,
+      "median_after_ms": 10.0,
+      "before_bytes": 27848047445,
+      "after_bytes": 27850599898,
+      "different_output_hashes": 6532,
+      "larger_outputs": 220,
+      "smaller_outputs": 5
+    }
+  },
+  "limitations": "One paired pass; elapsed_ms is converter-reported per workbook, not end-to-end wall time or repeated-run confidence. Different hashes do not alone prove changed ZIP payloads or visual regressions. No visual coverage credit."
+}

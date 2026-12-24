@@ -1,0 +1,29 @@
+--- before/host.rs
++++ after/host.rs
+@@ -43,6 +43,9 @@
+ 
+ #[path = "invalid_pivot_selection_preparation.rs"]
+ mod invalid_pivot_selection_preparation;
++
++#[path = "alias_inspection_limits.rs"]
++mod alias_inspection_limits;
+ 
+ pub(super) fn profile_pool_exhausted(error: &anyhow::Error) -> bool {
+     error.is::<profile_pool::Exhausted>()
+@@ -111,6 +114,7 @@
+ }
+ 
+ fn validate_unused_print_alias_preparation(evidence: &Value) -> Result<()> {
++    let package_budget = alias_inspection_limits::package_budget(evidence)?;
+     let local_count_keys = ["independent_local_formulas", "independent_chart_references"];
+     let policy_version = evidence["version"].as_u64();
+     if !matches!(policy_version, Some(5) | Some(6) | Some(7) | Some(8)) {
+@@ -207,7 +211,7 @@
+         ["inspected_xml_parts", "inspected_xml_bytes", "constant_formulas"]
+                 .iter().all(|key| evidence[*key].as_u64().is_some())
+             && evidence["inspected_xml_parts"].as_u64().is_some_and(|n| n <= 4098)
+-            && evidence["inspected_xml_bytes"].as_u64().is_some_and(|n| n <= 16 * 1024 * 1024)
++            && evidence["inspected_xml_bytes"].as_u64().is_some_and(|n| n <= package_budget)
+             && evidence["renamed_names"].as_u64() == Some(renames.len() as u64),
+         "Invalid unused print alias preparation evidence"
+     );

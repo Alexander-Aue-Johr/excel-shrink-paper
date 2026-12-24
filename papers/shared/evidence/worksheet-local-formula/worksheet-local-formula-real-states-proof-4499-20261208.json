@@ -1,0 +1,78 @@
+{
+  "at": 1796703894.0177526,
+  "status": "actual_saved_working_state_diagnostics_completed",
+  "source_stage_sha256": "c688afc6a42f977f10e87fb4181b6031473723fdf2cecd61e896339f76b91e90",
+  "test_binary_sha256": "6e5d0bee016c322d055f5b68513d919c22726e63c4eacf56358bc913e5987b6b",
+  "preserved_working_state_bindings": {
+    "G:\\deltasieve-work\\post-icde2027\\production-v74-worker1-batch0002-next200-20261201\\case-013634\\comparison\\OR-rebuilt.xlsx": "cec3fcd6d986231374b1155fcbb7ba741bd865648f8cb598f8c8da85dc3ec357",
+    "G:\\deltasieve-work\\post-icde2027\\production-v74-worker1-batch0002-next200-20261201\\case-013634\\comparison\\SDR-rebuilt.xlsx": "3876ff8489aa0b7187860b62b27416534575cd1915a1c09c55c9a886b63f0a8c",
+    "G:\\deltasieve-work\\post-icde2027\\production-v74-worker1-batch0002-next200-20261201\\case-013634\\receipt.json": "ad36d00e2423cb5276c95c4cfebfef57cb1c46166e3af7538996bbcf4a6afab5",
+    "G:\\deltasieve-work\\post-icde2027\\production-v74-worker1-batch0002-next200-20261201\\case-013634\\retained\\report.json": "f878a849f6394c3d966f8dfd2497305b70f8fe94a233f4f9cffde55df764fca0"
+  },
+  "records": [
+    {
+      "label": "mean-reversion",
+      "sheet": "MeanReversionJump",
+      "range": "A1101:I2201",
+      "receipt": {
+        "command": [
+          "I:\\deltasieve-work\\post-icde2027\\worksheet-local-formula-real-states-4499-20261208\\formula-diagnostic-tests.exe",
+          "--exact",
+          "regression::formula_trace::tests::retained_worksheet_local_formula_diagnosis",
+          "--ignored",
+          "--nocapture"
+        ],
+        "started": 1796703889.6088107,
+        "finished": 1796703892.0006328,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 17395712,
+          "peak_process_committed_bytes": 16105472,
+          "cpu_user_seconds": 0.203125,
+          "cpu_kernel_seconds": 0.03125,
+          "active_processes": 0
+        },
+        "owned_vctip_residual_cleanup": []
+      },
+      "diagnosis": "I:\\deltasieve-work\\post-icde2027\\worksheet-local-formula-real-states-4499-20261208\\mean-reversion.json",
+      "diagnosis_sha256": "72f17d3bdd16acf8c32271ab69be024b3a80995ffde89e267a64850f8565cf88",
+      "changed_cells": 5567,
+      "volatile_paths": 5567,
+      "coverage_complete": true,
+      "all_changed_values_have_volatile_dependency": true
+    },
+    {
+      "label": "geometric-brownian-jump",
+      "sheet": "GBM+jump",
+      "range": "A1:I1100",
+      "receipt": {
+        "command": [
+          "I:\\deltasieve-work\\post-icde2027\\worksheet-local-formula-real-states-4499-20261208\\formula-diagnostic-tests.exe",
+          "--exact",
+          "regression::formula_trace::tests::retained_worksheet_local_formula_diagnosis",
+          "--ignored",
+          "--nocapture"
+        ],
+        "started": 1796703892.0020678,
+        "finished": 1796703894.006613,
+        "returncode": 0,
+        "job_counters": {
+          "peak_job_committed_bytes": 16588800,
+          "peak_process_committed_bytes": 15298560,
+          "cpu_user_seconds": 0.1875,
+          "cpu_kernel_seconds": 0.015625,
+          "active_processes": 0
+        },
+        "owned_vctip_residual_cleanup": []
+      },
+      "diagnosis": "I:\\deltasieve-work\\post-icde2027\\worksheet-local-formula-real-states-4499-20261208\\geometric-brownian-jump.json",
+      "diagnosis_sha256": "7b9ad75ece1cba0a433692607621359d993b1630ef4df7d22b37e1723b3df473",
+      "changed_cells": 5460,
+      "volatile_paths": 5460,
+      "coverage_complete": true,
+      "all_changed_values_have_volatile_dependency": true
+    }
+  ],
+  "researcher_reviewed": false,
+  "scope": "Optional explanations over preserved OR/SDR working files from the actual closed native job. New hashes bind the recovered files now; these tests do not retroactively create missing historical capture-state hashes, revise pixels, prove exclusive causality, waive findings or add corpus comparison credit."
+}

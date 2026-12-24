@@ -1,0 +1,44 @@
+{
+  "at": 1796596114.6832843,
+  "native_receipt": "E:\\deltasieve-work\\post-icde2027\\enron9632-original-only-native-control-3839-20261206\\native-control.receipt.json",
+  "native_receipt_sha256": "3d1ee1fcacacac0566271dfbb493852e0546d5452d27e97a3f4f1c7bc89cfa09",
+  "native_returncode": 1,
+  "owned_job_active_processes": 0,
+  "input_binding_sha256": "c6310e28bf2c29cca41f32a53cf4f78741077ea2ed6425b9632945acc92e8761",
+  "candidate_lane_opened": false,
+  "researcher_reviewed": false,
+  "scope": "Standalone Original-only diagnostic; no SheetShrink comparison or automatic validation/exclusion credit.",
+  "status": "original_native_failed_pending_interpretation",
+  "failure": {
+    "error": "Excel host: \"Targeted Excel blocked [repair_required] during opening; no prompt was accepted (Excel exit confirmed: True; resident exit confirmed: True). Inspect E:\\\\deltasieve-work\\\\post-icde2027\\\\enron9632-original-only-native-control-3839-20261206\\\\comparison\\\\resident-O-8444473b-56fc-40a8-b2ed-6550e84ae6b8\\\\session\\\\blocking-dialog.json at Test-TargetedWorkbookBlocker, E:\\\\deltasieve-work\\\\post-icde2027\\\\runtime117-xml-scratch-build-3507-20261206\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 178\\r\\nat Wait-TargetedWorkbook, E:\\\\deltasieve-work\\\\post-icde2027\\\\runtime117-xml-scratch-build-3507-20261206\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 209\\r\\nat Open-TargetedWorkbooks, E:\\\\deltasieve-work\\\\post-icde2027\\\\runtime117-xml-scratch-build-3507-20261206\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 261\\r\\nat <ScriptBlock>, E:\\\\deltasieve-work\\\\post-icde2027\\\\runtime117-xml-scratch-build-3507-20261206\\\\runtime\\\\office-capture\\\\targeted-comparison-host.ps1: line 22\"",
+    "kind": "comparison_failed",
+    "status": "failed",
+    "stop_queue": false
+  },
+  "failure_sha256": "f2a3bf9503f035baf3a0e3cef5378f25937200adc7d1b32441c81f91fdfd7e30",
+  "opening_dialogs": [
+    {
+      "path": "E:\\deltasieve-work\\post-icde2027\\enron9632-original-only-native-control-3839-20261206\\comparison\\resident-O-8444473b-56fc-40a8-b2ed-6550e84ae6b8\\session\\blocking-dialog.json",
+      "sha256": "f0b12e1fb7ae315939d5917eee6993ac7b1951eadcd851de273fc3e5a6ab786b",
+      "value": {
+        "handle": 231082816,
+        "action": "skip_without_accepting_prompt",
+        "kind": "repair_required",
+        "process_started_unix_ms": 1796596111199,
+        "class_name": "NUIDialog",
+        "phase": "opening",
+        "modal": true,
+        "observed_at": "2026-12-06T22:28:32.6723641Z",
+        "pid": 31124,
+        "names": [
+          "Microsoft Excel",
+          "Microsoft Excel",
+          "Microsoft Excel",
+          "We found a problem with some content in 'one.xlsx'. Do you want us to try to recover as much as we can? If you trust the source of this workbook, click Yes.",
+          "Yes",
+          "No"
+        ]
+      }
+    }
+  ]
+}

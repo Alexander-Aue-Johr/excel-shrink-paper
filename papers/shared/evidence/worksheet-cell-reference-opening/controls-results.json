@@ -1,0 +1,266 @@
+﻿[
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!A1",
+        "expected":  true,
+        "observed":  true
+    },
+    {
+        "kind":  "reference",
+        "expression":  "\u002724241-02\u0027!$B$9",
+        "expected":  true,
+        "observed":  true
+    },
+    {
+        "kind":  "reference",
+        "expression":  "\u0027O\u0027\u0027Brien\u0027!B$9",
+        "expected":  true,
+        "observed":  true
+    },
+    {
+        "kind":  "reference",
+        "expression":  "\u0027A B\u0027!$XFD1048576",
+        "expected":  true,
+        "observed":  true
+    },
+    {
+        "kind":  "reference",
+        "expression":  "sheet1!$A1",
+        "expected":  true,
+        "observed":  true
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Unknown!A1",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "[1]Sheet1!A1",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "\u0027[1]Sheet1\u0027!A1",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!A1:B2",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!A1,Sheet1!B2",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!#REF!",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!A1+1",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1:Sheet2!A1",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1A1",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!A1,",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!XFE1",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!A0",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!A1048577",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!A1Name",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "SUM(Sheet1!A1)",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!Print_Area",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!$A$$1",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!A1$",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "reference",
+        "expression":  "Sheet1!A:A",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "D$35+1",
+        "expected":  true,
+        "observed":  true
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "$D35+1",
+        "expected":  true,
+        "observed":  true
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "$D$35+1",
+        "expected":  true,
+        "observed":  true
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "SUM($A$1:$B2)",
+        "expected":  true,
+        "observed":  true
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "#REF!+$A$1",
+        "expected":  true,
+        "observed":  true
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "$XFD$1048576",
+        "expected":  true,
+        "observed":  true
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "$TRUE",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "TR$UE",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "A1$",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "$XFE$1",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "$A$1048577",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "$$A1",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "$A$$1",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "SUM$($A1)",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "\u0027Sheet1\u0027!$A1",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "Print_Area",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "INDIRECT(\"$A1\")",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "#REF!$A1",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "$A1Name",
+        "expected":  false,
+        "observed":  false
+    },
+    {
+        "kind":  "absolute",
+        "expression":  "$A1Print_Area",
+        "expected":  false,
+        "observed":  false
+    }
+]

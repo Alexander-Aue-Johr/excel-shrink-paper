@@ -1,0 +1,89 @@
+{
+  "at": 1797185524.2930536,
+  "report": "F:\\deltasieve-work\\post-icde2027\\gv2444-destatis-privathaushalte-two-hidden\\retained\\report.json",
+  "report_sha256": "476a1357dc69e8a9946fddd5089a265935debcc74f35f8383408eb5e5fefaaeb",
+  "native_receipt_sha256": "8494b22225554007ed32f1f2b8039a6de4b3bec9ed01ea22b6d0ec3decee828d",
+  "retention_receipt_sha256": "739c5087a754b2a5ab914d8d3ac9b9ab1a085fa9fb7c5bbfc66b18b9d9b733fd",
+  "plan_sha256": "794ed31dc9dd17db7aa21f22f0f1c59cf5f7a5c8d288c7f0680ee0af26426416",
+  "opening": {
+    "corpus": "destatis",
+    "name": "statistischer-bericht-einnahmen-ausgaben-privater-haushalte-2150100227005.xlsx",
+    "original": "\\\\?\\V:\\excel-shrink-paper\\external\\excel-shrink-rust\\.tmp\\validation-temp\\profile-study-20261109\\originals\\statistischer-bericht-einnahmen-ausgaben-privater-haushalte-2150100227005.xlsx",
+    "candidate": "J:\\deltasieve-work\\post-icde2027\\border-padding-reclean-1940\\outputs\\destatis-00\\statistischer-bericht-einnahmen-ausgaben-privater-haushalte-2150100227005.xlsx",
+    "original_sha256": "f9406ab9cb76ecaa5b6ca4baf1b4356a2ef433e6ec6204ceda213692d8e80d09",
+    "candidate_sha256": "24802838ca6fe5bf0383319b1a3d97bce2dab4c9c3e12bcb3d371450167e28a2",
+    "input_bytes": 2220129,
+    "worksheets": [
+      {
+        "name": "Inhalts\u00fcbersicht (2)",
+        "stored_visibility": "hidden",
+        "index": 2
+      },
+      {
+        "name": "Inhalts\u00fcbersicht_alleTab",
+        "stored_visibility": "hidden",
+        "index": 3
+      }
+    ],
+    "id": "destatis-privathaushalte-two-hidden",
+    "request": "I:\\deltasieve-work\\post-icde2027\\grouped-view-native-plan-20261213-2442\\request.json",
+    "request_sha256": "9299947d52484e6626fb666ddb8aee3bec6ea0ddc6a8d7bd78403f998e804853",
+    "report": "F:\\deltasieve-work\\post-icde2027\\gv2444-destatis-privathaushalte-two-hidden\\retained\\report.json",
+    "raw_input_identity": {
+      "original_sha256": "a9be7d42e123dbf38b14010df102eaa4c87e57c26fcaa7b6f2c2d01a80dc5db6",
+      "candidate_sha256": "2e0af1093cf89a0a81cebd16537a4b063531d8cfbc1672ddb81ada9375e8c312"
+    }
+  },
+  "evidence": {
+    "policy": "explicit-hidden-worksheet-group-view-v2",
+    "worksheets": [
+      {
+        "index": 2,
+        "name": "Inhalts\u00fcbersicht (2)",
+        "stored_visibility": "hidden"
+      },
+      {
+        "index": 3,
+        "name": "Inhalts\u00fcbersicht_alleTab",
+        "stored_visibility": "hidden"
+      }
+    ],
+    "request_sha256": "9299947d52484e6626fb666ddb8aee3bec6ea0ddc6a8d7bd78403f998e804853",
+    "inputs": {
+      "original": {
+        "source_sha256": "a9be7d42e123dbf38b14010df102eaa4c87e57c26fcaa7b6f2c2d01a80dc5db6",
+        "prepared_sha256": "f9406ab9cb76ecaa5b6ca4baf1b4356a2ef433e6ec6204ceda213692d8e80d09",
+        "target_count": 2,
+        "preserved_member_payloads": 154,
+        "changed_parts": [
+          "xl/workbook.xml"
+        ],
+        "native_coverage_credit": false
+      },
+      "candidate": {
+        "source_sha256": "2e0af1093cf89a0a81cebd16537a4b063531d8cfbc1672ddb81ada9375e8c312",
+        "prepared_sha256": "24802838ca6fe5bf0383319b1a3d97bce2dab4c9c3e12bcb3d371450167e28a2",
+        "target_count": 2,
+        "preserved_member_payloads": 154,
+        "changed_parts": [
+          "xl/workbook.xml"
+        ],
+        "native_coverage_credit": false
+      }
+    },
+    "scope": "Declared grouped observation only; raw corpus identities remain separate."
+  },
+  "rejected_contexts": [
+    "raw_hash",
+    "scope",
+    "request_hash",
+    "target_name",
+    "second_index",
+    "second_relationship",
+    "native_hidden",
+    "native_incomplete"
+  ],
+  "helper_sha256": "48a4599e75ef540aa09420f871c4497db2deb07df4d6401cca3a2e27caaeb577",
+  "scope": "Actual grouped preparation/native inventory bindings only; full source/startup gates and admission remain pending.",
+  "corpus_credit": false
+}

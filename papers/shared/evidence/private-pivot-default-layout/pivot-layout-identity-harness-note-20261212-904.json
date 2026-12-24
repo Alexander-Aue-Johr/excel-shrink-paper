@@ -1,0 +1,9 @@
+{
+  "at": 1797033766.4268212,
+  "status": "known_identity_case_postcheck_mismatch_before_case_execution",
+  "controller": "run-pivot-default-layout-native-controls-20261212-903.py",
+  "case": "raw_d2bd",
+  "original_candidate_bytes_identical": true,
+  "issue": "The copied harness applies its OR-vs-SDR and two-lane postchecks to all IDs except literal id_equal. Raw d2bd is an actual exact-identity case, so those assertions are inappropriate. Allow existing guarded native job to close normally; do not restart or reinterpret a parent assertion as a native pipeline failure. Independently inspect its actual closed report and identity branch; preserve any failed parent status.",
+  "coverage_credit": false
+}

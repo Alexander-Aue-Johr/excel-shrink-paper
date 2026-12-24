@@ -1,0 +1,66 @@
+{
+  "at": 1796687944.9307714,
+  "status": "isolated_producer_built_pending_native_qualification",
+  "stage": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\worksheet-assembly-producer-source-stage-4374-20261208.json",
+  "stage_sha256": "37bd63ad4165f441f1a45b1717d00c750fc92b3962f9fa1da473465ad1ed1266",
+  "runner_sha256": "c3859b4412e07dc18bc2fbdec328ddca4f08cfdb9c70b77e56e6b7d84f90b2a6",
+  "binary": "D:\\deltasieve-work\\post-icde2027\\worksheet-assembly-producer-4374-20261208\\runtime\\deltasieve.exe",
+  "binary_sha256": "2e42d9b2c525a391c0a969825d7301620f9979463f8561507bf7ac2d51f68990",
+  "tests": {
+    "command": [
+      "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "D:\\deltasieve-work\\post-icde2027\\worksheet-assembly-producer-4374-20261208\\source\\Cargo.toml",
+      "--jobs",
+      "2",
+      "-p",
+      "excel-shrink-core",
+      "--",
+      "--quiet"
+    ],
+    "started": 1796687784.293657,
+    "finished": 1796687790.3119094,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 662478848,
+      "peak_process_committed_bytes": 367001600,
+      "cpu_user_seconds": 10.84375,
+      "cpu_kernel_seconds": 2.390625,
+      "active_processes": 0
+    },
+    "owned_vctip_residual_cleanup": []
+  },
+  "build": {
+    "command": [
+      "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+      "build",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "D:\\deltasieve-work\\post-icde2027\\worksheet-assembly-producer-4374-20261208\\source\\Cargo.toml",
+      "--jobs",
+      "2",
+      "--release",
+      "-p",
+      "excel-shrink-cli",
+      "--bin",
+      "deltasieve",
+      "--message-format=json-render-diagnostics"
+    ],
+    "started": 1796687790.3126636,
+    "finished": 1796687944.3766055,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 2560700416,
+      "peak_process_committed_bytes": 2510233600,
+      "cpu_user_seconds": 283.65625,
+      "cpu_kernel_seconds": 2.71875,
+      "active_processes": 0
+    },
+    "owned_vctip_residual_cleanup": []
+  },
+  "scope": "Private producer candidate. RAM-disk compiler cache is regenerable; sources, logs, receipts and final executable persist on D. No corpus output replacement or validation credit."
+}

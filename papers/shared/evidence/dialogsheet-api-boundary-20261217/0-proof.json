@@ -1,0 +1,15 @@
+{
+  "status": "dialog_geometry_diagnostic_failed_closed_no_coverage",
+  "receipt_sha256": "09649d10bef2f179823f21696fb3aadc346e07df6e2acf85bd967cdfe0f6ddec",
+  "failure": {
+    "kind": "reference_comparison_failed",
+    "reference_receipt_sha256": "cc2b64d875ad25bedeb2f5328c10b3265e24e58aefddc11c6b10c72df3552517",
+    "error": "Excel host: \"{\\\"checksum_tiles\\\":0,\\\"diagnostic_error\\\":{\\\"code\\\":\\\"InvalidArgument\\\",\\\"message\\\":\\\"Dialog geometry property top: The argument is invalid or missing or has an incorrect format. [errorLocation=Worksheet.getRange]\\\"},\\\"elapsed_ms\\\":11.600000001490116,\\\"mutation_state\\\":\\\"possibly_partial\\\",\\\"ok\\\":true,\\\"operation\\\":\\\"targeted\\\",\\\"pane_resources\\\":{\\\"active_batch_pixels\\\":0,\\\"active_batch_tiles\\\":0,\\\"geometry_cache_entries\\\":0,\\\"geometry_rows\\\":0,\\\"js_heap_limit_bytes\\\":4395630592,\\\"js_heap_used_bytes\\\":7955218,\\\"last_command_timing\\\":{\\\"capture_ms\\\":0,\\\"capture_syncs\\\":0,\\\"command_id\\\":\\\"targeted-4\\\",\\\"execution_ms\\\":11.600000001490116,\\\"finish_image_ms\\\":0,\\\"hash_ms\\\":0,\\\"kind\\\":\\\"diagnosis\\\",\\\"max_capture_batch_tiles\\\":0,\\\"peak_pending_encoded_bytes\\\":0,\\\"pipeline_overlap_count\\\":0,\\\"upload_ms\\\":0},\\\"peak_pending_encoded_bytes\\\":0,\\\"pending_encoded_bytes\\\":0,\\\"pending_png_characters\\\":0,\\\"pipeline_overlap_count\\\":0,\\\"retained_capture_plans\\\":0,\\\"retained_image_bytes\\\":0,\\\"retained_image_tiles\\\":0,\\\"retained_tiles\\\":0,\\\"script_evaluations\\\":1,\\\"targeted_progress\\\":{\\\"command_id\\\":\\\"targeted-3\\\",\\\"stage\\\":\\\"workbook_saved\\\",\\\"updated_unix_ms\\\":1797471154184}},\\\"timings\\\":{\\\"capture_ms\\\":0,\\\"capture_syncs\\\":0,\\\"execution_ms\\\":11.600000001490116,\\\"finish_image_ms\\\":0,\\\"hash_ms\\\":0,\\\"job_wait_ms\\\":47.39999999850989,\\\"max_capture_batch_tiles\\\":0,\\\"peak_pending_encoded_bytes\\\":0,\\\"pipeline_overlap_count\\\":0,\\\"upload_ms\\\":0},\\\"uploaded_images\\\":0} at Resolve-TargetedResponse, G:\\\\deltasieve-work\\\\post-icde2027\\\\dialog-geometry-diagnostic-runtime-20261217-4411\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 388\\r\\nat Invoke-TargetedJobs, G:\\\\deltasieve-work\\\\post-icde2027\\\\dialog-geometry-diagnostic-runtime-20261217-4411\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 481\\r\\nat Invoke-TargetedCaptureBatch, G:\\\\deltasieve-work\\\\post-icde2027\\\\dialog-geometry-diagnostic-runtime-20261217-4411\\\\runtime\\\\office-capture\\\\TargetedResident.psm1: line 532\\r\\nat <ScriptBlock>, G:\\\\deltasieve-work\\\\post-icde2027\\\\dialog-geometry-diagnostic-runtime-20261217-4411\\\\runtime\\\\office-capture\\\\targeted-comparison-host.ps1: line 24\"",
+    "stop_queue": true,
+    "status": "failed",
+    "reference_receipt": "reference.json",
+    "exit_code": 1
+  },
+  "coverage_credit": false,
+  "scope": "Explicit API capability probe failed; no dialog equality or corpus credit."
+}

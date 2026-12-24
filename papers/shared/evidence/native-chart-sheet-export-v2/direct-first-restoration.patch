@@ -1,0 +1,109 @@
+--- TargetedChartSheets.before.psm1
++++ TargetedChartSheets.direct-first.psm1
+@@ -93,9 +93,22 @@
+     }
+ }
+ 
++function Export-TargetedChartPng {
++    <# .SYNOPSIS Export at most ten times, accepting only a complete PNG. #>
++    param($Chart, [string]$Path)
++    [void]$Chart.Refresh()
++    for ($attempt = 0; $attempt -lt 10; $attempt++) {
++        Start-Sleep -Milliseconds 200
++        $exported = $Chart.Export($Path, 'PNG', $false)
++        if ($exported -and (Test-TargetedChartPng $Path)) { return $true }
++        [void]$Chart.Refresh()
++    }
++    return $false
++}
++
+ function Export-TargetedChartSheet {
+     <# .SYNOPSIS
+-    Exports the owned native chart reference without changing its view properties.
++    Exports the owned chart, restoring the active sheet without saving UI state.
+     #>
+     param($Entry, $Command)
+     if ($Entry.pooled) {
+@@ -107,35 +120,64 @@
+         $chart = $null
+         $area = $null
+         $page = $null
++        $previousSheet = $null
++        $directFailure = $null
++        $activationReason = $null
++        $result = $null
++        $failures = [Collections.Generic.List[Management.Automation.ErrorRecord]]::new()
+         try {
+             $chart = $Charts.Item($Command.chart)
+             $visibility = $chart.Visible
+             $page = $chart.PageSetup
+             $chartSize = $page.ChartSize
+-            $chart.Refresh()
++            # Keep the direct route: activating some EGI charts can block redraw.
++            # Only the known argument failure or incomplete PNG permits recovery.
+             $complete = $false
+-            # Retain the complete-PNG check: Excel can report true for an empty file.
+-            for ($attempt = 0; $attempt -lt 10; $attempt++) {
+-                Start-Sleep -Milliseconds 200
+-                $exported = $chart.Export($Command.output, 'PNG', $false)
+-                if ($exported -and (Test-TargetedChartPng $Command.output)) {
+-                    $complete = $true
+-                    break
+-                }
+-                $chart.Refresh()
++            try {
++                $complete = Export-TargetedChartPng $chart $Command.output
++            } catch {
++                if ($visibility -ne -1 -or $_.Exception.GetBaseException().HResult -ne -2147024809) { throw }
++                $directFailure = $_
++                $activationReason = 'direct_export_invalid_argument'
++            }
++            if (-not $complete -and $visibility -eq -1) {
++                if ($null -eq $activationReason) { $activationReason = 'direct_export_incomplete_png' }
++                $previousSheet = $Book.ActiveSheet
++                [void]$chart.Activate()
++                $complete = Export-TargetedChartPng $chart $Command.output
+             }
+             if (-not $complete) { throw 'Chart-sheet export did not produce a complete PNG.' }
+             $area = $chart.ChartArea
+-            @{path=$Command.output; geometry=@{width=$area.Width; height=$area.Height;
++            $method = if ($null -ne $previousSheet) {
++                'native-activated-chart-sheet-v2'
++            } else {
++                'native-unactivated-chart-sheet-v1'
++            }
++            $geometry = @{width=$area.Width; height=$area.Height;
+                 visibility=$visibility; page_chart_size=$chartSize;
+-                export_method='native-unactivated-chart-sheet-v1'}}
++                export_method=$method}
++            if ($null -ne $previousSheet) { $geometry.activation_reason = $activationReason }
++            $result = @{path=$Command.output; geometry=$geometry}
++        } catch {
++            $failures.Add($_)
+         } finally {
+-            foreach ($reference in @($page, $area, $chart)) {
+-                if ($null -ne $reference -and [Runtime.InteropServices.Marshal]::IsComObject($reference)) {
+-                    [void][Runtime.InteropServices.Marshal]::ReleaseComObject($reference)
+-                }
+-            }
+-        }
++            try {
++                if ($null -ne $previousSheet) { [void]$previousSheet.Activate() }
++            } catch { $failures.Add($_) }
++            foreach ($reference in @($previousSheet, $page, $area, $chart)) {
++                try {
++                    if ($null -ne $reference -and [Runtime.InteropServices.Marshal]::IsComObject($reference)) {
++                        [void][Runtime.InteropServices.Marshal]::ReleaseComObject($reference)
++                    }
++                } catch { $failures.Add($_) }
++            }
++        }
++        if ($failures.Count -gt 0) {
++            if ($null -ne $directFailure) { $failures.Insert(0, $directFailure) }
++            $details = @($failures | ForEach-Object { $_.ToString() + ' ' + $_.ScriptStackTrace }) -join '; '
++            throw [InvalidOperationException]::new($details, $failures[0].Exception)
++        }
++        return $result
+     }
+ }
+ 

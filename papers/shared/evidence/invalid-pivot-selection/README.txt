@@ -1,0 +1,1 @@
+Local development evidence only. Original datasets and large native bundles remain at hash-bound local paths in the proofs. No Excel repair-mode or malformed-view rendering claim. Six canonical private-view comparisons, no pixel differences. Earlier failed attempts and unresolved researcher reviews are retained. R163 is an interim corpus state, not completion. No publication.

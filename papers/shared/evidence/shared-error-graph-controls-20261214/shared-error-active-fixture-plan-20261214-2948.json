@@ -1,0 +1,61 @@
+{
+  "at": 1797235168.1690946,
+  "status": "grouped_native_pilot_plan",
+  "pilot": [
+    {
+      "id": "active-target",
+      "name": "active-target.xlsx",
+      "corpus": "synthetic",
+      "original": "G:\\deltasieve-work\\post-icde2027\\shared-error-active-controls-20261214-2948\\active-target\\original.xlsx",
+      "candidate": "G:\\deltasieve-work\\post-icde2027\\shared-error-active-controls-20261214-2948\\active-target\\candidate.xlsx",
+      "original_sha256": "81c866a175f8fa35741663a4f3656a992f42dccc4533d94a5287ffab33c14765",
+      "candidate_sha256": "bc2006d103b2f8462903e247db41cf900d7edb1fcf8b1428c8cf96325d14e75b",
+      "worksheets": [
+        {
+          "name": "CDS_curves",
+          "stored_visibility": "hidden",
+          "index": 1
+        },
+        {
+          "name": "BS_curves",
+          "stored_visibility": "veryHidden",
+          "index": 2
+        }
+      ],
+      "request": "G:\\deltasieve-work\\post-icde2027\\shared-error-active-controls-20261214-2948\\active-target\\request.json",
+      "request_sha256": "de3aa801a4c5e13aeee5e073e03a8f1a9314faf86879fb9a851dc8a611f945be",
+      "expect_difference": false,
+      "changed_part": "xl/worksheets/sheet1.xml",
+      "calc_chain_entries": 0
+    },
+    {
+      "id": "active-target-chain",
+      "name": "active-target-chain.xlsx",
+      "corpus": "synthetic",
+      "original": "G:\\deltasieve-work\\post-icde2027\\shared-error-active-controls-20261214-2948\\active-target-chain\\original.xlsx",
+      "candidate": "G:\\deltasieve-work\\post-icde2027\\shared-error-active-controls-20261214-2948\\active-target-chain\\candidate.xlsx",
+      "original_sha256": "9db49915b97b6bfe41c79801fe5c795fe319c132bb448101c7fc1aa1a469195f",
+      "candidate_sha256": "b2be671eb43ebb45395c14fbbf995a25dcbe5cad8e9de10e967032b77c6abc72",
+      "worksheets": [
+        {
+          "name": "CDS_curves",
+          "stored_visibility": "hidden",
+          "index": 1
+        },
+        {
+          "name": "BS_curves",
+          "stored_visibility": "veryHidden",
+          "index": 2
+        }
+      ],
+      "request": "G:\\deltasieve-work\\post-icde2027\\shared-error-active-controls-20261214-2948\\active-target-chain\\request.json",
+      "request_sha256": "346934fae454fc132cea31d9ab66d91fce52ed615f6a08542ea95580263d7fc9",
+      "expect_difference": false,
+      "changed_part": "xl/worksheets/sheet1.xml",
+      "calc_chain_entries": 95
+    }
+  ],
+  "coverage_credit": false,
+  "seed_plan_sha256": "ae4ac9b66886f31d300d87560364c7a4ae15baab2ea39041a791b765146c6b64",
+  "scope": "Two unexecuted synthetic diagnostics: move baseline after the hidden targets so native startup selects CDS_curves; second adds a95-cell calculation chain. Minimal control only, not full148-cell real graph or causal proof."
+}

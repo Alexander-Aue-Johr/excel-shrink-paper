@@ -1,0 +1,2070 @@
+{
+  "version": 1,
+  "raw_record": {
+    "status": "input_and_bundle_verified",
+    "report": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\retained\\report.json",
+    "report_sha256": "837c995fe5f7d86c1f6a9fb0b0e74c67e2655bc14ee994aee7ee9154545a8a6f",
+    "bundle_sha256": "8f5c5551bb1cc723bd141d2a69a89e1cb7ac96ab3d62c1697339fcad73841a4e",
+    "original_sha256": "90111551508a9327c4d50db7945c5aab5fb3e3915281337fcf7c74b8138e7bdf",
+    "candidate_sha256": "6f5971b59a4c0f2ea4cfde5cbcfa2908819b61b7d47ee233fceb0553bb6864ad",
+    "capture_policy": "targeted-content-grid-v79",
+    "different_regions": 1,
+    "unavailable_xml_audits": [],
+    "rebuilt_comparison_present": true,
+    "researcher_reviewed": false,
+    "qualification_label": "inside-second-target"
+  },
+  "observation_view_evidence": {
+    "policy": "explicit-hidden-worksheet-group-view-v2",
+    "worksheets": [
+      {
+        "index": 2,
+        "name": "First target",
+        "stored_visibility": "hidden"
+      },
+      {
+        "index": 3,
+        "name": "Second target",
+        "stored_visibility": "veryHidden"
+      }
+    ],
+    "request_sha256": "c7660b19f6764ff5f019a025ea5df3b860341469624dff470bc350482e729715",
+    "inputs": {
+      "original": {
+        "source_sha256": "90111551508a9327c4d50db7945c5aab5fb3e3915281337fcf7c74b8138e7bdf",
+        "prepared_sha256": "9256b04abea6e0228e81aaadbb1971bd7a198e902f0e66914ff4def253677bbc",
+        "target_count": 2,
+        "preserved_member_payloads": 10,
+        "changed_parts": [
+          "xl/workbook.xml"
+        ],
+        "native_coverage_credit": false
+      },
+      "candidate": {
+        "source_sha256": "6f5971b59a4c0f2ea4cfde5cbcfa2908819b61b7d47ee233fceb0553bb6864ad",
+        "prepared_sha256": "3875929f7376d75a05da4af3166a163d3f692d47288b4d4cf67dba36aa5f6c22",
+        "target_count": 2,
+        "preserved_member_payloads": 10,
+        "changed_parts": [
+          "xl/workbook.xml"
+        ],
+        "native_coverage_credit": false
+      }
+    },
+    "scope": "Declared grouped observation only; raw corpus identities remain separate."
+  },
+  "opening_record": {
+    "status": "input_and_bundle_verified",
+    "report": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\retained\\report.json",
+    "report_sha256": "837c995fe5f7d86c1f6a9fb0b0e74c67e2655bc14ee994aee7ee9154545a8a6f",
+    "bundle_sha256": "8f5c5551bb1cc723bd141d2a69a89e1cb7ac96ab3d62c1697339fcad73841a4e",
+    "original_sha256": "9256b04abea6e0228e81aaadbb1971bd7a198e902f0e66914ff4def253677bbc",
+    "candidate_sha256": "3875929f7376d75a05da4af3166a163d3f692d47288b4d4cf67dba36aa5f6c22",
+    "capture_policy": "targeted-content-grid-v79",
+    "different_regions": 1,
+    "unavailable_xml_audits": [],
+    "rebuilt_comparison_present": true,
+    "researcher_reviewed": false,
+    "qualification_label": "inside-second-target",
+    "raw_input_identity": {
+      "original_sha256": "90111551508a9327c4d50db7945c5aab5fb3e3915281337fcf7c74b8138e7bdf",
+      "candidate_sha256": "6f5971b59a4c0f2ea4cfde5cbcfa2908819b61b7d47ee233fceb0553bb6864ad"
+    }
+  },
+  "opening_workflow": {
+    "status": "completed_with_findings",
+    "original_sha256": "9256b04abea6e0228e81aaadbb1971bd7a198e902f0e66914ff4def253677bbc",
+    "sheetshrink_sha256": "3875929f7376d75a05da4af3166a163d3f692d47288b4d4cf67dba36aa5f6c22",
+    "native": {
+      "command": [
+        "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+        "-STA",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "F:\\deltasieve-work\\post-icde2027\\grouped-view-runtime-20261213-2443\\runtime\\office-capture\\run-targeted-comparison.ps1",
+        "-Binary",
+        "F:\\deltasieve-work\\post-icde2027\\grouped-view-runtime-20261213-2443\\runtime\\deltasieve.exe",
+        "-Original",
+        "I:\\deltasieve-work\\post-icde2027\\grouped-native-contrasts-20261213-2448\\original.xlsx",
+        "-Default",
+        "I:\\deltasieve-work\\post-icde2027\\grouped-native-contrasts-20261213-2448\\inside-second-target.xlsx",
+        "-WorksheetView",
+        "I:\\deltasieve-work\\post-icde2027\\grouped-native-contrasts-20261213-2448\\inside-second-target-request.json",
+        "-Output",
+        "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\comparison",
+        "-ObservatoryGroup",
+        "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\observatory",
+        "-ChartCaptureMode",
+        "deterministic",
+        "-OperationTimeoutSeconds",
+        "180",
+        "-CaptureIdleTimeoutSeconds",
+        "600"
+      ],
+      "started": 1797185658.7749922,
+      "finished": 1797185674.8008852,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 1727647744,
+        "peak_process_committed_bytes": 424165376,
+        "cpu_user_seconds": 27.21875,
+        "cpu_kernel_seconds": 8.4375,
+        "active_processes": 0
+      }
+    },
+    "retention": {
+      "command": [
+        "F:\\deltasieve-work\\post-icde2027\\grouped-view-runtime-20261213-2443\\runtime\\deltasieve.exe",
+        "retain-comparison",
+        "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\comparison",
+        "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\retained"
+      ],
+      "started": 1797185674.8048,
+      "finished": 1797185676.8114688,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 5189632,
+        "peak_process_committed_bytes": 3891200,
+        "cpu_user_seconds": 0.015625,
+        "cpu_kernel_seconds": 0.015625,
+        "active_processes": 0
+      }
+    },
+    "differences": 1,
+    "binary_hashes": {
+      "native": "177e43789c6d848d17b773582a0038fca100dcaea5afc4ccc6bbc9e873c05ce7",
+      "retainer": "177e43789c6d848d17b773582a0038fca100dcaea5afc4ccc6bbc9e873c05ce7"
+    },
+    "source_native_receipt": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\native-control.receipt.json",
+    "source_native_receipt_sha256": "5337254cffaa5e75719cad7e25f50d1b860eefbf1110f6c2d8664b8ef2e303b7",
+    "source_retention_receipt": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\retention\\native-control.receipt.json",
+    "source_retention_receipt_sha256": "7d29cd35633622dc51632df47c26492caaffc600db72d800a3fed75cf04d7f80",
+    "opening_notice_evidence": {
+      "version": 1,
+      "policy": "owned-single-ok-external-range-notice-v1",
+      "runtime_assets_sha256": "dabb2a6fedacdb9527c73ef832a226adf808478424679271b69572b464656a5b",
+      "lanes": {
+        "O": {
+          "source_sha256": "9256b04abea6e0228e81aaadbb1971bd7a198e902f0e66914ff4def253677bbc",
+          "session_directory": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\comparison\\resident-O-fcab0930-8065-4b19-94a1-9caae95178a5\\session",
+          "metrics": {
+            "path": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\comparison\\resident-O-fcab0930-8065-4b19-94a1-9caae95178a5\\session\\metrics.json",
+            "sha256": "431aeac6b357a8321be33669af00fd4908788d69c2440130f5f749bcc0849711",
+            "value": {
+              "status": "complete",
+              "client_reset_supported": true,
+              "attempt_id": "bf4f5802d8854fe28c56b7f18d679e40",
+              "visible": true,
+              "hide_excel": false,
+              "system_reserve_mib": 8192,
+              "system_reserve_bytes": 8589934592,
+              "minimum_available_bytes": 62922436608,
+              "minimum_commit_bytes": 70745178112,
+              "clients": {
+                "one": {
+                  "status": "closed",
+                  "stage": "closed",
+                  "requested_at": "2026-12-13T18:14:21.7287639Z",
+                  "pid": 9240,
+                  "process_started_unix_ms": 1797185662024,
+                  "process_alive": false,
+                  "heartbeat_count": 0,
+                  "last_heartbeat_at": null,
+                  "last_activity_at": "2026-12-13T18:14:32.531Z",
+                  "hide_excel": false,
+                  "startup_seconds": 6.096891799999999,
+                  "opened_at": "2026-12-13T18:14:22.0480178Z",
+                  "peak_private_bytes": 404938752,
+                  "closed": true,
+                  "startup_worksheet_selection": {
+                    "version": 1,
+                    "policy": "visible-nonpivot-startup-v1",
+                    "preferred_index": 1,
+                    "selected_index": 1,
+                    "preferred_part": "xl/worksheets/sheet1.xml",
+                    "selected_part": "xl/worksheets/sheet1.xml",
+                    "reason": "preferred_without_pivot",
+                    "inspected_metadata_parts": 3,
+                    "inspected_metadata_bytes": 2726
+                  },
+                  "stage_since": "2026-12-13T18:14:33.4533742Z",
+                  "last_launcher_event": {
+                    "at": "2026-12-13T18:14:33.4533742Z",
+                    "kind": "launcher_state_changed",
+                    "message": "closed"
+                  },
+                  "duplicate_sheet_id_preparation": {
+                    "version": 1,
+                    "policy": "closed-local-sheet-id-normalization-v1",
+                    "status": "not_applicable",
+                    "reason": "unique_sheet_ids",
+                    "inspected_xml_parts": 1,
+                    "inspected_xml_bytes": 685,
+                    "local_scope_indices": 0,
+                    "external_cache_indices": 0,
+                    "sheet_count": 3,
+                    "duplicate_ids": 0,
+                    "package_parts": 11,
+                    "package_uncompressed_bytes": 0,
+                    "elapsed_milliseconds": 10,
+                    "calc_chain_removed": false,
+                    "source_sha256": null,
+                    "prepared_sha256": null,
+                    "workbook_xml_sha256": "10d86375caf270ce07cac58d1bc48ce95ed1680960a8c16d593aec63575edda4",
+                    "sheets": [],
+                    "changed_parts": []
+                  },
+                  "invalid_pivot_selection_preparation": {
+                    "version": 1,
+                    "policy": "closed-invalid-pivot-selection-v1",
+                    "status": "not_applicable",
+                    "reason": "no_invalid_saved_pivot_selection",
+                    "inspected_xml_bytes": 1718,
+                    "package_parts": 11,
+                    "source_sha256": null,
+                    "prepared_sha256": null,
+                    "decisions": [],
+                    "changed_parts": []
+                  },
+                  "marked_final_preparation": {
+                    "version": 1,
+                    "policy": "closed-local-final-flag-v1",
+                    "status": "not_applicable",
+                    "reason": "no_true_final_flag",
+                    "package_parts": 0,
+                    "inspected_metadata_parts": 0,
+                    "inspected_metadata_bytes": 0,
+                    "inspected_worksheet_parts": 0,
+                    "inspected_worksheet_bytes": 0,
+                    "cell_formulas": 0,
+                    "auxiliary_formulas": 0,
+                    "shared_masters": 0,
+                    "shared_followers": 0,
+                    "array_masters": 0,
+                    "source_sha256": null,
+                    "prepared_sha256": null,
+                    "changed_parts": []
+                  },
+                  "unused_print_alias_preparation": {
+                    "version": 1,
+                    "policy": "unused-reserved-print-names-v1",
+                    "status": "not_applicable",
+                    "reason": "no_plain_reserved_alias",
+                    "inspected_xml_parts": 1,
+                    "inspected_xml_bytes": 685,
+                    "inspection_limits": {
+                      "version": 1,
+                      "policy": "canonical-worksheet-xml-limits-v1",
+                      "metadata_part_bytes": 8388608,
+                      "worksheet_part_bytes": 67108864,
+                      "package_bytes": 536870912
+                    },
+                    "constant_formulas": 0,
+                    "renamed_names": 0,
+                    "renames": [],
+                    "source_sha256": null,
+                    "prepared_sha256": null
+                  },
+                  "xll_error_hint_preparation": {
+                    "version": 1,
+                    "policy": "known-xll-error-ca-v1",
+                    "cleared_hints": 0,
+                    "inspected_worksheets": 3,
+                    "budget_skipped_worksheets": 0,
+                    "arithmetic_error_hint_preparation": {
+                      "version": 1,
+                      "policy": "local-scalar-arithmetic-error-ca-v1",
+                      "cleared_hints": 0
+                    },
+                    "legacy_date_error_hint_preparation": {
+                      "version": 1,
+                      "policy": "exact-legacy-eomonth-error-ca-v1",
+                      "cleared_hints": 0
+                    }
+                  },
+                  "legacy_shared_revision_headers_unlinked": false,
+                  "webview_profile_policy": "pooled-isolated",
+                  "webview2_user_data_folder": "G:\\deltasieve-work\\post-icde2027\\production-v43-20261201\\profiles\\slot-000\\private",
+                  "window_mode": "private_desktop",
+                  "desktop_name": "es-capture-921cde24e3524fdd81ffd776ce0f0262",
+                  "working_set_bytes": 377077760,
+                  "private_bytes": 306475008,
+                  "peak_working_set_bytes": 474759168,
+                  "last_launcher_success": {
+                    "at": "2026-12-13T18:14:33.4533742Z",
+                    "kind": "launcher_state_changed",
+                    "message": "closed"
+                  },
+                  "active_command": null,
+                  "command_count": 11,
+                  "data_started": true,
+                  "error": null,
+                  "monitor": {
+                    "active_job": null,
+                    "completed_commands": 11,
+                    "events": [
+                      {
+                        "at": "2026-12-13T18:14:31.628Z",
+                        "kind": "state_changed",
+                        "message": "Office.js received diagnosis command.",
+                        "sequence": 27,
+                        "state": "capturing",
+                        "wait_reason": null
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.628Z",
+                        "details": {
+                          "id": "targeted-6",
+                          "kind": "diagnosis",
+                          "locations": [],
+                          "operation_kind": "heights",
+                          "range_count": 0,
+                          "sheet_count": 0,
+                          "tile_count": 0
+                        },
+                        "kind": "job_dispatched",
+                        "message": "Command delivered to the add-in.",
+                        "sequence": 28
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.663Z",
+                        "details": {
+                          "id": "targeted-6",
+                          "kind": "diagnosis",
+                          "locations": [],
+                          "operation_kind": "heights",
+                          "range_count": 0,
+                          "sheet_count": 0,
+                          "tile_count": 0
+                        },
+                        "kind": "job_completed",
+                        "message": "Office.js command completed successfully.",
+                        "sequence": 29
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.663Z",
+                        "kind": "state_changed",
+                        "message": "Waiting for the next coordinator command.",
+                        "sequence": 30,
+                        "state": "waiting_for_job",
+                        "wait_reason": "coordinator"
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.814Z",
+                        "kind": "state_changed",
+                        "message": "Office.js received diagnosis command.",
+                        "sequence": 31,
+                        "state": "capturing",
+                        "wait_reason": null
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.814Z",
+                        "details": {
+                          "id": "targeted-7",
+                          "kind": "diagnosis",
+                          "locations": [],
+                          "operation_kind": "heights",
+                          "range_count": 0,
+                          "sheet_count": 0,
+                          "tile_count": 0
+                        },
+                        "kind": "job_dispatched",
+                        "message": "Command delivered to the add-in.",
+                        "sequence": 32
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.836Z",
+                        "details": {
+                          "id": "targeted-7",
+                          "kind": "diagnosis",
+                          "locations": [],
+                          "operation_kind": "heights",
+                          "range_count": 0,
+                          "sheet_count": 0,
+                          "tile_count": 0
+                        },
+                        "kind": "job_completed",
+                        "message": "Office.js command completed successfully.",
+                        "sequence": 33
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.836Z",
+                        "kind": "state_changed",
+                        "message": "Waiting for the next coordinator command.",
+                        "sequence": 34,
+                        "state": "waiting_for_job",
+                        "wait_reason": "coordinator"
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.036Z",
+                        "kind": "state_changed",
+                        "message": "Office.js received diagnosis command.",
+                        "sequence": 35,
+                        "state": "capturing",
+                        "wait_reason": null
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.036Z",
+                        "details": {
+                          "id": "targeted-8",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "Second target"
+                            }
+                          ],
+                          "operation_kind": "measure_batch",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 0
+                        },
+                        "kind": "job_dispatched",
+                        "message": "Command delivered to the add-in.",
+                        "sequence": 36
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.069Z",
+                        "details": {
+                          "id": "targeted-8",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "Second target"
+                            }
+                          ],
+                          "operation_kind": "measure_batch",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 0
+                        },
+                        "kind": "job_completed",
+                        "message": "Office.js command completed successfully.",
+                        "sequence": 37
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.069Z",
+                        "kind": "state_changed",
+                        "message": "Waiting for the next coordinator command.",
+                        "sequence": 38,
+                        "state": "waiting_for_job",
+                        "wait_reason": "coordinator"
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.099Z",
+                        "kind": "state_changed",
+                        "message": "Office.js received diagnosis command.",
+                        "sequence": 39,
+                        "state": "capturing",
+                        "wait_reason": null
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.099Z",
+                        "details": {
+                          "id": "targeted-9",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "First target"
+                            }
+                          ],
+                          "operation_kind": "measure_batch",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 0
+                        },
+                        "kind": "job_dispatched",
+                        "message": "Command delivered to the add-in.",
+                        "sequence": 40
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.115Z",
+                        "details": {
+                          "id": "targeted-9",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "First target"
+                            }
+                          ],
+                          "operation_kind": "measure_batch",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 0
+                        },
+                        "kind": "job_completed",
+                        "message": "Office.js command completed successfully.",
+                        "sequence": 41
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.115Z",
+                        "kind": "state_changed",
+                        "message": "Waiting for the next coordinator command.",
+                        "sequence": 42,
+                        "state": "waiting_for_job",
+                        "wait_reason": "coordinator"
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.189Z",
+                        "kind": "state_changed",
+                        "message": "Office.js received diagnosis command.",
+                        "sequence": 43,
+                        "state": "capturing",
+                        "wait_reason": null
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.189Z",
+                        "details": {
+                          "id": "targeted-10",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "First target"
+                            }
+                          ],
+                          "operation_kind": "capture_many",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 1
+                        },
+                        "kind": "job_dispatched",
+                        "message": "Command delivered to the add-in.",
+                        "sequence": 44
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.351Z",
+                        "details": {
+                          "id": "targeted-10",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "First target"
+                            }
+                          ],
+                          "operation_kind": "capture_many",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 1
+                        },
+                        "kind": "job_completed",
+                        "message": "Office.js command completed successfully.",
+                        "sequence": 45
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.351Z",
+                        "kind": "state_changed",
+                        "message": "Waiting for the next coordinator command.",
+                        "sequence": 46,
+                        "state": "waiting_for_job",
+                        "wait_reason": "coordinator"
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.403Z",
+                        "kind": "state_changed",
+                        "message": "Office.js received diagnosis command.",
+                        "sequence": 47,
+                        "state": "capturing",
+                        "wait_reason": null
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.403Z",
+                        "details": {
+                          "id": "targeted-11",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "Second target"
+                            }
+                          ],
+                          "operation_kind": "capture_many",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 1
+                        },
+                        "kind": "job_dispatched",
+                        "message": "Command delivered to the add-in.",
+                        "sequence": 48
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.530Z",
+                        "details": {
+                          "id": "targeted-11",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "Second target"
+                            }
+                          ],
+                          "operation_kind": "capture_many",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 1
+                        },
+                        "kind": "job_completed",
+                        "message": "Office.js command completed successfully.",
+                        "sequence": 49
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.530Z",
+                        "kind": "state_changed",
+                        "message": "Waiting for the next coordinator command.",
+                        "sequence": 50,
+                        "state": "waiting_for_job",
+                        "wait_reason": "coordinator"
+                      }
+                    ],
+                    "last_event": {
+                      "at": "2026-12-13T18:14:32.530Z",
+                      "kind": "state_changed",
+                      "message": "Waiting for the next coordinator command.",
+                      "sequence": 50,
+                      "state": "waiting_for_job",
+                      "wait_reason": "coordinator"
+                    },
+                    "last_progress_at": "2026-12-13T18:14:32.530Z",
+                    "last_success": {
+                      "at": "2026-12-13T18:14:32.530Z",
+                      "details": {
+                        "id": "targeted-11",
+                        "kind": "diagnosis",
+                        "locations": [
+                          {
+                            "range": "A1:C2",
+                            "sheet_name": "Second target"
+                          }
+                        ],
+                        "operation_kind": "capture_many",
+                        "range_count": 1,
+                        "sheet_count": 1,
+                        "tile_count": 1
+                      },
+                      "kind": "job_completed",
+                      "message": "Office.js command completed successfully.",
+                      "sequence": 49
+                    },
+                    "pane_resources": {
+                      "active_batch_pixels": 0,
+                      "active_batch_tiles": 0,
+                      "geometry_cache_entries": 0,
+                      "geometry_rows": 0,
+                      "js_heap_limit_bytes": 4395630592,
+                      "js_heap_used_bytes": 7567710,
+                      "peak_pending_encoded_bytes": 0,
+                      "pending_encoded_bytes": 0,
+                      "pending_png_characters": 0,
+                      "pipeline_overlap_count": 0,
+                      "retained_capture_plans": 0,
+                      "retained_image_bytes": 0,
+                      "retained_image_tiles": 0,
+                      "retained_tiles": 0,
+                      "sampled_at": "2026-12-13T18:14:32.530Z",
+                      "script_evaluations": 1,
+                      "targeted_progress": {
+                        "command_id": "targeted-3",
+                        "stage": "workbook_saved",
+                        "updated_unix_ms": 1797185670883
+                      }
+                    },
+                    "state": "waiting_for_job",
+                    "state_since": "2026-12-13T18:14:32.530Z",
+                    "uploaded_images": 0,
+                    "wait_reason": "coordinator"
+                  },
+                  "runtime": {
+                    "document_id": "352739a5-b256-41ed-8505-7d0255fba926",
+                    "run_id": "04de2b0b-c1a8-4159-bd21-a158038b9727"
+                  },
+                  "error_indicators_disabled": true,
+                  "previous_background_error_checking": false,
+                  "startup_memory_private_bytes": 268349440,
+                  "startup_memory_working_set_bytes": 338800640,
+                  "startup_sampled_unix_ms": 1797185668378,
+                  "ready_at": "2026-12-13T18:14:28.116Z",
+                  "startup_measurement_method": "launch-to-addin-ready-v1",
+                  "startup_diagnostics": {
+                    "marks": {
+                      "/resident-connection.js": 4528.699999988079,
+                      "/resident-diagnosis.js": 4570.399999976158,
+                      "/resident.js": 4600.800000011921,
+                      "/targeted-diagnosis.js": 4549.800000011921,
+                      "app_script_started_ms": 4471.5,
+                      "config_received_ms": 4606.399999976158,
+                      "config_request_started_ms": 4601.199999988079,
+                      "document_started_ms": 4195.300000011921,
+                      "office_ready_ms": 4499.899999976158,
+                      "office_script_loaded_ms": 4386,
+                      "workbook_verification_started_ms": 4606.599999964237,
+                      "workbook_verified_ms": 4626.800000011921
+                    },
+                    "resources": [
+                      {
+                        "duration_ms": 181.69999998807907,
+                        "path": "/taskpane.css",
+                        "response_end_ms": 4374.099999964237,
+                        "start_ms": 4192.399999976158
+                      },
+                      {
+                        "duration_ms": 184.5,
+                        "path": "/1/office.js",
+                        "response_end_ms": 4377.300000011921,
+                        "start_ms": 4192.800000011921
+                      },
+                      {
+                        "duration_ms": 189.79999995231628,
+                        "path": "/capture-gridlines.js",
+                        "response_end_ms": 4382.599999964237,
+                        "start_ms": 4192.800000011921
+                      },
+                      {
+                        "duration_ms": 216.9000000357628,
+                        "path": "/capture-geometry.js",
+                        "response_end_ms": 4409.800000011921,
+                        "start_ms": 4192.899999976158
+                      },
+                      {
+                        "duration_ms": 254.80000001192093,
+                        "path": "/capture-overflow.js",
+                        "response_end_ms": 4447.699999988079,
+                        "start_ms": 4192.899999976158
+                      },
+                      {
+                        "duration_ms": 278,
+                        "path": "/app.js",
+                        "response_end_ms": 4470.899999976158,
+                        "start_ms": 4192.899999976158
+                      },
+                      {
+                        "duration_ms": 88.09999996423721,
+                        "path": "/1/excel-win32-16.01.js",
+                        "response_end_ms": 4473.399999976158,
+                        "start_ms": 4385.300000011921
+                      },
+                      {
+                        "duration_ms": 44.5,
+                        "path": "/1/en-us/office_strings.js",
+                        "response_end_ms": 4430,
+                        "start_ms": 4385.5
+                      },
+                      {
+                        "duration_ms": 27.69999998807907,
+                        "path": "/resident-connection.js",
+                        "response_end_ms": 4528,
+                        "start_ms": 4500.300000011921
+                      },
+                      {
+                        "duration_ms": 3.599999964237213,
+                        "path": "/1/telemetry/oteljs_agave.js",
+                        "response_end_ms": 4504.399999976158,
+                        "start_ms": 4500.800000011921
+                      },
+                      {
+                        "duration_ms": 19.599999964237213,
+                        "path": "/targeted-diagnosis.js",
+                        "response_end_ms": 4548.599999964237,
+                        "start_ms": 4529
+                      },
+                      {
+                        "duration_ms": 18.899999976158146,
+                        "path": "/resident-diagnosis.js",
+                        "response_end_ms": 4568.899999976158,
+                        "start_ms": 4550
+                      },
+                      {
+                        "duration_ms": 28.69999998807907,
+                        "path": "/resident.js",
+                        "response_end_ms": 4599.199999988079,
+                        "start_ms": 4570.5
+                      },
+                      {
+                        "duration_ms": 3.899999976158142,
+                        "path": "/config",
+                        "response_end_ms": 4605.599999964237,
+                        "start_ms": 4601.699999988079
+                      },
+                      {
+                        "duration_ms": 4,
+                        "path": "/favicon.ico",
+                        "response_end_ms": 4607.5,
+                        "start_ms": 4603.5
+                      }
+                    ],
+                    "time_origin_ms": 1797185663486.3
+                  },
+                  "seen_at": "2026-12-13T18:14:28.4290552Z",
+                  "exit_confirmed_unix_ms": 1797185673412
+                }
+              },
+              "expected_primary_clients": 1,
+              "primary_clients_ready": false,
+              "webview2_user_data_folder": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\temp\\es-office-capture-9e347edf51ac4b60bd121414101baa64\\webview2-profile",
+              "elapsed_seconds": 13.4705487,
+              "sampled_unix_ms": 1797185672791,
+              "peak_job_bytes": 634310656,
+              "current_job_bytes": null,
+              "current_job_private_working_set_bytes": null,
+              "owned_process_resources": [
+                {
+                  "process_started_unix_ms": 1797185661114,
+                  "pid": 21604,
+                  "name": "deltasieve",
+                  "working_set_bytes": 23855104,
+                  "private_bytes": 3162112
+                },
+                {
+                  "process_started_unix_ms": 1797185662024,
+                  "pid": 9240,
+                  "name": "EXCEL",
+                  "working_set_bytes": 379531264,
+                  "private_bytes": 309108736
+                },
+                {
+                  "process_started_unix_ms": 1797185662975,
+                  "pid": 24892,
+                  "name": "msedgewebview2",
+                  "working_set_bytes": 171069440,
+                  "private_bytes": 69439488
+                },
+                {
+                  "process_started_unix_ms": 1797185662994,
+                  "pid": 6036,
+                  "name": "msedgewebview2",
+                  "working_set_bytes": 13844480,
+                  "private_bytes": 2789376
+                },
+                {
+                  "process_started_unix_ms": 1797185663109,
+                  "pid": 10648,
+                  "name": "msedgewebview2",
+                  "working_set_bytes": 63651840,
+                  "private_bytes": 28880896
+                },
+                {
+                  "process_started_unix_ms": 1797185663107,
+                  "pid": 11360,
+                  "name": "msedgewebview2",
+                  "working_set_bytes": 76193792,
+                  "private_bytes": 98131968
+                },
+                {
+                  "process_started_unix_ms": 1797185663305,
+                  "pid": 31088,
+                  "name": "msedgewebview2",
+                  "working_set_bytes": 25837568,
+                  "private_bytes": 8802304
+                },
+                {
+                  "process_started_unix_ms": 1797185663470,
+                  "pid": 30048,
+                  "name": "msedgewebview2",
+                  "working_set_bytes": 86278144,
+                  "private_bytes": 41865216
+                }
+              ],
+              "other_group_opening_seconds": 0,
+              "open_timeout_seconds": 180,
+              "cleanup_started_unix_ms": 1797185673242,
+              "cleanup_processes": [
+                "31088|msedgewebview2|2026-12-13T18:14:23.3055889Z",
+                "30048|msedgewebview2|2026-12-13T18:14:23.4700652Z",
+                "10648|msedgewebview2|2026-12-13T18:14:23.1090304Z",
+                "6036|msedgewebview2|2026-12-13T18:14:22.9940996Z",
+                "21604|deltasieve|2026-12-13T18:14:21.1140995Z",
+                "11360|msedgewebview2|2026-12-13T18:14:23.1077577Z",
+                "24892|msedgewebview2|2026-12-13T18:14:22.9756959Z",
+                "9240|EXCEL|2026-12-13T18:14:22.0241283Z"
+              ],
+              "profile_job_exit_confirmed": true,
+              "cleanup_job_released_unix_ms": 1797185673265,
+              "cleanup_completed_unix_ms": 1797185673414,
+              "opening_seconds": 6.4583176
+            }
+          },
+          "notice": null
+        },
+        "SD": {
+          "source_sha256": "3875929f7376d75a05da4af3166a163d3f692d47288b4d4cf67dba36aa5f6c22",
+          "session_directory": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\comparison\\resident-SD-b76b9bac-41fe-435a-b138-87879dd71cf0\\session",
+          "metrics": {
+            "path": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\comparison\\resident-SD-b76b9bac-41fe-435a-b138-87879dd71cf0\\session\\metrics.json",
+            "sha256": "0d2c5b765bcee86f8840e61e10b53269a570d464d7d0804d1c41d39042792b2d",
+            "value": {
+              "status": "complete",
+              "client_reset_supported": true,
+              "attempt_id": "6b2cecc366834532b6786dabaa94d000",
+              "visible": true,
+              "hide_excel": false,
+              "system_reserve_mib": 8192,
+              "system_reserve_bytes": 8589934592,
+              "minimum_available_bytes": 62883209216,
+              "minimum_commit_bytes": 70759821312,
+              "clients": {
+                "one": {
+                  "status": "closed",
+                  "stage": "closed",
+                  "requested_at": "2026-12-13T18:14:21.7267644Z",
+                  "pid": 23524,
+                  "process_started_unix_ms": 1797185662016,
+                  "process_alive": false,
+                  "heartbeat_count": 1,
+                  "last_heartbeat_at": "2026-12-13T18:14:32.052Z",
+                  "last_activity_at": "2026-12-13T18:14:32.531Z",
+                  "hide_excel": false,
+                  "startup_seconds": 5.0565850999999995,
+                  "opened_at": "2026-12-13T18:14:22.0420186Z",
+                  "peak_private_bytes": 408494080,
+                  "closed": true,
+                  "startup_worksheet_selection": {
+                    "version": 1,
+                    "policy": "visible-nonpivot-startup-v1",
+                    "preferred_index": 1,
+                    "selected_index": 1,
+                    "preferred_part": "xl/worksheets/sheet1.xml",
+                    "selected_part": "xl/worksheets/sheet1.xml",
+                    "reason": "preferred_without_pivot",
+                    "inspected_metadata_parts": 3,
+                    "inspected_metadata_bytes": 2726
+                  },
+                  "stage_since": "2026-12-13T18:14:32.9821695Z",
+                  "last_launcher_event": {
+                    "at": "2026-12-13T18:14:32.9821695Z",
+                    "kind": "launcher_state_changed",
+                    "message": "closed"
+                  },
+                  "duplicate_sheet_id_preparation": {
+                    "version": 1,
+                    "policy": "closed-local-sheet-id-normalization-v1",
+                    "status": "not_applicable",
+                    "reason": "unique_sheet_ids",
+                    "inspected_xml_parts": 1,
+                    "inspected_xml_bytes": 685,
+                    "local_scope_indices": 0,
+                    "external_cache_indices": 0,
+                    "sheet_count": 3,
+                    "duplicate_ids": 0,
+                    "package_parts": 11,
+                    "package_uncompressed_bytes": 0,
+                    "elapsed_milliseconds": 10,
+                    "calc_chain_removed": false,
+                    "source_sha256": null,
+                    "prepared_sha256": null,
+                    "workbook_xml_sha256": "10d86375caf270ce07cac58d1bc48ce95ed1680960a8c16d593aec63575edda4",
+                    "sheets": [],
+                    "changed_parts": []
+                  },
+                  "invalid_pivot_selection_preparation": {
+                    "version": 1,
+                    "policy": "closed-invalid-pivot-selection-v1",
+                    "status": "not_applicable",
+                    "reason": "no_invalid_saved_pivot_selection",
+                    "inspected_xml_bytes": 1717,
+                    "package_parts": 11,
+                    "source_sha256": null,
+                    "prepared_sha256": null,
+                    "decisions": [],
+                    "changed_parts": []
+                  },
+                  "marked_final_preparation": {
+                    "version": 1,
+                    "policy": "closed-local-final-flag-v1",
+                    "status": "not_applicable",
+                    "reason": "no_true_final_flag",
+                    "package_parts": 0,
+                    "inspected_metadata_parts": 0,
+                    "inspected_metadata_bytes": 0,
+                    "inspected_worksheet_parts": 0,
+                    "inspected_worksheet_bytes": 0,
+                    "cell_formulas": 0,
+                    "auxiliary_formulas": 0,
+                    "shared_masters": 0,
+                    "shared_followers": 0,
+                    "array_masters": 0,
+                    "source_sha256": null,
+                    "prepared_sha256": null,
+                    "changed_parts": []
+                  },
+                  "unused_print_alias_preparation": {
+                    "version": 1,
+                    "policy": "unused-reserved-print-names-v1",
+                    "status": "not_applicable",
+                    "reason": "no_plain_reserved_alias",
+                    "inspected_xml_parts": 1,
+                    "inspected_xml_bytes": 685,
+                    "inspection_limits": {
+                      "version": 1,
+                      "policy": "canonical-worksheet-xml-limits-v1",
+                      "metadata_part_bytes": 8388608,
+                      "worksheet_part_bytes": 67108864,
+                      "package_bytes": 536870912
+                    },
+                    "constant_formulas": 0,
+                    "renamed_names": 0,
+                    "renames": [],
+                    "source_sha256": null,
+                    "prepared_sha256": null
+                  },
+                  "xll_error_hint_preparation": {
+                    "version": 1,
+                    "policy": "known-xll-error-ca-v1",
+                    "cleared_hints": 0,
+                    "inspected_worksheets": 3,
+                    "budget_skipped_worksheets": 0,
+                    "arithmetic_error_hint_preparation": {
+                      "version": 1,
+                      "policy": "local-scalar-arithmetic-error-ca-v1",
+                      "cleared_hints": 0
+                    },
+                    "legacy_date_error_hint_preparation": {
+                      "version": 1,
+                      "policy": "exact-legacy-eomonth-error-ca-v1",
+                      "cleared_hints": 0
+                    }
+                  },
+                  "legacy_shared_revision_headers_unlinked": false,
+                  "webview_profile_policy": "pooled-isolated",
+                  "webview2_user_data_folder": "G:\\deltasieve-work\\post-icde2027\\production-v43-20261201\\profiles\\slot-001\\private",
+                  "window_mode": "private_desktop",
+                  "desktop_name": "es-capture-921cde24e3524fdd81ffd776ce0f0262",
+                  "working_set_bytes": 383983616,
+                  "private_bytes": 309198848,
+                  "peak_working_set_bytes": 481894400,
+                  "last_launcher_success": {
+                    "at": "2026-12-13T18:14:32.9821695Z",
+                    "kind": "launcher_state_changed",
+                    "message": "closed"
+                  },
+                  "active_command": null,
+                  "command_count": 11,
+                  "data_started": true,
+                  "error": null,
+                  "monitor": {
+                    "active_job": null,
+                    "completed_commands": 11,
+                    "events": [
+                      {
+                        "at": "2026-12-13T18:14:31.727Z",
+                        "kind": "state_changed",
+                        "message": "Office.js received diagnosis command.",
+                        "sequence": 28,
+                        "state": "capturing",
+                        "wait_reason": null
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.727Z",
+                        "details": {
+                          "id": "targeted-6",
+                          "kind": "diagnosis",
+                          "locations": [],
+                          "operation_kind": "heights",
+                          "range_count": 0,
+                          "sheet_count": 0,
+                          "tile_count": 0
+                        },
+                        "kind": "job_dispatched",
+                        "message": "Command delivered to the add-in.",
+                        "sequence": 29
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.750Z",
+                        "details": {
+                          "id": "targeted-6",
+                          "kind": "diagnosis",
+                          "locations": [],
+                          "operation_kind": "heights",
+                          "range_count": 0,
+                          "sheet_count": 0,
+                          "tile_count": 0
+                        },
+                        "kind": "job_completed",
+                        "message": "Office.js command completed successfully.",
+                        "sequence": 30
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.750Z",
+                        "kind": "state_changed",
+                        "message": "Waiting for the next coordinator command.",
+                        "sequence": 31,
+                        "state": "waiting_for_job",
+                        "wait_reason": "coordinator"
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.888Z",
+                        "kind": "state_changed",
+                        "message": "Office.js received diagnosis command.",
+                        "sequence": 32,
+                        "state": "capturing",
+                        "wait_reason": null
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.888Z",
+                        "details": {
+                          "id": "targeted-7",
+                          "kind": "diagnosis",
+                          "locations": [],
+                          "operation_kind": "heights",
+                          "range_count": 0,
+                          "sheet_count": 0,
+                          "tile_count": 0
+                        },
+                        "kind": "job_dispatched",
+                        "message": "Command delivered to the add-in.",
+                        "sequence": 33
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.912Z",
+                        "details": {
+                          "id": "targeted-7",
+                          "kind": "diagnosis",
+                          "locations": [],
+                          "operation_kind": "heights",
+                          "range_count": 0,
+                          "sheet_count": 0,
+                          "tile_count": 0
+                        },
+                        "kind": "job_completed",
+                        "message": "Office.js command completed successfully.",
+                        "sequence": 34
+                      },
+                      {
+                        "at": "2026-12-13T18:14:31.912Z",
+                        "kind": "state_changed",
+                        "message": "Waiting for the next coordinator command.",
+                        "sequence": 35,
+                        "state": "waiting_for_job",
+                        "wait_reason": "coordinator"
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.039Z",
+                        "kind": "state_changed",
+                        "message": "Office.js received diagnosis command.",
+                        "sequence": 36,
+                        "state": "capturing",
+                        "wait_reason": null
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.039Z",
+                        "details": {
+                          "id": "targeted-8",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "Second target"
+                            }
+                          ],
+                          "operation_kind": "measure_batch",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 0
+                        },
+                        "kind": "job_dispatched",
+                        "message": "Command delivered to the add-in.",
+                        "sequence": 37
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.069Z",
+                        "details": {
+                          "id": "targeted-8",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "Second target"
+                            }
+                          ],
+                          "operation_kind": "measure_batch",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 0
+                        },
+                        "kind": "job_completed",
+                        "message": "Office.js command completed successfully.",
+                        "sequence": 38
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.069Z",
+                        "kind": "state_changed",
+                        "message": "Waiting for the next coordinator command.",
+                        "sequence": 39,
+                        "state": "waiting_for_job",
+                        "wait_reason": "coordinator"
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.100Z",
+                        "kind": "state_changed",
+                        "message": "Office.js received diagnosis command.",
+                        "sequence": 40,
+                        "state": "capturing",
+                        "wait_reason": null
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.100Z",
+                        "details": {
+                          "id": "targeted-9",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "First target"
+                            }
+                          ],
+                          "operation_kind": "measure_batch",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 0
+                        },
+                        "kind": "job_dispatched",
+                        "message": "Command delivered to the add-in.",
+                        "sequence": 41
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.115Z",
+                        "details": {
+                          "id": "targeted-9",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "First target"
+                            }
+                          ],
+                          "operation_kind": "measure_batch",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 0
+                        },
+                        "kind": "job_completed",
+                        "message": "Office.js command completed successfully.",
+                        "sequence": 42
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.115Z",
+                        "kind": "state_changed",
+                        "message": "Waiting for the next coordinator command.",
+                        "sequence": 43,
+                        "state": "waiting_for_job",
+                        "wait_reason": "coordinator"
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.190Z",
+                        "kind": "state_changed",
+                        "message": "Office.js received diagnosis command.",
+                        "sequence": 44,
+                        "state": "capturing",
+                        "wait_reason": null
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.190Z",
+                        "details": {
+                          "id": "targeted-10",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "First target"
+                            }
+                          ],
+                          "operation_kind": "capture_many",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 1
+                        },
+                        "kind": "job_dispatched",
+                        "message": "Command delivered to the add-in.",
+                        "sequence": 45
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.351Z",
+                        "details": {
+                          "id": "targeted-10",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "First target"
+                            }
+                          ],
+                          "operation_kind": "capture_many",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 1
+                        },
+                        "kind": "job_completed",
+                        "message": "Office.js command completed successfully.",
+                        "sequence": 46
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.351Z",
+                        "kind": "state_changed",
+                        "message": "Waiting for the next coordinator command.",
+                        "sequence": 47,
+                        "state": "waiting_for_job",
+                        "wait_reason": "coordinator"
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.404Z",
+                        "kind": "state_changed",
+                        "message": "Office.js received diagnosis command.",
+                        "sequence": 48,
+                        "state": "capturing",
+                        "wait_reason": null
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.404Z",
+                        "details": {
+                          "id": "targeted-11",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "Second target"
+                            }
+                          ],
+                          "operation_kind": "capture_many",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 1
+                        },
+                        "kind": "job_dispatched",
+                        "message": "Command delivered to the add-in.",
+                        "sequence": 49
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.530Z",
+                        "details": {
+                          "id": "targeted-11",
+                          "kind": "diagnosis",
+                          "locations": [
+                            {
+                              "range": "A1:C2",
+                              "sheet_name": "Second target"
+                            }
+                          ],
+                          "operation_kind": "capture_many",
+                          "range_count": 1,
+                          "sheet_count": 1,
+                          "tile_count": 1
+                        },
+                        "kind": "job_completed",
+                        "message": "Office.js command completed successfully.",
+                        "sequence": 50
+                      },
+                      {
+                        "at": "2026-12-13T18:14:32.530Z",
+                        "kind": "state_changed",
+                        "message": "Waiting for the next coordinator command.",
+                        "sequence": 51,
+                        "state": "waiting_for_job",
+                        "wait_reason": "coordinator"
+                      }
+                    ],
+                    "last_event": {
+                      "at": "2026-12-13T18:14:32.530Z",
+                      "kind": "state_changed",
+                      "message": "Waiting for the next coordinator command.",
+                      "sequence": 51,
+                      "state": "waiting_for_job",
+                      "wait_reason": "coordinator"
+                    },
+                    "last_progress_at": "2026-12-13T18:14:32.530Z",
+                    "last_success": {
+                      "at": "2026-12-13T18:14:32.530Z",
+                      "details": {
+                        "id": "targeted-11",
+                        "kind": "diagnosis",
+                        "locations": [
+                          {
+                            "range": "A1:C2",
+                            "sheet_name": "Second target"
+                          }
+                        ],
+                        "operation_kind": "capture_many",
+                        "range_count": 1,
+                        "sheet_count": 1,
+                        "tile_count": 1
+                      },
+                      "kind": "job_completed",
+                      "message": "Office.js command completed successfully.",
+                      "sequence": 50
+                    },
+                    "pane_resources": {
+                      "active_batch_pixels": 0,
+                      "active_batch_tiles": 0,
+                      "geometry_cache_entries": 0,
+                      "geometry_rows": 0,
+                      "js_heap_limit_bytes": 4395630592,
+                      "js_heap_used_bytes": 7556316,
+                      "peak_pending_encoded_bytes": 0,
+                      "pending_encoded_bytes": 0,
+                      "pending_png_characters": 0,
+                      "pipeline_overlap_count": 0,
+                      "retained_capture_plans": 0,
+                      "retained_image_bytes": 0,
+                      "retained_image_tiles": 0,
+                      "retained_tiles": 0,
+                      "sampled_at": "2026-12-13T18:14:32.530Z",
+                      "script_evaluations": 1,
+                      "targeted_progress": {
+                        "command_id": "targeted-3",
+                        "stage": "workbook_saved",
+                        "updated_unix_ms": 1797185671130
+                      }
+                    },
+                    "state": "waiting_for_job",
+                    "state_since": "2026-12-13T18:14:32.530Z",
+                    "uploaded_images": 0,
+                    "wait_reason": "coordinator"
+                  },
+                  "runtime": {
+                    "document_id": "c37eecd7-9f1c-4bd5-b078-0f6497d9395e",
+                    "run_id": "e2022ae2-c159-426e-adbd-d673b7903f11"
+                  },
+                  "error_indicators_disabled": true,
+                  "previous_background_error_checking": false,
+                  "startup_memory_private_bytes": 270491648,
+                  "startup_memory_working_set_bytes": 336801792,
+                  "startup_sampled_unix_ms": 1797185667169,
+                  "ready_at": "2026-12-13T18:14:27.066Z",
+                  "startup_measurement_method": "launch-to-addin-ready-v1",
+                  "startup_diagnostics": {
+                    "marks": {
+                      "/resident-connection.js": 3546.600000023842,
+                      "/resident-diagnosis.js": 3575.5,
+                      "/resident.js": 3592.800000011921,
+                      "/targeted-diagnosis.js": 3560.800000011921,
+                      "app_script_started_ms": 3515.400000035763,
+                      "config_received_ms": 3596.900000035763,
+                      "config_request_started_ms": 3593,
+                      "document_started_ms": 3356.100000023842,
+                      "office_ready_ms": 3528.5,
+                      "office_script_loaded_ms": 3488.800000011921,
+                      "workbook_verification_started_ms": 3597.100000023842,
+                      "workbook_verified_ms": 3611.199999988079
+                    },
+                    "resources": [
+                      {
+                        "duration_ms": 127.39999997615814,
+                        "path": "/taskpane.css",
+                        "response_end_ms": 3480.5,
+                        "start_ms": 3353.100000023842
+                      },
+                      {
+                        "duration_ms": 126.29999995231628,
+                        "path": "/1/office.js",
+                        "response_end_ms": 3479.699999988079,
+                        "start_ms": 3353.400000035763
+                      },
+                      {
+                        "duration_ms": 136.69999998807907,
+                        "path": "/capture-gridlines.js",
+                        "response_end_ms": 3490.199999988079,
+                        "start_ms": 3353.5
+                      },
+                      {
+                        "duration_ms": 151,
+                        "path": "/capture-geometry.js",
+                        "response_end_ms": 3504.5,
+                        "start_ms": 3353.5
+                      },
+                      {
+                        "duration_ms": 152.69999998807907,
+                        "path": "/app.js",
+                        "response_end_ms": 3506.300000011921,
+                        "start_ms": 3353.600000023842
+                      },
+                      {
+                        "duration_ms": 153.0999999642372,
+                        "path": "/capture-overflow.js",
+                        "response_end_ms": 3506.699999988079,
+                        "start_ms": 3353.600000023842
+                      },
+                      {
+                        "duration_ms": 6.800000011920929,
+                        "path": "/1/excel-win32-16.01.js",
+                        "response_end_ms": 3495.100000023842,
+                        "start_ms": 3488.300000011921
+                      },
+                      {
+                        "duration_ms": 3.399999976158142,
+                        "path": "/1/en-us/office_strings.js",
+                        "response_end_ms": 3491.800000011921,
+                        "start_ms": 3488.400000035763
+                      },
+                      {
+                        "duration_ms": 16,
+                        "path": "/resident-connection.js",
+                        "response_end_ms": 3545.100000023842,
+                        "start_ms": 3529.100000023842
+                      },
+                      {
+                        "duration_ms": 2.100000023841858,
+                        "path": "/1/telemetry/oteljs_agave.js",
+                        "response_end_ms": 3531.600000023842,
+                        "start_ms": 3529.5
+                      },
+                      {
+                        "duration_ms": 13.100000023841858,
+                        "path": "/targeted-diagnosis.js",
+                        "response_end_ms": 3559.900000035763,
+                        "start_ms": 3546.800000011921
+                      },
+                      {
+                        "duration_ms": 13.799999952316284,
+                        "path": "/resident-diagnosis.js",
+                        "response_end_ms": 3574.699999988079,
+                        "start_ms": 3560.900000035763
+                      },
+                      {
+                        "duration_ms": 15.899999976158142,
+                        "path": "/resident.js",
+                        "response_end_ms": 3591.5,
+                        "start_ms": 3575.600000023842
+                      },
+                      {
+                        "duration_ms": 3,
+                        "path": "/config",
+                        "response_end_ms": 3596.400000035763,
+                        "start_ms": 3593.400000035763
+                      },
+                      {
+                        "duration_ms": 1.399999976158142,
+                        "path": "/favicon.ico",
+                        "response_end_ms": 3596.699999988079,
+                        "start_ms": 3595.300000011921
+                      }
+                    ],
+                    "time_origin_ms": 1797185663453.8
+                  },
+                  "seen_at": "2026-12-13T18:14:27.2235743Z",
+                  "exit_confirmed_unix_ms": 1797185672942
+                }
+              },
+              "expected_primary_clients": 1,
+              "primary_clients_ready": false,
+              "webview2_user_data_folder": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\temp\\es-office-capture-c51799f878244606a7e7fad2de72a9b9\\webview2-profile",
+              "elapsed_seconds": 12.984298299999999,
+              "sampled_unix_ms": 1797185671709,
+              "peak_job_bytes": 641376256,
+              "current_job_bytes": null,
+              "current_job_private_working_set_bytes": null,
+              "owned_process_resources": [
+                {
+                  "process_started_unix_ms": 1797185661114,
+                  "pid": 29476,
+                  "name": "deltasieve",
+                  "working_set_bytes": 23277568,
+                  "private_bytes": 3121152
+                },
+                {
+                  "process_started_unix_ms": 1797185662016,
+                  "pid": 23524,
+                  "name": "EXCEL",
+                  "working_set_bytes": 351137792,
+                  "private_bytes": 280735744
+                },
+                {
+                  "process_started_unix_ms": 1797185662945,
+                  "pid": 23048,
+                  "name": "msedgewebview2",
+                  "working_set_bytes": 175337472,
+                  "private_bytes": 70324224
+                },
+                {
+                  "process_started_unix_ms": 1797185662960,
+                  "pid": 33248,
+                  "name": "msedgewebview2",
+                  "working_set_bytes": 13864960,
+                  "private_bytes": 2842624
+                },
+                {
+                  "process_started_unix_ms": 1797185663067,
+                  "pid": 24204,
+                  "name": "msedgewebview2",
+                  "working_set_bytes": 75288576,
+                  "private_bytes": 98660352
+                },
+                {
+                  "process_started_unix_ms": 1797185663069,
+                  "pid": 18920,
+                  "name": "msedgewebview2",
+                  "working_set_bytes": 63643648,
+                  "private_bytes": 28971008
+                },
+                {
+                  "process_started_unix_ms": 1797185663276,
+                  "pid": 2288,
+                  "name": "msedgewebview2",
+                  "working_set_bytes": 27013120,
+                  "private_bytes": 9977856
+                },
+                {
+                  "process_started_unix_ms": 1797185663433,
+                  "pid": 32592,
+                  "name": "msedgewebview2",
+                  "working_set_bytes": 81801216,
+                  "private_bytes": 38383616
+                }
+              ],
+              "other_group_opening_seconds": 0,
+              "open_timeout_seconds": 180,
+              "cleanup_started_unix_ms": 1797185672787,
+              "cleanup_processes": [
+                "23524|EXCEL|2026-12-13T18:14:22.0160737Z",
+                "18920|msedgewebview2|2026-12-13T18:14:23.0690462Z",
+                "2288|msedgewebview2|2026-12-13T18:14:23.2761734Z",
+                "32592|msedgewebview2|2026-12-13T18:14:23.4330792Z",
+                "24204|msedgewebview2|2026-12-13T18:14:23.0675806Z",
+                "33248|msedgewebview2|2026-12-13T18:14:22.9603640Z",
+                "23048|msedgewebview2|2026-12-13T18:14:22.9452207Z",
+                "29476|deltasieve|2026-12-13T18:14:21.1140644Z"
+              ],
+              "profile_job_exit_confirmed": true,
+              "cleanup_job_released_unix_ms": 1797185672810,
+              "cleanup_completed_unix_ms": 1797185672944,
+              "opening_seconds": 5.2647879
+            }
+          },
+          "notice": null
+        }
+      }
+    },
+    "recalculation_notice_evidence": {
+      "version": 1,
+      "policy": "owned-single-ok-formula-reference-notice-v1",
+      "runtime_assets_sha256": "dabb2a6fedacdb9527c73ef832a226adf808478424679271b69572b464656a5b",
+      "lanes": {
+        "O": {
+          "session_directory": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\comparison\\resident-O-fcab0930-8065-4b19-94a1-9caae95178a5\\session",
+          "notice": null,
+          "action": null,
+          "recalculation": null
+        },
+        "SD": {
+          "session_directory": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\comparison\\resident-SD-b76b9bac-41fe-435a-b138-87879dd71cf0\\session",
+          "notice": null,
+          "action": null,
+          "recalculation": null
+        }
+      }
+    },
+    "chart_dependency_evidence": {
+      "source_report": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\comparison\\report.json",
+      "source_report_sha256": "347da9052b921b4e2885e83615345b722b7f87739ffaeb7967fc74cbc97bb8a6",
+      "projection": {
+        "chart_capture_mode": "deterministic",
+        "chart_dependencies": [
+          {
+            "left": "OR",
+            "right": "SDR",
+            "mode": "deterministic",
+            "decisions": []
+          }
+        ],
+        "capture_counts": {
+          "OR": 2,
+          "OR:charts": 0,
+          "SDR": 2,
+          "SDR:charts": 0
+        },
+        "comparisons": [
+          {
+            "left": "OR",
+            "right": "SDR",
+            "charts": []
+          }
+        ]
+      }
+    },
+    "shared_string_append_evidence": {
+      "version": 1,
+      "policy": "closed-plain-sst-append-layout-v1",
+      "source_report": "F:\\deltasieve-work\\post-icde2027\\gc2449-inside-second-target\\comparison\\report.json",
+      "source_report_sha256": "347da9052b921b4e2885e83615345b722b7f87739ffaeb7967fc74cbc97bb8a6",
+      "projection": {
+        "observation_view": {
+          "version": 2,
+          "policy": "explicit-hidden-worksheet-group-view-v2",
+          "request_sha256": "c7660b19f6764ff5f019a025ea5df3b860341469624dff470bc350482e729715",
+          "worksheets": [
+            {
+              "name": "First target",
+              "stored_visibility": "hidden",
+              "index": 2
+            },
+            {
+              "name": "Second target",
+              "stored_visibility": "veryHidden",
+              "index": 3
+            }
+          ],
+          "displayed_visibility": "visible",
+          "capture_scope": "requested_worksheets",
+          "original": {
+            "source_sha256": "90111551508a9327c4d50db7945c5aab5fb3e3915281337fcf7c74b8138e7bdf",
+            "prepared_sha256": "9256b04abea6e0228e81aaadbb1971bd7a198e902f0e66914ff4def253677bbc",
+            "workbook_xml_before_sha256": "ec494fb1213d75b65a2f6071f783727a031e3e3715309e6b1717a48defc330be",
+            "workbook_xml_after_sha256": "10d86375caf270ce07cac58d1bc48ce95ed1680960a8c16d593aec63575edda4",
+            "worksheets": [
+              {
+                "name": "First target",
+                "index": 2,
+                "worksheet_part": "xl/worksheets/sheet2.xml",
+                "worksheet_relationship_id": "rId2"
+              },
+              {
+                "name": "Second target",
+                "index": 3,
+                "worksheet_part": "xl/worksheets/sheet3.xml",
+                "worksheet_relationship_id": "rId3"
+              }
+            ],
+            "preserved_member_payloads": 10,
+            "changed_parts": [
+              "xl/workbook.xml"
+            ]
+          },
+          "default": {
+            "source_sha256": "6f5971b59a4c0f2ea4cfde5cbcfa2908819b61b7d47ee233fceb0553bb6864ad",
+            "prepared_sha256": "3875929f7376d75a05da4af3166a163d3f692d47288b4d4cf67dba36aa5f6c22",
+            "workbook_xml_before_sha256": "ec494fb1213d75b65a2f6071f783727a031e3e3715309e6b1717a48defc330be",
+            "workbook_xml_after_sha256": "10d86375caf270ce07cac58d1bc48ce95ed1680960a8c16d593aec63575edda4",
+            "worksheets": [
+              {
+                "name": "First target",
+                "index": 2,
+                "worksheet_part": "xl/worksheets/sheet2.xml",
+                "worksheet_relationship_id": "rId2"
+              },
+              {
+                "name": "Second target",
+                "index": 3,
+                "worksheet_part": "xl/worksheets/sheet3.xml",
+                "worksheet_relationship_id": "rId3"
+              }
+            ],
+            "preserved_member_payloads": 10,
+            "changed_parts": [
+              "xl/workbook.xml"
+            ]
+          },
+          "scope": "The listed worksheets are shown together in both private copies. Captures cover only this declared target set; other worksheets remain outside this observation scope. All other ZIP-member payloads remain unchanged. This is neither the stored default view nor a claim about all visibility combinations or semantic irrelevance of hiding."
+        },
+        "native_worksheet_inventories": {
+          "O": {
+            "excel_pid": 9240,
+            "inventory": {
+              "checksum_tiles": 0,
+              "collection": "Excel.Workbook.worksheets",
+              "complete": true,
+              "count": 3,
+              "elapsed_ms": 23.5,
+              "items": [
+                {
+                  "drawing_objects": null,
+                  "name": "Outside",
+                  "position": 0,
+                  "used_range": null,
+                  "visibility": "Visible"
+                },
+                {
+                  "drawing_objects": null,
+                  "name": "First target",
+                  "position": 1,
+                  "used_range": null,
+                  "visibility": "Visible"
+                },
+                {
+                  "drawing_objects": null,
+                  "name": "Second target",
+                  "position": 2,
+                  "used_range": null,
+                  "visibility": "Visible"
+                }
+              ],
+              "ok": true,
+              "operation_timing": {
+                "client": {
+                  "office_operation_ms": 23.400000035762787
+                },
+                "elapsed_ms": 1557
+              },
+              "pane_resources": {
+                "active_batch_pixels": 0,
+                "active_batch_tiles": 0,
+                "geometry_cache_entries": 0,
+                "geometry_rows": 0,
+                "js_heap_limit_bytes": 4395630592,
+                "js_heap_used_bytes": 7675644,
+                "last_command_timing": {
+                  "capture_ms": 0,
+                  "capture_syncs": 0,
+                  "command_id": "targeted-1",
+                  "execution_ms": 23.5,
+                  "finish_image_ms": 0,
+                  "hash_ms": 0,
+                  "kind": "diagnosis",
+                  "max_capture_batch_tiles": 0,
+                  "peak_pending_encoded_bytes": 0,
+                  "pipeline_overlap_count": 0,
+                  "upload_ms": 0
+                },
+                "peak_pending_encoded_bytes": 0,
+                "pending_encoded_bytes": 0,
+                "pending_png_characters": 0,
+                "pipeline_overlap_count": 0,
+                "retained_capture_plans": 0,
+                "retained_image_bytes": 0,
+                "retained_image_tiles": 0,
+                "retained_tiles": 0,
+                "script_evaluations": 1
+              },
+              "timings": {
+                "capture_ms": 0,
+                "capture_syncs": 0,
+                "execution_ms": 23.5,
+                "finish_image_ms": 0,
+                "hash_ms": 0,
+                "job_wait_ms": 1975.899999976158,
+                "max_capture_batch_tiles": 0,
+                "peak_pending_encoded_bytes": 0,
+                "pipeline_overlap_count": 0,
+                "upload_ms": 0
+              },
+              "timings_ms": {
+                "office_operation_ms": 23.400000035762787
+              },
+              "uploaded_images": 0,
+              "version": 1,
+              "workbook_name": "one.xlsx"
+            },
+            "stage": "after_open_before_save"
+          },
+          "SD": {
+            "excel_pid": 23524,
+            "inventory": {
+              "checksum_tiles": 0,
+              "collection": "Excel.Workbook.worksheets",
+              "complete": true,
+              "count": 3,
+              "elapsed_ms": 20.399999976158146,
+              "items": [
+                {
+                  "drawing_objects": null,
+                  "name": "Outside",
+                  "position": 0,
+                  "used_range": null,
+                  "visibility": "Visible"
+                },
+                {
+                  "drawing_objects": null,
+                  "name": "First target",
+                  "position": 1,
+                  "used_range": null,
+                  "visibility": "Visible"
+                },
+                {
+                  "drawing_objects": null,
+                  "name": "Second target",
+                  "position": 2,
+                  "used_range": null,
+                  "visibility": "Visible"
+                }
+              ],
+              "ok": true,
+              "operation_timing": {
+                "client": {
+                  "office_operation_ms": 20.30000001192093
+                },
+                "elapsed_ms": 31
+              },
+              "pane_resources": {
+                "active_batch_pixels": 0,
+                "active_batch_tiles": 0,
+                "geometry_cache_entries": 0,
+                "geometry_rows": 0,
+                "js_heap_limit_bytes": 4395630592,
+                "js_heap_used_bytes": 7655248,
+                "last_command_timing": {
+                  "capture_ms": 0,
+                  "capture_syncs": 0,
+                  "command_id": "targeted-1",
+                  "execution_ms": 20.399999976158146,
+                  "finish_image_ms": 0,
+                  "hash_ms": 0,
+                  "kind": "diagnosis",
+                  "max_capture_batch_tiles": 0,
+                  "peak_pending_encoded_bytes": 0,
+                  "pipeline_overlap_count": 0,
+                  "upload_ms": 0
+                },
+                "peak_pending_encoded_bytes": 0,
+                "pending_encoded_bytes": 0,
+                "pending_png_characters": 0,
+                "pipeline_overlap_count": 0,
+                "retained_capture_plans": 0,
+                "retained_image_bytes": 0,
+                "retained_image_tiles": 0,
+                "retained_tiles": 0,
+                "script_evaluations": 1
+              },
+              "timings": {
+                "capture_ms": 0,
+                "capture_syncs": 0,
+                "execution_ms": 20.399999976158146,
+                "finish_image_ms": 0,
+                "hash_ms": 0,
+                "job_wait_ms": 3116.800000011921,
+                "max_capture_batch_tiles": 0,
+                "peak_pending_encoded_bytes": 0,
+                "pipeline_overlap_count": 0,
+                "upload_ms": 0
+              },
+              "timings_ms": {
+                "office_operation_ms": 20.30000001192093
+              },
+              "uploaded_images": 0,
+              "version": 1,
+              "workbook_name": "one.xlsx"
+            },
+            "stage": "after_open_before_save"
+          }
+        },
+        "workbook_inventory": {
+          "complete": true,
+          "original_sha256": "90111551508a9327c4d50db7945c5aab5fb3e3915281337fcf7c74b8138e7bdf",
+          "sheets": [
+            {
+              "id": "1",
+              "name": "Outside",
+              "order": 0,
+              "state": "visible"
+            },
+            {
+              "id": "2",
+              "name": "First target",
+              "order": 1,
+              "state": "hidden"
+            },
+            {
+              "id": "3",
+              "name": "Second target",
+              "order": 2,
+              "state": "veryHidden"
+            }
+          ]
+        },
+        "shared_string_append_checks": [
+          {
+            "left": "OR",
+            "right": "SDR",
+            "shared": {
+              "status": "conservative",
+              "reason": "SST was not extended"
+            },
+            "worksheets": []
+          }
+        ],
+        "candidate_count": 2,
+        "capture_counts": {
+          "OR": 2,
+          "OR:charts": 0,
+          "SDR": 2,
+          "SDR:charts": 0
+        },
+        "comparisons": [
+          {
+            "left": "OR",
+            "right": "SDR",
+            "selected_region_count": 2,
+            "findings": [
+              {
+                "sheet": "First target",
+                "cell": "A1:C2",
+                "pixels_differ": false,
+                "geometry_differs": false,
+                "blank_margin_ignored": false,
+                "capture_extent_ignored": false,
+                "empty_geometry_ignored": false,
+                "pixels_compared": true,
+                "rendering_differs": false,
+                "left_rendering": "captured",
+                "right_rendering": "captured",
+                "left_geometry": {
+                  "comparison_core": {
+                    "height": 30.0,
+                    "left": 0.0,
+                    "top": 0.0,
+                    "width": 96.0
+                  },
+                  "height": 30.0,
+                  "left": 0.0,
+                  "top": 0.0,
+                  "width": 144.0
+                },
+                "right_geometry": {
+                  "comparison_core": {
+                    "height": 30.0,
+                    "left": 0.0,
+                    "top": 0.0,
+                    "width": 96.0
+                  },
+                  "height": 30.0,
+                  "left": 0.0,
+                  "top": 0.0,
+                  "width": 144.0
+                }
+              },
+              {
+                "sheet": "Second target",
+                "cell": "A1:C2",
+                "pixels_differ": true,
+                "geometry_differs": false,
+                "blank_margin_ignored": false,
+                "capture_extent_ignored": false,
+                "empty_geometry_ignored": false,
+                "pixels_compared": true,
+                "rendering_differs": false,
+                "left_rendering": "captured",
+                "right_rendering": "captured",
+                "left_geometry": {
+                  "comparison_core": {
+                    "height": 30.0,
+                    "left": 0.0,
+                    "top": 0.0,
+                    "width": 96.0
+                  },
+                  "height": 30.0,
+                  "left": 0.0,
+                  "top": 0.0,
+                  "width": 144.0
+                },
+                "right_geometry": {
+                  "comparison_core": {
+                    "height": 30.0,
+                    "left": 0.0,
+                    "top": 0.0,
+                    "width": 96.0
+                  },
+                  "height": 30.0,
+                  "left": 0.0,
+                  "top": 0.0,
+                  "width": 144.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "qualified_catalogues": []
+    }
+  },
+  "scope": "Qualification only. Raw corpus identities remain in raw_record; opening_record describes actual Excel inputs."
+}

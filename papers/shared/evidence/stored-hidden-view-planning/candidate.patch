@@ -1,0 +1,72 @@
+--- runtime122/excel-shrink-cli/src/regression/targeted_comparison.rs
++++ runtime123/excel-shrink-cli/src/regression/targeted_comparison.rs
+@@ -60,7 +60,7 @@
+ };
+ use telemetry::{LaneId, Phase, StepStatus, Telemetry};
+ 
+-pub(crate) const CAPTURE_POLICY: &str = "targeted-content-grid-v74";
++pub(crate) const CAPTURE_POLICY: &str = "targeted-content-grid-v75";
+ pub(crate) const EXECUTION_STRATEGY: &str = "paired-inplace-rebuild-v1";
+ pub(super) const CAPTURE_ROWS: u32 = 128;
+ pub(super) const CAPTURE_COLUMNS: u32 = 16;
+--- runtime122/excel-shrink-cli/src/regression/targeted_comparison/reporting.rs
++++ runtime123/excel-shrink-cli/src/regression/targeted_comparison/reporting.rs
+@@ -253,6 +253,7 @@
+             "Policy v47 preserves full-image and geometry differences when an unequal captured extent contains ink not covered by the exact white-edge proof. Equal shared pixels alone no longer remove exterior evidence. Legacy capture_extent_ignored observations require separate extent review; no causal or human review status is inferred.".into(),
+             "Policy v43 unlinks the internal legacy revisionHeaders relationship only in disposable capture copies, allowing Office.js to access formerly shared workbooks. Source inputs and all cell/revision payloads are preserved during staging. capture_preparation records the observed per-lane action. The comparison observes the subsequently saved and rebuilt exclusive copies, not legacy shared-mode operation.".into(),
+             "Policy v74 removes ca=1 hints only from ordinary cached #NAME? cells containing the closed COD/CODPREM XLL call family in disposable manual-calculation copies. Formula text, cached values and calcChain remain present; explicit full rebuild and its completion checks remain mandatory. Inspection is bounded to 1 MiB per worksheet and 16 MiB per workbook; skipped parts retain their original hints. capture_preparation records actual cleared, inspected and budget-skipped counts per lane. This preparation is not a cache-equality or causal verdict.".into(),
++            "Policy v75 extends the closed unapplied customSheetView catalogue with boolean hiddenColumns and hiddenRows flags. Their bytes remain in the stored metadata digest; active column/row visibility and sheet views remain independent layout obligations. Invalid values, wrong nesting, unknown attributes and unsupported namespaces retain the fallback. This qualification concerns capture planning, not image equality or researcher review.".into(),
+             "Policy v27 records a captured surface versus measured zero area as empty_geometry_ignored only when every retained pixel is opaque white or fully transparent. Raw image paths, measured geometries and rendering states remain retained. Missing images for positive-area surfaces remain errors; any visible pixel preserves the difference verdict.".into(),
+             "Policy v24 extends the closed PDF-icon template to absolute inch lengths (72 points per inch) and inherited or explicitly disabled frame fills. Relative lengths, unknown fill values and unsupported effects retain conservative coverage. Native identity, geometry and padded containment checks remain mandatory.".into(),
+             "Policy v23 may bound one embedded PDF icon through a closed VML picture template, matched local payload/preview/anchor identities, a hidden DrawingML compatibility representation and an exact complete native object inventory. Every saved/rebuilt state requires its own native geometry check and a two-point padded capture area retained through content clipping. native_drawing_bounds records qualification and rejection evidence. Other background and dependency checks remain applicable.".into(),
+--- runtime122/excel-shrink-cli/src/regression/targeted_comparison/stored_views.rs
++++ runtime123/excel-shrink-cli/src/regression/targeted_comparison/stored_views.rs
+@@ -179,6 +179,29 @@
+     }
+ 
+     #[test]
++    fn stored_hidden_flags_are_boolean_scoped_metadata() -> Result<()> {
++        for attribute in ["hiddenColumns", "hiddenRows"] {
++            let mut digests = Vec::new();
++            for value in ["0", "1", "false", "true"] {
++                let attributes = format!(r#"{attribute}="{value}""#);
++                let views = scan_print_view(&attributes, "")?;
++                assert!(views.qualified());
++                digests.push(views.metadata_digest());
++            }
++            assert_ne!(digests[0], digests[1]);
++            for value in ["2", "future", ""] {
++                let attributes = format!(r#"{attribute}="{value}""#);
++                assert!(!scan_print_view(&attributes, "")?.qualified());
++            }
++            let body = format!(r#"<selection {attribute}="1"/>"#);
++            assert!(!scan_print_view("", &body)?.qualified());
++            let attributes = format!(r#"r:{attribute}="1""#);
++            assert!(!scan_print_view(&attributes, "")?.qualified());
++        }
++        Ok(())
++    }
++
++    #[test]
+     fn metadata_digest_retains_stored_attributes_and_namespace_context() -> Result<()> {
+         let mut digests = Vec::new();
+         for (namespace, formulas) in [("urn:a", "0"), ("urn:b", "0"), ("urn:a", "1")] {
+@@ -338,6 +361,8 @@
+                 b"printArea",
+                 b"fitToPage",
+                 b"showAutoFilter",
++                b"hiddenColumns",
++                b"hiddenRows",
+                 b"scale",
+                 b"showFormulas",
+                 b"showGridLines",
+@@ -421,7 +446,8 @@
+                     return Ok(false);
+                 }
+             } else if attributes.contains(&name)
+-                && (matches!(name, b"fitToPage" | b"showPageBreaks" | b"printArea")
++                && (matches!(name, b"fitToPage" | b"showPageBreaks" | b"printArea"
++                    | b"hiddenColumns" | b"hiddenRows")
+                     || tag.name == b"printOptions")
+             {
+                 if !matches!(value, b"0" | b"1" | b"false" | b"true") {

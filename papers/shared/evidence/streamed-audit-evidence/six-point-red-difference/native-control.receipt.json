@@ -1,0 +1,35 @@
+{
+  "command": [
+    "powershell.exe",
+    "-STA",
+    "-NoProfile",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "E:\\deltasieve-work\\post-icde2027\\runtime115-streaming-audit-build-3454-20261206\\runtime\\office-capture\\run-targeted-comparison.ps1",
+    "-Binary",
+    "E:\\deltasieve-work\\post-icde2027\\runtime115-streaming-audit-build-3454-20261206\\runtime\\deltasieve.exe",
+    "-Original",
+    "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\b192f008c256b5dc00c5837cd4f90da0f0d03959450921d074aea9d028806565.xlsx",
+    "-Default",
+    "E:\\deltasieve-work\\post-icde2027\\six-point-line-native-controls-3130-20261206\\six-point-red-no-legacy-index.xlsx",
+    "-Output",
+    "E:\\deltasieve-work\\post-icde2027\\runtime115-native-controls-3459-20261206\\six-point-red-difference\\comparison",
+    "-ObservatoryGroup",
+    "E:\\deltasieve-work\\post-icde2027\\runtime115-native-controls-3459-20261206\\six-point-red-difference\\observatory",
+    "-OperationTimeoutSeconds",
+    "180",
+    "-CaptureIdleTimeoutSeconds",
+    "600"
+  ],
+  "started": 1796560896.6766865,
+  "finished": 1796560920.7239692,
+  "returncode": 0,
+  "job_counters": {
+    "peak_job_committed_bytes": 1788502016,
+    "peak_process_committed_bytes": 454709248,
+    "cpu_user_seconds": 26.03125,
+    "cpu_kernel_seconds": 12.65625,
+    "active_processes": 0
+  }
+}

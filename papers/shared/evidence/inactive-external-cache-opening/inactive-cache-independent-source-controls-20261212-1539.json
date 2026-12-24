@@ -1,0 +1,234 @@
+{
+  "at": 1797093802.487853,
+  "status": "independent_source_counterexamples_passed_not_native_admission",
+  "auditor_sha256": "de99ef136ce5b008213f5662406fafc69ad6c7d4f336e1df371aeddcc8452901",
+  "runner_sha256": "1c01fb0d804ea08689dd21c9f2c08a2dfa0a117e10b5c1165b91d3d5035bd39d",
+  "positive_controls": 1,
+  "negative_controls": 27,
+  "results": [
+    {
+      "name": "actual-source",
+      "expected": true,
+      "source_sha256": "a9a483d92c81b8faa3d04dbe3514de7b62c3fca1345b86131af88a0a494fe3a2",
+      "outcome": {
+        "renamed_aliases": 1
+      }
+    },
+    {
+      "name": "existing-cache-namespace",
+      "expected": false,
+      "source_sha256": "cc6854835450a389d99a8ef979e26a934b256f483b99f85845e9277e5d739d85",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-cache-unknown-attribute",
+      "expected": false,
+      "source_sha256": "cf4f5ff9951d61913dea708588793a8983d6e7dd350b50aed37f1d2b455d55dd",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-cache-unknown-child",
+      "expected": false,
+      "source_sha256": "a3b3d18ee1024cc2ce8d19269a6dc196877ad5dee8b631c9fbe2742411215e58",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-cache-extra-book-child",
+      "expected": false,
+      "source_sha256": "ccc44eb4b699c260b8727f353fc000b910b8067b473f7ced2b8aa4d8fe671523",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-cache-unknown-ignored-namespace",
+      "expected": false,
+      "source_sha256": "51dde98d092329a33232d80422caffd7e40567949401e90e14f9774f027901cd",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-cache-bad-sheet-index",
+      "expected": false,
+      "source_sha256": "f58d756e4ca94f0ab737124acf7b2b2b0ca5ca9a4bcabb1c875207e4e80e02bb",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-cache-bad-refresh",
+      "expected": false,
+      "source_sha256": "c5ca84c54d43ba6c0795a98b4b0430efd3a591c2b7c9eba2b8908e767cca7e26",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-cache-bad-remote-name",
+      "expected": false,
+      "source_sha256": "374f967ef8ab36a4bd5dbc0889a0f0e8acdc80cca447b3eb7582b0d102b3f9ab",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-cache-missing-owner-id",
+      "expected": false,
+      "source_sha256": "89901d559ce6eb532ca17ee1e6fe5c3bfcc8a9dc3860a8428068c860a42aabe5",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-relationship-wrong-type",
+      "expected": false,
+      "source_sha256": "e0640d6346b0d677b0b948359c13f618eff4cfcef8c056d4b59c3a0d7b3d73f7",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-relationship-wrong-mode",
+      "expected": false,
+      "source_sha256": "ceb35eb4c8154a9f8bde69e1b6f7c075155a279b00ff2a38c10fba5dc64c9db7",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-relationship-wrong-id",
+      "expected": false,
+      "source_sha256": "d32e11fbf86be939c6ef6e30d0c773445b71b15693d1511efffce18a9f3bd3df",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-relationship-unknown-scheme",
+      "expected": false,
+      "source_sha256": "41e4bfa8f2b528e0638d40dd1051c2a3a7737096c7915b35fbf2aeaf6b20fe1b",
+      "outcome": {
+        "rejection": "ValueError('Unclosed cached-link URI')"
+      }
+    },
+    {
+      "name": "existing-workbook-missing-ref-id",
+      "expected": false,
+      "source_sha256": "d07650eb11f7f42c105d7437465ef9931b1e71647c65e888a823ef8260476f4d",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-workbook-duplicate-reference",
+      "expected": false,
+      "source_sha256": "7512e8fc0adc4b098b65e8ea75fc5d40154193ca32765f4442969ca60d976ea4",
+      "outcome": {
+        "rejection": "AssertionError()"
+      }
+    },
+    {
+      "name": "existing-worksheet-current-formula",
+      "expected": false,
+      "source_sha256": "bcdae9fec377174c19f86ba4d1510d450b762132d388ec0ee503187958e3a3bc",
+      "outcome": {
+        "rejection": "ValueError('Formula element in xl/worksheets/sheet1.xml')"
+      }
+    },
+    {
+      "name": "existing-name-indirect",
+      "expected": false,
+      "source_sha256": "b6772d35ac671995c08152faeb9b33f06cfc463c80fa6f247723db1f4b507e2b",
+      "outcome": {
+        "rejection": "ValueError('Name expression is not a literal foreign area/error union')"
+      }
+    },
+    {
+      "name": "existing-name-symbolic-alias",
+      "expected": false,
+      "source_sha256": "f2422528c8bbdfb34b6704cef1a3ad0b50fcf9286fac9151d3967d0715fb2cd3",
+      "outcome": {
+        "rejection": "ValueError('Name expression is not a literal foreign area/error union')"
+      }
+    },
+    {
+      "name": "existing-name-unowned-foreign-index",
+      "expected": false,
+      "source_sha256": "dd8ac6a73eb374b13057778a4560890795a6acb1fa29b43699cfecb6ccb20fe2",
+      "outcome": {
+        "rejection": "ValueError('Foreign workbook index is not owned')"
+      }
+    },
+    {
+      "name": "existing-name-foreign-overflow",
+      "expected": false,
+      "source_sha256": "72f33a6c1c3bf1f77bae7a5122de1f9fe63b99d01b05785a4e477e3146361262",
+      "outcome": {
+        "rejection": "ValueError('Foreign worksheet is absent or ambiguous in its owned cache')"
+      }
+    },
+    {
+      "name": "assembled-name-dependency",
+      "expected": false,
+      "source_sha256": "d1a510fc13cb4a232fe6fcf9549631fc7cb394627b0984655ef34c162a79db70",
+      "outcome": {
+        "rejection": "ValueError('Name expression is not a literal foreign area/error union')"
+      }
+    },
+    {
+      "name": "encoded-consumer",
+      "expected": false,
+      "source_sha256": "fdb6fee8cd39fc2f4384bc187ccc1a6c91bb0e0b08c896e6fa2e8759378e1362",
+      "outcome": {
+        "rejection": "ValueError('Alias consumer or encoded token')"
+      }
+    },
+    {
+      "name": "malformed-inventory-vector",
+      "expected": false,
+      "source_sha256": "23c6b90b02e57d34d87c2e42c46d9e84cc5e8a3570da111a6aeb929280bdac7f",
+      "outcome": {
+        "rejection": "ValueError('Alias consumer or encoded token')"
+      }
+    },
+    {
+      "name": "unowned-title-string",
+      "expected": false,
+      "source_sha256": "ebb9aafcba94eb0df412af7830edb65c457d79ed1412a910778f1b1e2644bf33",
+      "outcome": {
+        "rejection": "ValueError('Alias consumer or encoded token')"
+      }
+    },
+    {
+      "name": "duplicate-content-type",
+      "expected": false,
+      "source_sha256": "34470386a951b73e568a28803514f32b6cf5a6153293b41b45b51a0ba5dea298",
+      "outcome": {
+        "rejection": "ValueError('Duplicate content type')"
+      }
+    },
+    {
+      "name": "formula-attribute",
+      "expected": false,
+      "source_sha256": "8d3be203190688668253bed4d800b3a1451d93d651dd5b0a11b85f671afbff64",
+      "outcome": {
+        "rejection": "ValueError('Formula attribute in xl/worksheets/sheet1.xml')"
+      }
+    },
+    {
+      "name": "foreign-navigation-scheme",
+      "expected": false,
+      "source_sha256": "bf2748b2a47ae9e66b6928adaedcdcfa7b1a4dae2a360e3677c7eab989ba7adb",
+      "outcome": {
+        "rejection": "ValueError('Unknown navigation scheme')"
+      }
+    }
+  ]
+}

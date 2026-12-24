@@ -1,0 +1,24 @@
+{
+  "at": 1797476755.3366356,
+  "status": "maintained_blocker_flow_mock_positive_and_incomplete_negative_passed",
+  "execution": "Observed Windows PowerShell5.1 process exit0; tool output PASS. No real native dialog/provider/process stop used.",
+  "bindings": {
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\office-privacy-blocker-flow.tests.ps1": "363b431cbe014b042e56ccb81ad348e8d6678a9a92884c9c95930baacde4174d",
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\TargetedResident.psm1": "da1cc41063a1dc2acf7c3b301766820c81d68638d615c4cb4398550667477f2f",
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\OpeningDialogKinds.psm1": "629ab8f657d04fd6d405d764cb7e8d3179cb8d7b3d20ef668f1b69d5c1058ee7",
+    "C:\\Users\\Johr\\AppData\\Local\\Temp\\privacy-blocker-flow-8a72edf5da7145ef930e71144d901c7e\\complete\\blocking-dialog.json": "9bd4a3baf8b056b3e59b57a7432ce9bb0870b8ba996860110649865af4cb64f1",
+    "C:\\Users\\Johr\\AppData\\Local\\Temp\\privacy-blocker-flow-8a72edf5da7145ef930e71144d901c7e\\complete\\finish.json": "4745066cff53c3003b8cc19bf51c8a3fea7a7417fc5f8e45605e2b0ae69e3d4a",
+    "C:\\Users\\Johr\\AppData\\Local\\Temp\\privacy-blocker-flow-8a72edf5da7145ef930e71144d901c7e\\incomplete\\unclassified-dialog.json": "3f286983e91799dfda786e788ffdbe21fc74b02fdc5adc93d4e07f6caebf7939"
+  },
+  "scope": "Maintained Test-TargetedWorkbookBlocker path with stub native inspection/stop and stub embedded-reader. Positive exact wording writes owned blocker/finish and requests one mock stop; incomplete wording writes unclassified without stop. Does not qualify real UI acquisition, private desktop abort lifecycle or frozen runtime promotion.",
+  "research_references": [
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-365-apps/privacy/manage-privacy-controls",
+      "note": "Official separate diagnostic-data and connected-experience policy controls; no policy edits or inferred consent."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/answers/questions/5267310/stop-dialog-popup-microsoft-respects-your-privacy?page=2",
+      "note": "Community automation/session recurrence report is a lead only, not a local cause or supported workaround."
+    }
+  ]
+}

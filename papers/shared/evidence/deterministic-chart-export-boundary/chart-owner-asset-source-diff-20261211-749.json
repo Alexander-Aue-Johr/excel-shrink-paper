@@ -1,0 +1,20 @@
+{
+  "status": "only_validator_binary_changed_from_admitted134",
+  "build_sha256": "d4f54bfe17e6686e39287845e55843daad2d5b519a5a46dee42920a40c5b7afb",
+  "baseline_stage": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\chartdrawing-id-assets-20261211-637.json",
+  "baseline_stage_sha256": "58abd9a157a876d1c8eadae68760fc81103b9ace03bddea5d42cd3c664ec5761",
+  "changed_assets": [
+    "deltasieve.exe"
+  ],
+  "source_changes_from_frozen559": [
+    "excel-shrink-cli/office-capture/DuplicateSheetIdCopies.cs",
+    "excel-shrink-cli/office-capture/tests/duplicate-sheet-id-copies.tests.ps1",
+    "excel-shrink-cli/src/regression/targeted_comparison/chart_dependencies.rs",
+    "excel-shrink-cli/src/regression/targeted_comparison/chart_dependencies/comments.rs"
+  ],
+  "source_manifest_sha256": "83d01aca2839afaea19c4e6956d8993d5a72594c838469423bf594e164312162",
+  "helper_source_matches_admitted134": true,
+  "source_fixture_sha256": "cc33823fbdc2c197d73119f1909263f33f1cb41da44b00d2adf08f4011e1a888",
+  "packaged_fixture_sha256": "f503940d611b737c137358cb6d1b4f7fac6b249065528b3a35a08901be286b7b",
+  "scope": "Runtime helper is byte-identical to admitted134. The isolated source also carries its stricter development fixture; that test script is not executed by native comparisons. Only chart dependencies and their new comment validator alter Rust source."
+}

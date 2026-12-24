@@ -1,0 +1,29 @@
+{
+  "records": [
+    {
+      "report_sha256": "930e66ff63cb20a1c1b0a841ed4260e3fdc1c2d83412fb02fcfb80a25e429a41",
+      "sheet": "Chart1",
+      "category": "rendering_suspected",
+      "reason": "The complete historical chart image pair, including its differing canvas sizes and layout, is reproduced exactly in a guarded Original-only control with all workbook part payloads identical, and in the actual-pair repeat. This supports an export/rendering-baseline effect; the precise cause is not established. Preserve the finding and require visual review.",
+      "review_status": "visual_review_required",
+      "researcher_reviewed": false,
+      "exclusive_cause_proven": false,
+      "llm_full_pair_viewed": true,
+      "assessment_method": "full_pair_inspection_and_exact_native_original_only_control_image_pair_reproduction",
+      "supporting_evidence": [
+        {
+          "source_name": "chart1-layout-finding-inspection-3607-20261206.json",
+          "sha256": "d823221e0546bcc4659e7ba83b5fd10d372f0fc3aacf35ff7b136aab1133f638"
+        },
+        {
+          "source_name": "chart1-original-control-interpretation-3615-20261206.json",
+          "sha256": "5ba95e6c3729edcf38ea16fc08e9e0851efcb0106dbe99967622fc30f286d3a8"
+        }
+      ]
+    }
+  ],
+  "supersedes_assessment_packet": {
+    "source_name": "atlas-next-chart1-layout-assessment-3608-20261206.json",
+    "sha256": "de77cf25e3da57057feaefe4290935c22cc16f0d7a01536bed67c2f6fc49e19f"
+  }
+}

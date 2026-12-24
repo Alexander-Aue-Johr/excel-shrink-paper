@@ -1,0 +1,85 @@
+{
+  "at": 1797475248.2133248,
+  "status": "known_original_formula_values_calculated_while_global_pending",
+  "observations": {
+    "O": {
+      "phase": {
+        "active_command": "targeted-3",
+        "active_job": {
+          "id": "targeted-3",
+          "kind": "diagnosis",
+          "locations": [],
+          "operation_kind": "recalculate",
+          "range_count": 0,
+          "sheet_count": 0,
+          "tile_count": 0
+        },
+        "targeted_progress": {
+          "calculation": {
+            "calculation_elapsed_ms": 35150,
+            "calculation_state": "Pending",
+            "last_sync_ms": 21,
+            "max_sync_ms": 25,
+            "observation_count": 844
+          },
+          "command_id": "targeted-3",
+          "stage": "rebuild_waiting_for_calculation",
+          "updated_unix_ms": 1797475200728
+        },
+        "sampled_at_unix_ms": 1797475208169
+      },
+      "cells": {
+        "A1": {
+          "value2": 46373,
+          "formula": "=TODAY()"
+        },
+        "A2": {
+          "value2": 46373,
+          "formula": "=DATE(YEAR(A1),MONTH(A1),DAY(A1)+C1)"
+        },
+        "C1": {
+          "value2": 0,
+          "formula": "0"
+        }
+      },
+      "observed_unix_ms": 1797475209143
+    },
+    "SD": {
+      "phase": {
+        "active_command": null,
+        "active_job": null,
+        "targeted_progress": {
+          "command_id": "targeted-2",
+          "stage": "workbook_saved",
+          "updated_unix_ms": 1797475165407
+        },
+        "sampled_at_unix_ms": 1797475210187
+      },
+      "cells": {
+        "A1": {
+          "value2": "",
+          "formula": "=TODAY()"
+        },
+        "A2": {
+          "value2": "",
+          "formula": "=DATE(YEAR(A1),MONTH(A1),DAY(A1)+C1)"
+        },
+        "C1": {
+          "value2": 1,
+          "formula": "1"
+        }
+      },
+      "observed_unix_ms": 1797475211090
+    }
+  },
+  "files": {
+    "G:\\deltasieve-work\\post-icde2027\\owned-cell-value-observations-20261217-4489\\proof.json": "6923879d69577c6ed668dce5ed5df1f37082fa6fce1d8ef12314d41c4ec44368",
+    "G:\\deltasieve-work\\post-icde2027\\owned-cell-value-observations-20261217-4489\\O\\request.json": "e2c3550ae08d22c7f29f042440aabcef7027e1e54c99955cde27d2c6daa0907f",
+    "G:\\deltasieve-work\\post-icde2027\\owned-cell-value-observations-20261217-4489\\O\\observation.json": "05d4f78b24c17ee861eb85cfa99fdd9678fc2b98a272dc139de5e1c9abc3f9ec",
+    "G:\\deltasieve-work\\post-icde2027\\owned-cell-value-observations-20261217-4489\\O\\probe.receipt.json": "c17252fe786d650f44266ddb22d466a0bdbc3954eb40612ebedbeb4732b01486",
+    "G:\\deltasieve-work\\post-icde2027\\owned-cell-value-observations-20261217-4489\\SD\\request.json": "e87ab0bbbfe4f506ae20c21397d262c08b3d9f7bc8c0300e27505377044ce42c",
+    "G:\\deltasieve-work\\post-icde2027\\owned-cell-value-observations-20261217-4489\\SD\\observation.json": "d30d0f1662b92ad2bf0d82eae808c3689a7ffb30661be7393504fdd8c30ff3c5",
+    "G:\\deltasieve-work\\post-icde2027\\owned-cell-value-observations-20261217-4489\\SD\\probe.receipt.json": "d339e1fc6aa9ea21bdf1d8d6b9395cd8651cd2267540722c3f194b0f83f33de9"
+  },
+  "scope": "One inert exact-owned fixture. Original has expected date serial46373 and dependent date while global Pending; candidate has not received rebuild yet. Does not prove whole-workbook completion, chart freshness or corpus equivalence. Native fixture still running; no coverage admission or completion-guard weakening."
+}

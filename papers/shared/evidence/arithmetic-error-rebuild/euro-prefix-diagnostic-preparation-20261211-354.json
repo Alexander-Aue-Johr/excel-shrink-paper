@@ -1,0 +1,92 @@
+{
+  "at": 1796993870.8420045,
+  "status": "private_euro_prefix_counterfactual_prepared_not_run",
+  "name": "01d683c460e69859f098f5c4a1587bb51a588584e48c681d593a5b59c6de8b5d.xlsx",
+  "corpus": "enron",
+  "matrix_sha256": "ad49553aabc1f026356709c02d9e8326005f77f156ea280e5fd51e0420a108b4",
+  "baseline_source_sha256": "af9813f7d17928b4630d3f8b20b7a565e364d73481cd1bc9e4160b9ceabb7495",
+  "diagnostic_source_sha256": "e1860d2a651fef9a6dc87258956333e284dccc95558823efc36bbbcf7bd896e6",
+  "inputs": {
+    "original": {
+      "source": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\01d683c460e69859f098f5c4a1587bb51a588584e48c681d593a5b59c6de8b5d.xlsx",
+      "source_sha256": "ff9270cff90f0f938eee3fd3d326d007011eee818a58e85a816cf642f3fe563a",
+      "raw": "G:\\deltasieve-work\\post-icde2027\\euro-prefix-diagnostic-354\\inputs\\original.raw.xlsx",
+      "prepared": "G:\\deltasieve-work\\post-icde2027\\euro-prefix-diagnostic-354\\inputs\\original.xlsx",
+      "prepared_sha256": "8dad0a8e358fd4d21caec68145cfe0b784daa053943c64a49aaf51f7be83d488",
+      "changes": [
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "removed_euro_error_hints": 61
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "removed_euro_error_hints": 67
+        },
+        {
+          "part": "xl/worksheets/sheet3.xml",
+          "removed_euro_error_hints": 21
+        },
+        {
+          "part": "xl/worksheets/sheet5.xml",
+          "removed_euro_error_hints": 1681
+        },
+        {
+          "part": "xl/worksheets/sheet6.xml",
+          "removed_euro_error_hints": 28
+        },
+        {
+          "part": "xl/worksheets/sheet7.xml",
+          "removed_euro_error_hints": 67
+        }
+      ],
+      "cleared_hints": 1925
+    },
+    "candidate": {
+      "source": "V:\\deltasieve-work\\post-icde2027\\border-padding-reclean-1940\\outputs\\enron-01\\01d683c460e69859f098f5c4a1587bb51a588584e48c681d593a5b59c6de8b5d.xlsx",
+      "source_sha256": "b7dda6bd8bebcc6bd74ce3b7556c4856b33ce9ff799f35af328a9b0e95ef3975",
+      "raw": "G:\\deltasieve-work\\post-icde2027\\euro-prefix-diagnostic-354\\inputs\\candidate.raw.xlsx",
+      "prepared": "G:\\deltasieve-work\\post-icde2027\\euro-prefix-diagnostic-354\\inputs\\candidate.xlsx",
+      "prepared_sha256": "b7ea7d01130be54b4c9f989a6c4d4a2d41000ac0856b1791974a0e1617e322da",
+      "changes": [
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "removed_euro_error_hints": 67
+        },
+        {
+          "part": "xl/worksheets/sheet5.xml",
+          "removed_euro_error_hints": 1681
+        },
+        {
+          "part": "xl/worksheets/sheet7.xml",
+          "removed_euro_error_hints": 67
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "removed_euro_error_hints": 61
+        },
+        {
+          "part": "xl/worksheets/sheet6.xml",
+          "removed_euro_error_hints": 28
+        },
+        {
+          "part": "xl/worksheets/sheet3.xml",
+          "removed_euro_error_hints": 21
+        }
+      ],
+      "cleared_hints": 1925
+    }
+  },
+  "preparation": {
+    "candidate": {
+      "InspectedWorksheets": 7,
+      "BudgetSkippedWorksheets": 0,
+      "ClearedHints": 1925
+    },
+    "original": {
+      "InspectedWorksheets": 7,
+      "BudgetSkippedWorksheets": 0,
+      "ClearedHints": 1925
+    }
+  },
+  "scope": "Only private copies changed, solely removal of cached #NAME? EURO-prefixed ca=1 hints without claiming a safe formula grammar. All formulas, values, other XML attributes and other ZIP payloads independently preserved. No Excel run, native admission, producer change, pixel waiver or current corpus credit."
+}

@@ -1,0 +1,90 @@
+{
+  "at": 1797156749.5947108,
+  "scope": "Direct route preserved; visible activation recovery only for E_INVALIDARG or exhausted complete-PNG retries. No embedded-export or ownership changes.",
+  "source_sha256": "da7983b463cea88c07142c9bcb9ead1fe97bdd50a902e2dd684af90a8c072cc2",
+  "tests": {
+    "restoration": {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\chartsheet-export-restoration.tests.ps1"
+      ],
+      "started": 1797156648.600848,
+      "finished": 1797156650.6123414,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 105283584,
+        "peak_process_committed_bytes": 103981056,
+        "cpu_user_seconds": 0.28125,
+        "cpu_kernel_seconds": 0.15625,
+        "active_processes": 0
+      }
+    },
+    "acquisition": {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\targeted-chart-acquisition.tests.ps1"
+      ],
+      "started": 1797156650.6132026,
+      "finished": 1797156652.62278,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 80887808,
+        "peak_process_committed_bytes": 79589376,
+        "cpu_user_seconds": 0.21875,
+        "cpu_kernel_seconds": 0.234375,
+        "active_processes": 0
+      }
+    },
+    "native-acquisition": {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\targeted-chart-acquisition.tests.ps1",
+        "-NativeHelper"
+      ],
+      "started": 1797156652.6237032,
+      "finished": 1797156654.6328106,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 78700544,
+        "peak_process_committed_bytes": 72114176,
+        "cpu_user_seconds": 0.15625,
+        "cpu_kernel_seconds": 0.171875,
+        "active_processes": 0
+      }
+    },
+    "source-syntax": {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\powershell-source-syntax.tests.ps1"
+      ],
+      "started": 1797156654.633741,
+      "finished": 1797156656.6436405,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 99860480,
+        "peak_process_committed_bytes": 98566144,
+        "cpu_user_seconds": 0.203125,
+        "cpu_kernel_seconds": 0.1875,
+        "active_processes": 0
+      }
+    }
+  },
+  "known_egi_counterexample_requires_native_recheck": true,
+  "production_admitted": false
+}

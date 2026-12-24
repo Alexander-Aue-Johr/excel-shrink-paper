@@ -1,0 +1,113 @@
+{
+  "status": "seed_iteration_bit_controls_native_application_and_saved_source_setting",
+  "records": [
+    {
+      "case": "iteration-off",
+      "source_sha256": "e64a3be11fa513b30755d992bdeae0fee469af02c2582780d594062d736df15b",
+      "seed": {
+        "iterate": "0",
+        "iterateCount": "100",
+        "iterateDelta": "0.001"
+      },
+      "source": {
+        "calcId": "125725",
+        "iterate": "1"
+      },
+      "saved": {
+        "calcId": "125725",
+        "calcCompleted": "0",
+        "calcOnSave": "0"
+      },
+      "observations": [
+        {
+          "phase": "seed_only",
+          "settings": {
+            "iteration": false,
+            "max_iterations": 100,
+            "max_change": 0.001
+          }
+        },
+        {
+          "phase": "source_open",
+          "settings": {
+            "iteration": false,
+            "max_iterations": 100,
+            "max_change": 0.001
+          }
+        },
+        {
+          "phase": "after_save",
+          "settings": {
+            "iteration": false,
+            "max_iterations": 100,
+            "max_change": 0.001
+          }
+        }
+      ]
+    },
+    {
+      "case": "iteration-on",
+      "source_sha256": "e64a3be11fa513b30755d992bdeae0fee469af02c2582780d594062d736df15b",
+      "seed": {
+        "iterate": "1",
+        "iterateCount": "100",
+        "iterateDelta": "0.001"
+      },
+      "source": {
+        "calcId": "125725",
+        "iterate": "1"
+      },
+      "saved": {
+        "calcId": "125725",
+        "iterate": "1",
+        "calcCompleted": "0",
+        "calcOnSave": "0"
+      },
+      "observations": [
+        {
+          "phase": "seed_only",
+          "settings": {
+            "iteration": true,
+            "max_iterations": 100,
+            "max_change": 0.001
+          }
+        },
+        {
+          "phase": "source_open",
+          "settings": {
+            "iteration": true,
+            "max_iterations": 100,
+            "max_change": 0.001
+          }
+        },
+        {
+          "phase": "after_save",
+          "settings": {
+            "iteration": true,
+            "max_iterations": 100,
+            "max_change": 0.001
+          }
+        }
+      ]
+    }
+  ],
+  "bindings": {
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\audit-iteration-seed-settings-20261217-5365.py": "ab5c8431f4dad24cb873320f334e6b19e5f10052126751dcf8f8d8e16f82067e",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\proof.json": "b3cbca5d002f4f2f122806bdcd4f0620349c8ab397bf0b1166f9b0cf680bdc2f",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\plan.json": "8e2d69f3b73d36acbf33ad66a54bf38a767f1f3604a2fdd2fd739d0e68ef5d41",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\native.receipt.json": "62b0c2721534fbf3d2ce2c765b74cb3f35e31934bc43978739261eaf9588320a",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\controller.py": "d5d11b7b68bd01d67c52ccee33fa4d9ea546560b017bc19cacc5ab6b58958329",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\iteration-off\\requests.json": "a7c459282d9fe566d8b7d2584d63a84702318168d2b5aed6504d104a2dbdf4df",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\iteration-off\\worker.stdout": "dd62c820680aa59d9341a8734ec22fceecf63b2dd905d0ae963e6ca2e2ecbd1d",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\iteration-off\\worker.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\iteration-off\\seed.xlsx": "c844467f9bb76cf40db2c23cbaecf5f89aaf662670aee3a0af222219e3a675a4",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\iteration-off\\snapshot.xlsx": "bcd330723a63e177b5b01fed9ff0fd801f05fc66cf0b93b323d193b4ee20fb75",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\iteration-on\\requests.json": "341eb294a453bd8285f73d4f03e48b7c54cf23ed3ffb22fd76f1e477bf099186",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\iteration-on\\worker.stdout": "0a283f57f6f195a8014d7c29ecc43c384db898a0c0187f323e971e33963d1037",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\iteration-on\\worker.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\iteration-on\\seed.xlsx": "eb3b150a30638eb43641c0ea0a6f4924de79576e43aab96e8930f2d64eac04ab",
+    "G:\\deltasieve-work\\post-icde2027\\iteration-seed-native-controls-20261217-5363\\iteration-on\\snapshot.xlsx": "e8ca4d6bce30b712f49d7f6a6322c10485b2a982df4972df152a5963a8f79490"
+  },
+  "coverage_credit": false,
+  "scope": "Causal source-bound two-seed control: same raw source does not replace seed application iteration setting. False seed drops source iterate1; true seed preserves it. This does not yet explain Office.js Pending or qualify a preprocessing recovery."
+}

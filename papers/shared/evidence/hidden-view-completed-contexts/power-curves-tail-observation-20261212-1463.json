@@ -1,0 +1,65 @@
+{
+  "at": 1797086304.432948,
+  "status": "target_geometry_difference_in_uniform_tail_observed_review_required",
+  "worksheet": "Power Curves",
+  "rows": [
+    504,
+    522
+  ],
+  "geometry_height_difference_pt": 28.5,
+  "left_size": [
+    4356,
+    2362
+  ],
+  "right_size": [
+    4356,
+    2324
+  ],
+  "common_rectangle_rgb_identical": true,
+  "extra_bottom_colors": [
+    [
+      38,
+      [
+        255,
+        255,
+        255
+      ]
+    ],
+    [
+      165490,
+      [
+        192,
+        192,
+        192
+      ]
+    ]
+  ],
+  "controls": [
+    {
+      "id": "height-only",
+      "different_regions": 1,
+      "report_sha256": "bf0710659b65b00f9bc815006bff83caa674360a6fe3e046c7144d8b52c5eadf"
+    },
+    {
+      "id": "full-row",
+      "different_regions": 0,
+      "report_sha256": "315a4aefbe4b7ee44411491744a940f283b5ae93e86c1dc720cf4a43aebfa203"
+    }
+  ],
+  "review_status": "visual_review_required",
+  "researcher_reviewed": false,
+  "assessment": "The retained difference is image height/extra gray bottom margin, not changed pixels inside the common rectangle. Heights alone without cells do not survive Excel recalculation here; complete source-row restoration removes the finding. This is not chart antialiasing and is not yet a general deterministic tail waiver or confirmed visible-content regression.",
+  "bindings": {
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\audit-power-curves-tail-20261212-1463.py": "d66537ddb908e49c87c4762205477061740254adac393050dcee2de4c2fcab1f",
+    "F:\\deltasieve-work\\post-icde2027\\wv1415-2d2c46b9866a34b7\\retained\\report.json": "532a85f9d687c9715115dbe94fb533242325792e6ce9c5c35ea8111872b154b3",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\power-curves-row-controls-native-20261212-1456.json": "5eab94c9737d915dbc1210769c95e69b34641785b477bbd9c669b1e8213fdfe2",
+    "F:\\deltasieve-work\\post-icde2027\\wv1415-2d2c46b9866a34b7\\retained\\evidence\\8e4d067ad485c724a9a7083b0e134190eb91b160da0c6df70f62cc5a3468c05c.png": "8e4d067ad485c724a9a7083b0e134190eb91b160da0c6df70f62cc5a3468c05c",
+    "F:\\deltasieve-work\\post-icde2027\\wv1415-2d2c46b9866a34b7\\retained\\evidence\\f549e565f07135bfc8b80e50840ce5cfc2ea7fb2f0c44040a905a4cf46e5fd2e.png": "f549e565f07135bfc8b80e50840ce5cfc2ea7fb2f0c44040a905a4cf46e5fd2e",
+    "E:\\deltasieve-work\\post-icde2027\\pc1456-height-only\\native-control.receipt.json": "d538df457b6925987a82cd2791ba424bc8e7894535d24aac94af608552396db5",
+    "E:\\deltasieve-work\\post-icde2027\\pc1456-height-only\\retention\\native-control.receipt.json": "5557d9a6148c6d0bbaf7bc32ab65dc2e8de2bc4d62f6666922c4e4188ead7a20",
+    "E:\\deltasieve-work\\post-icde2027\\pc1456-height-only\\retained\\report.json": "bf0710659b65b00f9bc815006bff83caa674360a6fe3e046c7144d8b52c5eadf",
+    "E:\\deltasieve-work\\post-icde2027\\pc1456-full-row\\native-control.receipt.json": "d66ce231604e9e4d1cd980f3e5bb35f7688086dcca4c3d80d307f4c50248ae1d",
+    "E:\\deltasieve-work\\post-icde2027\\pc1456-full-row\\retention\\native-control.receipt.json": "7affe0ee6b7fcb2fa60613011240629317849858304ee227c754c0d0360a2f8e",
+    "E:\\deltasieve-work\\post-icde2027\\pc1456-full-row\\retained\\report.json": "315a4aefbe4b7ee44411491744a940f283b5ae93e86c1dc720cf4a43aebfa203"
+  }
+}

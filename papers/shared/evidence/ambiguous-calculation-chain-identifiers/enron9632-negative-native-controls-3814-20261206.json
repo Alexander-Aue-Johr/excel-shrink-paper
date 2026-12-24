@@ -1,0 +1,37 @@
+{
+  "at": 1796594952.6753328,
+  "status": "both_controls_closed_candidate_opening_repair_required",
+  "controls": [
+    {
+      "control": "restoration",
+      "native_returncode": 1,
+      "active_processes_after_job": 0,
+      "blocking_lane": "SD",
+      "blocker": "repair_required",
+      "artifacts": {
+        "E:\\deltasieve-work\\post-icde2027\\enron9632-restoration-native-control-3741-20261206\\native-control.receipt.json": "db8cdb0afac6865f43b2cb0c78a1273e59eda972c09d1b2e1bd1a2fa3f0f8d83",
+        "E:\\deltasieve-work\\post-icde2027\\enron9632-restoration-native-control-3741-20261206\\native-control.log": "67137aa3a78aed673a7dce275da84bba57cdc04c9b18e02dd7f0f782a74dab91",
+        "E:\\deltasieve-work\\post-icde2027\\enron9632-restoration-native-control-3741-20261206\\comparison\\failure.json": "e9b3249292da8a05ce53bcf789c8ff16345838072b055e37e4cf435b6ccd2562",
+        "E:\\deltasieve-work\\post-icde2027\\enron9632-restoration-native-control-3741-20261206\\comparison\\resident-SD-697cb52a-f40f-4c95-a4a6-2f48bbab2232\\session\\blocking-dialog.json": "cd8ca8d85852a61ebd5be52593b22466c0d41ed75408e50868dac99814ef5bac"
+      }
+    },
+    {
+      "control": "corrected",
+      "native_returncode": 1,
+      "active_processes_after_job": 0,
+      "blocking_lane": "SD",
+      "blocker": "repair_required",
+      "artifacts": {
+        "E:\\deltasieve-work\\post-icde2027\\enron9632-corrected-native-control-3743-20261206\\native-control.receipt.json": "d1fefd2e336f5b0e38a6759ea0568295c83523b1830b1b6b8d34a34fc1e3ea32",
+        "E:\\deltasieve-work\\post-icde2027\\enron9632-corrected-native-control-3743-20261206\\native-control.log": "99bb21ad70e02add65036831fc3bd2b4170f8c75761f4431fa4826a471952e48",
+        "E:\\deltasieve-work\\post-icde2027\\enron9632-corrected-native-control-3743-20261206\\comparison\\failure.json": "a176c422d502315213fac82c2968d6a9586646da068a9af989dd3949e6dadeeb",
+        "E:\\deltasieve-work\\post-icde2027\\enron9632-corrected-native-control-3743-20261206\\comparison\\resident-SD-d3f70065-7e1d-4d8e-a427-9d9129ec4c02\\session\\blocking-dialog.json": "9dddc499e92413c1155cd3107c2d3e9f54ebf9e94d439251ccda1e78deaa796d"
+      }
+    }
+  ],
+  "producer_admitted": false,
+  "corpus_credit_added": false,
+  "researcher_reviewed": false,
+  "interpretation": "Restoring the original calculation chain alone and the actual guarded-producer output both still trigger candidate-side repair. Preserving ambiguous calculation-chain references is supported statically, but does not explain or resolve the opening failure. All127 follow-ups remain unadmitted; no successful comparison or fixed-opening claim.",
+  "scope": "Failed controls retained; no automatic retry or ordinary continuation approval."
+}

@@ -1,0 +1,540 @@
+{
+  "at": 1797051325.9546754,
+  "candidate": "G:\\deltasieve-work\\post-icde2027\\large-reference-guard-20261212-1120\\source",
+  "admitted": false,
+  "coverage_credit": false,
+  "changes": [
+    {
+      "path": "excel-shrink-cli/office-capture/DuplicateSheetIdCopies.cs",
+      "sha256": "14fd7f016696e3cb86e5f070ad5898e4146777714180610962529d19e403a03a"
+    },
+    {
+      "path": "excel-shrink-cli/office-capture/resident/Opening.ps1",
+      "sha256": "b41058744ac8518e998622adf2b1c82dd2d75c132964730d391579926149f243"
+    },
+    {
+      "path": "excel-shrink-cli/src/regression/targeted_comparison/duplicate_sheet_id_preparation.rs",
+      "sha256": "dc149814a9d144e34e0ba2cdcb042ed7e63757cfd89887a9b8cab3f9e9995550"
+    },
+    {
+      "path": "excel-shrink-cli/office-capture/tests/large-worksheet-reference.tests.ps1",
+      "sha256": "c534f2f39d8b463ddb6077375c17db3eafd481f147aa54f55b61ab4534cd21a5"
+    }
+  ],
+  "tests": {
+    "streaming-fixtures": {
+      "receipt": "I:\\deltasieve-work\\post-icde2027\\large-reference-tests-20261212-1121\\streaming-fixtures-receipt.json",
+      "sha256": "331ca51380a40e7af7d057f1e2cff09a0205b4eb12824446445b1cfd9dc028d5",
+      "peak_job_committed_bytes": 2758963200
+    },
+    "typed-evidence": {
+      "receipt": "I:\\deltasieve-work\\post-icde2027\\large-reference-tests-20261212-1121\\typed-evidence-receipt.json",
+      "sha256": "d2157c0b8291c90b62b6ce3212ea8b0fbdcda203395cdbb232a8f3001eaa4bad",
+      "peak_job_committed_bytes": 2919514112
+    }
+  },
+  "real_preparation": [
+    {
+      "name": "454bfe7e10514f2af0f70f05564d0b384b7bf22bd67f383d27ee0f66b4b61aa1.xlsx",
+      "preparation": {
+        "Status": "normalized_private_sheet_ids",
+        "Reason": "closed_sheet_id_reference_package",
+        "InspectedXmlParts": 81,
+        "InspectedXmlBytes": 45034006,
+        "LocalScopeIndices": 6,
+        "ExternalCacheIndices": 45,
+        "SheetCount": 35,
+        "DuplicateIds": 3,
+        "PackageParts": 96,
+        "ElapsedMilliseconds": 1465,
+        "PackageUncompressedBytes": 45051586,
+        "CalcChainRemoved": true,
+        "SourceSha256": "46f22c530a4c9096188675e4cb31cfe5cd6e63ec8323729b314dbeac94d33687",
+        "PreparedSha256": "ba55ddf500afe8ebb6ce17b4a7e6063fe3b78ee4b5f4ee035335fd11869f617c",
+        "WorkbookXmlSha256": "5fed90b62f78e014136936c2a663db6e925569ae92969bec61fcdd1f76beb465",
+        "Sheets": [
+          {
+            "Name": "GAS DAILY",
+            "RelationshipId": "rId1",
+            "OriginalId": 36,
+            "ReplacementId": 1
+          },
+          {
+            "Name": "Sheet5",
+            "RelationshipId": "rId2",
+            "OriginalId": 60589,
+            "ReplacementId": 2
+          },
+          {
+            "Name": "BASIS OPT CALC",
+            "RelationshipId": "rId3",
+            "OriginalId": 18,
+            "ReplacementId": 3
+          },
+          {
+            "Name": "basis skew table",
+            "RelationshipId": "rId4",
+            "OriginalId": 15,
+            "ReplacementId": 4
+          },
+          {
+            "Name": "VOL",
+            "RelationshipId": "rId5",
+            "OriginalId": 29,
+            "ReplacementId": 5
+          },
+          {
+            "Name": "Sheet6",
+            "RelationshipId": "rId6",
+            "OriginalId": 38,
+            "ReplacementId": 6
+          },
+          {
+            "Name": "Sheet2",
+            "RelationshipId": "rId7",
+            "OriginalId": 24,
+            "ReplacementId": 7
+          },
+          {
+            "Name": "STRADDLES",
+            "RelationshipId": "rId8",
+            "OriginalId": 40,
+            "ReplacementId": 8
+          },
+          {
+            "Name": "GD OPT CALC",
+            "RelationshipId": "rId9",
+            "OriginalId": 32,
+            "ReplacementId": 9
+          },
+          {
+            "Name": "digital",
+            "RelationshipId": "rId10",
+            "OriginalId": 14,
+            "ReplacementId": 10
+          },
+          {
+            "Name": "index est",
+            "RelationshipId": "rId11",
+            "OriginalId": 39,
+            "ReplacementId": 11
+          },
+          {
+            "Name": "opt calc",
+            "RelationshipId": "rId12",
+            "OriginalId": 35,
+            "ReplacementId": 12
+          },
+          {
+            "Name": "NEW SKEW TABLE",
+            "RelationshipId": "rId13",
+            "OriginalId": 27,
+            "ReplacementId": 13
+          },
+          {
+            "Name": "gas daily spreads",
+            "RelationshipId": "rId14",
+            "OriginalId": 37,
+            "ReplacementId": 14
+          },
+          {
+            "Name": "EXTENDABLE",
+            "RelationshipId": "rId15",
+            "OriginalId": 41,
+            "ReplacementId": 15
+          },
+          {
+            "Name": "Sheet7",
+            "RelationshipId": "rId16",
+            "OriginalId": 30,
+            "ReplacementId": 16
+          },
+          {
+            "Name": "PIPE GAS DAILY",
+            "RelationshipId": "rId17",
+            "OriginalId": 31,
+            "ReplacementId": 17
+          },
+          {
+            "Name": "Sheet3",
+            "RelationshipId": "rId18",
+            "OriginalId": 13,
+            "ReplacementId": 18
+          },
+          {
+            "Name": "Skews",
+            "RelationshipId": "rId19",
+            "OriginalId": 12,
+            "ReplacementId": 19
+          },
+          {
+            "Name": "pipes",
+            "RelationshipId": "rId20",
+            "OriginalId": 34,
+            "ReplacementId": 20
+          },
+          {
+            "Name": "Sheet4",
+            "RelationshipId": "rId21",
+            "OriginalId": 17,
+            "ReplacementId": 21
+          },
+          {
+            "Name": "SWAPTION",
+            "RelationshipId": "rId22",
+            "OriginalId": 16,
+            "ReplacementId": 22
+          },
+          {
+            "Name": "Sheet1",
+            "RelationshipId": "rId23",
+            "OriginalId": 20,
+            "ReplacementId": 23
+          },
+          {
+            "Name": "GAS DAILY OPTIONS",
+            "RelationshipId": "rId24",
+            "OriginalId": 3,
+            "ReplacementId": 24
+          },
+          {
+            "Name": "CORE DELTA",
+            "RelationshipId": "rId25",
+            "OriginalId": 896,
+            "ReplacementId": 25
+          },
+          {
+            "Name": "VOL DELTA",
+            "RelationshipId": "rId26",
+            "OriginalId": 60588,
+            "ReplacementId": 26
+          },
+          {
+            "Name": "nymex",
+            "RelationshipId": "rId27",
+            "OriginalId": 3368,
+            "ReplacementId": 27
+          },
+          {
+            "Name": "basis settles",
+            "RelationshipId": "rId28",
+            "OriginalId": 267,
+            "ReplacementId": 28
+          },
+          {
+            "Name": "BASIS GAS DAILY",
+            "RelationshipId": "rId29",
+            "OriginalId": 2826,
+            "ReplacementId": 29
+          },
+          {
+            "Name": "curves",
+            "RelationshipId": "rId30",
+            "OriginalId": 259,
+            "ReplacementId": 30
+          },
+          {
+            "Name": "VOLS",
+            "RelationshipId": "rId31",
+            "OriginalId": 12,
+            "ReplacementId": 31
+          },
+          {
+            "Name": "GAS DAILY VOL DOWNLOAD",
+            "RelationshipId": "rId32",
+            "OriginalId": 264,
+            "ReplacementId": 32
+          },
+          {
+            "Name": "GAS DAILY VOLS",
+            "RelationshipId": "rId33",
+            "OriginalId": 1028,
+            "ReplacementId": 33
+          },
+          {
+            "Name": "CORRELATION",
+            "RelationshipId": "rId34",
+            "OriginalId": 267,
+            "ReplacementId": 34
+          },
+          {
+            "Name": "expiry",
+            "RelationshipId": "rId35",
+            "OriginalId": 2826,
+            "ReplacementId": 35
+          }
+        ],
+        "UnboundVeryHiddenIndices": [],
+        "ChangedParts": [
+          "xl/workbook.xml",
+          "xl/_rels/workbook.xml.rels",
+          "[Content_Types].xml"
+        ]
+      },
+      "native_validation": false
+    },
+    {
+      "name": "7d3720a599eff69e0682eab41cfacff83e33bee0dd6b2f07d514c0f84790e276.xlsx",
+      "preparation": {
+        "Status": "normalized_private_sheet_ids",
+        "Reason": "closed_sheet_id_reference_package",
+        "InspectedXmlParts": 79,
+        "InspectedXmlBytes": 45042446,
+        "LocalScopeIndices": 6,
+        "ExternalCacheIndices": 26,
+        "SheetCount": 35,
+        "DuplicateIds": 3,
+        "PackageParts": 94,
+        "ElapsedMilliseconds": 1357,
+        "PackageUncompressedBytes": 45060026,
+        "CalcChainRemoved": true,
+        "SourceSha256": "711284985522413a7147ec31d06bba90933d550fac992913fd8174bdcfbfeaaf",
+        "PreparedSha256": "f8ce2b585c98ba29a5f05caf54b9281963c18dc974b16798b3056bae30c1ccbe",
+        "WorkbookXmlSha256": "cbcd8f93b4b9b0661fa3ad4cef8b2bb1d93f6c0e67e3a376589ad8d4dfd337df",
+        "Sheets": [
+          {
+            "Name": "GAS DAILY",
+            "RelationshipId": "rId1",
+            "OriginalId": 36,
+            "ReplacementId": 1
+          },
+          {
+            "Name": "Sheet5",
+            "RelationshipId": "rId2",
+            "OriginalId": 60589,
+            "ReplacementId": 2
+          },
+          {
+            "Name": "BASIS OPT CALC",
+            "RelationshipId": "rId3",
+            "OriginalId": 18,
+            "ReplacementId": 3
+          },
+          {
+            "Name": "basis skew table",
+            "RelationshipId": "rId4",
+            "OriginalId": 15,
+            "ReplacementId": 4
+          },
+          {
+            "Name": "VOL",
+            "RelationshipId": "rId5",
+            "OriginalId": 29,
+            "ReplacementId": 5
+          },
+          {
+            "Name": "Sheet6",
+            "RelationshipId": "rId6",
+            "OriginalId": 38,
+            "ReplacementId": 6
+          },
+          {
+            "Name": "Sheet2",
+            "RelationshipId": "rId7",
+            "OriginalId": 24,
+            "ReplacementId": 7
+          },
+          {
+            "Name": "STRADDLES",
+            "RelationshipId": "rId8",
+            "OriginalId": 40,
+            "ReplacementId": 8
+          },
+          {
+            "Name": "GD OPT CALC",
+            "RelationshipId": "rId9",
+            "OriginalId": 32,
+            "ReplacementId": 9
+          },
+          {
+            "Name": "digital",
+            "RelationshipId": "rId10",
+            "OriginalId": 14,
+            "ReplacementId": 10
+          },
+          {
+            "Name": "index est",
+            "RelationshipId": "rId11",
+            "OriginalId": 39,
+            "ReplacementId": 11
+          },
+          {
+            "Name": "opt calc",
+            "RelationshipId": "rId12",
+            "OriginalId": 35,
+            "ReplacementId": 12
+          },
+          {
+            "Name": "NEW SKEW TABLE",
+            "RelationshipId": "rId13",
+            "OriginalId": 27,
+            "ReplacementId": 13
+          },
+          {
+            "Name": "gas daily spreads",
+            "RelationshipId": "rId14",
+            "OriginalId": 37,
+            "ReplacementId": 14
+          },
+          {
+            "Name": "EXTENDABLE",
+            "RelationshipId": "rId15",
+            "OriginalId": 41,
+            "ReplacementId": 15
+          },
+          {
+            "Name": "Sheet7",
+            "RelationshipId": "rId16",
+            "OriginalId": 30,
+            "ReplacementId": 16
+          },
+          {
+            "Name": "PIPE GAS DAILY",
+            "RelationshipId": "rId17",
+            "OriginalId": 31,
+            "ReplacementId": 17
+          },
+          {
+            "Name": "Sheet3",
+            "RelationshipId": "rId18",
+            "OriginalId": 13,
+            "ReplacementId": 18
+          },
+          {
+            "Name": "Skews",
+            "RelationshipId": "rId19",
+            "OriginalId": 12,
+            "ReplacementId": 19
+          },
+          {
+            "Name": "pipes",
+            "RelationshipId": "rId20",
+            "OriginalId": 34,
+            "ReplacementId": 20
+          },
+          {
+            "Name": "Sheet4",
+            "RelationshipId": "rId21",
+            "OriginalId": 17,
+            "ReplacementId": 21
+          },
+          {
+            "Name": "SWAPTION",
+            "RelationshipId": "rId22",
+            "OriginalId": 16,
+            "ReplacementId": 22
+          },
+          {
+            "Name": "Sheet1",
+            "RelationshipId": "rId23",
+            "OriginalId": 20,
+            "ReplacementId": 23
+          },
+          {
+            "Name": "GAS DAILY OPTIONS",
+            "RelationshipId": "rId24",
+            "OriginalId": 3,
+            "ReplacementId": 24
+          },
+          {
+            "Name": "CORE DELTA",
+            "RelationshipId": "rId25",
+            "OriginalId": 896,
+            "ReplacementId": 25
+          },
+          {
+            "Name": "VOL DELTA",
+            "RelationshipId": "rId26",
+            "OriginalId": 60588,
+            "ReplacementId": 26
+          },
+          {
+            "Name": "nymex",
+            "RelationshipId": "rId27",
+            "OriginalId": 3368,
+            "ReplacementId": 27
+          },
+          {
+            "Name": "basis settles",
+            "RelationshipId": "rId28",
+            "OriginalId": 267,
+            "ReplacementId": 28
+          },
+          {
+            "Name": "BASIS GAS DAILY",
+            "RelationshipId": "rId29",
+            "OriginalId": 2826,
+            "ReplacementId": 29
+          },
+          {
+            "Name": "curves",
+            "RelationshipId": "rId30",
+            "OriginalId": 259,
+            "ReplacementId": 30
+          },
+          {
+            "Name": "VOLS",
+            "RelationshipId": "rId31",
+            "OriginalId": 12,
+            "ReplacementId": 31
+          },
+          {
+            "Name": "GAS DAILY VOL DOWNLOAD",
+            "RelationshipId": "rId32",
+            "OriginalId": 264,
+            "ReplacementId": 32
+          },
+          {
+            "Name": "GAS DAILY VOLS",
+            "RelationshipId": "rId33",
+            "OriginalId": 1028,
+            "ReplacementId": 33
+          },
+          {
+            "Name": "CORRELATION",
+            "RelationshipId": "rId34",
+            "OriginalId": 267,
+            "ReplacementId": 34
+          },
+          {
+            "Name": "expiry",
+            "RelationshipId": "rId35",
+            "OriginalId": 2826,
+            "ReplacementId": 35
+          }
+        ],
+        "UnboundVeryHiddenIndices": [],
+        "ChangedParts": [
+          "xl/workbook.xml",
+          "xl/_rels/workbook.xml.rels",
+          "[Content_Types].xml"
+        ]
+      },
+      "native_validation": false
+    },
+    {
+      "name": "9632bf8d4ebca0af7eab93d4b3ee61595b4fa9df3e2a448c585f577adf0191b6.xlsx",
+      "preparation": {
+        "Status": "rejected",
+        "Reason": "unknown_form_control_properties",
+        "InspectedXmlParts": 39,
+        "InspectedXmlBytes": 77545822,
+        "LocalScopeIndices": 0,
+        "ExternalCacheIndices": 6,
+        "SheetCount": 7,
+        "DuplicateIds": 1,
+        "PackageParts": 56,
+        "ElapsedMilliseconds": 1372,
+        "PackageUncompressedBytes": 77956515,
+        "CalcChainRemoved": false,
+        "SourceSha256": null,
+        "PreparedSha256": null,
+        "WorkbookXmlSha256": "e72051829e3bf1cf3fd70832ddd37fcd7e0091723adf999be4f5593893167194",
+        "Sheets": [],
+        "UnboundVeryHiddenIndices": [],
+        "ChangedParts": []
+      },
+      "native_validation": false
+    }
+  ]
+}

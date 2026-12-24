@@ -1,0 +1,187 @@
+--- runtime119/excel-shrink-cli/src/regression/formula_trace/mod.rs
++++ diagnostic-candidate/excel-shrink-cli/src/regression/formula_trace/mod.rs
+@@ -36,6 +36,22 @@
+ pub(crate) fn read_for_ranges(path: &Path, ranges: &[(String, String)]) -> Result<Workbook> {
+     let ranges = ranges.iter().map(|(sheet, range)| bounds(sheet, range)).collect::<Result<Vec<_>>>()?;
+     Ok(Workbook(workbook::read_ranges(path, &ranges)?))
++}
++
++/// Explain only paths contained in the captured worksheet. A missing external
++/// sheet cannot establish a supported path, and never proves non-volatility.
++pub(crate) fn compare_worksheet_local(
++    left: &Path,
++    right: &Path,
++    sheet: &str,
++    range: &str,
++) -> Result<Value> {
++    let left = Workbook(workbook::read_worksheet(left, sheet)?);
++    let right = Workbook(workbook::read_worksheet(right, sheet)?);
++    let mut diagnosis = compare(&left, &right, sheet, range)?;
++    diagnosis["dependency_scope"] = json!("worksheet_local");
++    diagnosis["cross_worksheet_dependencies_not_indexed"] = json!(true);
++    Ok(diagnosis)
+ }
+ 
+ /// Explain changed saved values in a selected capture; missing/unsupported
+--- runtime119/excel-shrink-cli/src/regression/formula_trace/tests.rs
++++ diagnostic-candidate/excel-shrink-cli/src/regression/formula_trace/tests.rs
+@@ -355,3 +355,81 @@
+     }
+     Ok(())
+ }
++
++
++#[test]
++fn worksheet_local_diagnosis_keeps_shared_anchors_but_not_cross_sheet_paths() -> Result<()> {
++    let mut unrelated = String::new();
++    for row in 2..=100_002 {
++        unrelated.push_str(&format!(
++            r#"<row r="{row}"><c r="A{row}"><f>RAND()</f><v>0.1</v></c></row>"#
++        ));
++    }
++    let mut paths = Vec::new();
++    for value in ["0.1", "0.9"] {
++        let captured = format!(
++            r#"<worksheet><sheetData>
++            <row r="1"><c r="A1"><f t="shared" si="0" ref="A1:A2">RAND()</f><v>{value}</v></c></row>
++            <row r="2"><c r="A2"><f t="shared" si="0"/><v>{value}</v></c>
++            <c r="B2"><f>A2</f><v>{value}</v></c>
++            <c r="C2"><f>Other!A1</f><v>{value}</v></c></row>
++            </sheetData></worksheet>"#
++        );
++        let other = format!(
++            r#"<worksheet><sheetData><row r="1"><c r="A1"><f>RAND()</f><v>{value}</v></c></row>{unrelated}</sheetData></worksheet>"#
++        );
++        let mut archive = zip::ZipWriter::new(Cursor::new(Vec::new()));
++        for (part, xml) in [
++            ("xl/workbook.xml", r#"<workbook xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="S" r:id="one"/><sheet name="Other" r:id="two"/></sheets></workbook>"#),
++            ("xl/_rels/workbook.xml.rels", r#"<Relationships><Relationship Id="one" Target="worksheets/sheet1.xml"/><Relationship Id="two" Target="worksheets/sheet2.xml"/></Relationships>"#),
++            ("xl/worksheets/sheet1.xml", captured.as_str()),
++            ("xl/worksheets/sheet2.xml", other.as_str()),
++        ] {
++            archive.start_file(part, zip::write::FileOptions::default())?;
++            archive.write_all(xml.as_bytes())?;
++        }
++        let path = std::env::temp_dir().join(format!("formula-local-{}.xlsx", uuid::Uuid::new_v4()));
++        std::fs::write(&path, archive.finish()?.into_inner())?;
++        paths.push(path);
++    }
++    let result = (|| -> Result<()> {
++        let error = read_for_ranges(&paths[0], &[("S".into(), "A2:C2".into())])
++            .err().expect("Unrelated formulas must still exceed the global index budget");
++        assert!(error.to_string().contains("Formula diagnostic cell budget exceeded"));
++        let positive = compare_worksheet_local(&paths[0], &paths[1], "S", "A2:B2")?;
++        assert_eq!(positive["changed_value_cells"], 2);
++        assert_eq!(positive["volatile_paths"], 2);
++        assert_eq!(positive["all_changed_values_have_volatile_dependency"], true);
++        assert_eq!(positive["dependency_scope"], "worksheet_local");
++        assert_eq!(positive["exclusive_cause_proven"], false);
++        let cross_sheet = compare_worksheet_local(&paths[0], &paths[1], "S", "C2")?;
++        assert_eq!(cross_sheet["changed_value_cells"], 1);
++        assert_eq!(cross_sheet["all_changed_values_have_volatile_dependency"], false);
++        assert_eq!(cross_sheet["value_change_classification"], "unresolved_saved_value_changes");
++        assert_eq!(cross_sheet["cross_worksheet_dependencies_not_indexed"], true);
++        assert!(compare_worksheet_local(&paths[0], &paths[1], "Missing", "A1").is_err());
++        Ok(())
++    })();
++    for path in paths {
++        std::fs::remove_file(path)?;
++    }
++    result
++}
++
++#[test]
++#[ignore = "Requires LOCAL_FORMULA_LEFT/RIGHT/SHEET/RANGE/OUTPUT for retained native states"]
++fn retained_worksheet_local_formula_diagnosis() -> Result<()> {
++    let left = std::env::var("LOCAL_FORMULA_LEFT")?;
++    let right = std::env::var("LOCAL_FORMULA_RIGHT")?;
++    let sheet = std::env::var("LOCAL_FORMULA_SHEET")?;
++    let range = std::env::var("LOCAL_FORMULA_RANGE")?;
++    let diagnosis = compare_worksheet_local(Path::new(&left), Path::new(&right), &sheet, &range)?;
++    assert_eq!(diagnosis["dependency_scope"], "worksheet_local");
++    assert_eq!(diagnosis["exclusive_cause_proven"], false);
++    assert!(diagnosis["changed_value_cells"].as_u64().unwrap_or(0) > 0);
++    let output = std::fs::OpenOptions::new().write(true).create_new(true)
++        .open(std::env::var("LOCAL_FORMULA_OUTPUT")?)?;
++    serde_json::to_writer_pretty(output, &diagnosis)?;
++    Ok(())
++}
++
+--- runtime119/excel-shrink-cli/src/regression/formula_trace/workbook.rs
++++ diagnostic-candidate/excel-shrink-cli/src/regression/formula_trace/workbook.rs
+@@ -68,29 +68,42 @@
+ }
+ 
+ pub(super) fn read_archive<R: Read + Seek>(archive: &mut ZipArchive<R>) -> Result<Workbook> {
+-    read_archive_selected(archive, None)
++    read_archive_selected(archive, None, None)
+ }
+ 
+ pub(super) fn read_selected(path: &Path, selected: &BTreeSet<Address>) -> Result<Workbook> {
+     let mut archive = ZipArchive::new(File::open(path)?)?;
+-    read_archive_selected(&mut archive, Some(&|address| selected.contains(address)))
++    read_archive_selected(&mut archive, Some(&|address| selected.contains(address)), None)
+ }
+ 
+ pub(super) fn read_ranges(path: &Path, ranges: &[(Address, Address)]) -> Result<Workbook> {
+     let mut archive = ZipArchive::new(File::open(path)?)?;
+     read_archive_selected(&mut archive, Some(&|address| {
+         ranges.iter().any(|range| super::inside(address, range))
+-    }))
++    }), None)
++}
++
++/// A bounded fallback for explanations whose paths stay within one worksheet.
++/// Shared-formula anchors outside the capture remain available on that sheet.
++pub(super) fn read_worksheet(path: &Path, sheet: &str) -> Result<Workbook> {
++    let mut archive = ZipArchive::new(File::open(path)?)?;
++    read_archive_selected(&mut archive, None, Some(sheet))
+ }
+ 
+ fn read_archive_selected<R: Read + Seek>(
+     archive: &mut ZipArchive<R>,
+     selected: Option<&dyn Fn(&Address) -> bool>,
++    worksheet: Option<&str>,
+ ) -> Result<Workbook> {
+     let mut budget = Budget::default();
+     let strings = read_strings(archive, &mut budget)?;
+     let mut result = Workbook::new();
++    let mut matched_worksheet = worksheet.is_none();
+     for (sheet, part) in office_plan::formula_worksheet_parts(archive)? {
++        if worksheet.is_some_and(|selected_sheet| selected_sheet != sheet) {
++            continue;
++        }
++        matched_worksheet = true;
+         read_sheet(
+             archive.by_name(&part)?,
+             &sheet,
+@@ -100,6 +113,7 @@
+             selected,
+         )?;
+     }
++    ensure!(matched_worksheet, "Requested formula diagnostic worksheet is unavailable");
+     Ok(result)
+ }
+ 
+--- runtime119/excel-shrink-cli/src/regression/targeted_comparison/staged_formulas.rs
++++ diagnostic-candidate/excel-shrink-cli/src/regression/targeted_comparison/staged_formulas.rs
+@@ -56,7 +56,18 @@
+                 }
+                 let diagnosis = match &books {
+                     Ok((left, right)) => formula_trace::compare(left, right, &finding.sheet, &finding.cell),
+-                    Err(error) => Err(anyhow::anyhow!("{error:#}")),
++                    Err(error) => (|| -> Result<_> {
++                        let left = self.states.get(&pair.left)
++                            .context("Compared left state is not retained")?;
++                        let right = self.states.get(&pair.right)
++                            .context("Compared right state is not retained")?;
++                        let mut local = formula_trace::compare_worksheet_local(
++                            &left.path, &right.path, &finding.sheet, &finding.cell,
++                        )?;
++                        local["full_workbook_diagnosis_unavailable_reason"] =
++                            serde_json::json!(format!("{error:#}"));
++                        Ok(local)
++                    })(),
+                 }.unwrap_or_else(|error| serde_json::json!({"evidence":"unavailable","reason":format!("{error:#}")}));
+                 let entry = serde_json::json!({
+                     "pair_index": pair_index,

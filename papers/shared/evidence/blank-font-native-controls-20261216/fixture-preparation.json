@@ -1,0 +1,153 @@
+{
+  "status": "private_fixtures_prepared_not_native_tested",
+  "cases": [
+    {
+      "name": "Equal-auto-col-plain",
+      "fixed": false,
+      "row_style": false,
+      "flag": null,
+      "mutation": "duplicate_font",
+      "expected": "native_equality_to_test",
+      "explicit_style": 1
+    },
+    {
+      "name": "Equal-auto-col-flag",
+      "fixed": false,
+      "row_style": false,
+      "flag": "1",
+      "mutation": "duplicate_font",
+      "expected": "native_equality_to_test",
+      "explicit_style": 2
+    },
+    {
+      "name": "Equal-auto-row-plain",
+      "fixed": false,
+      "row_style": true,
+      "flag": null,
+      "mutation": "duplicate_font",
+      "expected": "native_equality_to_test",
+      "explicit_style": 3
+    },
+    {
+      "name": "Equal-auto-row-flag",
+      "fixed": false,
+      "row_style": true,
+      "flag": "1",
+      "mutation": "duplicate_font",
+      "expected": "native_equality_to_test",
+      "explicit_style": 4
+    },
+    {
+      "name": "Equal-fixed-col-plain",
+      "fixed": true,
+      "row_style": false,
+      "flag": null,
+      "mutation": "duplicate_font",
+      "expected": "native_equality_to_test",
+      "explicit_style": 5
+    },
+    {
+      "name": "Equal-fixed-col-flag",
+      "fixed": true,
+      "row_style": false,
+      "flag": "1",
+      "mutation": "duplicate_font",
+      "expected": "native_equality_to_test",
+      "explicit_style": 6
+    },
+    {
+      "name": "Equal-fixed-row-plain",
+      "fixed": true,
+      "row_style": true,
+      "flag": null,
+      "mutation": "duplicate_font",
+      "expected": "native_equality_to_test",
+      "explicit_style": 7
+    },
+    {
+      "name": "Equal-fixed-row-flag",
+      "fixed": true,
+      "row_style": true,
+      "flag": "1",
+      "mutation": "duplicate_font",
+      "expected": "native_equality_to_test",
+      "explicit_style": 8
+    },
+    {
+      "name": "Larger-auto",
+      "fixed": false,
+      "row_style": false,
+      "flag": "1",
+      "mutation": "larger_font",
+      "expected": "must_remain_capture_candidate",
+      "explicit_style": 9
+    },
+    {
+      "name": "Larger-fixed",
+      "fixed": true,
+      "row_style": false,
+      "flag": "1",
+      "mutation": "larger_font",
+      "expected": "must_remain_capture_candidate",
+      "explicit_style": 10
+    },
+    {
+      "name": "Changed-fill",
+      "fixed": true,
+      "row_style": true,
+      "flag": "1",
+      "mutation": "fill",
+      "expected": "must_remain_capture_candidate",
+      "explicit_style": 11
+    },
+    {
+      "name": "Changed-border",
+      "fixed": true,
+      "row_style": true,
+      "flag": "1",
+      "mutation": "border",
+      "expected": "must_remain_capture_candidate",
+      "explicit_style": 12
+    },
+    {
+      "name": "Changed-text",
+      "fixed": true,
+      "row_style": true,
+      "flag": "1",
+      "mutation": "text",
+      "expected": "must_remain_capture_candidate",
+      "explicit_style": 13
+    },
+    {
+      "name": "Changed-number_format",
+      "fixed": true,
+      "row_style": true,
+      "flag": "1",
+      "mutation": "number_format",
+      "expected": "must_remain_capture_candidate",
+      "explicit_style": 14
+    }
+  ],
+  "inputs": {
+    "G:\\deltasieve-work\\post-icde2027\\blank-font-inheritance-fixtures-20261216-4179\\original.xlsx": "61298ea32affccd19bb65547a7bb3cd6fa5c209009eaa130467fd007b1938c92",
+    "G:\\deltasieve-work\\post-icde2027\\blank-font-inheritance-fixtures-20261216-4179\\candidate.xlsx": "afd37e39db6a5a6f2202f580c3ed1fd7f1fcd4a052ce50c010695acba6af6f23"
+  },
+  "script_sha256": "094a94b254e5d684a73c49beb2da3580f90e015f18cfde0742604a0ee16de503",
+  "changed_parts": [
+    "xl/worksheets/sheet1.xml",
+    "xl/worksheets/sheet2.xml",
+    "xl/worksheets/sheet3.xml",
+    "xl/worksheets/sheet4.xml",
+    "xl/worksheets/sheet5.xml",
+    "xl/worksheets/sheet6.xml",
+    "xl/worksheets/sheet7.xml",
+    "xl/worksheets/sheet8.xml",
+    "xl/worksheets/sheet9.xml",
+    "xl/worksheets/sheet10.xml",
+    "xl/worksheets/sheet11.xml",
+    "xl/worksheets/sheet12.xml",
+    "xl/worksheets/sheet13.xml",
+    "xl/worksheets/sheet14.xml"
+  ],
+  "scope": "Eight equality hypotheses and six retention controls. Only B2 differs in each worksheet; identical styles and all other ZIP payloads. Number-format control is a planner retention check, not an expected visible blank-cell difference. No chart/CF/extension dependency proof, capture waiver or corpus credit."
+}

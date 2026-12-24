@@ -1,0 +1,74 @@
+﻿[
+    {
+        "name":  "absent",
+        "expected":  2,
+        "observed":  2,
+        "xml":  "\u003cworksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"\u003e\u003csheetData\u003e\u003crow r=\"1\"\u003e\u003cc r=\"A1\"\u003e\u003cf t=\"shared\" si=\"0\" ref=\"A1:C1\"\u003eA2+1\u003c/f\u003e\u003c/c\u003e\u003cc r=\"C1\"\u003e\u003cf t=\"shared\" si=\"0\"/\u003e\u003c/c\u003e\u003c/row\u003e\u003c/sheetData\u003e\u003c/worksheet\u003e"
+    },
+    {
+        "name":  "empty-style",
+        "expected":  2,
+        "observed":  2,
+        "xml":  "\u003cworksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"\u003e\u003csheetData\u003e\u003crow r=\"1\"\u003e\u003cc r=\"A1\"\u003e\u003cf t=\"shared\" si=\"0\" ref=\"A1:C1\"\u003eA2+1\u003c/f\u003e\u003c/c\u003e\u003cc r=\"B1\" s=\"0\"/\u003e\u003cc r=\"C1\"\u003e\u003cf t=\"shared\" si=\"0\"/\u003e\u003c/c\u003e\u003c/row\u003e\u003c/sheetData\u003e\u003c/worksheet\u003e"
+    },
+    {
+        "name":  "value",
+        "expected":  0,
+        "observed":  0,
+        "xml":  "\u003cworksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"\u003e\u003csheetData\u003e\u003crow r=\"1\"\u003e\u003cc r=\"A1\"\u003e\u003cf t=\"shared\" si=\"0\" ref=\"A1:C1\"\u003eA2+1\u003c/f\u003e\u003c/c\u003e\u003cc r=\"B1\"\u003e\u003cv\u003e1\u003c/v\u003e\u003c/c\u003e\u003cc r=\"C1\"\u003e\u003cf t=\"shared\" si=\"0\"/\u003e\u003c/c\u003e\u003c/row\u003e\u003c/sheetData\u003e\u003c/worksheet\u003e"
+    },
+    {
+        "name":  "formula",
+        "expected":  0,
+        "observed":  0,
+        "xml":  "\u003cworksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"\u003e\u003csheetData\u003e\u003crow r=\"1\"\u003e\u003cc r=\"A1\"\u003e\u003cf t=\"shared\" si=\"0\" ref=\"A1:C1\"\u003eA2+1\u003c/f\u003e\u003c/c\u003e\u003cc r=\"B1\"\u003e\u003cf\u003ePrint_Area\u003c/f\u003e\u003c/c\u003e\u003cc r=\"C1\"\u003e\u003cf t=\"shared\" si=\"0\"/\u003e\u003c/c\u003e\u003c/row\u003e\u003c/sheetData\u003e\u003c/worksheet\u003e"
+    },
+    {
+        "name":  "inline",
+        "expected":  0,
+        "observed":  0,
+        "xml":  "\u003cworksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"\u003e\u003csheetData\u003e\u003crow r=\"1\"\u003e\u003cc r=\"A1\"\u003e\u003cf t=\"shared\" si=\"0\" ref=\"A1:C1\"\u003eA2+1\u003c/f\u003e\u003c/c\u003e\u003cc r=\"B1\"\u003e\u003cis/\u003e\u003c/c\u003e\u003cc r=\"C1\"\u003e\u003cf t=\"shared\" si=\"0\"/\u003e\u003c/c\u003e\u003c/row\u003e\u003c/sheetData\u003e\u003c/worksheet\u003e"
+    },
+    {
+        "name":  "attribute",
+        "expected":  0,
+        "observed":  0,
+        "xml":  "\u003cworksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"\u003e\u003csheetData\u003e\u003crow r=\"1\"\u003e\u003cc r=\"A1\"\u003e\u003cf t=\"shared\" si=\"0\" ref=\"A1:C1\"\u003eA2+1\u003c/f\u003e\u003c/c\u003e\u003cc r=\"B1\" t=\"n\"/\u003e\u003cc r=\"C1\"\u003e\u003cf t=\"shared\" si=\"0\"/\u003e\u003c/c\u003e\u003c/row\u003e\u003c/sheetData\u003e\u003c/worksheet\u003e"
+    },
+    {
+        "name":  "duplicate-gap",
+        "expected":  0,
+        "observed":  0,
+        "xml":  "\u003cworksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"\u003e\u003csheetData\u003e\u003crow r=\"1\"\u003e\u003cc r=\"A1\"\u003e\u003cf t=\"shared\" si=\"0\" ref=\"A1:C1\"\u003eA2+1\u003c/f\u003e\u003c/c\u003e\u003cc r=\"B1\"/\u003e\u003cc r=\"B1\"/\u003e\u003cc r=\"C1\"\u003e\u003cf t=\"shared\" si=\"0\"/\u003e\u003c/c\u003e\u003c/row\u003e\u003c/sheetData\u003e\u003c/worksheet\u003e"
+    },
+    {
+        "name":  "duplicate-member",
+        "expected":  0,
+        "observed":  0,
+        "xml":  "\u003cworksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"\u003e\u003csheetData\u003e\u003crow r=\"1\"\u003e\u003cc r=\"A1\"\u003e\u003cf t=\"shared\" si=\"0\" ref=\"A1:C1\"\u003eA2+1\u003c/f\u003e\u003c/c\u003e\u003cc r=\"C1\"/\u003e\u003cc r=\"C1\"\u003e\u003cf t=\"shared\" si=\"0\"/\u003e\u003c/c\u003e\u003c/row\u003e\u003c/sheetData\u003e\u003c/worksheet\u003e"
+    },
+    {
+        "name":  "text",
+        "expected":  0,
+        "observed":  0,
+        "xml":  "\u003cworksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"\u003e\u003csheetData\u003e\u003crow r=\"1\"\u003e\u003cc r=\"A1\"\u003e\u003cf t=\"shared\" si=\"0\" ref=\"A1:C1\"\u003eA2+1\u003c/f\u003e\u003c/c\u003e\u003cc r=\"B1\"\u003etext\u003c/c\u003e\u003cc r=\"C1\"\u003e\u003cf t=\"shared\" si=\"0\"/\u003e\u003c/c\u003e\u003c/row\u003e\u003c/sheetData\u003e\u003c/worksheet\u003e"
+    },
+    {
+        "name":  "negative-style",
+        "expected":  0,
+        "observed":  0,
+        "xml":  "\u003cworksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"\u003e\u003csheetData\u003e\u003crow r=\"1\"\u003e\u003cc r=\"A1\"\u003e\u003cf t=\"shared\" si=\"0\" ref=\"A1:C1\"\u003eA2+1\u003c/f\u003e\u003c/c\u003e\u003cc r=\"B1\" s=\"-1\"/\u003e\u003cc r=\"C1\"\u003e\u003cf t=\"shared\" si=\"0\"/\u003e\u003c/c\u003e\u003c/row\u003e\u003c/sheetData\u003e\u003c/worksheet\u003e"
+    },
+    {
+        "name":  "huge-style",
+        "expected":  0,
+        "observed":  0,
+        "xml":  "\u003cworksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"\u003e\u003csheetData\u003e\u003crow r=\"1\"\u003e\u003cc r=\"A1\"\u003e\u003cf t=\"shared\" si=\"0\" ref=\"A1:C1\"\u003eA2+1\u003c/f\u003e\u003c/c\u003e\u003cc r=\"B1\" s=\"4294967296\"/\u003e\u003cc r=\"C1\"\u003e\u003cf t=\"shared\" si=\"0\"/\u003e\u003c/c\u003e\u003c/row\u003e\u003c/sheetData\u003e\u003c/worksheet\u003e"
+    },
+    {
+        "name":  "wrong-owner-row",
+        "expected":  0,
+        "observed":  0,
+        "xml":  "\u003cworksheet xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"\u003e\u003csheetData\u003e\u003crow r=\"1\"\u003e\u003cc r=\"A1\"\u003e\u003cf t=\"shared\" si=\"0\" ref=\"A1:C1\"\u003eA2+1\u003c/f\u003e\u003c/c\u003e\u003cc r=\"C1\"\u003e\u003cf t=\"shared\" si=\"0\"/\u003e\u003c/c\u003e\u003c/row\u003e\u003crow r=\"2\"\u003e\u003cc r=\"B1\"/\u003e\u003c/row\u003e\u003c/sheetData\u003e\u003c/worksheet\u003e"
+    }
+]

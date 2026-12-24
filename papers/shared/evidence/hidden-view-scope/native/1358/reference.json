@@ -1,0 +1,81 @@
+{
+  "default_rebuilt_sha256": "65e8906fe1d5d65c4fbf3bd0bb9e40c59405f0fc19a9d8695073398f6d1a49fd",
+  "default_sha256": "e1ef8c1c774173bbc91ddb4cf48bd07d87eed062ded95b7d7a86e21a8e28f4a6",
+  "elapsed_seconds": 13.7052756,
+  "error": "Excel host: \"{\\\"checksum_tiles\\\":0,\\\"diagnostic_error\\\":{\\\"code\\\":\\\"InvalidReference\\\",\\\"message\\\":\\\"This reference is invalid for the current operation.\\\"},\\\"elapsed_ms\\\":6.700000017881393,\\\"mutation_state\\\":\\\"possibly_partial\\\",\\\"ok\\\":true,\\\"operation\\\":\\\"targeted\\\",\\\"pane_resources\\\":{\\\"active_batch_pixels\\\":0,\\\"active_batch_tiles\\\":0,\\\"geometry_cache_entries\\\":0,\\\"geometry_rows\\\":0,\\\"js_heap_limit_bytes\\\":4395630592,\\\"js_heap_used_bytes\\\":8193811,\\\"last_command_timing\\\":{\\\"capture_ms\\\":0,\\\"capture_syncs\\\":0,\\\"command_id\\\":\\\"targeted-7\\\",\\\"execution_ms\\\":6.700000017881393,\\\"finish_image_ms\\\":0,\\\"hash_ms\\\":0,\\\"kind\\\":\\\"diagnosis\\\",\\\"max_capture_batch_tiles\\\":0,\\\"peak_pending_encoded_bytes\\\":0,\\\"pipeline_overlap_count\\\":0,\\\"upload_ms\\\":0},\\\"peak_pending_encoded_bytes\\\":0,\\\"pending_encoded_bytes\\\":0,\\\"pending_png_characters\\\":0,\\\"pipeline_overlap_count\\\":0,\\\"retained_capture_plans\\\":0,\\\"retained_image_bytes\\\":0,\\\"retained_image_tiles\\\":0,\\\"retained_tiles\\\":0,\\\"script_evaluations\\\":1,\\\"targeted_progress\\\":{\\\"command_id\\\":\\\"targeted-3\\\",\\\"stage\\\":\\\"workbook_saved\\\",\\\"updated_unix_ms\\\":1797072816080}},\\\"timings\\\":{\\\"capture_ms\\\":0,\\\"capture_syncs\\\":0,\\\"execution_ms\\\":6.700000017881393,\\\"finish_image_ms\\\":0,\\\"hash_ms\\\":0,\\\"job_wait_ms\\\":26.19999998807907,\\\"max_capture_batch_tiles\\\":0,\\\"peak_pending_encoded_bytes\\\":0,\\\"pipeline_overlap_count\\\":0,\\\"upload_ms\\\":0},\\\"uploaded_images\\\":0} at Resolve-TargetedResponse, I:\\\\deltasieve-work\\\\post-icde2027\\\\shared-local-policy-20261212-1306\\\\runtime-release\\\\office-capture\\\\TargetedResident.psm1: line 388\\r\\nat Invoke-TargetedJobs, I:\\\\deltasieve-work\\\\post-icde2027\\\\shared-local-policy-20261212-1306\\\\runtime-release\\\\office-capture\\\\TargetedResident.psm1: line 481\\r\\nat Invoke-TargetedJob, I:\\\\deltasieve-work\\\\post-icde2027\\\\shared-local-policy-20261212-1306\\\\runtime-release\\\\office-capture\\\\TargetedResident.psm1: line 520\\r\\nat <ScriptBlock>, I:\\\\deltasieve-work\\\\post-icde2027\\\\shared-local-policy-20261212-1306\\\\runtime-release\\\\office-capture\\\\targeted-comparison-host.ps1: line 28\"",
+  "finished_at": "2026-12-12T10:53:37.354555600+00:00",
+  "limitations": [
+    "Coverage is exactly the supplied areas; the command does not establish their completeness.",
+    "Both workbooks are rebuilt and saved in the native renderer before reference captures.",
+    "Oversized images and failed commands remain failed reference cases."
+  ],
+  "original_rebuilt_sha256": "fc55e7d90926e7e67f528b94545d272bd04781411e2a41d154a2d2342e7797bb",
+  "original_sha256": "470dabc3509e644396099e05c50b2fba9c8f6c4e06e080f3b180494edc262f70",
+  "plan": [
+    {
+      "range": "A1:D5",
+      "sheet": "Visible"
+    },
+    {
+      "range": "A1:D5",
+      "sheet": "Hidden"
+    },
+    {
+      "range": "A1:D5",
+      "sheet": "VeryHidden"
+    }
+  ],
+  "plan_sha256": "b7591cdee346a7ee7f42aa7811a5a39d9d6566b78eb5f0eba758516568581c5d",
+  "producer_sha256": "312db1fa95d6465e78a1a482b5b0d0300ebd6e83baea8a5dbd96ea7dd0cd63fa",
+  "regions": [
+    {
+      "default_geometry": {
+        "height": 88.6875,
+        "left": 0.0,
+        "top": 0.0,
+        "width": 336.0
+      },
+      "default_rendered": true,
+      "geometry_differs": false,
+      "image_dimensions": [
+        [
+          449,
+          119
+        ],
+        [
+          449,
+          119
+        ]
+      ],
+      "images": [
+        {
+          "bytes": 4142,
+          "file": "reference-0-O.png",
+          "sha256": "ec35580932120bbeb63a07b6e70170096cd7d5c0f03aa9097610f3bcd3eeb756"
+        },
+        {
+          "bytes": 4142,
+          "file": "reference-0-SD.png",
+          "sha256": "ec35580932120bbeb63a07b6e70170096cd7d5c0f03aa9097610f3bcd3eeb756"
+        }
+      ],
+      "original_geometry": {
+        "height": 88.6875,
+        "left": 0.0,
+        "top": 0.0,
+        "width": 336.0
+      },
+      "original_rendered": true,
+      "pixels_compared": true,
+      "pixels_differ": false,
+      "range": "A1:D5",
+      "rendering_differs": false,
+      "sheet": "Visible"
+    }
+  ],
+  "selection": "explicit_independent_reference_plan",
+  "started_at": "2026-12-12T10:53:23.649518300+00:00",
+  "status": "failed",
+  "verify_objects": false,
+  "version": 1
+}

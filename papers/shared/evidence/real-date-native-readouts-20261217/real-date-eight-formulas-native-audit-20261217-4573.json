@@ -1,0 +1,73 @@
+{
+  "at": 1797480899.811387,
+  "status": "all8_real_enron_date_formula_values_match_current_day_while_global_pending",
+  "expected": {
+    "C1": 46373,
+    "C2": 46463,
+    "C3": 46555,
+    "C4": 46738,
+    "C5": 47104,
+    "C6": 48199,
+    "C7": 50026,
+    "C8": 57331
+  },
+  "observed": {
+    "C1": {
+      "value2": 46373,
+      "formula": "=TODAY()"
+    },
+    "C2": {
+      "value2": 46463,
+      "formula": "=DATE(YEAR($C$1),MONTH($C$1)+B2,DAY($C$1))"
+    },
+    "C3": {
+      "value2": 46555,
+      "formula": "=DATE(YEAR($C$1),MONTH($C$1)+B3,DAY($C$1))"
+    },
+    "C4": {
+      "value2": 46738,
+      "formula": "=DATE(YEAR($C$1)+B4,MONTH($C$1),DAY($C$1))"
+    },
+    "C5": {
+      "value2": 47104,
+      "formula": "=DATE(YEAR($C$1)+B5,MONTH($C$1),DAY($C$1))"
+    },
+    "C6": {
+      "value2": 48199,
+      "formula": "=DATE(YEAR($C$1)+B6,MONTH($C$1),DAY($C$1))"
+    },
+    "C7": {
+      "value2": 50026,
+      "formula": "=DATE(YEAR($C$1)+B7,MONTH($C$1),DAY($C$1))"
+    },
+    "C8": {
+      "value2": 57331,
+      "formula": "=DATE(YEAR($C$1)+B8,MONTH($C$1),DAY($C$1))"
+    }
+  },
+  "global_calculation_state": 2,
+  "local_date": "2026-12-17",
+  "source_cached_values": {
+    "C1": "46335",
+    "C2": "46427",
+    "C3": "46516",
+    "C4": "46700",
+    "C5": "47066",
+    "C6": "48161",
+    "C7": "49988",
+    "C8": "57293"
+  },
+  "bindings": {
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\audit-real-date-eight-formulas-20261217-4573.py": "02126cd09a79130ec3de116ee14f8d31965f7a73fc22d252fb23973985b00240",
+    "G:\\deltasieve-work\\post-icde2027\\real-date-value-observations-20261217-4572\\proof.json": "26401860ab459e77f194eaa70e41e31636eab2e9c62fdfcfe53000b843732700",
+    "G:\\deltasieve-work\\post-icde2027\\real-date-value-observations-20261217-4572\\O\\request.json": "62b4de7a6599603e42e7cacd97ba7c7b0acf22d99780477810fc433d85e90582",
+    "G:\\deltasieve-work\\post-icde2027\\real-date-value-observations-20261217-4572\\O\\observation.json": "05f75f08a6a1ba23781be1d9ccd87115ef0af5e936e7dd5b24a369ac58b50149",
+    "G:\\deltasieve-work\\post-icde2027\\real-date-value-observations-20261217-4572\\O\\probe.receipt.json": "07fb80abadf5d8d60061b4155690d86c0f43d36679bc6c5e5c8c4637fddab432",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\closed-today-date-graph-controls-20261217-4563.json": "6012df9f8281757e43cb6d39d44ed4c413c59cd4aca099df7f943088f2fe0ae5",
+    "G:\\deltasieve-work\\post-icde2027\\real-date-value-native-20261217-4569\\real-date-baseline\\native-control.receipt.json": "a43c1ff43b0afb9a47560f98c9ee3cd261bddf0ec41dc9b62eff358a154f970a",
+    "G:\\deltasieve-work\\post-icde2027\\real-date-value-native-20261217-4569\\real-date-baseline\\comparison\\failure.json": "f0a94280905ca77d579e686c1b01292e0b56b50460b1400f47482f31281a04b0",
+    "G:\\deltasieve-work\\post-icde2027\\real-date-value-native-20261217-4569\\real-date-baseline\\start-binding.json": "7052439bc012b7bf6e6378c6e2b12f45314909546d6b9042c43c72bb49dfc19e"
+  },
+  "coverage_credit": false,
+  "scope": "Actual read-only exact-owned original instance, eight formulas updated relative to all eight stale source caches. One local-day window. Not paired SheetShrink equivalence, all-package closure, chart freshness or a global Pending override. Native comparison still failed closed at its60s budget."
+}

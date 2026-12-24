@@ -1,0 +1,31 @@
+{
+  "status": "four_counterpackages_rejected",
+  "rejected": [
+    {
+      "case": "extra_workbook_change",
+      "reason": "View changed bytes beyond the one visibility value",
+      "source_sha256": "470dabc3509e644396099e05c50b2fba9c8f6c4e06e080f3b180494edc262f70",
+      "prepared_sha256": "6e73d963ad9ee7417b38e038c04c65882fc4449bf9ef73badb5d83f3ca8cfeaf"
+    },
+    {
+      "case": "changed_unrelated_cell",
+      "reason": "Unrelated ZIP payload changed: xl/worksheets/sheet1.xml",
+      "source_sha256": "470dabc3509e644396099e05c50b2fba9c8f6c4e06e080f3b180494edc262f70",
+      "prepared_sha256": "cbc6ec73e6e91dbd834ef3d7c83647bc3181d9e3efe0f9b0942fedcd3bb9c670"
+    },
+    {
+      "case": "dialog_content_type",
+      "reason": "Requested part is not an ordinary worksheet content type",
+      "source_sha256": "922eba60b9cf3b20451b28f5208f9208d4c816029b30f6fd773e56e574737788",
+      "prepared_sha256": "60addb56b057cce0eb98436191acfddbad22ed15a84ca400b2858a41359a368f"
+    },
+    {
+      "case": "foreign_worksheet_root",
+      "reason": "Requested part has a foreign XML owner",
+      "source_sha256": "a0f73f9c9dd4b893b6f1a2d7c2f9bfc2bd343540045cb15042f5692b78a42c1a",
+      "prepared_sha256": "18b3b7472933ab87d27ddc4991acfbf66a80647afd24f7947147f8786500f8dd"
+    }
+  ],
+  "verifier_sha256": "fc334148d8085d644138ad96464e4b24706dc14d5b0c0c43bdd4c54a6469b2a8",
+  "scope": "Independent preparation checks only, no production admission."
+}

@@ -1,0 +1,24 @@
+{
+  "status": "original_raw_circular_reference_witnesses_confirmed",
+  "source_sha256": "e64a3be11fa513b30755d992bdeae0fee469af02c2582780d594062d736df15b",
+  "graph_sha256": "74ef0510713030f8752b027c79699fc62ada111a4fd60da7bd6cd9c83ff60b1f",
+  "structural_components": 198,
+  "cyclic_formula_cells": 395,
+  "witnesses": {
+    "pair": {
+      "part": "xl/worksheets/sheet1.xml",
+      "d54_xml": "<ns0:c xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" r=\"D54\" s=\"98\"><ns0:f t=\"shared\" ref=\"D54:D117\" ca=\"1\" si=\"6\">E54*$B$5/1000</ns0:f><ns0:v>0</ns0:v></ns0:c>",
+      "e54_xml": "<ns0:c xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" r=\"E54\" s=\"98\"><ns0:f t=\"shared\" ca=\"1\" si=\"0\" /><ns0:v>0</ns0:v></ns0:c>",
+      "e_shared_master_xml": "<ns0:c xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" r=\"E16\" s=\"164\"><ns0:f t=\"shared\" ref=\"E16:E102\" si=\"0\">D16*1000/$B$5</ns0:f><ns0:v>363</ns0:v></ns0:c>",
+      "expansion": "E16 to E54 is a relative row offset of38; D16 becomes D54 and absolute B5 stays B5."
+    },
+    "self_reference": {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "C32",
+      "formula": "C12*SUM(C20,C21,C32)+(C14*SUM(C20,C23,C24,C25,C26,C27,C29,C30)+(C15*C28))",
+      "xml": "<ns0:c xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" r=\"C32\" s=\"147\"><ns0:f ca=\"1\">C12*SUM(C20,C21,C32)+(C14*SUM(C20,C23,C24,C25,C26,C27,C29,C30)+(C15*C28))</ns0:f><ns0:v>464.97925856232303</ns0:v></ns0:c>"
+    }
+  },
+  "script_sha256": "c8ce98c195981ece2faed77c36a4b5f0bfbb1dbbf1fd96694bce316e50d9a9fb",
+  "scope": "Representative direct-source witnesses independently confirm original circular formulas and enabled iteration.198components are the separate graph diagnostic result, not a fully independent graph proof or native Pending-causality test. No SheetShrink regression or permissible iteration removal follows."
+}

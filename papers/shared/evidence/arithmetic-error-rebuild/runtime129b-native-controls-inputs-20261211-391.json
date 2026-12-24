@@ -1,0 +1,77 @@
+{
+  "at": 1796995601.4494112,
+  "status": "private_counterfactual_native_diagnostic_prepared_not_started",
+  "stage_sha256": "09a2a6932d8eac9348d336ebbb296e1e1ad5780248b20faa348ff563a9eba348",
+  "admission_sha256": "4f8112ab19c1e2ec64336b8340d240f6ef92436910423b5fc235323767772cb0",
+  "private_preparation_sha256": "bd5abce91f5bfff890e90e1c7dac7a19efe8652650bd4d3bc30a8b4da62dc0ff",
+  "cases": [
+    {
+      "id": "raw",
+      "name": "current-source-euro-timeout.xlsx",
+      "corpus": "diagnostic",
+      "original": "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\01d683c460e69859f098f5c4a1587bb51a588584e48c681d593a5b59c6de8b5d.xlsx",
+      "candidate": "V:\\deltasieve-work\\post-icde2027\\border-padding-reclean-1940\\outputs\\enron-01\\01d683c460e69859f098f5c4a1587bb51a588584e48c681d593a5b59c6de8b5d.xlsx",
+      "original_sha256": "ff9270cff90f0f938eee3fd3d326d007011eee818a58e85a816cf642f3fe563a",
+      "candidate_sha256": "b7dda6bd8bebcc6bd74ce3b7556c4856b33ce9ff799f35af328a9b0e95ef3975",
+      "expect_difference": null
+    },
+    {
+      "id": "title",
+      "name": "diagnostic-error-hint-title.xlsx",
+      "corpus": "diagnostic",
+      "original": "G:\\deltasieve-work\\post-icde2027\\dependent-hints-diagnostic-366\\inputs\\original.xlsx",
+      "candidate": "G:\\deltasieve-work\\post-icde2027\\error-hint-controls-376\\title.xlsx",
+      "original_sha256": "ca426309d74770357cb247c25317952b112686cd7560d5af7569268b3cc5b96d",
+      "candidate_sha256": "83eaafa6734a0a256b6d007f1975b8ce3a47ae052a70aefc9443a8fd9aa85905",
+      "expect_difference": true
+    },
+    {
+      "id": "value",
+      "name": "diagnostic-error-hint-value.xlsx",
+      "corpus": "diagnostic",
+      "original": "G:\\deltasieve-work\\post-icde2027\\dependent-hints-diagnostic-366\\inputs\\original.xlsx",
+      "candidate": "G:\\deltasieve-work\\post-icde2027\\error-hint-controls-376\\value.xlsx",
+      "original_sha256": "ca426309d74770357cb247c25317952b112686cd7560d5af7569268b3cc5b96d",
+      "candidate_sha256": "88138d634f5b5e82e447cecc3730d4104511a42b4df1da3e0d0344fa10856d55",
+      "expect_difference": true
+    },
+    {
+      "id": "stale",
+      "name": "diagnostic-error-hint-stale.xlsx",
+      "corpus": "diagnostic",
+      "original": "G:\\deltasieve-work\\post-icde2027\\dependent-hints-diagnostic-366\\inputs\\original.xlsx",
+      "candidate": "G:\\deltasieve-work\\post-icde2027\\error-hint-controls-376\\stale.xlsx",
+      "original_sha256": "ca426309d74770357cb247c25317952b112686cd7560d5af7569268b3cc5b96d",
+      "candidate_sha256": "8424d867c907ad11ad783bd8ba3ad21f8b702310cbd64e9cc7f9780eb4843e74",
+      "expect_difference": null
+    },
+    {
+      "id": "volatile",
+      "name": "diagnostic-volatile-error-dependency.xlsx",
+      "corpus": "diagnostic",
+      "original": "G:\\deltasieve-work\\post-icde2027\\dependent-hints-diagnostic-366\\inputs\\original.xlsx",
+      "candidate": "G:\\deltasieve-work\\post-icde2027\\error-hint-volatile-380\\volatile.xlsx",
+      "original_sha256": "ca426309d74770357cb247c25317952b112686cd7560d5af7569268b3cc5b96d",
+      "candidate_sha256": "4159798955163f763528b0a3611feafd874d4fbb6c427108fef32f3d6b682e64",
+      "expect_difference": null
+    }
+  ],
+  "scope": "Candidate129 qualification only: actual raw corpus pair plus title/value negatives, stale cache and volatile rebuild witnesses. No production admission or coverage credit yet.",
+  "mutations": [
+    {
+      "id": "title",
+      "part": "xl/charts/chart4.xml",
+      "sha256": "83eaafa6734a0a256b6d007f1975b8ce3a47ae052a70aefc9443a8fd9aa85905"
+    },
+    {
+      "id": "value",
+      "part": "xl/worksheets/sheet5.xml",
+      "sha256": "88138d634f5b5e82e447cecc3730d4104511a42b4df1da3e0d0344fa10856d55"
+    },
+    {
+      "id": "stale",
+      "part": "xl/worksheets/sheet5.xml",
+      "sha256": "8424d867c907ad11ad783bd8ba3ad21f8b702310cbd64e9cc7f9780eb4843e74"
+    }
+  ]
+}

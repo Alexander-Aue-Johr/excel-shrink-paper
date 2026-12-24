@@ -1,0 +1,61 @@
+{
+  "at": 1796565676.0041249,
+  "status": "two_storage_tests_one_exact_cache_test_and_launcher_controls_passed",
+  "source_manifest": "E:\\deltasieve-work\\post-icde2027\\xml-scratch-root-tests-3495-20261206\\source-manifest.json",
+  "source_manifest_sha256": "3793b5a55345de67f96ca3ee3af77129698ec94474ded0933410a2c39b882b62",
+  "results": [
+    {
+      "command": [
+        "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "E:\\deltasieve-work\\post-icde2027\\xml-scratch-root-tests-3495-20261206\\source\\Cargo.toml",
+        "-p",
+        "excel-shrink-cli",
+        "--lib",
+        "--jobs",
+        "1",
+        "regression::targeted_comparison::candidates::tests::snapshot_cache_reuses_copies_but_reanalyses_a_saved_path_and_releases_scratch",
+        "--",
+        "--exact",
+        "--test-threads=1"
+      ],
+      "started": 1796565671.8758373,
+      "finished": 1796565673.8830998,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 51609600,
+        "peak_process_committed_bytes": 47017984,
+        "cpu_user_seconds": 0.140625,
+        "cpu_kernel_seconds": 0.125,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    },
+    {
+      "command": [
+        "C:\\Users\\Johr\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\test-xml-scratch-launch-3495-20261206.py",
+        "E:\\deltasieve-work\\post-icde2027\\xml-scratch-root-tests-3495-20261206\\source\\excel-shrink-cli\\office-capture\\run-targeted-comparison.ps1",
+        "E:\\deltasieve-work\\post-icde2027\\xml-scratch-root-tests-3495-20261206\\launch-control"
+      ],
+      "started": 1796565673.8886774,
+      "finished": 1796565675.906596,
+      "returncode": 0,
+      "job_counters": {
+        "peak_job_committed_bytes": 19533824,
+        "peak_process_committed_bytes": 19533824,
+        "cpu_user_seconds": 0.0625,
+        "cpu_kernel_seconds": 0.03125,
+        "active_processes": 0
+      },
+      "owned_vctip_residual_cleanup": []
+    }
+  ],
+  "storage_test_receipt_sha256": "0af69da7392e052167a6f409fd42d3c2fbcd2aa42a700883609f1231c9e5ff4f",
+  "original_zero_selection_receipt_sha256": "b19713752e8c3e600ed866f84223262493e536f8aa223f21c023b0ca874c69af",
+  "launcher_result_sha256": "8ebb58286c86edfa20127c55688166ae869ad5005f30a8e1cea52cbf7d640e8d",
+  "scope": "Original snapshot-cache selector matched zero tests, not coverage. Corrected exact test passed once; original receipt preserved. Two actual storage lifecycle tests passed in preceding job. No native RAM-disk placement or production admission yet."
+}

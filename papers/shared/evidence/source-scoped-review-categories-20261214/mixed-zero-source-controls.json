@@ -1,0 +1,43 @@
+{
+  "at": 1797240205.6166515,
+  "before": {
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tests\\findings.test.mjs",
+      "tests\\gallery.test.mjs",
+      "tests\\model.test.mjs",
+      "tests\\reduction-view.test.mjs"
+    ],
+    "returncode": 1,
+    "counts": {
+      "tests": 58,
+      "pass": 57,
+      "fail": 1
+    },
+    "log": "R:\\deltasieve-work\\post-icde2027\\mixed-zero-source-review-controls-20261214-3005\\before.log",
+    "log_sha256": "db597330ed1466aba2ca43c6ad1cede6513248b912d46da2bf3965b08ff2e593"
+  },
+  "after": {
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tests\\findings.test.mjs",
+      "tests\\gallery.test.mjs",
+      "tests\\model.test.mjs",
+      "tests\\reduction-view.test.mjs"
+    ],
+    "returncode": 0,
+    "counts": {
+      "tests": 58,
+      "pass": 58,
+      "fail": 0
+    },
+    "log": "R:\\deltasieve-work\\post-icde2027\\mixed-zero-source-review-controls-20261214-3005\\after.log",
+    "log_sha256": "cc8f448327efdc2ec1dc55412921821d04f187ad9d6ca57f93a10a982c14b914"
+  },
+  "baseline_ui_binding_sha256": "88ffe0fa74457c9babf425b57b08324cd00d150ace3c456c7a0ab8385e8b051d",
+  "scope": "Actual mixed C6 default+explicit situation: all recorded differing sources must match the annotation. Only identified, valid integer-zero other summaries are ignored as having no recorded finding, not declared fully captured/reviewed. Missing, invalid or positive other counts remain unclassified. Synthetic human statuses stay in test memory; no actual review or raw outcome changed."
+}

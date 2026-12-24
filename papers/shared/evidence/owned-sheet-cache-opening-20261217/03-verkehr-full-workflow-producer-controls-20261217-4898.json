@@ -1,0 +1,182 @@
+{
+  "at": 1797498305.6353455,
+  "status": "complete_workflow_and_current_producer_map_independently_rechecked",
+  "positive": [
+    {
+      "id": "74ab73078826994a",
+      "qualification": "G:\\deltasieve-work\\post-icde2027\\verkehr-normal-workflow-20261217-4895\\74ab73078826994a\\qualification.json",
+      "qualification_sha256": "d00c8aa448a7bc1edb12f4792b0cace41766ffb7b93b773850da8521b4ba6a96"
+    }
+  ],
+  "negative_controls": 18,
+  "negative_cases": [
+    {
+      "object": "record",
+      "path": [
+        "original_sha256"
+      ]
+    },
+    {
+      "object": "record",
+      "path": [
+        "candidate_sha256"
+      ]
+    },
+    {
+      "object": "adapter",
+      "path": [
+        "native",
+        "returncode"
+      ]
+    },
+    {
+      "object": "adapter",
+      "path": [
+        "native",
+        "job_counters",
+        "active_processes"
+      ]
+    },
+    {
+      "object": "adapter",
+      "path": [
+        "retention",
+        "returncode"
+      ]
+    },
+    {
+      "object": "adapter",
+      "path": [
+        "binary_hashes",
+        "native"
+      ]
+    },
+    {
+      "object": "report",
+      "path": [
+        "status"
+      ]
+    },
+    {
+      "object": "report",
+      "path": [
+        "capture_policy"
+      ]
+    },
+    {
+      "object": "report",
+      "path": [
+        "capture_preparation",
+        "O",
+        "unused_print_alias_preparation",
+        "version"
+      ]
+    },
+    {
+      "object": "report",
+      "path": [
+        "capture_preparation",
+        "O",
+        "unused_print_alias_preparation",
+        "name_dependency_domain"
+      ]
+    },
+    {
+      "object": "report",
+      "path": [
+        "capture_preparation",
+        "O",
+        "unused_print_alias_preparation",
+        "shared_node_budget_per_worksheet"
+      ]
+    },
+    {
+      "object": "report",
+      "path": [
+        "capture_preparation",
+        "O",
+        "unused_print_alias_preparation",
+        "shared_rectangle_cell_budget"
+      ]
+    },
+    {
+      "object": "report",
+      "path": [
+        "capture_preparation",
+        "O",
+        "unused_print_alias_preparation",
+        "owned_scalar_expressions"
+      ]
+    },
+    {
+      "object": "report",
+      "path": [
+        "capture_preparation",
+        "O",
+        "unused_print_alias_preparation",
+        "owned_shared_nodes"
+      ]
+    },
+    {
+      "object": "report",
+      "path": [
+        "capture_preparation",
+        "O",
+        "unused_print_alias_preparation",
+        "owned_extended_error_comparisons"
+      ]
+    },
+    {
+      "object": "report",
+      "path": [
+        "capture_preparation",
+        "O",
+        "unused_print_alias_preparation",
+        "overlapping_shared_rectangles"
+      ]
+    },
+    {
+      "object": "report",
+      "path": [
+        "capture_preparation",
+        "O",
+        "unused_print_alias_preparation",
+        "prepared_sha256"
+      ]
+    },
+    {
+      "object": "report",
+      "path": [
+        "capture_preparation",
+        "O",
+        "unused_print_alias_preparation",
+        "independent_shared_formulas"
+      ]
+    }
+  ],
+  "source_negative_controls": [
+    "bounded_but_wrong_shared_count",
+    "wrong_prepared_identity",
+    "wrong_expression_identity"
+  ],
+  "producer_maps": [
+    {
+      "id": "74ab73078826994a",
+      "name": "verkehr-aktuell-xlsx-2080110.xlsx",
+      "member_count": 328,
+      "candidate_payloads_identical": true
+    }
+  ],
+  "bindings": {
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\audit-verkehr-full-workflow-producer-20261217-4898.py": "8fd76029a1df0ea11d9b720914228a7f3acff5cd6337e7ec7e43df6602348461",
+    "G:\\deltasieve-work\\post-icde2027\\verkehr-normal-workflow-20261217-4895\\proof.json": "f28b2d5d799e71fd94dc8bdda39fc16969e815d8f7af49701f8db7baedf718ab",
+    "G:\\deltasieve-work\\post-icde2027\\verkehr-current-producer-20261217-4897\\proof.json": "b41bff77895c5074fcf5483fa50960ce84ba0deab2028c238801fdde49b6d2c5",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\owned-sheet-cache-runtime-candidate-20261217-4883.json": "868e33bcb3dcb2b73645ca6313a3da7400a6006681d73ec15f442ec9e3f80ffd",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\verkehr-normal-pixels-scope-20261217-4896.json": "830d359a2f30d387fcc7296aaa2a9cdc1791a73895b838b09e36f3fec29d0582",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\owned_sheet_cache_alias_native_sources_v1.py": "e81ab73dc78af4dac3f45ce58b1c46328a41169d5e3895759bdf4b694b6a4a22",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\owned_sheet_cache_native_schema_v1.py": "be0e2dba92d0924146790ff6c05906dcbc37dc82d5fbb86f3870158d5ec4a9fa",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\cache_alias_gates_v10_owned_sheet_cache_4894\\source-binding.json": "bf43801246e163e4e0fcbd79ee41985f86d29b4043bab88a78a4d4093acb2efe"
+  },
+  "coverage_credit": false,
+  "scope": "Complete existing workflow, source and current producer contracts; no waived guard, supplemental/human verdict or full-grid inference. Matrix admission remains separate."
+}

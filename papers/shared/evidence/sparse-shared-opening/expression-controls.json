@@ -1,0 +1,122 @@
+﻿[
+    {
+        "expression":  "#REF!",
+        "expected":  true,
+        "accepted":  true
+    },
+    {
+        "expression":  "SUM(#REF!)",
+        "expected":  true,
+        "accepted":  true
+    },
+    {
+        "expression":  "#REF!+A1",
+        "expected":  true,
+        "accepted":  true
+    },
+    {
+        "expression":  "A1+#REF!",
+        "expected":  true,
+        "accepted":  true
+    },
+    {
+        "expression":  "SUM(100/B19*B20-100)",
+        "expected":  true,
+        "accepted":  true
+    },
+    {
+        "expression":  "SUM(A1:A2)",
+        "expected":  true,
+        "accepted":  true
+    },
+    {
+        "expression":  "B1",
+        "expected":  true,
+        "accepted":  true
+    },
+    {
+        "expression":  "1",
+        "expected":  true,
+        "accepted":  true
+    },
+    {
+        "expression":  "1-1",
+        "expected":  true,
+        "accepted":  true
+    },
+    {
+        "expression":  "#",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "#R",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "#REF",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "#REF!Name",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "#REF!A1",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "SUM(#REF!Name)",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "SUM([1]Sheet1!A1)",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "INDIRECT(\"A1\")",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "Print_Area",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "_FilterDatabase",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "SUM(#REF!)Name",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "#REF!!",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "#REF!#REF!",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "SUM(#REF!)+",
+        "expected":  false,
+        "accepted":  false
+    },
+    {
+        "expression":  "SUM(#REF!)A1",
+        "expected":  false,
+        "accepted":  false
+    }
+]

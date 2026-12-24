@@ -1,0 +1,339 @@
+{
+  "status": "literal_only_independent_composition_controls_passed_no_native_verdict",
+  "controls": [
+    {
+      "name": "number",
+      "helper_expected": true,
+      "literal_gate_expected": true,
+      "accepted": true,
+      "rejection": null
+    },
+    {
+      "name": "negative",
+      "helper_expected": true,
+      "literal_gate_expected": true,
+      "accepted": true,
+      "rejection": null
+    },
+    {
+      "name": "local",
+      "helper_expected": true,
+      "literal_gate_expected": false,
+      "accepted": false,
+      "rejection": "Formula requires a further dependency proof"
+    },
+    {
+      "name": "string",
+      "helper_expected": true,
+      "literal_gate_expected": true,
+      "accepted": true,
+      "rejection": null
+    },
+    {
+      "name": "indirect",
+      "helper_expected": false,
+      "literal_gate_expected": false,
+      "accepted": false,
+      "rejection": "Formula requires a further dependency proof"
+    },
+    {
+      "name": "external",
+      "helper_expected": false,
+      "literal_gate_expected": false,
+      "accepted": false,
+      "rejection": "Formula requires a further dependency proof"
+    },
+    {
+      "name": "name",
+      "helper_expected": false,
+      "literal_gate_expected": false,
+      "accepted": false,
+      "rejection": "Formula requires a further dependency proof"
+    },
+    {
+      "name": "unknown_function",
+      "helper_expected": false,
+      "literal_gate_expected": false,
+      "accepted": false,
+      "rejection": "Formula requires a further dependency proof"
+    },
+    {
+      "name": "webservice",
+      "helper_expected": false,
+      "literal_gate_expected": false,
+      "accepted": false,
+      "rejection": "Formula requires a further dependency proof"
+    },
+    {
+      "name": "encoded_name",
+      "helper_expected": false,
+      "literal_gate_expected": false,
+      "accepted": false,
+      "rejection": "Formula requires a further dependency proof"
+    },
+    {
+      "name": "unclosed_string",
+      "helper_expected": false,
+      "literal_gate_expected": false,
+      "accepted": false,
+      "rejection": "Formula requires a further dependency proof"
+    },
+    {
+      "name": "formula_attribute",
+      "helper_expected": false,
+      "literal_gate_expected": false,
+      "accepted": false,
+      "rejection": "Formula attribute remains outside the closed domain"
+    },
+    {
+      "name": "cfvo_attribute",
+      "helper_expected": false,
+      "literal_gate_expected": false,
+      "accepted": false,
+      "rejection": "Formula attribute remains outside the closed domain"
+    }
+  ],
+  "actual_sources": [
+    {
+      "name": "statistischer-bericht-zivilgerichte-2100210227005.xlsx",
+      "side": "original",
+      "source": "\\\\?\\V:\\excel-shrink-paper\\external\\excel-shrink-rust\\.tmp\\validation-temp\\profile-study-20261109\\originals\\statistischer-bericht-zivilgerichte-2100210227005.xlsx",
+      "proof": {
+        "source_sha256": "9f3244ea11be052019236287ed853128e7aa7a71ee66b3e2c71267c735cc99cf",
+        "formula_composition": {
+          "source_sha256": "9f3244ea11be052019236287ed853128e7aa7a71ee66b3e2c71267c735cc99cf",
+          "inspected_parts": 137,
+          "inspected_bytes": 13915948,
+          "boolean_suppression_flags": 0,
+          "counts": {
+            "constant_formulas": 1,
+            "independent_local_formulas": 1,
+            "independent_conditional_formulas": 0,
+            "independent_chart_references": 0,
+            "independent_shared_formulas": 0
+          },
+          "expressions": [
+            {
+              "part": "xl/worksheets/sheet11.xml",
+              "kind": "formula",
+              "expression": "-0.2",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet11.xml",
+              "kind": "formula",
+              "expression": "0.2",
+              "category": "constant_formulas"
+            }
+          ],
+          "scope": "literal-only independent witness; other local/shared/chart forms remain unqualified"
+        },
+        "cache_parts": [
+          {
+            "part": "xl/externalLinks/externalLink1.xml",
+            "sha256": "8a6f05a5b092cd0aa51656dc08e8cd638ca6b782be550b7ad1bf3f43ad538285",
+            "relationships_part": "xl/externalLinks/_rels/externalLink1.xml.rels",
+            "relationships_sha256": "26b68c443b4ff982b1df7811252347f21362fce6ba57cbf824a4e078a1fdcda7",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 15,
+            "target_sha256": "80bd63db503de39943bc360d84b1cc2181260ba30908289cd06e5bf27d48843b"
+          },
+          {
+            "part": "xl/externalLinks/externalLink2.xml",
+            "sha256": "681d9c3ecdd3916ccabe6fd471517b4e994b5d2a23e8f19226cc29abb438311c",
+            "relationships_part": "xl/externalLinks/_rels/externalLink2.xml.rels",
+            "relationships_sha256": "1bd6d585cb2e0b7e0211e8de03000b57f0e1af2d6566cc5aba462bc2b69705fc",
+            "cached_literal_cells": 101,
+            "remote_sheet_names": 30,
+            "target_sha256": "81a9234bd09625e8c753f9236debed313f956447ade5fb2cc8e09db59213762d"
+          },
+          {
+            "part": "xl/externalLinks/externalLink3.xml",
+            "sha256": "86195ad12b18b91101a9e24e954bdc2064f6304e6911144b2246d89da1c6e564",
+            "relationships_part": "xl/externalLinks/_rels/externalLink3.xml.rels",
+            "relationships_sha256": "88a000a60b302e747dbed2e53a026d99f76a6cd2e34cc00983bb463cf92a85ae",
+            "cached_literal_cells": 104,
+            "remote_sheet_names": 20,
+            "target_sha256": "b9670df60582a879553830314afacc7e4870d90ddf9805125f6889dd3b537535"
+          },
+          {
+            "part": "xl/externalLinks/externalLink4.xml",
+            "sha256": "0dcc765b76c27559befadf8c43791c16c96e2573cbaca7c61e5ea7aff5a36afa",
+            "relationships_part": "xl/externalLinks/_rels/externalLink4.xml.rels",
+            "relationships_sha256": "d4b7d1764a4ef8aa18cf19fd8ecb493618ae306e5ecdadb080da3809132c521e",
+            "cached_literal_cells": 110,
+            "remote_sheet_names": 26,
+            "target_sha256": "5715e2b54421d0ae3c721ff2ef8439595876fc784a53ac18007ce1c166a763b6"
+          },
+          {
+            "part": "xl/externalLinks/externalLink5.xml",
+            "sha256": "8a6f05a5b092cd0aa51656dc08e8cd638ca6b782be550b7ad1bf3f43ad538285",
+            "relationships_part": "xl/externalLinks/_rels/externalLink5.xml.rels",
+            "relationships_sha256": "58aef7ef44114e5da883e0042757f6cbe99ae4b878d51b1cb31834609f57ad8c",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 15,
+            "target_sha256": "9315e207a7b2cb392bed319e077b1da6751405bf462fde7ea13b231bafd57d6e"
+          },
+          {
+            "part": "xl/externalLinks/externalLink6.xml",
+            "sha256": "7733c9c2eac2beb2fc630e9f43282ecee83c564e103e96883d519867d3f74512",
+            "relationships_part": "xl/externalLinks/_rels/externalLink6.xml.rels",
+            "relationships_sha256": "e6fe7c3c90654cf5a922bfad6c74cdaee4a2ba04c1775c6e4e293f79162edf45",
+            "cached_literal_cells": 40,
+            "remote_sheet_names": 22,
+            "target_sha256": "4af4b77006810e988b8a67d2f0d8e835f48f881ab25c85f5f24addb84ba79ebc"
+          }
+        ],
+        "defined_name_kinds": {
+          "local_literal_reference": 905,
+          "foreign_literal_or_error": 432,
+          "string_literal": 5
+        },
+        "renamed_aliases": [
+          [
+            "print_area",
+            7
+          ],
+          [
+            "print_area",
+            3
+          ],
+          [
+            "print_area",
+            4
+          ],
+          [
+            "print_area",
+            0
+          ],
+          [
+            "print_area",
+            null
+          ]
+        ],
+        "navigation_relationships": 0
+      }
+    },
+    {
+      "name": "statistischer-bericht-zivilgerichte-2100210227005.xlsx",
+      "side": "candidate",
+      "source": "J:\\deltasieve-work\\post-icde2027\\border-padding-reclean-1940\\outputs\\destatis-00\\statistischer-bericht-zivilgerichte-2100210227005.xlsx",
+      "proof": {
+        "source_sha256": "bed5d7f9983005221ff5539ef1d37b8a3169b9438aad3ce6dc9fef1b986c45e0",
+        "formula_composition": {
+          "source_sha256": "bed5d7f9983005221ff5539ef1d37b8a3169b9438aad3ce6dc9fef1b986c45e0",
+          "inspected_parts": 137,
+          "inspected_bytes": 13836141,
+          "boolean_suppression_flags": 0,
+          "counts": {
+            "constant_formulas": 1,
+            "independent_local_formulas": 1,
+            "independent_conditional_formulas": 0,
+            "independent_chart_references": 0,
+            "independent_shared_formulas": 0
+          },
+          "expressions": [
+            {
+              "part": "xl/worksheets/sheet11.xml",
+              "kind": "formula",
+              "expression": "-0.2",
+              "category": "independent_local_formulas"
+            },
+            {
+              "part": "xl/worksheets/sheet11.xml",
+              "kind": "formula",
+              "expression": "0.2",
+              "category": "constant_formulas"
+            }
+          ],
+          "scope": "literal-only independent witness; other local/shared/chart forms remain unqualified"
+        },
+        "cache_parts": [
+          {
+            "part": "xl/externalLinks/externalLink1.xml",
+            "sha256": "8a6f05a5b092cd0aa51656dc08e8cd638ca6b782be550b7ad1bf3f43ad538285",
+            "relationships_part": "xl/externalLinks/_rels/externalLink1.xml.rels",
+            "relationships_sha256": "26b68c443b4ff982b1df7811252347f21362fce6ba57cbf824a4e078a1fdcda7",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 15,
+            "target_sha256": "80bd63db503de39943bc360d84b1cc2181260ba30908289cd06e5bf27d48843b"
+          },
+          {
+            "part": "xl/externalLinks/externalLink2.xml",
+            "sha256": "681d9c3ecdd3916ccabe6fd471517b4e994b5d2a23e8f19226cc29abb438311c",
+            "relationships_part": "xl/externalLinks/_rels/externalLink2.xml.rels",
+            "relationships_sha256": "1bd6d585cb2e0b7e0211e8de03000b57f0e1af2d6566cc5aba462bc2b69705fc",
+            "cached_literal_cells": 101,
+            "remote_sheet_names": 30,
+            "target_sha256": "81a9234bd09625e8c753f9236debed313f956447ade5fb2cc8e09db59213762d"
+          },
+          {
+            "part": "xl/externalLinks/externalLink3.xml",
+            "sha256": "86195ad12b18b91101a9e24e954bdc2064f6304e6911144b2246d89da1c6e564",
+            "relationships_part": "xl/externalLinks/_rels/externalLink3.xml.rels",
+            "relationships_sha256": "88a000a60b302e747dbed2e53a026d99f76a6cd2e34cc00983bb463cf92a85ae",
+            "cached_literal_cells": 104,
+            "remote_sheet_names": 20,
+            "target_sha256": "b9670df60582a879553830314afacc7e4870d90ddf9805125f6889dd3b537535"
+          },
+          {
+            "part": "xl/externalLinks/externalLink4.xml",
+            "sha256": "0dcc765b76c27559befadf8c43791c16c96e2573cbaca7c61e5ea7aff5a36afa",
+            "relationships_part": "xl/externalLinks/_rels/externalLink4.xml.rels",
+            "relationships_sha256": "d4b7d1764a4ef8aa18cf19fd8ecb493618ae306e5ecdadb080da3809132c521e",
+            "cached_literal_cells": 110,
+            "remote_sheet_names": 26,
+            "target_sha256": "5715e2b54421d0ae3c721ff2ef8439595876fc784a53ac18007ce1c166a763b6"
+          },
+          {
+            "part": "xl/externalLinks/externalLink5.xml",
+            "sha256": "8a6f05a5b092cd0aa51656dc08e8cd638ca6b782be550b7ad1bf3f43ad538285",
+            "relationships_part": "xl/externalLinks/_rels/externalLink5.xml.rels",
+            "relationships_sha256": "58aef7ef44114e5da883e0042757f6cbe99ae4b878d51b1cb31834609f57ad8c",
+            "cached_literal_cells": 0,
+            "remote_sheet_names": 15,
+            "target_sha256": "9315e207a7b2cb392bed319e077b1da6751405bf462fde7ea13b231bafd57d6e"
+          },
+          {
+            "part": "xl/externalLinks/externalLink6.xml",
+            "sha256": "7733c9c2eac2beb2fc630e9f43282ecee83c564e103e96883d519867d3f74512",
+            "relationships_part": "xl/externalLinks/_rels/externalLink6.xml.rels",
+            "relationships_sha256": "e6fe7c3c90654cf5a922bfad6c74cdaee4a2ba04c1775c6e4e293f79162edf45",
+            "cached_literal_cells": 40,
+            "remote_sheet_names": 22,
+            "target_sha256": "4af4b77006810e988b8a67d2f0d8e835f48f881ab25c85f5f24addb84ba79ebc"
+          }
+        ],
+        "defined_name_kinds": {
+          "local_literal_reference": 905,
+          "foreign_literal_or_error": 432,
+          "string_literal": 5
+        },
+        "renamed_aliases": [
+          [
+            "print_area",
+            7
+          ],
+          [
+            "print_area",
+            3
+          ],
+          [
+            "print_area",
+            4
+          ],
+          [
+            "print_area",
+            0
+          ],
+          [
+            "print_area",
+            null
+          ]
+        ],
+        "navigation_relationships": 0
+      }
+    }
+  ],
+  "prior_1700": "Harness incorrectly reused broader helper expectation for local A1+1; literal-only independent gate correctly rejected it. No1700pass claimed."
+}

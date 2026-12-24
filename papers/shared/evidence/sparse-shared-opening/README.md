@@ -1,0 +1,3 @@
+# Literal-error and sparse shared-group opening evidence
+
+Selective local evidence packet, not a self-contained reproduction bundle. Referenced corpus inputs, native reports, earlier catalogues, full assets and old receipts remain at their bound local paths. Error tokens and empty gaps are dependency predicates, not permission to remove cells or waive captures. Actual Viehbestand:55regions per side, zero differences,72.09seconds guarded native elapsed. Numeric/E4/row605controls retain1/2/1differing regions. Helper-only asset change; Rust binary/build evidence reused by exact identity, not rerun. No human clearance, whole-corpus completion or publication claimed.

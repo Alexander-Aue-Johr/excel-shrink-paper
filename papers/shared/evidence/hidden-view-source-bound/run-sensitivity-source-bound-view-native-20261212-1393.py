@@ -1,0 +1,163 @@
+"""Observe one exact private hidden-sheet context without claiming corpus coverage."""
+
+import importlib.util
+import json
+import os
+from pathlib import Path
+import time
+
+import psutil
+from bounded_health_read_v1 import read_health
+
+from native_resource_profile_recovery_v2 import publish_closed_profile_exits
+from producer_revision_evidence import digest
+
+
+BASE = Path(__file__).parent
+POOL = Path('G:/deltasieve-work/post-icde2027/production-v43-20261201/profiles')
+PROOF = BASE / 'sensitivity-source-bound-view-native-20261212-1393.json'
+STATE = BASE / 'sensitivity-source-bound-view-native-20261212-1393-state.json'
+HEALTH = Path('I:/deltasieve-work/dwm-trace-analysis/validation-health-20261205/current.json')
+
+
+def write_state(value):
+    pending = STATE.with_suffix('.next')
+    pending.write_text(json.dumps(value, indent=2), encoding='utf-8')
+    pending.replace(STATE)
+
+
+def load(name, path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def main():
+    assert not PROOF.exists() and not STATE.exists()
+    stage_path = BASE / 'worksheet-view-runtime-candidate-20261212-1388.json'
+    stage = json.loads(stage_path.read_bytes())
+    runtime = Path(stage['runtime'])
+    assert stage['status'] == 'private_candidate_pending_native_qualification'
+    assert all(digest(runtime / name) == identity for name, identity in stage['files'].items())
+    audit_path = Path('I:/deltasieve-work/post-icde2027/sensitivity-private-view-20261212-1368/preparation.json')
+    preparation = json.loads(audit_path.read_bytes())
+    assert preparation['status'] == 'exact_single_hidden_sheet_private_context_prepared_unadmitted'
+    records = {record['role']: record for record in preparation['records']}
+    request = BASE / 'sensitivity-source-bound-view-request-20261212-1393.json'
+    with request.open('x') as stream:
+        json.dump(dict(version=1, worksheet='Sensitivities', stored_visibility='hidden',
+                       original_sha256=records['original']['source_sha256'],
+                       default_sha256=records['candidate']['source_sha256']), stream)
+    cases = [dict(id='sensitivity', name=preparation['name'],
+                  original=records['original']['source'], candidate=records['candidate']['source'],
+                  original_sha256=records['original']['source_sha256'],
+                  candidate_sha256=records['candidate']['source_sha256'])]
+    qualification = json.loads((BASE / 'native-control-guard-file-job-qualification-3475-20261206.json').read_bytes())
+    source = Path(qualification['source'])
+    assert all(digest(source / name) == identity for name, identity in qualification['source_hashes'].items())
+    guard = load('large_native_guard', source / 'native_control_guard.py')
+    native = load('large_bounded', BASE / 'bounded-file-experiment-1315-20261203.py').native
+    native.RESERVES = [(drive, 8 if drive in ['C', 'G'] else 4) for drive in ['C', 'G', 'I', 'E', 'F', 'D', 'J', 'V', 'R']]
+
+    def healthy():
+        native.require_resources()
+        health = read_health(HEALTH)
+        assert time.time() - health['timestamp'] < 20
+        assert not health['wsl_pids'] and not health['action']
+        assert health['sustained_pressure_seconds'] < 30 and not health['active']
+        assert abs(psutil.Process(health['watcher_pid']).create_time() - health['watcher_birth']) < 0.01
+
+    healthy()
+    quarantine = {slot: (POOL / slot / 'in-use').read_bytes() for slot in ['slot-002', 'slot-003']}
+    os.environ.update(
+        EXCEL_SHRINK_SYSTEM_RESERVE_MIB='8192',
+        EXCEL_SHRINK_CAPTURE_DIR=str(runtime / 'office-capture'),
+        EXCEL_SHRINK_WEBVIEW_PROFILE_CAPACITY='6',
+        EXCEL_SHRINK_WEBVIEW_PROFILE_POOL=str(POOL),
+    )
+    results = []
+    write_state({'status': 'running', 'at': time.time(), 'completed': results})
+    for case in cases:
+        healthy()
+        for role in ['original', 'candidate']:
+            assert digest(Path(case[role])) == case[role + '_sha256']
+        root = Path('E:/deltasieve-work/post-icde2027') / 'sensitivity-source-bound-view-native-20261212-1393'
+        assert not root.exists()
+        root.mkdir()
+        (root / 'temp').mkdir()
+        (root / 'observatory').mkdir()
+        guard.publish_json(root / 'start-binding.json', {
+            'at': time.time(), 'stage_sha256': digest(stage_path),
+            'private_view_preparation_sha256': digest(audit_path), 'case': case,
+            'scope': 'Qualification only; no production admission or coverage credit.',
+        })
+        command = [
+            'C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe',
+            '-STA', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File',
+            str(runtime / 'office-capture/run-targeted-comparison.ps1'),
+            '-Binary', str(runtime / 'deltasieve.exe'),
+            '-Original', case['original'], '-Default', case['candidate'],
+            '-WorksheetView', str(request),
+            '-Output', str(root / 'comparison'),
+            '-ObservatoryGroup', str(root / 'observatory'),
+            '-ChartCaptureMode', 'deterministic',
+            '-OperationTimeoutSeconds', '180', '-CaptureIdleTimeoutSeconds', '600',
+        ]
+        write_state({'status': 'running', 'at': time.time(), 'completed': results, 'current': case['id'], 'root': str(root)})
+        receipt = guard.run_control(
+            command, root, native=native, profile_pool=POOL,
+            publish_profile_exits=publish_closed_profile_exits,
+            require_healthy_desktop=healthy, timeout_seconds=1800,
+        )
+        assert receipt['job_counters']['active_processes'] == 0
+        if receipt['returncode'] != 0:
+            raise RuntimeError('Native comparison failed; inspect owned failure and receipt before retry')
+        retention = root / 'retention'
+        retention.mkdir()
+        (retention / 'temp').mkdir()
+        retained = root / 'retained'
+        closed = guard.run_control(
+            [str(runtime / 'deltasieve.exe'), 'retain-comparison', str(root / 'comparison'), str(retained)],
+            retention, native=native, profile_pool=POOL,
+            publish_profile_exits=publish_closed_profile_exits,
+            require_healthy_desktop=healthy,
+        )
+        assert closed['returncode'] == 0 and closed['job_counters']['active_processes'] == 0
+        archive = load('large_archive', BASE / 'qualify-archive-evidence-20261201.py')
+        report, missing = archive.verify_bundle(retained / 'report.json')
+        assert not missing and report['capture_policy'] == 'targeted-content-grid-v79'
+        assert any(item['left'] == 'OR' and item['right'] == 'SDR' for item in report['comparisons'])
+        for role in ['original', 'candidate']:
+            assert digest(Path(case[role])) == case[role + '_sha256']
+        assert all((POOL / slot / 'in-use').read_bytes() == value for slot, value in quarantine.items())
+        assert report['observation_view']['worksheet'] == 'Sensitivities'
+        assert report['observation_view']['original']['source_sha256'] == case['original_sha256']
+        assert report['workbook_inventory']['original_sha256'] == case['original_sha256']
+        results.append({
+            'id': case['id'], 'different_regions': report['portable_report']['different_regions'],
+            'report': str(retained / 'report.json'), 'report_sha256': digest(retained / 'report.json'),
+            'native_receipt_sha256': digest(root / 'native-control.receipt.json'),
+            'retention_receipt_sha256': digest(retention / 'native-control.receipt.json'),
+        })
+        write_state({'status': 'running', 'at': time.time(), 'completed': results})
+    assert all(digest(Path(record['source'])) == record['source_sha256'] for record in preparation['records'])
+    assert all(digest(runtime / name) == identity for name, identity in stage['files'].items())
+    result = {'at': time.time(), 'status': 'private_hidden_view_native_control_closed_unadmitted',
+              'stage_sha256': digest(stage_path), 'private_view_preparation_sha256': digest(audit_path),
+              'results': results, 'coverage_credit': False,
+              'scope': 'Explicit single-sheet private-view diagnostic only. Visibility is an observation context, not a proven semantically irrelevant normalization. Source gates, complete hidden-view scope and production admission remain pending.'}
+    guard.publish_json(PROOF, result)
+    write_state(dict(result, status='attempts_completed'))
+    print(json.dumps({'status': result['status'], 'results': results}))
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except Exception as error:
+        if STATE.is_file():
+            state = json.loads(STATE.read_bytes())
+            state.update(status='stopped_with_error', at=time.time(), error=repr(error))
+            write_state(state)
+        raise

@@ -1,0 +1,42 @@
+{
+  "at": 1796703847.4329455,
+  "stage_sha256": "c688afc6a42f977f10e87fb4181b6031473723fdf2cecd61e896339f76b91e90",
+  "tests": {
+    "command": [
+      "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+      "test",
+      "--offline",
+      "--locked",
+      "--release",
+      "--manifest-path",
+      "I:\\deltasieve-work\\post-icde2027\\worksheet-local-formula-diagnosis-4497-20261208\\source\\Cargo.toml",
+      "-p",
+      "excel-shrink-cli",
+      "--lib",
+      "--jobs",
+      "1",
+      "regression::formula_trace",
+      "--",
+      "--nocapture"
+    ],
+    "started": 1796703502.2802074,
+    "finished": 1796703847.4324312,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 3137998848,
+      "peak_process_committed_bytes": 3087921152,
+      "cpu_user_seconds": 332.46875,
+      "cpu_kernel_seconds": 6.046875,
+      "active_processes": 0
+    },
+    "owned_vctip_residual_cleanup": [
+      {
+        "pid": 22532,
+        "birth": 1796703842.0115552,
+        "name": "vctip.exe"
+      }
+    ]
+  },
+  "status": "focused_formula_tests_passed_pending_real_case_diagnosis",
+  "scope": "Isolated formula tests only; no release executable, runtime admission, native execution or coverage credit."
+}

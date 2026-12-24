@@ -1,0 +1,126 @@
+$ErrorActionPreference = 'Stop'
+Import-Module (Join-Path $PSHOME 'Modules/Microsoft.PowerShell.Utility/Microsoft.PowerShell.Utility.psd1') -Force
+Add-Type -AssemblyName System.IO.Compression
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+Add-Type -Path @((Join-Path $PSScriptRoot '../UnusedPrintAliases.cs'), (Join-Path $PSScriptRoot '../DuplicateSheetIdCopies.cs')) -ReferencedAssemblies @('System.IO.Compression','System.IO.Compression.FileSystem','System.Xml')
+
+function Identity([string]$Path) {
+    $stream = [IO.File]::OpenRead($Path)
+    $hash = [Security.Cryptography.SHA256]::Create()
+    try { return [BitConverter]::ToString($hash.ComputeHash($stream)).Replace('-','').ToLowerInvariant() }
+    finally { $hash.Dispose(); $stream.Dispose() }
+}
+function Read-Part([string]$Path, [string]$Part) {
+    $zip = [IO.Compression.ZipFile]::OpenRead($Path)
+    try {
+        $reader = [IO.StreamReader]::new($zip.GetEntry($Part).Open())
+        try { return $reader.ReadToEnd() } finally { $reader.Dispose() }
+    } finally { $zip.Dispose() }
+}
+function Assert-Equal($Actual, $Expected, [string]$Message) {
+    if ($Actual -cne $Expected) { throw "${Message}: expected $Expected, got $Actual" }
+}
+function New-Fixture([string]$Path, [bool]$Chain = $true, [hashtable]$Extra = @{}, [string]$SecondId = '7') {
+    $chainOverride = if ($Chain) { '<Override PartName="/xl/calcChain.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.calcChain+xml"/>' } else { '' }
+    $chainRelationship = if ($Chain) { '<Relationship Id="chain" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/calcChain" Target="calcChain.xml"/>' } else { '' }
+    $parts = @{
+        '[Content_Types].xml' = '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="xml" ContentType="application/xml"/>' + $chainOverride + '</Types>'
+        'xl/workbook.xml' = '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="One" sheetId="7" r:id="r1"/><sheet name="Two" sheetId="' + $SecondId + '" r:id="r2"/></sheets><definedNames><definedName name="Local" localSheetId="0">One!$A$1</definedName></definedNames></workbook>'
+        'xl/_rels/workbook.xml.rels' = '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="r1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="r2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet2.xml"/>' + $chainRelationship + '</Relationships>'
+        'xl/worksheets/sheet1.xml' = '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData><row r="1"><c r="A1"><f>1+2</f><v>999999</v></c></row></sheetData></worksheet>'
+        'xl/worksheets/sheet2.xml' = '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData/></worksheet>'
+    }
+    if ($Chain) { $parts['xl/calcChain.xml'] = '<calcChain xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><c r="A1" i="7"/></calcChain>' }
+    foreach ($key in $Extra.Keys) { $parts[$key] = $Extra[$key] }
+    $zip = [IO.Compression.ZipFile]::Open($Path, [IO.Compression.ZipArchiveMode]::Create)
+    try {
+        foreach ($key in $parts.Keys) {
+            $stream = $zip.CreateEntry($key).Open()
+            try {
+                $bytes = [Text.Encoding]::UTF8.GetBytes([string]$parts[$key])
+                $stream.Write($bytes, 0, $bytes.Length)
+            } finally { $stream.Dispose() }
+        }
+    } finally { $zip.Dispose() }
+}
+
+$tempRoot = [IO.Path]::GetFullPath([IO.Path]::GetTempPath())
+$root = [IO.Path]::GetFullPath((Join-Path $tempRoot ('duplicate-sheet-ids-' + [Guid]::NewGuid().ToString('N'))))
+if (-not $root.StartsWith($tempRoot, [StringComparison]::OrdinalIgnoreCase)) { throw 'Fixture root escaped temp.' }
+[void][IO.Directory]::CreateDirectory($root)
+$rejections = 0
+try {
+    foreach ($chain in @($true, $false)) {
+        $path = Join-Path $root ('eligible-' + $chain + '.xlsx')
+        New-Fixture $path $chain
+        $sourceHash = Identity $path
+        $sheetBytes = Read-Part $path 'xl/worksheets/sheet1.xml'
+        $result = [DuplicateSheetIdCopies]::Prepare($path)
+        Assert-Equal $result.Status 'normalized_private_sheet_ids' 'Duplicate IDs qualified'
+        Assert-Equal $result.SourceSha256 $sourceHash 'Exact source binding'
+        Assert-Equal $result.PreparedSha256 (Identity $path) 'Exact prepared binding'
+        Assert-Equal $result.CalcChainRemoved $chain 'Only an existing complete chain is removed'
+        Assert-Equal $result.Sheets.Count 2 'Ordered map retained'
+        Assert-Equal $result.Sheets[0].OriginalId 7 'First duplicate retained in evidence'
+        Assert-Equal $result.Sheets[1].OriginalId 7 'Second duplicate retained in evidence'
+        [xml]$workbook = Read-Part $path 'xl/workbook.xml'
+        Assert-Equal $workbook.workbook.sheets.sheet[0].sheetId '1' 'First ID normalized'
+        Assert-Equal $workbook.workbook.sheets.sheet[1].sheetId '2' 'Second ID normalized'
+        Assert-Equal $workbook.workbook.definedNames.definedName.localSheetId '0' 'Scope INDEX unchanged'
+        Assert-Equal (Read-Part $path 'xl/worksheets/sheet1.xml') $sheetBytes 'Formula and stale cache untouched'
+        $hash = Identity $path
+        Assert-Equal ([DuplicateSheetIdCopies]::Prepare($path)).Status 'not_applicable' 'Idempotent'
+        Assert-Equal (Identity $path) $hash 'No-op preserves ZIP bytes'
+    }
+    $external = '<externalLink xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><externalBook><sheetNames><sheetName val="External"/></sheetNames><sheetDataSet><sheetData sheetId="0"/></sheetDataSet></externalBook></externalLink>'
+    $path = Join-Path $root 'external-index.xlsx'
+    New-Fixture $path $true @{'xl/externalLinks/externalLink1.xml'=$external}
+    $result = [DuplicateSheetIdCopies]::Prepare($path)
+    Assert-Equal $result.Status 'normalized_private_sheet_ids' 'External cache index is a separate context'
+    Assert-Equal $result.ExternalCacheIndices 1 'External context inspected'
+    Assert-Equal (Read-Part $path 'xl/externalLinks/externalLink1.xml') $external 'External index zero retained verbatim'
+
+    $adversarialSeed = Join-Path $root 'adversarial-seed.xlsx'
+    New-Fixture $adversarialSeed
+    $fixtureWorkbookText = Read-Part $adversarialSeed 'xl/workbook.xml'
+    $fixtureRelationshipsText = Read-Part $adversarialSeed 'xl/_rels/workbook.xml.rels'
+    $fixtureTypesText = Read-Part $adversarialSeed '[Content_Types].xml'
+    $badCases = @(
+        @{'xl/_rels/workbook.xml.rels'=$fixtureRelationshipsText.Replace('Target="worksheets/sheet2.xml"','Target="worksheets/sheet1.xml"')},
+        @{'xl/workbook.xml'=$fixtureWorkbookText.Replace('r:id="r2"','r:id="missing"')},
+        @{'xl/workbook.xml'=$fixtureWorkbookText.Replace('localSheetId="0"','localSheetId="2"')},
+        @{'xl/_rels/workbook.xml.rels'=$fixtureRelationshipsText.Replace('Id="chain"','Id="chain" unknown="value"')},
+        @{'[Content_Types].xml'=$fixtureTypesText.Replace('PartName="/xl/calcChain.xml"','PartName="/xl/calcChain.xml" unknown="value"')},
+        @{'xl/workbook.xml'='<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheets><sheet name="One" sheetId="0"/></sheets></workbook>'},
+        @{'xl/worksheets/sheet2.xml'='<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" activeSheetId="7"><sheetData/></worksheet>'},
+        @{'xl/worksheets/sheet2.xml'='<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData/><extension xmlns="urn:unknown"/></worksheet>'},
+        @{'xl/embeddings/object.bin'='opaque'},
+        @{'customXml/item1.xml'='<private/>'},
+        @{'xl/calcChain.xml'='<calcChain xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><realData>must not discard</realData></calcChain>'},
+        @{'xl/calcChain.xml'='<calcChain xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" realData="keep"><c r="A1" i="7"/></calcChain>'},
+        @{'xl/worksheets/sheet2.xml'='<!DOCTYPE worksheet [<!ENTITY x "value">]><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData/></worksheet>'}
+    )
+    foreach ($extra in $badCases) {
+        $path = Join-Path $root ('rejected-' + $rejections + '.xlsx')
+        New-Fixture $path $true $extra
+        $hash = Identity $path
+        Assert-Equal ([DuplicateSheetIdCopies]::Prepare($path)).Status 'rejected' 'Unresolved metadata rejected'
+        Assert-Equal (Identity $path) $hash 'Rejection preserves input bytes'
+        if ([IO.File]::Exists($path + '.sheet-ids-prepared')) { throw 'Rejected case left a pending file.' }
+        $rejections++
+    }
+    $path = Join-Path $root 'pending-collision.xlsx'
+    New-Fixture $path
+    $hash = Identity $path
+    [IO.File]::WriteAllText($path + '.sheet-ids-prepared', 'existing-owner')
+    $failed = $false
+    try { [void][DuplicateSheetIdCopies]::Prepare($path) } catch { $failed = $true }
+    if (-not $failed) { throw 'Existing pending file was overwritten.' }
+    Assert-Equal (Identity $path) $hash 'Collision preserves source'
+    Assert-Equal ([IO.File]::ReadAllText($path + '.sheet-ids-prepared')) 'existing-owner' 'Collision preserves other pending owner'
+    "Private ID-copy fixtures passed; $rejections rejected packages; no native Excel claim."
+} finally {
+    $resolved = [IO.Path]::GetFullPath($root)
+    if ($resolved -ne $root -or -not $resolved.StartsWith($tempRoot, [StringComparison]::OrdinalIgnoreCase)) { throw 'Unsafe fixture cleanup path.' }
+    [IO.Directory]::Delete($resolved, $true)
+}

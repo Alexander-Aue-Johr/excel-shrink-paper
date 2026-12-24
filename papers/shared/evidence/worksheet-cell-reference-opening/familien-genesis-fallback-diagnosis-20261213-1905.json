@@ -1,0 +1,70 @@
+{
+  "status": "long_capture_cause_identified_no_planner_change",
+  "at": 1797123506.4562585,
+  "workbook": "statistischer-bericht-familiengerichte-2100220227005.xlsx",
+  "requested_candidates_on_genesis": 4,
+  "genesis_capture_regions": 256,
+  "total_regions": 267,
+  "objects": [
+    {
+      "lane": "OR",
+      "workbook_sha256": "ed798e8e78a3dbee0bbfb33fdea4bd8615d98753ca6e4d63c558eeec89f215c5",
+      "sheet_part": "xl/worksheets/sheet3.xml",
+      "drawing_part": "xl/drawings/drawing2.xml",
+      "drawing_sha256": "e4aee8481763754e083621309a1555bddbfebd396934385f0c8bdf1d7d6681b2",
+      "drawing_object_counts": {
+        "pic": 1,
+        "sp": 3
+      },
+      "worksheet_cells": 22
+    },
+    {
+      "lane": "SDR",
+      "workbook_sha256": "5c10376d849de0e438d9dd18d848b8f8a2cc423cb1bd695b6e990006347a740f",
+      "sheet_part": "xl/worksheets/sheet3.xml",
+      "drawing_part": "xl/drawings/drawing2.xml",
+      "drawing_sha256": "e4aee8481763754e083621309a1555bddbfebd396934385f0c8bdf1d7d6681b2",
+      "drawing_object_counts": {
+        "pic": 1,
+        "sp": 3
+      },
+      "worksheet_cells": 22
+    }
+  ],
+  "drawing_payloads_equal": true,
+  "qualification_failures": [
+    {
+      "lane": "O",
+      "qualified": false,
+      "reason": "Lines: Unsupported line namespace; PDF icon: Expected one PDF icon with matching choice and fallback records; Notes: Worksheet has relationships outside the closed note family; Pictures and notes: Expected one note part and one VML part",
+      "sheet": "GENESIS-Online",
+      "stage": "xml_object_qualification",
+      "workbook_sha256": "652b4b83dd63b4279d853a8198bee4d6f317918e73f02196dd709cfffd4de8a3"
+    },
+    {
+      "lane": "SD",
+      "qualified": false,
+      "reason": "Lines: Unsupported line namespace; PDF icon: Expected one PDF icon with matching choice and fallback records; Notes: Worksheet has relationships outside the closed note family; Pictures and notes: Expected one note part and one VML part",
+      "sheet": "GENESIS-Online",
+      "stage": "xml_object_qualification",
+      "workbook_sha256": "0a6c394f7fcd1540feb01c2384e7625b44a8746881b42694653d263f00141dd3"
+    },
+    {
+      "lane": "OR",
+      "qualified": false,
+      "reason": "Lines: Unsupported line namespace; PDF icon: Expected one PDF icon with matching choice and fallback records; Notes: Worksheet has relationships outside the closed note family; Pictures and notes: Expected one note part and one VML part",
+      "sheet": "GENESIS-Online",
+      "stage": "xml_object_qualification",
+      "workbook_sha256": "ed798e8e78a3dbee0bbfb33fdea4bd8615d98753ca6e4d63c558eeec89f215c5"
+    },
+    {
+      "lane": "SDR",
+      "qualified": false,
+      "reason": "Lines: Unsupported line namespace; PDF icon: Expected one PDF icon with matching choice and fallback records; Notes: Worksheet has relationships outside the closed note family; Pictures and notes: Expected one note part and one VML part",
+      "sheet": "GENESIS-Online",
+      "stage": "xml_object_qualification",
+      "workbook_sha256": "5c10376d849de0e438d9dd18d848b8f8a2cc423cb1bd695b6e990006347a740f"
+    }
+  ],
+  "scope": "The current closed object-family recognizers reject GENESIS and retain a full-grid content envelope. This is not evidence that 256 actual content changes occurred. Equal drawing bytes alone do not prove equal native geometry or permit a capture waiver."
+}

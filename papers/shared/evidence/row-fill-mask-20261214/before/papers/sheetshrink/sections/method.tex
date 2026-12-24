@@ -1,0 +1,374 @@
+\subsection{Representation and analysis stages}
+SheetShrink removes redundant records from an XLSX ZIP package while preserving
+workbook structure and cell coordinates. Before evaluating individual cells, it
+reads styles, shared strings, relationships, merged regions and dependency sources.
+A style index or empty value alone cannot establish redundancy.
+
+Worksheet analysis reads decompressed bytes without creating an XML object for
+each cell. A state machine distinguishes headers, columns, sheet data, merges and
+the remaining XML. Tag and attribute readers track nesting and quotation marks,
+preventing coordinate-like text in attribute values from being interpreted as cell
+addresses. Partial markers are retained across buffer boundaries. Metadata is
+retained when later decisions need it. Names, references and other interpreted
+values may require decoding.
+
+Memory use grows with worksheet size. SheetShrink retains sheet-data bytes,
+analysis context and candidate metrics for later passes. Decompression, rewriting
+and compression also contribute to peak memory. The supported format is
+unprefixed Transitional SpreadsheetML. Unsupported namespaces, encodings and
+ambiguous structures trigger preservation or exclusion~\cite{sheetshrinkcontract}.
+Bounded package-header checks and declarations encountered during streaming
+identify unsupported representations before opening in Excel.
+
+Figure~\ref{fig:worksheet-states} shows how the worksheet parser dispatches column,
+cell and merge readers. It retains partial state across buffer boundaries and
+processes complete rows while retaining an unfinished row. Reconstruction requires
+the worksheet end.
+\input{figures/worksheet-states}
+
+\subsection{Parser correctness and regression controls}
+The byte scanner must recognize XML structure and track parser state. It must
+check element boundaries, quoted attributes, empty elements and incomplete input.
+Established SAX and DOM parsers provide extensively tested syntax handling.
+Memory-safe code can still misclassify content and produce an incorrect workbook.
+
+A Data.gov workbook exposed a parsing error. Its visible strings used
+\texttt{<v xml:space="preserve">}. The scanner recognized only \texttt{<v>},
+misclassified these cells as empty and removed a heading and other strings. It now
+accepts valid element-name delimiters and retains value and inline-string elements
+with attributes. Tests reject lookalike names such as
+\texttt{<value>}~\cite{attributedvaluefix}. Another regression test checks that
+replacing a self-closing defined-name element leaves the following paired element
+intact~\cite{definednamefix}.
+
+SheetShrink publishes output only after parsing reaches the worksheet end. An
+incomplete parse raises an error, deletes partial output and leaves any existing
+destination unchanged. Integration tests cover failure after another worksheet has
+been processed~\cite{incompleteparsefix}. Small fixtures test comments, CDATA,
+quotes, nesting limits and source offsets at every input chunk size.
+
+At the time of writing, 31 tests cover XML parsing, namespaces, shared strings,
+ranges, defined names and streaming readers. Another 155 tests cover cell, row and
+tail preservation, including inherited formatting and content boundaries. Further
+tests cover dependencies, styles, output construction and execution. Each test
+function counts once, including parameterized tests. The artifact documents the
+revision, test paths and counting criteria.
+
+\input{../shared/cell-stream-reuse-control}
+
+\subsection{Effects and compact preservation witnesses}
+Numeric values, formulas and inline strings count as content, including zero and
+shared-formula followers without their own formula text. Empty-cell removal depends
+on cell, row and column formatting. A no-fill or borderless cell style must remain
+if removal would expose an inherited fill or border. Without an inherited effect
+to suppress, it can be redundant. Style components and their application flags are
+checked together.
+
+An empty cell's font can set automatic row height and shift later content.
+SheetShrink keeps a required representative for repeated font records. Equivalent
+fonts can share an identity despite different style indices. Column-font masks
+and merged spans also constrain removal. A record elsewhere in the row may not
+preserve a required local mask.
+Figure~\ref{fig:font-witness-native} isolates the mechanism in a constructed
+native Excel control. One witness preserves the observed height. Removing both
+moves the next visible row.
+\input{figures/xml-methods/font-witness}
+
+Even with a fixed row height, an empty cell's font can affect text alignment within
+the row. SheetShrink therefore distinguishes empty rows from rows containing text.
+Protection does not remove this font effect. Within the retained data area,
+protection formats also preserve editing restrictions. Separate checks govern
+removal beyond that area.
+
+Some empty records preserve layout relationships. Center-across-selection needs
+the consecutive blank cells after the text cell. A borderless row can suppress
+column borders, while an empty row's height can set their vertical extent. Column
+widths can support visible row borders. Charts can inherit number formats from
+empty first series cells. Required records can therefore extend beyond the last
+nonempty value.
+
+\input{../shared/pli-tail-height-control}
+\input{../shared/snowshoe-painted-tail-height}
+
+A confirmed Enron regression makes the number-format dependency concrete.
+In workbook \texttt{f12f0da6\ldots b35fc.xlsx}, worksheet
+\texttt{Payoffs \& MR Analysis}, the empty cell E4 has style 20 with
+number-format ID 178. The chart references E4:E263 and has a source-linked
+\texttt{0.0000} axis format. Removing E4 changed the displayed axis precision.
+Restoring E4 alone eliminated the observed pixel difference in A1:U128.
+The reference map must decode XML entities in worksheet names before resolving
+chart formulas, so \texttt{Payoffs \&amp; MR Analysis} and the decoded formula
+name identify the same worksheet. The corrected producer retains E4, and its
+actual output matched the original in that native reference area.
+These observations establish the concrete dependency and correction, with full
+input identities in the local development evidence~\cite{posticderegressioncontrols}.
+Figure~\ref{fig:fill-override-native} shows an Enron counterexample in which
+Check Performance's smaller output exposes a different inherited fill. The
+observation concerns the pictured rebuilt region.
+\input{figures/xml-methods/fill-override}
+
+\subsection{Guarded promotion and tail pruning}
+SheetShrink can replace repeated cell styles with an existing cell style applied
+to the row. The row must be visible, unprotected and have no row style. A stored
+height and enabled \texttt{customHeight} flag are required. The \texttt{ht}
+attribute alone permits automatic sizing. Content, merges, gaps and inherited
+column formats must remain compatible with the row format.
+
+Fixed height also requires preserving the original row's default font.
+In \texttt{statistischer-}\allowbreak\texttt{bericht-}\allowbreak
+\texttt{pruefungen-}\allowbreak\texttt{2110420237005.xlsx}, sheet
+\texttt{21321-10}, row 605 has a fixed height of 29.1 points. Promotion of a
+dominant empty-cell format changed its implicit Calibri 11 font to Arial bold
+10 and visibly displaced the text baseline. Removing only the newly added
+row \texttt{s} and \texttt{customFormat} attributes restored equality in the
+controlled row capture. The promotion gate now requires the candidate font
+identity to equal the original default XF0 font identity. Rows with an existing
+row style remain excluded. Native checks of the actual corrected producer
+output matched A303:P605 and A605:P605. These bounded controls do not establish
+whole-corpus visual equality~\cite{posticderegressioncontrols}.
+Figure~\ref{fig:confirmed-regression-xml} shows the corresponding XML changes.
+\input{../shared/figures/regression-xml}
+Figures~\ref{fig:chart-format-regression-native} and
+\ref{fig:row-font-regression-native} retain the corresponding native details.
+\input{../shared/figures/regression-native}
+Figure~\ref{fig:row-style-promotion} illustrates the full-width
+case~\cite{rowpromotionfix}.
+\input{figures/xml-methods/row-style-promotion}
+
+The most frequent empty-cell style must occur at least twice. SheetShrink counts
+all styles before checking eligibility, preventing an eligible minority from
+replacing an ineligible majority. Ties favor the smaller existing style index.
+Dense promotion requires at least 1,024 occurrences. The bounded-gap route allows
+up to 64 missing columns and restores required original formats after inheritance
+checks. Sparse promotion requires equivalent inheritance at every gap and excludes
+merged rows. Uniform-fill promotion also checks fills on content cells. Unknown
+metadata or style identities block promotion.
+
+Pruning removes formatting-only records beyond the last required content or
+layout anchor. Font-only blanks beyond this boundary have no later content to
+shift. Fills, borders, conditional formatting and drawings can extend the boundary.
+A white row fill is redundant only if compatible column fills cover every column
+through XFD. Compatible column ranges can be merged while preserving local
+overrides and geometry needed for borders.
+
+An empty column's width remains geometry even when its cells carry no values.
+A development check of Enron workbook \texttt{8786050d\ldots} found that
+\emph{PL Expense Analysis}, \emph{Adaytum Flight Details} and
+\emph{Adaytum by Month} acquired wider trailing columns after cleanup.
+For example, the original I:XFD band had width 9.140625, whereas the output
+extended H's width 18.7109375 across that band; native resaving retained the
+change. Tail merging now requires equal width, custom-width, best-fit, outline
+and collapsed declarations, and cannot extend explicit geometry over inherited
+gaps. The isolated corrected producer preserves all column geometry declarations
+in these three sheets. A native retry completed 529 worksheet pairs and four
+individual chart pairs in 364.55 seconds. Its three worksheet pixel findings
+comprise one temporary filename value and two embedded-pie contexts; individual
+chart images and geometries match. The filename control removes only the path
+finding. Identical controlled-input renders also show chart-context variation,
+but do not
+exactly reproduce every cross-pair pixel, so the two chart findings retain
+\emph{Visual review required}. This establishes the geometry correction, not
+whole-workbook visual equality~\cite{columngeometryfontcontrols}.
+
+\subsection{Hidden content and the Wanderungen case}
+\label{sec:wanderungen}
+SheetShrink uses a conservative heuristic to remove certain hidden numeric tails.
+A candidate must contain at least 4,096 identical integers and extend to XFD.
+This restriction targets large repeated tails such as those in Wanderungen.
+Candidates must also pass cell-level layout and dependency checks.
+Gaps, formulas, text, differing values and unsupported numeric forms reject the
+band. Source cells contribute before style cleanup. The common zero path compares
+value bytes directly, while one admitted row span replaces per-cell entries in
+the later reference map. Temporary row-local candidates still exist.
+
+In Wanderungen, \texttt{Tabelle 3.4} contains 21 zero tails in rows 11--30 and 32,
+from L through XFD. Each contains 16,373 zeros, totaling 343,833. ZIP inspection
+confirms the counts and records the source hash. The cleanup investigation
+documented 376,573 removed zeros across two worksheets, 243 preserved nonzero
+values and a retained 237-zero tail~\cite{hiddentailcase}. This structural rule can
+also match a deliberate full-width constant matrix. Repetition alone cannot
+establish user intent.
+
+\subsection{Workbook dependencies and deferred rewriting}
+SheetShrink postpones reference-sensitive deletions until it has checked supported
+formulas, names, charts, objects and pivot dependencies across the workbook.
+This includes references from later worksheets. Workbook relationships and sheet
+scope identify reference targets. Shared-formula followers shift relative axes
+and preserve absolute axes. The implementation protects enclosing referenced
+ranges without enumerating each shared-formula follower's references. Dynamic
+or unresolved references and unsupported expressions block deletion~\cite{sheetshrinkcurrentcontract}.
+
+A reference overlapping a candidate hidden span protects the entire span.
+Rewriting removes only candidates that pass all checks. A removed value's format
+remains if needed to suppress inherited formatting. Affected rows are cleaned
+again after obsolete tail anchors are removed, allowing records kept solely for
+those anchors to disappear. Default preserves whitespace because it can control
+text overflow and row layout.
+
+Metadata cleanup follows separate rules. Calculation-chain cleanup identifies
+removed cells by worksheet and preserves entries whose targets cannot be resolved.
+SheetShrink does not evaluate formulas or generate cached results. A local
+post-submission guard narrows built-in alias cleanup: an unprefixed name is removed
+only when its \texttt{\_xlnm.} counterpart has the same local or global scope,
+byte-identical expression and matching remaining attributes. Attribute order and
+quote choice do not affect this check; formula spelling is not normalized.
+Different expressions or name metadata are preserved rather than treated as
+duplicates~\cite{reservednameequivalence}.
+
+Two real producer controls distinguish this rule from an opening repair. In
+\texttt{liste-sonstige-FEU-2024-xlsx.xlsx}, the guard retains seven definitions
+previously removed; only \texttt{workbook.xml} changes against the prior candidate.
+In a second Destatis workbook, a matching alias is still removed and every ZIP
+payload matches the prior candidate. Six focused tests and the core suite
+(332 passed, one ignored) check the local implementation. These output checks do
+not establish native visual equivalence: original-side name-conflict failures and
+corpus-wide regeneration remain separate pending work~\cite{reservednameequivalence}.
+
+\subsection{Preserving original font uses across Excel saves}
+A post-submission extension addresses a workbook-wide save effect rather than a
+confirmed pixel regression. In the Data.gov PFAS workbook, removing empty B7 in
+\emph{Excel Table AS6} removed the last explicit use of a font record. Matched
+native controls localized the subsequent font-table and row-descent normalization
+to that cell. Its format uses \texttt{BlinkMacSystemFont}, 12\,pt; the producer
+does not rewrite the font table itself~\cite{fontusagepreservation}.
+
+A read-only byte prepass visits worksheets in stable part-name order before
+parallel cleanup. It records the first empty explicit cell reference for each raw
+font identifier and the identifiers used by explicit content-cell formats. Raw
+font identifiers remain distinct even for equivalent font definitions. The
+unchanged default cell XF supplies an existing reference. Content-cell references
+discharge empty witnesses only when enabled cleanup cannot remove content;
+otherwise all selected empty witnesses remain protected. Row or column inheritance
+alone is not counted as a surviving content witness. Worksheets containing CDATA
+follow the existing unchanged-part path: the prepass skips them, and streaming
+cleanup copies their original bytes. Their font uses cannot be removed, but they
+are conservatively not counted as witnesses that justify deleting another cell.
+Other incomplete or unsupported scans reject partial output rather than guessing.
+Cell addresses may be implicit. The prepass requires no coordinate for an
+unstyled cell or an explicit styled content reference; only an empty styled cell
+needs a validated address for its preservation anchor. After this compatibility
+correction, two real Data.gov retries produced outputs byte-identical to their
+originals. Twelve
+preservation controls retained all prior ZIP-member payloads and had zero
+cell-content differences; this is not a new whole-corpus native comparison
+claim~\cite{implicitfontcoordinates}.
+
+These cells join the sparse explicit-format dependencies already used for chart
+sources. Preprocessing and row representatives preserve their original cell
+formats, and row-style promotion is disabled on their rows. A format source alone
+does not extend the visual tail boundary: after the ordinary content, merge,
+drawing and conditional-layout guards determine a removable suffix, only its
+required empty cells and existing row headers remain. Unrecognized suffix markup
+or coordinates preserve the original tail and do not report a removal. Byte
+accounting records the actual net removal after sparse retention. There is at most
+one selected empty witness per raw font identifier; ordinary layout dependencies
+and conservative fallbacks can still retain additional cells. In a real
+Kulturfinanzbericht control, this distinction reduced a 260,886-cell intermediate
+worksheet to 2,530 cells while keeping its font-use witnesses; the workbook grew
+by 90 compressed bytes against the prior output. Corpus-wide adoption remains
+subject to a separate shadow-output audit and native checks~\cite{fontsparsetail}.
+Figure~\ref{fig:font-use-preservation} illustrates
+the retained reference; it does not claim that descent metadata is visually
+irrelevant. This extension is separate from the pinned producer used for the
+earlier corpus-distribution totals~\cite{fontusagepreservation}.
+\input{../shared/figures/font-usage-preservation}
+
+\paragraph{Distinguishing save-time materialization from cleanup changes}
+In the Data.gov BayClams workbook (filename suffix \texttt{f9da6d3f909e}), worksheet
+\emph{Data Dictionary}, both raw inputs have the same column-A default. Their
+matched Excel saves diverge: the original's default becomes wrapped, whereas
+the candidate retains an unwrapped default and materializes 1,030,922 empty cells.
+This observation does not identify the exact internal save trigger or establish
+a direct column edit by SheetShrink. We retain the actual cleanup output rather
+than rewriting it to force XML identity.
+
+A validator refinement proves the added empties equal to the original inherited
+format while retaining all input rows, merge/list-validation areas and neighboring
+row halos. It requires equal native heights throughout the row span and preserves
+all other format and package dependencies. The complete comparison then uses 64
+captures per state instead of 1,664, with no reported differences; observed case
+time falls from 812.6 to 58.1 seconds including retention. This single case is not
+a corpus-wide equivalence or throughput claim. Eight text cells without explicit
+formats remain captured, and a designed font-change control is still detected.
+Figure~\ref{fig:column-wrap-materialization} distinguishes the saved forms; this
+is a validation-planning refinement, not another cleanup transformation~\cite{columnwrapbands}.
+\input{../shared/figures/column-wrap-materialization}
+
+\subsection{Preserving explicit row visibility}
+With \texttt{sheetFormatPr zeroHeight="1"}, an unstored row is hidden;
+a stored row without an enabled \texttt{hidden} attribute is a visible
+exception~\cite{defaultrowvisibilitysdk}. Empty row headers therefore cannot
+always be treated as redundant layout tails. SheetShrink preserves headers
+through the last explicit visibility exception while continuing to clean their
+cell payloads. Under a hidden default, an explicitly hidden tail does not
+extend this boundary; under a visible default, an explicitly hidden row does.
+The rule applies to both final trimming passes, including parallel row cleanup.
+The guard therefore compares each stored row's visibility with the worksheet
+default, rather than qualifying only hidden-by-default worksheets.
+
+This requirement was exposed by Data.gov's Crop Residue supplementary workbook,
+sheet \texttt{IN\_Rice}, row 176. Removing its empty header reduced the native
+height of \texttt{A129:T176} from 756 to 740.25 points and changed an inherited
+grey background at the boundary. A matched-validator negative reproduced the
+finding; restoring only the original row header cleared it. The actual corrected
+producer output also completed without findings in its planned captures.
+The selected rectangle narrows after the XML layout difference disappears, so
+these controls do not have identical pixel denominators. Three actual outputs
+retained the preceding producer's cell contents, and the two earlier chart-format
+and row-font regression controls retained all prior ZIP-member payloads.
+All 326 enabled core tests and 41 pipeline tests passed~\cite{defaultrowvisibilitycontrols}.
+The subsequent reclean processed all 40,106 supported inputs across the three
+corpora; 494 inputs remained explicitly unsupported. Compared with the preceding
+producer, 24,135 outputs were byte-identical, 15,772 changed only their ZIP
+container, and 199 changed member payloads. Closed cell audits of all 199
+changed outputs found unchanged cell contents relative to that preceding
+producer. These checks do not replace the required native repetitions of
+changed outputs~\cite{producerrevisionaudits}.
+Figure~\ref{fig:default-row-visibility} shows the row-presence dependency.
+\input{../shared/figures/default-row-visibility}
+\input{../shared/thick-border-row-padding}
+\input{../shared/figures/contacts-hidden-row-control}
+
+\subsection{Parallel work and output ownership}
+Figures~\ref{fig:hierarchical-scheduling} and~\ref{fig:schedule-execution}
+show the task hierarchy and a schematic execution across threads. Worksheet identity remains shared across
+its chunks, while ordered assembly separates execution order from output order.
+\input{figures/scheduling}
+\input{figures/scheduling-execution}
+Workbook, worksheet and row-chunk tasks share one execution budget. Each active
+workbook holds a permit until its output is finalized. Workers can process other
+workbooks while a long worksheet runs. Large worksheets are split into row-aligned
+chunks for Rayon workers, keeping each row's font, promotion and tail decisions
+together. The planner estimates work in bytes and adjusts chunk boundaries to
+complete rows. Small ranges run serially. Each chunk has separate metrics, and
+results are assembled in source order.
+
+Worksheet admission accounts for ready chunks. Smaller worksheets may wait while
+larger chunk tasks are pending. Batches limit the number of retained chunk results,
+while the assembled output continues to grow. Workbook contexts, output buffers
+and deferred candidates also consume memory. Thread, active-workbook and writer
+counts are separate experimental parameters.
+
+\input{../shared/large-worksheet-reconstruction}
+
+Workers compress changed worksheet members in parallel. One writer updates each
+workbook's ZIP archive and publishes the completed temporary file after successful
+processing. Unchanged members can reuse their compressed bytes. If every member
+is unchanged, SheetShrink copies the original file byte for byte. A fast identity
+check uses CRC32 and uncompressed size.
+
+SheetShrink preserves existing style and shared-string indices. This avoids
+rewriting unaffected ZIP members, whose compressed bytes can be copied directly.
+Further reduction through global table compaction or saving in Excel is outside
+the cleanup evaluated here.
+
+\input{../shared/ambiguous-calculation-chain-identifiers}
+\input{../shared/large-worksheet-reference-budget}
+\input{../shared/local-dropdown-reference-build-profile}
+\input{../shared/conditional-error-print-name-preparation}
+\input{../shared/shared-local-formula-preparation}
+\input{../shared/append-only-shared-string-layout}
+\input{../shared/hidden-worksheet-view-scope}
+\input{../shared/deterministic-chart-export-boundary}
+\input{../shared/immutable-atlas-snapshot-reuse}
+\input{../shared/invalid-pivot-selection}

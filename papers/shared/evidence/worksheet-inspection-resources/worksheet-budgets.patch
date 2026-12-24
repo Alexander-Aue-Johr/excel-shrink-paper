@@ -1,0 +1,47 @@
+--- before/UnusedPrintAliases.cs
++++ after/UnusedPrintAliases.cs
+@@ -20,7 +20,8 @@
+     private const string PropertyTypesNamespace = "http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes";
+     private const string ChartNamespace = "http://schemas.openxmlformats.org/drawingml/2006/chart";
+     private const long PartBudgetBytes = 8 * 1024 * 1024;
+-    private const long PackageBudgetBytes = 16 * 1024 * 1024;
++    private const long WorksheetPartBudgetBytes = 64 * 1024 * 1024;
++    private const long PackageBudgetBytes = 512 * 1024 * 1024;
+ 
+     private static readonly Regex ConstantFormula = new Regex(
+         @"\A[0-9]+(?:\.[0-9]+)?(?:\*[0-9]+(?:\.[0-9]+)?)*\z", RegexOptions.CultureInvariant);
+@@ -29,6 +30,10 @@
+     private static readonly Regex LocalReference = new Regex(
+         @"\G(?:'(?<quoted>(?:[^']|'')+)'|(?<plain>[^'!\[\],\r\n]+))!(?<area>#REF!|\$?[A-Z]{1,3}\$?[1-9][0-9]{0,6}(?::\$?[A-Z]{1,3}\$?[1-9][0-9]{0,6})?|\$?[A-Z]{1,3}:\$?[A-Z]{1,3}|\$?[1-9][0-9]{0,6}:\$?[1-9][0-9]{0,6})(?<separator>,|$)",
+         RegexOptions.CultureInvariant);
++
++    public static long MetadataXmlPartBudgetBytes { get { return PartBudgetBytes; } }
++    public static long WorksheetXmlPartBudgetBytes { get { return WorksheetPartBudgetBytes; } }
++    public static long XmlPackageBudgetBytes { get { return PackageBudgetBytes; } }
+ 
+     public sealed class Rename
+     {
+@@ -950,12 +955,21 @@
+         }
+     }
+ 
++    // Only ordinary worksheet part names receive the larger XML allowance.
++    // Workbook/catalogue, relationship and other metadata parts retain 8 MiB.
++    private static long XmlPartBudget(string part)
++    {
++        return Regex.IsMatch(part, @"\Axl/worksheets/sheet[1-9][0-9]*\.xml\z", RegexOptions.CultureInvariant)
++            ? WorksheetPartBudgetBytes : PartBudgetBytes;
++    }
++
+     private static XmlDocument ReadXml(ZipArchiveEntry entry, Preparation result)
+     {
+-        if (entry.Length > PartBudgetBytes || entry.Length > PackageBudgetBytes - result.InspectedXmlBytes)
++        var partBudget = XmlPartBudget(entry.FullName);
++        if (entry.Length > partBudget || entry.Length > PackageBudgetBytes - result.InspectedXmlBytes)
+         { RejectPackage(result, "inspection_budget_exceeded"); return null; }
+         var settings = new XmlReaderSettings { DtdProcessing = DtdProcessing.Prohibit, XmlResolver = null,
+-            MaxCharactersInDocument = PartBudgetBytes };
++            MaxCharactersInDocument = partBudget };
+         var document = new XmlDocument { PreserveWhitespace = true, XmlResolver = null };
+         using (var input = entry.Open())
+         using (var reader = XmlReader.Create(input, settings)) document.Load(reader);

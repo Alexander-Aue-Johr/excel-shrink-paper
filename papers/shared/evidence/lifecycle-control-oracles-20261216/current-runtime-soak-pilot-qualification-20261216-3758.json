@@ -1,0 +1,80 @@
+{
+  "at": 1797423504.8412585,
+  "status": "three_current_runtime_oracle_cycles_closed",
+  "pilot": "I:\\deltasieve-work\\post-icde2027\\current-registration-soak-pilot-20261216-3757",
+  "source": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\paced-current-registration-oracle-soak-20261216-3756.py",
+  "source_sha256": "7bbcdc2594d1304062fd3289169e5a5311548145135d15fa39c05c1ad8357f94",
+  "runtime_stage_sha256": "96c9635dc0cc63521182bb2b57448372d54fcb809ca3b65e13cb8202e6289606",
+  "runtime_asset_revision": 179,
+  "cycle_session_counts": [
+    1,
+    2,
+    2
+  ],
+  "unique_runtime_document_ids": 10,
+  "pixel_counts": [
+    0,
+    3,
+    0
+  ],
+  "actual_overlapping_corpus_jobs": [
+    {
+      "control": "idb_value",
+      "corpus_case": "162b6af9d0d812d516a491054fb8a2adf998fa26397dfb45d36d178284edcd5e",
+      "job_overlap_seconds": 14.112423419952393,
+      "shared_profile_interval_proofs": [],
+      "disjoint_profile_sets": true
+    },
+    {
+      "control": "cdr_01a5d07b5604",
+      "corpus_case": "a4d419c35d3f6a6535e22e173c2d6597259bfb6c668c4245c6148a676b6eb82a",
+      "job_overlap_seconds": 0.7906944751739502,
+      "shared_profile_interval_proofs": [
+        {
+          "pilot": {
+            "profile": "G:\\deltasieve-work\\post-icde2027\\production-v43-20261201\\profiles\\slot-000\\private",
+            "excel_start_ms": 1797423064967,
+            "browser_job_exit_confirmed_ms": 1797423083146,
+            "metrics": "G:\\deltasieve-work\\post-icde2027\\pv375700002\\comparison\\resident-O-6417fa3a-3e1d-4fca-aca4-50ae15150891\\session\\metrics.json",
+            "metrics_sha256": "95670952bfe56c5ac4b55aea40dce514c9be94849776f38a75fbe2d14c43b510"
+          },
+          "corpus": {
+            "profile": "G:\\deltasieve-work\\post-icde2027\\production-v43-20261201\\profiles\\slot-000\\private",
+            "excel_start_ms": 1797423087985,
+            "browser_job_exit_confirmed_ms": 1797423101272,
+            "metrics": "G:\\deltasieve-work\\post-icde2027\\ve3751-a4d419c35d3f6a6535e22e173c2d6597259bfb6c668c4245c6148a676b6eb82a\\comparison\\resident-O-745b0f5e-d209-4eb6-9aeb-9a44bb535d41\\session\\metrics.json",
+            "metrics_sha256": "9954c5b3b682c9267f60a00e0cf9d46d76c7e7c9341c215703e01225b73c4281"
+          }
+        },
+        {
+          "pilot": {
+            "profile": "G:\\deltasieve-work\\post-icde2027\\production-v43-20261201\\profiles\\slot-001\\private",
+            "excel_start_ms": 1797423064968,
+            "browser_job_exit_confirmed_ms": 1797423082702,
+            "metrics": "G:\\deltasieve-work\\post-icde2027\\pv375700002\\comparison\\resident-SD-c4b256d5-e2b0-4a31-9328-9a6c143358b9\\session\\metrics.json",
+            "metrics_sha256": "fa170876108f14709728166fd299fec81f89b6246e2de2a6c8aecc7aeff58b0f"
+          },
+          "corpus": {
+            "profile": "G:\\deltasieve-work\\post-icde2027\\production-v43-20261201\\profiles\\slot-001\\private",
+            "excel_start_ms": 1797423087984,
+            "browser_job_exit_confirmed_ms": 1797423100990,
+            "metrics": "G:\\deltasieve-work\\post-icde2027\\ve3751-a4d419c35d3f6a6535e22e173c2d6597259bfb6c668c4245c6148a676b6eb82a\\comparison\\resident-SD-65caad1c-b5ee-41f3-a171-e4bd4c4a71a6\\session\\metrics.json",
+            "metrics_sha256": "dc91bbe681761385b6d6cfd366ca5be8d6b25e9168c84abf6c8443d99580bcf9"
+          }
+        }
+      ],
+      "disjoint_profile_sets": false
+    }
+  ],
+  "bindings": {
+    "I:\\deltasieve-work\\post-icde2027\\current-registration-soak-pilot-20261216-3757\\state.json": "edbba619a28dfa342903b191ce46edaa09c842b36b9ca75b8916da9ae42fb18d",
+    "I:\\deltasieve-work\\post-icde2027\\current-registration-soak-pilot-20261216-3757\\binding.json": "dfcc837268a6b1a6e7bcc1640814afa89d253e5baf9dcecc0d37aca9ade749fb",
+    "I:\\deltasieve-work\\post-icde2027\\current-registration-soak-pilot-20261216-3757\\completed.jsonl": "2a17b56a48ccf556b6fe377ca9942f39bffca34cb6883b13d8c4a605ba6c0adf",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\registration-sibling-runtime-candidate-20261214-3314.json": "96c9635dc0cc63521182bb2b57448372d54fcb809ca3b65e13cb8202e6289606",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\current-runtime-soak-scope-bridge-20261216-3756.json": "c6ccd96243a6f5785e9ee6c64d18dc8ce4bddf339a4f95c994699f422532f0c4"
+  },
+  "source_auditor_sha256": "16477756bda8e5974d8b759484daf3ef861fe3a460c6cd737dee3ff6fc5c3305",
+  "observed_48_hours": false,
+  "coverage_credit": false,
+  "scope": "Fresh current-runtime48h admission only. Whole native commands can overlap after a browser job has closed: shared profile reuse is checked against conservative Excel-start/browser-job-exit bounds. Exact lease acquisition times are not inferred. Other simultaneous jobs used disjoint profiles. No old hours inherited; independent48h continuity and resource-growth audit still required."
+}

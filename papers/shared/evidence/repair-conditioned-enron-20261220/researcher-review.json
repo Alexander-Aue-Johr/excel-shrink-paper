@@ -1,0 +1,43 @@
+{
+  "kind": "explicit_researcher_review",
+  "recorded_at_utc": "2026-12-20T21:35:49.284307+00:00",
+  "reviewer_role": "researcher",
+  "provenance": "Explicit user review and instruction in this conversation",
+  "user_instruction": "Ja, bitte dokumentiere beide als „Researcher reviewed — rendering variation; no visual regression“ und aktualisiere den Bericht und die Paper entsprechend.",
+  "label": "Researcher reviewed — rendering variation; no visual regression",
+  "source_audit": "G:\\deltasieve-work\\post-icde2027\\repaired-enron-workflow-audit-20261220-6621.json",
+  "source_audit_sha256": "d9a48a983e061b33e7cb2d564568b8b4d434514454569dd4312ca15ad5ef033f",
+  "findings": [
+    {
+      "case": "enron-01-repair-after-shrink",
+      "name": "32fab56074227b8d5ab07a3044a5f4ee3737b26f0a55ad0ff1b7cb61125f3079.xlsx",
+      "sheet": "results",
+      "chart": "Chart 10",
+      "left_sha256": "a1afeb7cb59dcea78271523ade70abc97e1e1ceec0f7eb8e5a18bd37a4d03e36",
+      "right_sha256": "196c905380ed72e5ad745bdadeb7411612fd741130ccafcba77c8d8caefcdbfc",
+      "changed_pixels": 12,
+      "maximum_channel_delta": 19,
+      "previous_status": "Visual review required",
+      "review_status": "Researcher reviewed — rendering variation; no visual regression",
+      "classification": "rendering_variation",
+      "visual_regression": false,
+      "researcher_reviewed": true
+    },
+    {
+      "case": "enron-01-repair-after-shrink",
+      "name": "32fab56074227b8d5ab07a3044a5f4ee3737b26f0a55ad0ff1b7cb61125f3079.xlsx",
+      "sheet": "results",
+      "chart": "Chart 7",
+      "left_sha256": "4d25199ba564a523bcbf60176bf557f77e49dd47f9f5001d9576d726fd98f50b",
+      "right_sha256": "f933bc62110b9979734f57aca280e206a89d1329476912b45d07ba85f6e83eb9",
+      "changed_pixels": 2,
+      "maximum_channel_delta": 15,
+      "previous_status": "Visual review required",
+      "review_status": "Researcher reviewed — rendering variation; no visual regression",
+      "classification": "rendering_variation",
+      "visual_regression": false,
+      "researcher_reviewed": true
+    }
+  ],
+  "scope": "Only the two displayed chart image pairs. No whole-workbook researcher review or automatic harmlessness proof."
+}

@@ -1,0 +1,39 @@
+{
+  "command": [
+    "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+    "-STA",
+    "-NoProfile",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "F:\\deltasieve-work\\post-icde2027\\grouped-view-release-runtime-20261213-2470\\runtime\\office-capture\\run-targeted-comparison.ps1",
+    "-Binary",
+    "F:\\deltasieve-work\\post-icde2027\\grouped-view-release-runtime-20261213-2470\\runtime\\deltasieve.exe",
+    "-Original",
+    "G:\\deltasieve-work\\post-icde2027\\shared-error-active-controls-20261214-2948\\active-target\\original.xlsx",
+    "-Default",
+    "G:\\deltasieve-work\\post-icde2027\\shared-error-active-controls-20261214-2948\\active-target\\candidate.xlsx",
+    "-WorksheetView",
+    "G:\\deltasieve-work\\post-icde2027\\shared-error-active-controls-20261214-2948\\active-target\\request.json",
+    "-Output",
+    "C:\\deltasieve-work\\post-icde2027\\nc2949-active-target\\comparison",
+    "-ObservatoryGroup",
+    "C:\\deltasieve-work\\post-icde2027\\nc2949-active-target\\observatory",
+    "-ChartCaptureMode",
+    "deterministic",
+    "-OperationTimeoutSeconds",
+    "180",
+    "-CaptureIdleTimeoutSeconds",
+    "600"
+  ],
+  "started": 1797238372.9279108,
+  "finished": 1797238388.945844,
+  "returncode": 0,
+  "job_counters": {
+    "peak_job_committed_bytes": 1767612416,
+    "peak_process_committed_bytes": 432365568,
+    "cpu_user_seconds": 27.609375,
+    "cpu_kernel_seconds": 9.390625,
+    "active_processes": 0
+  }
+}

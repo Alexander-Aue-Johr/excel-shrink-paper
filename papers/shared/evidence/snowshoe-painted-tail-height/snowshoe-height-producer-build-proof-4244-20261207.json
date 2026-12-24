@@ -1,0 +1,78 @@
+{
+  "at": 1796629707.6347468,
+  "status": "isolated_producer_built_pending_native_qualification",
+  "stage": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\snowshoe-height-producer-source-stage-4243-20261207.json",
+  "stage_sha256": "c555773eaf31aab0d83049b247c49153d48af5be9d2a6cb4c4fd63a31dd94538",
+  "runner_sha256": "c3859b4412e07dc18bc2fbdec328ddca4f08cfdb9c70b77e56e6b7d84f90b2a6",
+  "binary": "D:\\deltasieve-work\\post-icde2027\\snowshoe-height-producer-4243-20261207\\runtime\\deltasieve.exe",
+  "binary_sha256": "862ec51ec103c8848fd847070e7fdfedcc9c1a0d0c4fc39284b70ae9acf04378",
+  "tests": {
+    "command": [
+      "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "D:\\deltasieve-work\\post-icde2027\\snowshoe-height-producer-4243-20261207\\source\\Cargo.toml",
+      "--jobs",
+      "2",
+      "-p",
+      "excel-shrink-core",
+      "--",
+      "--quiet"
+    ],
+    "started": 1796629426.9223423,
+    "finished": 1796629435.952078,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 660570112,
+      "peak_process_committed_bytes": 365711360,
+      "cpu_user_seconds": 10.25,
+      "cpu_kernel_seconds": 2.71875,
+      "active_processes": 0
+    },
+    "owned_vctip_residual_cleanup": [
+      {
+        "pid": 35496,
+        "birth": 1796629430.376469,
+        "name": "vctip.exe"
+      }
+    ]
+  },
+  "build": {
+    "command": [
+      "C:\\Users\\Johr\\.cargo\\bin\\cargo.exe",
+      "build",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "D:\\deltasieve-work\\post-icde2027\\snowshoe-height-producer-4243-20261207\\source\\Cargo.toml",
+      "--jobs",
+      "2",
+      "--release",
+      "-p",
+      "excel-shrink-cli",
+      "--bin",
+      "deltasieve",
+      "--message-format=json-render-diagnostics"
+    ],
+    "started": 1796629435.9528766,
+    "finished": 1796629707.0849507,
+    "returncode": 0,
+    "job_counters": {
+      "peak_job_committed_bytes": 2597462016,
+      "peak_process_committed_bytes": 2505043968,
+      "cpu_user_seconds": 483.8125,
+      "cpu_kernel_seconds": 37.71875,
+      "active_processes": 0
+    },
+    "owned_vctip_residual_cleanup": [
+      {
+        "pid": 7128,
+        "birth": 1796629437.4529676,
+        "name": "vctip.exe"
+      }
+    ]
+  },
+  "scope": "Private producer candidate. RAM-disk compiler cache is regenerable; sources, logs, receipts and final executable persist on D. No corpus output replacement or validation credit."
+}

@@ -1,0 +1,119 @@
+{
+  "at": 1797053561.1514966,
+  "status": "visual_review_required",
+  "candidate_category": "chart_rendering_variation",
+  "researcher_reviewed": false,
+  "automatic_difference_suppressed": false,
+  "assistant_visual_inspection": true,
+  "corpus": "enron",
+  "name": "9632bf8d4ebca0af7eab93d4b3ee61595b4fa9df3e2a448c585f577adf0191b6.xlsx",
+  "sheet": "Skew3",
+  "chart": "Diagramm 3",
+  "title": "Lower",
+  "changed_pixels": [
+    {
+      "x": 30,
+      "y": 59,
+      "before": [
+        195,
+        195,
+        195,
+        255
+      ],
+      "after": [
+        167,
+        167,
+        167,
+        255
+      ]
+    },
+    {
+      "x": 30,
+      "y": 107,
+      "before": [
+        195,
+        195,
+        195,
+        255
+      ],
+      "after": [
+        167,
+        167,
+        167,
+        255
+      ]
+    }
+  ],
+  "max_channel_delta": 28,
+  "connected_component_sizes": [
+    1,
+    1
+  ],
+  "image_size": [
+    285,
+    150
+  ],
+  "geometry_identical": true,
+  "source_checks": [
+    {
+      "before": "original.before-save.xlsx",
+      "after": "default.before-save.xlsx",
+      "five_chart_parts_identical": true,
+      "lower_series_cells_equal": {
+        "C1": {
+          "type": "n",
+          "formula": null,
+          "value": "-5"
+        },
+        "D1": {
+          "type": "n",
+          "formula": null,
+          "value": "-4"
+        },
+        "C2": {
+          "type": "n",
+          "formula": null,
+          "value": "8"
+        },
+        "D2": {
+          "type": "n",
+          "formula": null,
+          "value": "7"
+        }
+      }
+    },
+    {
+      "before": "OR-rebuilt.xlsx",
+      "after": "SDR-rebuilt.xlsx",
+      "five_chart_parts_identical": true,
+      "lower_series_cells_equal": {
+        "C1": {
+          "type": "n",
+          "formula": null,
+          "value": "-5"
+        },
+        "D1": {
+          "type": "n",
+          "formula": null,
+          "value": "-4"
+        },
+        "C2": {
+          "type": "n",
+          "formula": null,
+          "value": "8"
+        },
+        "D2": {
+          "type": "n",
+          "formula": null,
+          "value": "7"
+        }
+      }
+    }
+  ],
+  "bindings": {
+    "G:\\deltasieve-work\\post-icde2027\\ld-9632bf8d-1153\\retained\\report.json": "42217dc3c665d911ec25d5fd6b0e71174f32a67a79aa29eff9e51a501e7b534f",
+    "G:\\deltasieve-work\\post-icde2027\\ld-9632bf8d-1153\\retained\\evidence\\cc65cdffd373af6ac82106860fe321cdb135d05790b76097f08cc0bbb24b1ac9.png": "cc65cdffd373af6ac82106860fe321cdb135d05790b76097f08cc0bbb24b1ac9",
+    "G:\\deltasieve-work\\post-icde2027\\ld-9632bf8d-1153\\retained\\evidence\\0877abff02069b3bff943e0f059cd19fee7237c27f8434e66bc4abdd7f3fcf59.png": "0877abff02069b3bff943e0f059cd19fee7237c27f8434e66bc4abdd7f3fcf59"
+  },
+  "scope": "Two isolated grayscale shade changes and equal raw/rebuilt chart definitions/series cells support a rendering-variation suspicion. No causal automatic clearance, researcher-review label or suppression. All raw differences retained."
+}

@@ -1,0 +1,16 @@
+--- after/models.rs
++++ before/models.rs
+@@ -342,10 +342,10 @@
+     /// A row can visibly clear inherited column borders or fills without
+     /// introducing a visible border or fill of its own.
+     pub(crate) fn row_style_masks_column_format(&self, style: &Xf) -> bool {
+-        // Explicit row formats clear inherited borders and fills even without
+-        // applyBorder/applyFill. Cell-level override rules remain separate.
++        // Excel's explicit row format clears column borders even when its XF
++        // omits applyBorder. Cell-level override rules remain separate.
+         (style.border_id == Some(0) && self.has_visible_column_border)
+-            || (style.fill_id == Some(0) && self.has_visible_column_fill)
++            || (style.applies_default_fill_override() && self.has_visible_column_fill)
+     }
+ 
+     pub(crate) fn row_style_has_tail_visual_effect(&self, style: &Xf, attributes: &[u8]) -> bool {

@@ -1,0 +1,229 @@
+{
+  "at": 1797480468.3845942,
+  "status": "closed_date_graph_source_and_native_date_arithmetic_controls_passed",
+  "records": [
+    {
+      "label": "real_enron",
+      "source_sha256": "58171f2df8579a97502f721fed6befb3481c516c992397cf064dc32918c175ba",
+      "graph": {
+        "today": "2026-12-17",
+        "today_root": "C1",
+        "formula_count": 8,
+        "expected_serials": {
+          "C1": 46373,
+          "C2": 46463,
+          "C3": 46555,
+          "C4": 46738,
+          "C5": 47104,
+          "C6": 48199,
+          "C7": 50026,
+          "C8": 57331
+        },
+        "integer_offset_cells": [
+          "B2",
+          "B3",
+          "B4",
+          "B5",
+          "B6",
+          "B7",
+          "B8"
+        ],
+        "scope": "Pure expected-value graph only. Caller must separately prove package/formula completeness, actual native values, local-day interval and render freshness. No global Pending clearance."
+      },
+      "cached_values": {
+        "C1": "46335",
+        "C2": "46427",
+        "C3": "46516",
+        "C4": "46700",
+        "C5": "47066",
+        "C6": "48161",
+        "C7": "49988",
+        "C8": "57293"
+      },
+      "formula_attributes": {
+        "C1": {
+          "ca": "1"
+        },
+        "C2": {
+          "ca": "1"
+        },
+        "C3": {
+          "ca": "1"
+        },
+        "C4": {
+          "ca": "1"
+        },
+        "C5": {
+          "ca": "1"
+        },
+        "C6": {
+          "ca": "1"
+        },
+        "C7": {
+          "ca": "1"
+        },
+        "C8": {
+          "ca": "1"
+        }
+      }
+    },
+    {
+      "label": "fixture_original",
+      "source_sha256": "1cfcb015bb0784c8a98092ab76a2e5f3ee52f806c3e935a633ef54cad6fe5de3",
+      "graph": {
+        "today": "2026-12-17",
+        "today_root": "A1",
+        "formula_count": 2,
+        "expected_serials": {
+          "A1": 46373,
+          "A2": 46373
+        },
+        "integer_offset_cells": [
+          "C1"
+        ],
+        "scope": "Pure expected-value graph only. Caller must separately prove package/formula completeness, actual native values, local-day interval and render freshness. No global Pending clearance."
+      },
+      "cached_values": {
+        "A1": "",
+        "A2": ""
+      },
+      "formula_attributes": {
+        "A1": {},
+        "A2": {}
+      }
+    },
+    {
+      "label": "fixture_candidate",
+      "source_sha256": "f9f5d4b7dcfdd3a871eaa2ac4655c361a5ee1c44231c358ef8721ec0911ad18b",
+      "graph": {
+        "today": "2026-12-17",
+        "today_root": "A1",
+        "formula_count": 2,
+        "expected_serials": {
+          "A1": 46373,
+          "A2": 46374
+        },
+        "integer_offset_cells": [
+          "C1"
+        ],
+        "scope": "Pure expected-value graph only. Caller must separately prove package/formula completeness, actual native values, local-day interval and render freshness. No global Pending clearance."
+      },
+      "cached_values": {
+        "A1": "",
+        "A2": ""
+      },
+      "formula_attributes": {
+        "A1": {},
+        "A2": {}
+      }
+    }
+  ],
+  "calendar_rollover_controls": 3,
+  "negative_controls": [
+    {
+      "name": "no_today_root",
+      "reason": "exactly_one_today_root"
+    },
+    {
+      "name": "two_today_roots",
+      "reason": "exactly_one_today_root"
+    },
+    {
+      "name": "external_formula",
+      "reason": "closed_date_formula"
+    },
+    {
+      "name": "indirect_formula",
+      "reason": "closed_date_formula"
+    },
+    {
+      "name": "extra_formula_tail",
+      "reason": "ordered_date_components"
+    },
+    {
+      "name": "named_offset",
+      "reason": "ordered_date_components"
+    },
+    {
+      "name": "wrong_date_component",
+      "reason": "ordered_date_components"
+    },
+    {
+      "name": "other_base_cell",
+      "reason": "date_requires_today_root"
+    },
+    {
+      "name": "missing_offset",
+      "reason": "missing_integer_offset_cell"
+    },
+    {
+      "name": "fractional_offset",
+      "reason": "bounded_integer_date_offset"
+    },
+    {
+      "name": "boolean_offset",
+      "reason": "bounded_integer_date_offset"
+    },
+    {
+      "name": "text_offset",
+      "reason": "bounded_integer_date_offset"
+    },
+    {
+      "name": "offset_budget",
+      "reason": "bounded_integer_date_offset"
+    },
+    {
+      "name": "formula_constant_overlap",
+      "reason": "formula_constant_overlap"
+    },
+    {
+      "name": "duplicate_address_alias",
+      "reason": "duplicate_normalized_cell"
+    },
+    {
+      "name": "column_out_of_bounds",
+      "reason": "cell_address_bounds"
+    },
+    {
+      "name": "row_out_of_bounds",
+      "reason": "cell_address_bounds"
+    },
+    {
+      "name": "1904_date_system",
+      "reason": "unsupported_date_system"
+    },
+    {
+      "name": "early_today_date",
+      "reason": "bounded_today_date"
+    },
+    {
+      "name": "datetime_instead_of_local_day",
+      "reason": "bounded_today_date"
+    },
+    {
+      "name": "unqualified_1900_year",
+      "reason": "date_year_outside_supported_domain"
+    },
+    {
+      "name": "future_year_overflow",
+      "reason": "date_year_outside_supported_domain"
+    },
+    {
+      "name": "wrong_component_count",
+      "reason": "date_component_count"
+    }
+  ],
+  "bindings": {
+    "G:\\deltasieve-work\\post-icde2027\\calculation-pending-controls-20261216-4232\\proof.json": "b53393d559b0d1fcc8212f25e098dfa71d81d572d0e3135c2642f5c18c49c385",
+    "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\de243e9208e254b32a2a8ded35aeb251bfcc141717646872e7ffe467ed1a569a.xlsx": "58171f2df8579a97502f721fed6befb3481c516c992397cf064dc32918c175ba",
+    "G:\\deltasieve-work\\post-icde2027\\calculation-pending-controls-20261216-4232\\worksheet-chart-original.xlsx": "1cfcb015bb0784c8a98092ab76a2e5f3ee52f806c3e935a633ef54cad6fe5de3",
+    "G:\\deltasieve-work\\post-icde2027\\calculation-pending-controls-20261216-4232\\worksheet-chart-candidate.xlsx": "f9f5d4b7dcfdd3a871eaa2ac4655c361a5ee1c44231c358ef8721ec0911ad18b",
+    "G:\\deltasieve-work\\post-icde2027\\nonvolatile-date-native-20261217-4559\\constant-date-chart\\comparison\\OR-rebuilt.xlsx": "0235d452e740c4bcdc3be078b07ff41fe6bbb80d966590bfb4000c81931d0bef",
+    "G:\\deltasieve-work\\post-icde2027\\nonvolatile-date-native-20261217-4559\\constant-date-chart\\comparison\\SDR-rebuilt.xlsx": "389e537c4c4842975f87ed0f39a31707f20c584992041dde1293a4211ba8670b",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\test-closed-today-date-graph-20261217-4563.py": "7c1fcc023483dd0f5801aeebcca1dcd88c454138a6024afa688a3965bd179dac",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\closed_today_date_graph_v1.py": "90914e7d4847d4e162d1500e2956c102bafc3e7173531de67c9a90a1bb707c89",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\nonvolatile-date-control-independent-audit-20261217-4560.json": "6bb8ba7a0838f47676ce4461b355981c6d9366fea2cfd6a23bd459863d217381"
+  },
+  "coverage_credit": false,
+  "scope": "Expected-value primitive for one local TODAY root plus direct DATE/YEAR/MONTH/DAY with explicit integer-cell offsets,1900system and dates>=1901. Whole-package completeness, runtime local-day window, every actual volatile-native formula/cache and chart freshness remain separate. Observed ca flags retained as scheduling metadata, not ignored for runtime completion. No Pending override, formula rewrite in corpus files or new native success."
+}

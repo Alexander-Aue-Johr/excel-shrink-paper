@@ -1,0 +1,109 @@
+{
+  "at": 1797491439.2669644,
+  "cases": [
+    {
+      "name": "equal",
+      "facts": {
+        "exact_rgba_equal": true,
+        "left_size": [
+          3,
+          3
+        ],
+        "right_size": [
+          3,
+          3
+        ],
+        "overlap_rgba_equal": true,
+        "unmatched_pixels_all_opaque_white": true,
+        "exact_white_trailing_margin_equivalent": false
+      }
+    },
+    {
+      "name": "white-bottom",
+      "facts": {
+        "exact_rgba_equal": false,
+        "left_size": [
+          3,
+          3
+        ],
+        "right_size": [
+          3,
+          4
+        ],
+        "overlap_rgba_equal": true,
+        "unmatched_pixels_all_opaque_white": true,
+        "exact_white_trailing_margin_equivalent": true
+      }
+    },
+    {
+      "name": "white-right",
+      "facts": {
+        "exact_rgba_equal": false,
+        "left_size": [
+          3,
+          3
+        ],
+        "right_size": [
+          4,
+          4
+        ],
+        "overlap_rgba_equal": true,
+        "unmatched_pixels_all_opaque_white": true,
+        "exact_white_trailing_margin_equivalent": true
+      }
+    },
+    {
+      "name": "dark-tail",
+      "facts": {
+        "exact_rgba_equal": false,
+        "left_size": [
+          3,
+          3
+        ],
+        "right_size": [
+          3,
+          4
+        ],
+        "overlap_rgba_equal": true,
+        "unmatched_pixels_all_opaque_white": false,
+        "exact_white_trailing_margin_equivalent": false
+      }
+    },
+    {
+      "name": "transparent-tail",
+      "facts": {
+        "exact_rgba_equal": false,
+        "left_size": [
+          3,
+          3
+        ],
+        "right_size": [
+          3,
+          4
+        ],
+        "overlap_rgba_equal": true,
+        "unmatched_pixels_all_opaque_white": false,
+        "exact_white_trailing_margin_equivalent": false
+      }
+    },
+    {
+      "name": "changed-overlap",
+      "facts": {
+        "exact_rgba_equal": false,
+        "left_size": [
+          3,
+          3
+        ],
+        "right_size": [
+          3,
+          4
+        ],
+        "overlap_rgba_equal": false,
+        "unmatched_pixels_all_opaque_white": true,
+        "exact_white_trailing_margin_equivalent": false
+      }
+    }
+  ],
+  "source_sha256": "620ac8301e5c66630b9d9cb528c6e13c5122823d388f743063d33850f54c0a00",
+  "scope": "Exact equality and white-tail checks only; no RGB tolerance, no resampling, no chart or semantic tail waiver."
+}

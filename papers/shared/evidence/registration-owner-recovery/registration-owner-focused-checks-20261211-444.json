@@ -1,0 +1,41 @@
+{
+  "at": 1796998709.0615013,
+  "status": "local_registration_owner_candidate_focused_checks_passed_not_runtime_admitted",
+  "source_hashes": {
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\CaptureSetup.psm1": "216365509e271816a8e5398a1db76e0f69ed1327e0b4330da908c17d155e89e3",
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\TargetedResidentCleanup.psm1": "636e7844d997c4f2e62cdf323a0b933926f549db011e57ee2247f986a00aa625",
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\run-targeted-comparison.ps1": "61a18257dc2730292c4dc043e61d4d7fee8ce36aa8e39ec4794db932d353e7dd",
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\targeted-registration-owner.tests.ps1": "053f24eac97e0d9d68a29aeb23bc5864ff3387c837da6af6cfa9b00518f7dd90",
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\targeted-registration-launcher-failure.tests.ps1": "6e1a074baea071ba33bd407ac069603d4bb854f158ca348502d032931e82932c",
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\targeted-registration-journal.tests.ps1": "13ea89054cc6398bcda93ca5724744b9512c07d268f5475878293371b0a7c0e4",
+    "C:\\Users\\Johr\\.codex\\worktrees\\datagov-validation-watch\\excel-shrink-rust\\excel-shrink-cli\\office-capture\\tests\\targeted-resident-cleanup.tests.ps1": "3b21ffc57945c7bdc4a78fea3eac654cb5446e4422f0bfc1aaded77b272e65a6"
+  },
+  "checks": [
+    {
+      "test": "targeted-registration-owner.tests.ps1",
+      "exit_code": 0,
+      "observed": "Owner separation, missing/invalid ownership refusal, no-lease recovery, idempotency, newer-value protection, previous absence and junction refusal."
+    },
+    {
+      "test": "targeted-registration-launcher-failure.tests.ps1",
+      "exit_code": 0,
+      "observed": "Actual private-desktop owned launcher with deliberate nonzero mock exit restores own registration despite no profile lease. No Excel or WebView started."
+    },
+    {
+      "test": "targeted-registration-journal.tests.ps1",
+      "exit_code": 0,
+      "observed": "Existing/new registration recovery, newer registration protection, durable-backup failure prevents mutation."
+    },
+    {
+      "test": "targeted-resident-cleanup.tests.ps1",
+      "exit_code": 0,
+      "observed": "Finish requests, native/pool cleanup, bounded incomplete cleanup and junction isolation; unconfirmed fixture warning expected."
+    },
+    {
+      "test": "run-targeted-comparison.ps1 syntax",
+      "exit_code": 0,
+      "observed": "PowerShell parser reported no errors."
+    }
+  ],
+  "scope": "Recorded actual successful tool executions in this chat, not a native workbook qualification or bounded-job receipt. Initial test-only failures (null vs empty legacy token and PowerShell expected child-stderr handling) were corrected before these passes. Production assets remain admitted129b and unchanged. Actual Excel integration, forced launcher crash recovery and48h stability remain unproven."
+}

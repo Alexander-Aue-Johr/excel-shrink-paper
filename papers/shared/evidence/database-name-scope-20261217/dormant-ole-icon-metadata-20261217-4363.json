@@ -1,0 +1,129 @@
+{
+  "status": "actual_cached_icon_metadata_observed_with_rejection_controls",
+  "witnesses": [
+    {
+      "side": "original",
+      "source_sha256": "0eb3da279dadd4a8a566e0cb0aff96b16939b6dcad7a78b86d2ae211fa963c9e",
+      "observation": {
+        "status": "cached_pdf_icon_structure_observed_not_consumer_closure",
+        "records": [
+          {
+            "worksheet": "xl/worksheets/sheet3.xml",
+            "shape_id": "_x0000_s15373",
+            "prog_id": "AcroExch.Document.2015",
+            "auto_load_declared": "<schema-default-false>",
+            "persistence_part": "xl/embeddings/oleObject1.bin",
+            "persistence_sha256": "bc7d418b8345f6e7c2bc37da6cf8f87e16925984b915770b44bd01c8c3977f95",
+            "preview_part": "xl/media/image3.emf",
+            "preview_sha256": "465449a788344aaeaa8b075ee2aea55aa4051915dd79e709b833193f5acb1abe",
+            "vml_part": "xl/drawings/vmlDrawing1.vml"
+          }
+        ],
+        "embedded_bytes_opaque": true,
+        "consumer_closure_proven": false,
+        "runtime_activation_observation": "not_performed",
+        "runtime_nonactivation_proven": false,
+        "capture_waiver": false,
+        "coverage_credit": false
+      }
+    },
+    {
+      "side": "candidate",
+      "source_sha256": "78ccbb58d997deae2a7ce58005ca0644c456445f7546e1661670bfd598675241",
+      "observation": {
+        "status": "cached_pdf_icon_structure_observed_not_consumer_closure",
+        "records": [
+          {
+            "worksheet": "xl/worksheets/sheet3.xml",
+            "shape_id": "_x0000_s15373",
+            "prog_id": "AcroExch.Document.2015",
+            "auto_load_declared": "<schema-default-false>",
+            "persistence_part": "xl/embeddings/oleObject1.bin",
+            "persistence_sha256": "bc7d418b8345f6e7c2bc37da6cf8f87e16925984b915770b44bd01c8c3977f95",
+            "preview_part": "xl/media/image3.emf",
+            "preview_sha256": "465449a788344aaeaa8b075ee2aea55aa4051915dd79e709b833193f5acb1abe",
+            "vml_part": "xl/drawings/vmlDrawing1.vml"
+          }
+        ],
+        "embedded_bytes_opaque": true,
+        "consumer_closure_proven": false,
+        "runtime_activation_observation": "not_performed",
+        "runtime_nonactivation_proven": false,
+        "capture_waiver": false,
+        "coverage_credit": false
+      }
+    }
+  ],
+  "positives": [
+    "explicit-autoLoad-0",
+    "explicit-autoLoad-false"
+  ],
+  "rejections": [
+    {
+      "label": "auto-load-true",
+      "reason": "object_auto_load_enabled_or_invalid"
+    },
+    {
+      "label": "invalid-boolean",
+      "reason": "object_auto_load_enabled_or_invalid"
+    },
+    {
+      "label": "linked-object",
+      "reason": "different_or_unknown_object_flags"
+    },
+    {
+      "label": "content-object",
+      "reason": "object_not_icon"
+    },
+    {
+      "label": "word-progid",
+      "reason": "unsupported_object_progid"
+    },
+    {
+      "label": "external-relation",
+      "reason": "external_object_or_preview"
+    },
+    {
+      "label": "vml-macro",
+      "reason": "vml_formula_or_macro_binding"
+    },
+    {
+      "label": "duplicate-vml-shape",
+      "reason": "ambiguous_vml_shape"
+    },
+    {
+      "label": "different-fallback",
+      "reason": "different_or_unknown_object_flags"
+    },
+    {
+      "label": "undeclared-choice-prefix",
+      "reason": "undeclared_choice_prefix"
+    },
+    {
+      "label": "activeX-package",
+      "reason": "active_control_or_macro_package"
+    }
+  ],
+  "bindings": {
+    "G:\\deltasieve-work\\post-icde2027\\remaining-alias-noop-native-20261217-4351\\alias-c4b410c28d56faa82fb2\\start-binding.json": "910ae3eb8370757ec2afdf9da9c2d1c5e3995e92de079043da6246f5636a05fe",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\test-dormant-ole-icon-metadata-20261217-4363.py": "d8ee21d7b9bbb1005440cf3c324c1a33f51a98bb6e15d8906589ee040ee49bf8",
+    "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\dormant_ole_icon_metadata_v1.py": "07694fae7b6daaa77871386868e4aa8d564633b29a7ba16457cf24331e1cb01b",
+    "\\\\?\\V:\\excel-shrink-paper\\external\\excel-shrink-rust\\.tmp\\validation-temp\\profile-study-20261109\\originals\\unfaelle-gewalt-kinder-tabellenband-xlsx-5230001.xlsx": "0eb3da279dadd4a8a566e0cb0aff96b16939b6dcad7a78b86d2ae211fa963c9e",
+    "J:\\deltasieve-work\\post-icde2027\\border-padding-reclean-1940\\outputs\\destatis-00\\unfaelle-gewalt-kinder-tabellenband-xlsx-5230001.xlsx": "78ccbb58d997deae2a7ce58005ca0644c456445f7546e1661670bfd598675241"
+  },
+  "references": [
+    {
+      "url": "https://learn.microsoft.com/en-us/dotnet/api/documentformat.openxml.spreadsheet.oleobject?view=openxml-3.0.1",
+      "supports": "autoLoad declares whether embedded host is called automatically on workbook open"
+    },
+    {
+      "url": "https://learn.microsoft.com/office/vba/api/excel.oleobjects.autoload",
+      "supports": "new OLE objects default false; ActiveX ignores this property"
+    },
+    {
+      "url": "https://schemas.liquid-technologies.com/officeopenxml/2006/ct_oleobject1.html",
+      "supports": "CT_OleObject schema default autoLoad=false"
+    }
+  ],
+  "scope": "Read-only metadata, ownership and flag recognition. Binary remains opaque. No runtime nonactivation observation, consumer closure, alias renaming, native run or coverage credit. Synthetic mutations are in-memory parser controls, not Excel-rendered fixtures."
+}

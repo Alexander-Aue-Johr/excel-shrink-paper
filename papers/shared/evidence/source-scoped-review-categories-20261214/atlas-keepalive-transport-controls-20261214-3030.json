@@ -1,0 +1,56 @@
+{
+  "at": 1797241734.317532,
+  "before": {
+    "source": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\serve_shared_archive_atlas.py",
+    "source_sha256": "7c1e44c3b40c915de6f65176159da5a9a82523198814446c255db7dc61c48daf",
+    "requests": [
+      {
+        "path": "index.html",
+        "client_port": 51647,
+        "http_version": 10,
+        "will_close": true,
+        "bytes": 8244,
+        "sha256": "bb46974a3fc934ead2fa46b8636f06c538b684c518749a467c21458265811322"
+      },
+      {
+        "path": "atlas-assets/model.js",
+        "client_port": 51648,
+        "http_version": 10,
+        "will_close": true,
+        "bytes": 34898,
+        "sha256": "183a6e971b4e6ce0b73415b1abf5e6c53e4980b0f7a941a6d998dcd2812e7998"
+      }
+    ],
+    "distinct_client_ports": 2,
+    "head_and_following_get_framing_verified": false,
+    "root_traversal_rejected": false
+  },
+  "after": {
+    "source": "J:\\deltasieve-work\\post-icde2027\\paper-aligned\\serve_shared_archive_atlas_keepalive_v1.py",
+    "source_sha256": "1732c4f5ac30cc021176779c155edc54be4555ee752e07f09fbe475ace644bc5",
+    "requests": [
+      {
+        "path": "index.html",
+        "client_port": 51650,
+        "http_version": 11,
+        "will_close": false,
+        "bytes": 8244,
+        "sha256": "bb46974a3fc934ead2fa46b8636f06c538b684c518749a467c21458265811322"
+      },
+      {
+        "path": "atlas-assets/model.js",
+        "client_port": 51650,
+        "http_version": 11,
+        "will_close": false,
+        "bytes": 34898,
+        "sha256": "183a6e971b4e6ce0b73415b1abf5e6c53e4980b0f7a941a6d998dcd2812e7998"
+      }
+    ],
+    "distinct_client_ports": 1,
+    "head_and_following_get_framing_verified": true,
+    "root_traversal_rejected": true
+  },
+  "stage_sha256": "c27f56e692c24683590b7254c8c919f81bcbcf3617de2ade0d1688ce0c9e3daa",
+  "source_sha256": "0b25c33f50fc8eed5dc598a9ecda74b17941f4deb3cdb0255018576ab7cdfacc",
+  "scope": "Actual two-request loopback controls: old reader closes each connection; HTTP/1.1 reader reuses one connection with identical payloads, correct HEAD/GET framing and unchanged traversal rejection. Temporary owned test servers close. No native comparison, global socket tuning, browser test, data or verdict mutation."
+}

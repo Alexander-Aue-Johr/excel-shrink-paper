@@ -1,0 +1,37 @@
+{
+  "command": [
+    "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe",
+    "-STA",
+    "-NoProfile",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "I:\\deltasieve-work\\post-icde2027\\shared-local-policy-20261212-1306\\runtime-release\\office-capture\\run-targeted-comparison.ps1",
+    "-Binary",
+    "I:\\deltasieve-work\\post-icde2027\\shared-local-policy-20261212-1306\\runtime-release\\deltasieve.exe",
+    "-Original",
+    "\\\\?\\G:\\deltasieve-work\\enron-sheetshrink-20261110\\inputs\\f12f0da65c6ebc94d62c92a5761c70b0f0f5788a86753e4a0eec230a420b35fc.xlsx",
+    "-Default",
+    "I:\\deltasieve-work\\post-icde2027\\e4-format-negative-inputs-2733-20261205\\removed-E4-only.xlsx",
+    "-Output",
+    "G:\\deltasieve-work\\post-icde2027\\sg-format-e4-1327\\comparison",
+    "-ObservatoryGroup",
+    "G:\\deltasieve-work\\post-icde2027\\sg-format-e4-1327\\observatory",
+    "-ChartCaptureMode",
+    "deterministic",
+    "-OperationTimeoutSeconds",
+    "180",
+    "-CaptureIdleTimeoutSeconds",
+    "600"
+  ],
+  "started": 1797069244.1627407,
+  "finished": 1797069264.1815472,
+  "returncode": 0,
+  "job_counters": {
+    "peak_job_committed_bytes": 2035261440,
+    "peak_process_committed_bytes": 453582848,
+    "cpu_user_seconds": 30.015625,
+    "cpu_kernel_seconds": 10.921875,
+    "active_processes": 0
+  }
+}

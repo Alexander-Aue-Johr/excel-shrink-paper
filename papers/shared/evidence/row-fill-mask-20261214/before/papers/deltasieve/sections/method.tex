@@ -1,0 +1,835 @@
+\subsection{Comparison subject and observation model}
+Figure~\ref{fig:validation-overview} relates changed input, selected native
+coverage and retained evidence. The input is an original/transformed pair,
+a state-preparation policy and a renderer environment. The principal comparison
+opens separate owned Excel processes and observes both partners after full
+rebuilding in place. Ordinary-save and pre-rebuild controls retain the effects
+of serialization and calculation. Conversion of a legacy XLS source precedes
+this subject and has its own failure outcome.
+
+Let $A$ and $B$ denote the compared states, $E$ their justified relevant visual
+area and $C$ the selected observation regions. The intended selector obligation
+is to include every transformation-induced visual difference inside $E$ in $C$.
+Pixel equality on $C$ tests the selected observations. It does not establish
+that the selector met that obligation. Independent reference captures and
+visible mutations evaluate this second question. Renderer variability and
+unsupported dependencies remain explicit boundaries of the model.
+
+\subsection{State preparation and attribution controls}
+Opening a workbook can repair or normalize its stored representation, saving
+can remove structure, and recalculation can change cached results. The comparison
+therefore names the operations that produced each observed state. Let $W_0$ be
+the raw package, $W_s$ its ordinary-save control and $W_r$ the rebuilt saved
+control. The transformed workbook has corresponding controls.
+Separately prepared Check Performance outputs enter as transformed inputs.
+
+Legacy shared editing can prevent even the first Office.js workbook-identity
+query from completing. Policy v43 unlinks the internal revision-header
+relationship in disposable capture copies, retaining cell payloads and revision
+parts during staging. The report records whether each lane applied this control.
+The resulting subject is the saved and rebuilt exclusive copy, not collaborative
+operation in the old shared mode. In one previously failing Enron pair, removing
+only that relationship enabled native comparison. The actual original and
+SheetShrink inputs subsequently completed without selected-image differences;
+an unshared control also passed~\cite{posticderegressioncontrols}.
+
+Control differences explain changes introduced by opening, saving or rebuilding.
+Legacy format conversion and explicit repair produce
+separately identified artifacts.
+
+Each control records its parent identity, native environment and generation
+recipe. A reusable control artifact saves preparation work but supplies no new
+visual verdict. If opening or a required operation fails, that state remains
+unavailable.
+This separation also permits attributing a reduced package to Excel's save
+behavior without crediting that reduction to the tested cleanup operation.
+
+\subsection{Streaming change evidence}
+The package analyzer uses borrowed XML byte views with bounded hierarchy and
+attribute state. It resolves shared strings, cell formats and relationships before
+interpreting a coordinate change. String and formula interpretation can require
+decoding, but worksheet analysis does not instantiate a general XML DOM or an
+Excel object per cell.
+
+Cell evidence is written as fixed-size records containing coordinates, a
+SHA-256 fingerprint and classification flags. The current record is 40 bytes.
+The record stream resides in an owned scratch file instead of a heap map of
+cell objects. Sorted streams are merged by coordinate, distinguishing changed,
+added and removed cells. Equal stream digests avoid repeated cell comparison.
+The merge is linear in the combined record counts, excluding XML parsing,
+style resolution, hashing and selected dependency work. Scratch I/O is an explicit
+cost of this memory organization. Shared strings, styles, layout records,
+selected changes and native images remain additional memory consumers.
+
+Figure~\ref{fig:cell-record} gives the streaming comparison algorithm. The writer
+requires unique ascending numeric coordinates, rejects nested or unclosed cells,
+and hashes a cell's text incrementally. A very large cell body therefore need
+not become one temporary string. Record readers require complete records. A
+truncated scratch file cannot become a shorter valid sheet. This strict stream
+contract permits a two-way merge without a separate sorting pass for supported
+ordered worksheets.
+\input{figures/cell-stream-algorithm}
+
+\input{../shared/streamed-audit-evidence}
+
+The fingerprint preserves distinctions that the model has not justified merging.
+Unsupported serialization can therefore produce conservative extra work rather
+than a semantic-equivalence claim. Canonicalizing style-table references is a
+specific supported operation, not a general normalization of arbitrary formulas,
+XML extensions or renderer behavior.
+
+Stylesheet editor metadata also requires a bounded identity rule. Excel can add
+the known revision namespace used only by named-style identifiers, together with
+an unused \texttt{x16r2} namespace and their compatibility tokens, while merging
+duplicate format entries. After validating the supported style-table links, the
+analyzer excludes only these qualified root-header additions from shared style
+identity. It requires the exact known namespace bindings, no unknown root
+attributes, no use of \texttt{x16r2}, and revision attributes only at the supported
+named-style identifier location. Other compatibility tokens and all formatting
+components remain significant, including \texttt{x14ac:knownFonts}. Unknown uses
+retain the original context. This changes comparison fingerprints, not workbook
+XML. The report counts qualified parsed stylesheet versions separately from
+changed cells; a cache hit does not increment the count
+\cite{stylesheeteditormetadata}.
+
+A separate current-render qualification concerns \texttt{applyFill}. Excel uses
+this flag to control propagation of later named-style edits, so removing it is
+not a claim of future editing equivalence~\cite{openxmlapplyfill}. For a supported
+cell format whose explicit fill and referenced base both explicitly select the
+same verified empty fill zero, the analyzer excludes a true \texttt{applyFill}
+flag from the comparison-local key. The base-format identity and all other
+properties remain significant. The gate requires known stylesheet namespace
+metadata, unique attributes and exactly the empty pattern shape; painted,
+extended, foreign or mismatched-base cases retain the conservative path.
+Figure~\ref{fig:empty-fill-identity} shows the observed serialization change.
+No input XML is rewritten, and the report counts qualified parsed stylesheet
+versions rather than claiming new pixel observations~\cite{emptyfillidentity}.
+\input{figures/empty-fill-identity}
+
+A format index has no cross-package meaning. Style identity resolves fonts,
+fills, borders, number formats and base-format inheritance, so a permutation
+of format tables does not create a change at every cell. Changed shared context,
+including themes or unsupported style representations, retains the conservative
+path. A removed blank cell can expose an inherited row or column format even
+when values are unchanged. Conversely, an absent untyped blank and an empty
+untyped record can supply the same blank input to a conditional rule. The full
+visual fingerprint and the rule-input fingerprint therefore have different
+responsibilities.
+
+Figure~\ref{fig:xml-reader-states} shows the streaming XML token reader.
+\input{figures/xml-reader-states}
+
+\subsection{Dependency-aware candidate selection}
+Direct value, formula, style and layout changes create candidates. Effects
+propagate beyond their edited coordinates. A row-height change can move later
+content, a column-width change can move content to its right, and a merged or
+centered span can extend the required text context. Changed inherited row
+formats are coalesced into contiguous runs, with unchanged rows splitting the
+runs. This reduces candidate objects while preserving the union of requested
+regions.
+
+For bounded, valid, pairwise disjoint merge lists, comparison canonicalizes the
+rectangle order. Reordering identical rectangles therefore creates no layout
+candidate. Valid row \texttt{thickTop}/\texttt{thickBot} hints instead trigger
+native effective-height checks, including on fixed-height rows. A measured
+height change retains downstream coverage. Unsupported merge structures or
+invalid hints retain conservative fallback.
+
+Conditional-format selection resolves the supported rule formula, application
+area and referenced inputs. A changed precedent selects the affected application
+region even when its own appearance is unchanged. Local rules, area-wide inputs
+and explicitly referenced inputs require different dependency scopes. Exclusion
+requires unchanged supported rules, their relevant input fingerprints and layout.
+Unknown names, dynamic references, extensions or unresolved scope retain fallback
+coverage. DeltaSieve does not evaluate the rule to predict Excel's final color.
+The native renderer supplies that observation.
+
+Figure~\ref{fig:conditional-input} shows an unchanged rule whose precedent changes.
+Selection follows the dependency to its application region. It does not infer
+that unchanged serialized cells inside that region imply unchanged pixels.
+\input{figures/capture-methods/05-conditional-input}
+
+\subsection{Invert supported rule references}
+Enumerating every target cell of a whole-column conditional rule would defeat
+the purpose of selective rendering. For supported A1 references, DeltaSieve
+instead maps each changed source coordinate back to dependent target intervals.
+A relative scalar reference at row $a$ in a rule anchored at row $h$ reads source
+row $a+t-h$ when applied at target row $t$. A changed source row $x$ therefore
+selects target row
+\[
+ t=x-a+h.
+\]
+An absolute reference to row $a$ selects all permitted target rows when $x=a$,
+and none otherwise. Columns follow the corresponding rule. Range endpoints
+can independently mix absolute and relative axes. The implementation solves the
+resulting axis intervals, combines row and column intervals and intersects them
+with the application and comparison extents. It includes both shared and per-area
+anchor interpretations conservatively for disjoint application areas.
+
+This inversion avoids materializing the entire worksheet grid. Its work still
+depends on changed inputs, supported reference expressions and application areas.
+Cross-sheet references require a unique supported source sheet. Dynamic, external
+or ambiguous references retain fallback. Exhaustive small-grid regression
+controls compare the inverse result with direct forward reference evaluation,
+including mixed axes and reversed range endpoints. These tests verify the
+supported mapping, not arbitrary Excel formula semantics.
+
+Charts have a separate dependency closure. Equal chart XML and cached series
+values are insufficient because source cells can change independently of the
+cache. The exclusion gate requires unchanged chart parts, supported source
+references, source values and styles, source layout and visibility, conditional
+dependencies, shared package context and complete equal native placement.
+Chart sources are inspected beyond the worksheet capture envelope. Missing
+partners, ambiguous names, user-shape dependencies and unsupported references
+retain chart capture. A conservative mode exports every chart.
+
+\input{../shared/deterministic-chart-export-boundary}
+\input{../shared/immutable-atlas-snapshot-reuse}
+\input{../shared/invalid-pivot-selection}
+
+Capture selection, pixel detection and causal explanation supply different
+evidence. Two confirmed SheetShrink regressions illustrate the distinction.
+An empty E4 in the Enron \texttt{f12f0da6\ldots b35fc.xlsx} workbook supplied
+a source-linked chart number format on \texttt{Payoffs \& MR Analysis}.
+Removing it changed axis precision. A second case on Destatis sheet
+\texttt{21321-10}, row 605, changed the row's default font through style
+promotion and displaced the text baseline despite fixed height. Source-style
+and layout dependencies require comparison when their supported identity
+checks fail. A small changed-pixel count or a location within a chart does
+not establish harmless rendering variation.
+
+For these two cases, native captures exposed the visual differences, and
+targeted counterfactuals established their causes. Restoring E4 alone, or
+removing the newly promoted row-format attributes, recovered equality in
+the respective reference areas. The actual corrected producer outputs also
+passed bounded native reference checks. These experiments do not establish
+automatic causal attribution by DeltaSieve. Unresolved findings retain the
+label \emph{Visual review required}, and the evidence records that no
+researcher review was assigned~\cite{posticderegressioncontrols}.
+Figure~\ref{fig:confirmed-regression-xml} identifies the XML changes investigated
+by those controls.
+\input{../shared/figures/regression-xml}
+Figures~\ref{fig:chart-format-regression-native} and
+\ref{fig:row-font-regression-native} show the visual details.
+\input{../shared/figures/regression-native}
+
+A further producer regression involved a stored empty row on a worksheet with
+\texttt{zeroHeight="1"}, which makes unstored rows hidden by
+default~\cite{defaultrowvisibilitysdk}. In Data.gov's Crop Residue supplementary
+workbook, \texttt{IN\_Rice}, deletion of row 176 changed native range height and
+an inherited background. DeltaSieve's layout-selected capture recorded unequal
+native range heights and detected a pixel difference; follow-up XML inspection and a single-header
+restoration identified the visibility dependency. A matched negative reproduced
+the finding, while the restoration and actual corrected producer cleared it in
+their selected regions. This is a counterfactual explanation, not an implemented
+automatic causal classification. Blank cell values alone do not justify skipping
+row-layout effects. The producer now retains explicit visible exceptions to the
+hidden default~\cite{defaultrowvisibilitycontrols}.
+\input{../shared/figures/default-row-visibility}
+\input{../shared/thick-border-row-padding}
+
+Graphical objects require both package identity and native geometry. Relationship
+mapping binds an object to its actual worksheet. Supported lines include their
+stroke envelope. Zero geometric height alone cannot exclude visible ink.
+Cached previews of embedded objects can render even when Excel labels their
+shape kind unsupported. Unsupported objects therefore prevent a finite-bound
+claim unless their own explicit qualification succeeds.
+
+\begin{table}[t]
+\caption{Selection obligations. An exclusion applies only within the supported
+representation and the recorded state pair.}
+\label{tab:selection-obligations}
+\centering\footnotesize
+\begin{tabular}{p{.24\columnwidth}p{.66\columnwidth}}
+\hline
+Effect & Required context \\
+\hline
+Cell formatting & Resolved cell, row and column components \\
+Row/column layout & Native effective geometry and later content \\
+Conditional rule & Rule, application region and supported input closure \\
+Chart & Source cells, package graph, formatting and live placement \\
+Drawing or OLE & Resolved owner, frame, ink or preview and native bounds \\
+Uniform tail & Complete transitions and a finite relevant envelope \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Finite observation envelopes}
+The relevant envelope includes values, formulas, supported visible formatting,
+text context and qualified object extents from both compared states. Removed
+content therefore remains in scope. Native-qualified drawing bounds refine the
+rebuilt-state envelope. Save-control changes retain their own attribution records
+without automatically enlarging that distinct rebuilt comparison.
+
+An empty exterior row cannot move earlier content. Effective-height selection
+and image selection use the same lower union boundary, while earlier empty rows
+remain relevant. Native zero-width and zero-height ranges keep their geometry
+and a non-rendered outcome. A transition to a visible range remains a finding.
+No white image is invented for a missing or zero-area observation.
+
+Repeated inherited backgrounds need a finite-bound argument. For supported
+borderless solid fills, the analyzer retains explicit cells, row and column
+transitions, contextual neighbors and supported conditional application areas.
+Uniform unfilled column styles beneath a solid row background introduce no
+additional horizontal fill edge. Fonts and widths alone do not create such an
+edge in an empty band. Column fill transitions, inherited column borders,
+unknown styles and unsupported rules remain relevant. Finite row borders retain
+the full width through XFD, ending vertically at the last finite row transition
+and its following context~\cite{rowborderbackground}. Supported finite filters and
+conditional regions remain in the envelope with following context. Full-grid
+or unresolved application areas retain the conservative path.
+
+\input{../shared/pli-tail-height-control}
+\input{../shared/snowshoe-painted-tail-height}
+
+An entirely cell-free trailing row can carry font and automatic-height hints
+without adding ink to a known uniform solid background. On default-visible
+worksheets, DeltaSieve can bound this tail only when the explicit row style's
+non-font identity matches the known full-width column background. Explicit
+cells, fixed heights, borders, hidden/outline state, unfamiliar attributes and
+finite content or dependency extents retain their obligations. The existing
+whole-background gate must also succeed. On default-hidden worksheets
+(\texttt{zeroHeight}), stored non-hidden row headers remain visible exceptions
+and extend the relevant frontier even without cells or styles. The report's
+\texttt{solid\_empty\_row\_tail\_excluded} flag records a planning exclusion,
+not observed pixel equality beyond the envelope~\cite{solidemptybackgroundtail}.
+
+Recognized inactive print views must not prevent this finite-bound proof.
+For stored \texttt{customSheetView} records, the parser accepts the known
+Boolean \texttt{fitToPage} attribute and the six standard header/footer text
+leaves only inside their supported \texttt{headerFooter} container. The active
+worksheet view is checked separately. Wrong namespaces, unknown options,
+misplaced text and unsupported nesting retain the conservative path. Stored
+print text remains in the XML fingerprint and rebuild obligations; this rule
+qualifies the current worksheet rendering, not applying an alternate view or
+printing. The report's \texttt{inactive\_stored\_views} and
+\texttt{background\_tail\_sampling} flags identify the distinct metadata and
+background decisions. Cell, height and chart obligations remain independent~\cite{storedprintviews}.
+
+The same scoped parser additionally accepts Boolean \texttt{showPageBreaks} and
+\texttt{printArea} attributes and an empty \texttt{printOptions} child containing
+only Boolean \texttt{horizontalCentered}. These describe stored view or print
+settings~\cite{openxmlcustomviewprint}; they do not activate that view. Unknown
+options, invalid Boolean values, children or nesting remain conservative. The
+complete stored metadata stays in the audit. Thus differing revision identifiers
+on a recognized stored auto-filter need not create an active whole-sheet layout
+obligation; active view, cell and geometry changes remain independent. Native
+stored-only and visible-change controls exercise this bounded extension
+\cite{storedviewprintoptions}.
+
+
+A closed metadata case avoids rejecting that existing background proof:
+an attribute-free, empty, unprefixed \texttt{dataConsolidate} element in the standard
+worksheet namespace, directly below the worksheet root, contains no source
+ranges or explicit options~\cite{openxmlconsolidation}. Only this exact form
+qualifies; attributes, child elements, foreign namespaces and nested occurrences
+retain the conservative path. This does not equate changed column styles or
+relax any pixel test. The XML model retains its rebuild blocker, and the native
+path still records observed in-place rebuilds. The report's
+\texttt{inactive\_empty\_data\_consolidation} flag records the recognized marker;
+\texttt{background\_tail\_sampling} separately records whether the complete
+background proof succeeded~\cite{emptyconsolidationcontrol}.
+
+% Keep the opening line of this qualification with its continuation.
+\begingroup\clubpenalty=10000
+Worksheet custom properties also qualify under a closed schema. Their
+\texttt{customPr} leaves reference binary parts containing arbitrary user-defined
+name/value metadata~\cite{openxmlcustomproperty}. The analyzer recognizes only an
+unprefixed, attribute-free \texttt{customProperties} container directly below the standard worksheet root,
+with empty leaves containing exactly nonempty \texttt{name} and \texttt{r:id}
+attributes, unique serialized names and the known relationship namespace.
+Unknown attributes, children, non-whitespace text, CDATA and namespace rebinding retain the
+conservative extent. This qualification changes only background eligibility:
+metadata remains in the staged files, its XML still contributes to layout
+fingerprints, and existing rebuild blockers are not cleared.
+Changed values, effective formats, geometry, conditional rules and objects keep
+their separate obligations. The report records
+\texttt{custom\_properties\_\allowbreak background\_qualified} independently of
+the complete background proof and the pixel verdict~\cite{worksheetcustomproperties}.
+\par\endgroup
+
+These conditions permit less rendering without sampling the selected union.
+An unresolved outlying object can
+still force a full-grid plan and exhaust the available rendering budget.
+
+A worksheet default can also be irrelevant because explicit metadata overrides
+it everywhere. A post-submission rule omits \texttt{defaultColWidth} from the
+worksheet-default fingerprint only when resolved, nonoverlapping column records
+cover all 16,384 columns with explicit finite, nonnegative widths. Recognized
+\texttt{bestFit} flags retain the serialized current widths; best-fit columns
+have a non-default width~\cite{openxmlcolumn}. Missing widths, coverage gaps,
+unknown width flags and ambiguous records retain the dependency. All other
+worksheet-default attributes remain in the fingerprint, including row height,
+hidden-row defaults and descent metadata. Actual column-width and cell-input
+changes remain separate obligations. This removes an unused default from both
+layout and conditional-formatting context checks; it does not truncate unchanged
+conditional rules merely at the last populated row. The inspection record marks
+\texttt{default\_column\_width\_shadowed}; that planning proof is distinct from
+a pixel comparison or researcher review~\cite{shadowedcolumndefault}.
+
+\paragraph{Canonical empty-cell materialization}
+A separate post-submission rule handles a single changed column default whose
+resolved format differs only in \texttt{wrapText}. It requires packages without worksheet-cell formulas, unchanged non-worksheet dependencies apart from qualified editing
+metadata, equal other style components, and a complete equal native-height
+check from row 1 through the content envelope. Connections, query/table data,
+active content, conditional rules, row-format overrides and unknown worksheet
+markup retain the conservative path. Every common cell must remain identical
+under resolved style/string identities; the only additional cells admitted by
+this proof are canonical untyped empties matching the sparse side's inherited
+column format.
+
+This is not a blanket column-default exemption. The selector retains every
+input-bearing row from either state, all recognized merge and standard/x14
+validation application areas, and a neighboring-row halo, across the full content
+width. Simple named or broken external list sources can be inventoried for these
+captures without being classified as invisible. Existing capture obligations
+and raw XML findings are preserved. The report binds retained row spans and the
+native-height check; receipt validation additionally requires paired images
+covering those spans and their halos. In Data.gov's BayClams dictionary this
+retains eight text cells without explicit formats, rather than assuming that a
+stored cell necessarily overrides its column default~\cite{columnwrapbands}.
+Figure~\ref{fig:column-wrap-materialization} shows the saved representations.
+\input{../shared/figures/column-wrap-materialization}
+
+Stored numeric widths are preserved as finite, nonnegative metadata rather than
+rejected by a fixed 260-unit parser ceiling. Geometry is measured independently
+in Excel; the correction neither clamps the stored width nor invents a rendered
+size. The existing limits of 30,000 pixels per image edge and 32 megapixels
+continue to bound captures. Negative and nonfinite widths remain invalid~\cite{storedcolumnwidths}.
+
+Additional native blank-cell controls distinguish retained font witnesses from
+unrepresented typography. Removing a redundant blank was invariant with a matching
+retained visible or empty font witness in the tested automatic, fixed and wrapped
+cases. Removing an unrepresented large font reduced the automatic-height capture
+from 44.25 to 30 points and moved the following row; removing a painted blank also
+produced a difference. One fixed-height negative control was invariant, which does
+not establish a general exclusion. These eight controls grant no new capture
+waiver. A separate Hospital baseline completed 3,098 capture pairs without reported
+differences in 4,522 seconds; its many blank-style candidates motivate further
+proof obligations rather than an assumed safe omission~\cite{columngeometryfontcontrols}.
+
+An unchanged-input rendering control supplies the same archive to both native
+lanes under an explicit reference plan. For the two embedded-pie contexts of
+\texttt{8786050d\ldots}, the filename-controlled original and candidate
+archives are each compared with themselves. Both controls produce small pixel differences with equal measured geometry.
+This demonstrates renderer variability, but the controls do not reproduce the
+complete cross-pair masks: 12 of 27 and 13 of 19 changed pixels lie outside their
+observed union. Consequently the two findings retain \emph{Visual review required}.
+Identical standalone chart exports, small differences and a chart location do not
+by themselves establish a harmless rendering cause~\cite{columngeometryfontcontrols}.
+
+\subsection{All-state adaptive geometry}
+Figure~\ref{fig:capture-partition} illustrates the coverage invariant and the
+effect of measuring the same candidate in multiple native states.
+\input{figures/capture-partition}
+Candidate coalescing preserves holes and worksheet identity. Independent ranges
+are measured in batches through the native adapter. Every live state contributes
+to image-size qualification. A range hidden in one state can be large in its
+partner, so any oversized state forces further splitting. Each child is checked
+again. Large hidden spans can yield zero-area leaves rather than thousands of
+identical image requests.
+
+The planner respects both area and edge budgets. A conservative point-to-pixel
+allowance guides partitioning, but returned image dimensions are independently
+validated. A single cell exceeding the budget fails instead of being omitted.
+Measured row and column geometry handles hidden or irregular spans that make
+a fixed cell-count tile unreliable. Later states can repartition an area and
+backfill earlier observations.
+
+\input{../shared/capture-png-integrity}
+\input{../shared/unpainted-tail-time-control}
+
+A full logical worksheet is a special case: hidden row and column tails can
+make \texttt{A1:XFD1048576} a small rendered rectangle. We admit this fallback
+only if every compared state's native measurement fits one bounded image;
+otherwise it fails before full-grid partitioning. The report retains the
+measurements and decision, and the exported dimensions are checked independently.
+This captures the full requested range rather than claiming a semantic exclusion.
+The local planner checks these single-image obligations before subdividing other
+selected ranges: a later budget rejection should not first require thousands of
+unrelated geometry requests. Ordering changes neither selected coverage nor the
+acceptance rule; synthetic fitting and rejecting controls test both paths.
+For Enron workbook \texttt{8786050d\ldots}, the previous order was interrupted
+at 3,632 seconds after 10,364 geometry batches per state on
+\emph{PL Expense Analysis}. The reordered run rejected the unrenderable
+\emph{Adaytum Flight Details} full grid after 122.15 seconds, with one geometry
+batch per state. Frozen input hashes and all 20 selected ranges matched.
+The interrupted time is a lower bound, not a projected completion time;
+cache and concurrent load were uncontrolled, so this is not a matched speedup
+benchmark. Neither budget rejection completes visual validation. Separate finite
+negative and invariant controls preserve their expected pixel verdicts~\cite{columngeometryfontcontrols}.
+A separate narrow drawing rule accepts an explicitly vertically clipped,
+zero-height rectangular textbox only with a closed XML template, a complete
+native object census, and matching identity and geometry. Its padded object
+envelope is still captured. Zero height alone is insufficient: overflow remains
+a visible counterexample~\cite{boundedfullgriddevelopment}.
+
+\input{../shared/six-point-line-capture-control}
+\input{../shared/rebuild-state-telemetry}
+
+An empty column-width tail can be excluded from a mixed-fill background
+extent only when the default style is unpainted and no inherited row or column
+border is present. The extent still includes every explicit cell, finite
+conditional-formatting coverage, and the last solid-fill boundary with its
+neighbor. Unknown or unsupported paint semantics retain the conservative path.
+The report records this exclusion separately from pixel equality: it is a
+planning decision, not a rendered observation~\cite{widthtaildevelopment}.
+
+Internal boundaries retain required neighboring context for overflow, merged
+text and other supported layout effects. The final interior is cropped without
+resampling. A context region can change rendering even when its own pixels are
+later cropped. The renderer controls therefore compare a whole region with
+contextual parts and check seam consistency. Agreement of one seam is a local
+control, not a monolithic oracle for the workbook.
+
+\input{../shared/cell-stream-reuse-control}
+
+\input{../shared/mixed-picture-note-capture-control}
+
+\input{../shared/repeated-bottom-profile-diagnostic}
+
+\subsection{Owned native sessions}
+\input{../shared/foreign-taskpane-preservation}
+
+Each native lane owns its Excel process and exclusively leases a browser
+profile under an operating-system file lock. Reuse requires confirmed whole-job
+exit; an unlocked profile or a quiet heartbeat alone is insufficient. Recovery
+binds the owner PID and creation time, unique lease token, session and profile
+paths to the durable exit receipt. Windows path components normalize separator
+spelling without weakening these identity checks. Unconfirmed exits retain
+quarantine rather than admitting another session to the same profile.
+The allocator enforces its configured capacity before creating another slot:
+by default two for one paired comparison, or two per concurrently configured
+comparison group. Active and quarantined slots both consume this budget;
+unconfirmed exits cannot silently create replacement caches up to the former
+128-slot ceiling. Invalid capacity settings stop the affected queue rather than
+becoming repeated workbook failures~\cite{webviewcapacitybound}.
+
+\input{../shared/native-control-abort-recovery}
+
+Closing uses the configured command deadline, including owned-job termination,
+process-exit confirmation and bounded archive cleanup. A separate 15-second
+close cap could expire while this cleanup was still running. Removing that
+shorter cap does not waive confirmed exit or profile-reuse checks; missing
+replies still fail at the configured deadline. Native delayed-reply and painted-cell
+controls check this lifecycle change without introducing a capture exclusion
+\cite{closecommanddeadline}.
+
+Disposable JavaScript code-cache growth is bounded separately from profile
+capacity. At exclusive lease release, after confirmed whole-job exit, the
+implementation may remove only the profile's JavaScript code-cache subtree when
+it exceeds 64 MiB or 8,192 files. Persistent browser state and sibling caches are
+retained. Reparse points or unexpected entries reject maintenance before deletion;
+a maintenance failure retains the lease marker and quarantine. This adds no
+capture exclusion or visual-equivalence rule~\cite{nativediagnosticcontrols}.
+
+A rejected allocation inside an owned job is distinct from exhaustion of the
+machine's reserve. If reserves remain available, the outer runner allows up to
+15 seconds for the surviving launcher to perform its existing cleanup, while
+the job's hard limit remains configured. It then verifies whole-job exit. A
+missing exit falls back to termination of that exact job and another exit check;
+a reserve violation bypasses the cleanup grace. The failure record retains the
+kernel notifications, process identities, resource measurements and resulting
+job counters. This permits actual launcher exit receipts to survive an inner
+failure; it does not manufacture receipts after a forced outer-launcher exit
+\cite{resourcecleanupgrace}.
+The runner also recognizes the resident's explicit physical-memory/commit-reserve
+exit and stops the queue after its first occurrence, rather than treating it as
+another workbook-opening failure. Three real failure-receipt replays, six
+negative controls and execution of the actual stop branch check this distinction;
+they do not induce a new host-wide memory exhaustion. Resumption releases only
+the exact unattempted suffix of a stopped queue after checking the controller's
+process identity, closed-job evidence and frozen input records. Six stopped
+queues released 445 unattempted assignments; attempted cases remain recorded
+separately~\cite{residentreservestop}.
+Retrying an already attempted reserve exit uses a separate authorization bound
+to that failure receipt, its stopped batch and the unchanged input pair. It
+preserves the failed attempt and rejects ordinary name-conflict failures, changed
+receipts and foreign batches. A still-reserved current-input assignment blocks
+another retry. Byte-identical pairs follow the original-only native-control path
+rather than claiming a paired pixel result~\cite{residentreservestop}.
+
+An opening name conflict is not a pixel-comparison result or evidence of an
+Add-in startup failure. Legacy built-in aliases can coexist with prefixed names
+in the same scope while referring to different ranges. Static XML inspection
+therefore cannot justify discarding an alias from a comparison input merely
+because a similarly named built-in exists. A local SheetShrink guard now requires
+matching scope, expression bytes and remaining attributes before removing such
+an alias. Its unit tests and two real producer-output controls are retained
+separately; they do not repair an original-side opening conflict or establish a
+visual-regression verdict. Affected comparisons remain unresolved until qualified
+native evidence is available~\cite{reservednameequivalence}.
+
+Before deleting verified successful scratch data, the local runner retains the
+telemetry run identity, timestamps and aggregate operation timings in the attempt
+receipt. A closed native comparison retained 79 timing rows after scratch
+removal. Missing telemetry is flagged; malformed telemetry preserves the scratch
+through an explicit attempt error. These diagnostic totals can overlap between
+lanes and are not additive wall time or a visual verdict~\cite{compactoperationtimings}.
+
+The original-only control worker also uses atomically replaced status files.
+Its opening monitor permits replacement while a snapshot is read and bounds
+retries of transient access denial; persistent denial remains an infrastructure
+error. This transport handling neither repairs a workbook nor relaxes a native
+comparison~\cite{openingmonitorcontrols}.
+
+\input{../shared/desktop-health-status-sharing}
+
+\input{../shared/concurrent-original-profile-controls}
+\input{../shared/stored-view-gridlines}
+
+\paragraph{Bounded evidence retention}
+Evidence packaging prepares at most two images concurrently, then publishes
+files and reference aliases serially in a deterministic order. Only captures
+already verified equal are eligible for recompression; an image also referenced
+by a differing or unverified observation retains its original encoding.
+Lossless WebP or a smaller PNG fallback is accepted only after checking exact
+decoded RGBA equality. Capture resolution, scientific difference flags and
+coverage are unchanged. Workers never write shared files or the completion
+manifest; that manifest is published only after the report and every referenced
+payload are retained. Failed preparation leaves an incomplete package rather
+than a successful result~\cite{boundedretention}.
+
+Native completion, retained-evidence verification and disposable-scratch cleanup
+are separate outcomes. A filesystem cleanup failure cannot reverse a comparison
+whose inputs, complete bundle and native/retention job exits have been verified.
+Windows scratch cleanup uses extended absolute paths, confined to the exact
+case directory, and rejects reparse points. Derived completion records preserve
+the original failed housekeeping receipt and bind any later cleanup receipt.
+Likewise, a runner-added retry count is checked against its aggregate metrics
+and failed-attempt evidence; it does not license differences in the successful
+renderer's measurements~\cite{completionhousekeeping}.
+
+Capture staging keeps one saved workbook window visible and hides secondary
+windows in the private copy, retaining their window and worksheet-view records.
+This bounds the visible taskpane population for one resident client; it does not
+weaken the guard against a different taskpane document connecting after work
+starts. The original workbook bytes remain untouched. Window arrangement and
+opening alternate windows are outside the worksheet-image claim. Potential
+content, formatting and layout changes retain their capture obligations.
+Qualification includes a native multi-window failure reproduction, a completed
+actual pair and an injected visible-text change~\cite{nativesessionboundaries}.
+
+A successful retry is qualified from its unique successful response and matching
+calculation-state record. A failed earlier attempt remains separate evidence.
+The narrowly admitted closing-RPC case requires a completed rebuild, the recorded
+close call, different Excel process identities and corroborated retry metrics;
+its earlier calculation-state record cannot stand in for the successful attempt.
+Resource observers likewise report exhausted metadata-read retries as missing
+observations rather than treating an unreadable status file as an idle worker.
+These are evidence and lifecycle rules, not additional visual exemptions~\cite{nativesessionboundaries}.
+
+Closed native-control workers also retire their own Office recovery records.
+Only after the recorded Excel process identity is no longer running does the
+worker inspect the Office 16 Excel recovery registry. A recognized binary record
+must contain the exact length-prefixed UTF-16 private worker-directory field;
+prefix matches, other record types and unknown encodings are preserved. Before
+removing a matching value, the worker backs up its type and bytes, verifies the
+backup, and rereads the value to reject concurrent changes. It deletes neither
+registry keys nor recovery files. Backup or access failures remain errors.
+Preparation completion requires an explicit final pool acknowledgement with
+zero remaining workers. The batch coordinator independently checks manager
+errors and worker cleanup acknowledgements before dispatching more work.
+Cached native evidence likewise requires the complete artifact dependency set,
+including successful and failed retry records; older incomplete caches undergo
+full qualification again~\cite{ownedrecoverycontrols}.
+
+A suspected producer-induced chart difference can be tested with an
+untransformed control: change only the ZIP container comment, verify equality
+of every OOXML member payload, and request conservative chart captures from
+both independently opened partners. This avoids the identical-input shortcut.
+Reproducing the exact finding images in that control shows that the producer
+change is not necessary for those particular differences; it neither explains
+Excel's internal rendering behavior nor exempts other chart findings from
+review~\cite{untransformedchartcontrols}.
+
+\input{../shared/original-only-chart-counterfactuals}
+
+\input{../shared/color-scale-display-footprints}
+
+\input{../shared/inactive-error-cf-tail}
+\input{../shared/inactive-reference-error-list}
+\input{../shared/worksheet-local-formula-diagnosis}
+\input{../shared/xll-recalculation-preparation}
+\input{../shared/mixed-object-fallback-limitation}
+\input{../shared/stored-hidden-view-planning}
+\input{../shared/unused-print-aliases}
+\input{../shared/marked-final-private-copies}
+\input{../shared/external-range-opening-notice}
+\input{../shared/arithmetic-error-rebuild-preparation}
+\input{../shared/registration-owner-recovery}
+\input{../shared/grouped-chart-capture}
+\input{../shared/native-chart-sheet-export}
+
+\input{../shared/log-chart-warning-recovery}
+
+\input{../shared/contained-merge-color-scale}
+
+\input{../shared/large-worksheet-reconstruction}
+
+\subsection{Native image qualification}
+Native images use bounded batches of Office.js \texttt{Range.getImage()}
+requests, synchronized before consumption.
+
+A successful API response does not prove complete capture. The worker verifies
+expected dimensions, budget compliance and crop geometry before accepting the
+image. Returned PNG bytes can first be hashed to avoid uploading identical
+payloads. Unequal encodings still require decoded-pixel comparison, because
+PNG serialization is not visual identity. Exact canonical RGBA pixels supply
+the comparison, with no registration, resampling or general color tolerance.
+Image receipts bind command, region, state and slot identity, preventing reordered
+or incomplete upload batches from becoming comparisons of unrelated images.
+
+Raw geometry and origins remain attached to the observation. An exterior-size
+classification can admit an unpaired right or bottom extension only when each
+pixel exactly repeats the common boundary. A zero-area counterpart requires
+an entirely opaque-white retained extent for the corresponding empty-extent
+classification. These derived classifications retain the original observations.
+They do not erase changed overlapping content or establish a global tolerance.
+Historical overlap-only outcomes do not establish that the unpaired exterior
+is empty. The corrected comparator retains full-image and geometry differences
+when the exact white-edge proof fails. The coverage ledger keeps older
+unproved extent exclusions open rather than promoting overlap equality to
+full-capture equality~\cite{exteriorinkdevelopment}.
+
+A separate diagnostic can test a suspected capture-window boundary by exporting
+larger native contexts at the same measured origin. Such a control is stronger
+than matching overlap alone: the old images must be exact prefixes of the new
+images, the common enlarged rectangle must contain both old images, and the
+new comparison must match with only proven white exterior pixels. Our concrete
+control below satisfies these conditions; it is not a general exemption for
+unequal capture extents~\cite{nativecontextcontrol}.
+
+A post-submission implementation automates a bounded right-edge diagnostic
+while both native sessions remain open. It considers equal-height images with
+unequal widths, equal measured origins and exact overlapping pixels. At most
+two eligible findings per workbook receive extensions of eight and then 64
+columns, bounded by Excel's final column. Measurements precede exports; each
+image is limited to 32 million pixels. A 120-second start window limits the
+launch of additional operations, rather than imposing a total wall-clock
+deadline; individual host operations retain their own timeouts. The proof
+requires identical measured origins, exact old-image prefixes, an enlarged
+common rectangle containing both old images, exact common RGBA pixels, and
+only opaque-white or fully transparent exterior pixels. Failure to establish
+any condition leaves the finding unexplained. Expanded images and proof fields
+are retained separately: neither the raw pixel/geometry flags nor a required
+researcher review are cleared. The offline Atlas permits switching between
+the recorded and expanded contexts. Primary findings are published before these
+optional diagnostics, so their failure still leaves the primary observations.
+The implementation is qualified for guarded local runs; previously frozen
+queues retain their earlier runtime~\cite{automaticnativecontext,completionhousekeeping}.
+
+\subsection{Attribution after a finding}
+A native difference can originate in the transformation, calculation, capture
+context or the environment. DeltaSieve keeps the observation while diagnostics
+examine those hypotheses. The formula tracer follows supported A1 references,
+absolute axes, quoted sheet names, ranges and translated shared formulas from
+changed saved values. It searches for paths to random/time or environment-dependent
+functions. Cycles, unsupported expressions and bounded-search exhaustion remain
+explicit. The search budget limits explanation work, not capture coverage.
+
+A separate image-pattern diagnostic describes some unequal capture extents
+without clearing them. It requires equal measured horizontal origins and widths,
+a vertical origin or height difference, equal image widths, and a shared
+opaque-white top scanline followed by an exactly repeating opaque horizontal
+profile. Cached image fingerprints provide this observation. At most 1,024
+eligible regions are examined; omissions and errors remain explicit. Repeated
+vertical rules can satisfy this pattern, so it proves neither semantic emptiness
+nor an object's identity. Expanded-context checks stay separate. The report
+retains both full images and raw pixel/geometry findings, with
+\texttt{exclusive\_cause\_proven=false} and \emph{Visual review required}.
+
+The Atlas may mark a sheet as \emph{Suspected empty extent or line continuation}
+only when complete recorded observations account for every differing region
+with validated diagnostic indices. Partial or malformed hints do not classify
+other findings. This appearance is independent of optional reduction statistics;
+researcher review still requires an explicitly bound annotation. Completion
+metadata is itself checked: a derived native report must carry explicit
+successful error metadata justified by its closed execution receipts. Missing
+completion evidence is not silently treated as success. Numeric diagnostic
+dimensions use a separate field from image-file references and are tested through
+complete evidence packaging. These diagnostics change neither capture selection
+nor the scientific verdict~\cite{backgroundextentdiagnostics}.
+
+
+Attribution must also distinguish direct producer edits from changes introduced
+by the renderer's subsequent save. We retain the input and saved states
+separately. Matched counterfactual copies can localize a save-normalization
+trigger without establishing that its visual consequences are absent. Our PFAS
+single-cell controls illustrate this distinction; their result does not license
+ignoring font-descent metadata~\cite{pfasfontnormalization}.
+
+A path to a volatile function establishes a dependency, not exclusive causation.
+Other changed pixels in the same region can have another cause. Source cached
+values also cannot stand in for values saved from the compared rebuilt states.
+Repeated original/original controls
+and unchanged-package controls test renderer behavior independently of the
+transformation. Counterfactual restoration of a suspected removed witness tests
+a narrower causal mechanism. None of these operations increases pixel tolerance
+or automatically clears an unrelated finding.
+
+\input{../shared/formula-dependency-atlas}
+\input{figures/formula-dependency-atlas}
+
+\subsection{Omission and evidence reuse}
+Figures~\ref{fig:communication-panels} and~\ref{fig:capture-ownership} show
+image transport, retained evidence and bounded capture ownership.
+\input{figures/communication}
+
+Some observations can be omitted before native work. A direct byte comparison
+can establish that the original and transformed inputs are identical. ZIP
+metadata alone does not authorize that omission. An original-only native control
+can additionally verify opening and completed full rebuilding. For byte-identical
+inputs, a separate owned COM adapter records its own read-only opening,
+calculation-done and save-as recipe; it does not supply a paired pixel result or
+reuse its prepared file as a differently generated comparison state. This path
+also supports chart-only inputs that lack a worksheet for the resident add-in.
+Input identity does not assert pixel equality between executions. Admitting an
+identity control therefore retains existing paired observations, worksheet pixel
+counts and review states; it does not clear them. Distinct identity controls
+remain in a provenance history. Five historical ledger-row replay controls
+verify retention and idempotent admission without qualifying those older
+observations as current evidence. Separate synthetic qualified-observation
+fixtures verify preservation of nonzero pixel counts, findings and extent-review
+flags; a foreign-input control is rejected. When newer comparisons replace
+unqualified observations in the current selection, a separate history retains
+the complete earlier records without contributing to current coverage. A
+40,600-row reconciliation audit preserves all 6,512 prior observations, including
+36 displaced historical records~\cite{identityobservationretention}.
+An earlier extent exclusion remains an open coverage obligation until an
+independently qualified strict recapture discharges that exact region. Our
+reconciliation requires the same effective input identities, worksheet, range,
+Original/SheetShrink rebuilt roles and complete native geometry on both sides.
+Each earlier full decoded RGBA image must match its corresponding new image;
+overlap equality alone is insufficient. The new comparison must retain its pixel
+and geometry differences without extent, blank-margin or empty-geometry waivers.
+Report identities are rechecked and image paths confined to their retained
+packages. The earlier observations remain intact, with a separate provenance
+record linking each discharged obligation to the strict report and image
+identities. This closes a coverage gap, not a visual finding or review
+requirement~\cite{strictextentrevalidation}.
+
+A separate rebuild-eligibility check reuses dependency facts from the package scan and a strict part/feature
+allowlist. Formulas, refresh sources, unknown extensions, duplicate members and
+unresolved metadata keep rebuilding enabled. Cached values or an empty capture
+plan do not establish calculation independence.
+
+Completed-result reuse requires compatible source identities, selected parts,
+implementation, state-preparation policy and rendering environment. Uncompressed member
+digests make identity independent of ZIP order and compression. After freshly
+verifying the complete archive digest, a closed complete member-digest map need
+not be recomputed by reinflating identical bytes. The reuse record retains the
+actually observed candidate identity separately from the effective current
+producer output; an older, unmatched archive still needs a direct member scan.
+A full ledger control produced the same 3,894 input/report-bound certificates
+with and without this shortcut~\cite{producerrevisionaudits}. A prior
+part selection must cover every newly requested component. User-selected weaker
+component policies remain explicit evaluation choices, with correspondingly
+bounded claims. Interrupted runs and missing image receipts cannot supply
+completed evidence.
+
+Review lookup likewise uses the effective current candidate, while evidence
+verification retains the observed candidate, exact report and explicit reuse
+certificate. Two actual reused observations, six rejection probes and an
+export-level check retaining eight prior worksheet annotations exercise this
+binding. Migration assigns no researcher review~\cite{effectivereviewbinding}.

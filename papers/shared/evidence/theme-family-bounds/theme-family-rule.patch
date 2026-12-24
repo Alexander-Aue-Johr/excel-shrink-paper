@@ -1,0 +1,281 @@
+--- before/mixed_static_package.rs
++++ after/mixed_static_package.rs
+@@ -3,7 +3,7 @@
+ use super::{attributes, mixed_static_frames, namespaces::Namespaces, Relationship};
+ use crate::regression::{
+     office_plan::formula_worksheet_parts,
+-    xml_views::{Kind, Reader},
++    xml_views::{Kind, Reader, Tag},
+ };
+ use anyhow::{ensure, Context, Result};
+ use std::{collections::BTreeSet, fs::File, io::Read, path::Path};
+@@ -13,6 +13,8 @@
+ const OFFICE_REL: &str = "http://schemas.openxmlformats.org/officeDocument/2006/relationships";
+ const SHEET: &str = "http://schemas.openxmlformats.org/spreadsheetml/2006/main";
+ const DRAWING: &str = "http://schemas.openxmlformats.org/drawingml/2006/main";
++const THEME_FAMILY: &str = "http://schemas.microsoft.com/office/thememl/2012/main";
++const THEME_FAMILY_EXTENSION: &str = "{05A4C25C-085E-4340-85A3-A5531E510DB2}";
+ 
+ pub(in crate::regression::targeted_comparison) fn read(
+     path: &Path,
+@@ -285,6 +287,14 @@
+             namespace.element(tag.name)?.as_deref() == Some(DRAWING),
+             "Foreign mixed theme namespace"
+         );
++        if tag.depth == 1 && tag.local() == b"extLst" {
++            ensure!(
++                sections.insert("extLst".into()),
++                "Duplicate theme extension list"
++            );
++            read_theme_family_extension(&mut reader, &mut namespace, bytes, tag)?;
++            continue;
++        }
+         ensure!(
+             !matches!(tag.local(), b"extLst" | b"themeOverride"),
+             "Unknown mixed theme extension"
+@@ -292,6 +302,10 @@
+         if tag.depth == 0 {
+             ensure!(tag.local() == b"theme", "Unknown mixed theme root");
+         } else if tag.depth == 1 {
++            ensure!(
++                !sections.contains("extLst"),
++                "Theme section follows extension list"
++            );
+             let local = std::str::from_utf8(tag.local())?.to_owned();
+             ensure!(
+                 matches!(
+@@ -323,9 +337,219 @@
+     Ok(())
+ }
+ 
++fn next_theme_extension_tag<'a>(
++    reader: &mut Reader<'a, 64>,
++    namespace: &mut Namespaces,
++    bytes: &'a [u8],
++    cursor: &mut usize,
++) -> Result<Tag<'a>> {
++    let tag = reader
++        .next()?
++        .context("Incomplete theme-family extension")?;
++    ensure!(
++        bytes[*cursor..tag.start]
++            .iter()
++            .all(u8::is_ascii_whitespace),
++        "Text or markup outside the closed theme-family structure"
++    );
++    *cursor = tag.end;
++    namespace.observe(tag)?;
++    Ok(tag)
++}
++
++fn is_theme_guid(value: &str) -> bool {
++    let bytes = value.as_bytes();
++    bytes.len() == 38
++        && bytes[0] == b'{'
++        && bytes[37] == b'}'
++        && bytes[1..37].iter().enumerate().all(|(index, byte)| {
++            if matches!(index, 8 | 13 | 18 | 23) {
++                *byte == b'-'
++            } else {
++                byte.is_ascii_hexdigit()
++            }
++        })
++}
++
++fn is_namespace_declaration(name: &str) -> bool {
++    name == "xmlns" || name.starts_with("xmlns:")
++}
++
++fn read_theme_family_extension<'a>(
++    reader: &mut Reader<'a, 64>,
++    namespace: &mut Namespaces,
++    bytes: &'a [u8],
++    list: Tag<'a>,
++) -> Result<()> {
++    // This closes a metadata leaf, not arbitrary future theme extensions.
++    // Actual theme content, package dependencies and native frame checks remain significant.
++    ensure!(list.kind == Kind::Start, "Empty theme extension list");
++    ensure!(
++        attributes(list.attrs)?
++            .keys()
++            .all(|key| is_namespace_declaration(key)),
++        "Unknown theme extension-list attribute"
++    );
++    let mut cursor = list.end;
++    let extension = next_theme_extension_tag(reader, namespace, bytes, &mut cursor)?;
++    ensure!(
++        extension.depth == 2
++            && extension.kind == Kind::Start
++            && extension.local() == b"ext"
++            && namespace.element(extension.name)?.as_deref() == Some(DRAWING),
++        "Expected one theme-family extension"
++    );
++    let attrs = attributes(extension.attrs)?;
++    let actual: Vec<_> = attrs
++        .keys()
++        .filter(|key| !is_namespace_declaration(key))
++        .collect();
++    ensure!(
++        actual.len() == 1 && attrs.get("uri").map(String::as_str) == Some(THEME_FAMILY_EXTENSION),
++        "Unknown theme-family extension URI or attributes"
++    );
++    let family = next_theme_extension_tag(reader, namespace, bytes, &mut cursor)?;
++    ensure!(
++        family.depth == 3
++            && family.kind == Kind::Empty
++            && family.local() == b"themeFamily"
++            && namespace.element(family.name)?.as_deref() == Some(THEME_FAMILY),
++        "Expected an empty, namespaced theme-family leaf"
++    );
++    let attrs = attributes(family.attrs)?;
++    let actual: BTreeSet<_> = attrs
++        .keys()
++        .filter(|key| !is_namespace_declaration(key))
++        .map(String::as_str)
++        .collect();
++    ensure!(
++        actual == BTreeSet::from(["name", "id", "vid"]),
++        "Unknown theme-family attributes"
++    );
++    ensure!(
++        attrs.get("name").is_some_and(|name| !name.is_empty()
++            && name.len() <= 256
++            && !name.chars().any(char::is_control))
++            && attrs.get("id").is_some_and(|id| is_theme_guid(id))
++            && attrs.get("vid").is_some_and(|id| is_theme_guid(id)),
++        "Invalid theme-family identifiers"
++    );
++    // Reader already matches exact opening/closing QNames. End-tag namespace
++    // scopes have been popped; resolving them again rejects local declarations.
++    let closing_extension = next_theme_extension_tag(reader, namespace, bytes, &mut cursor)?;
++    ensure!(
++        closing_extension.depth == 2
++            && closing_extension.kind == Kind::End
++            && closing_extension.local() == b"ext",
++        "Additional theme-family extension content"
++    );
++    let closing_list = next_theme_extension_tag(reader, namespace, bytes, &mut cursor)?;
++    ensure!(
++        closing_list.depth == 1
++            && closing_list.kind == Kind::End
++            && closing_list.local() == b"extLst",
++        "Additional theme extension content"
++    );
++    Ok(())
++}
++
+ #[cfg(test)]
+ mod tests {
+     use super::*;
++
++    fn theme_with_family() -> String {
++        format!(
++            "<a:theme xmlns:a=\"{DRAWING}\" xmlns:t=\"{THEME_FAMILY}\"><a:themeElements/><a:objectDefaults/><a:extraClrSchemeLst/><a:extLst><a:ext uri=\"{THEME_FAMILY_EXTENSION}\"><t:themeFamily name=\"Office 2013 - 2022 Theme\" id=\"{{62F939B6-93AF-4DB8-9C6B-D6C7DFDC589F}}\" vid=\"{{4A3C46E8-61CC-4603-A589-7422A47A8E4A}}\"/></a:ext></a:extLst></a:theme>"
++        )
++    }
++
++    #[test]
++    fn accepts_only_the_closed_theme_family_leaf() -> Result<()> {
++        let theme = theme_with_family();
++        empty_theme_defaults(theme.as_bytes())?;
++        let renamed_prefix = theme
++            .replace("xmlns:t=", "xmlns:family=")
++            .replace("<t:", "<family:");
++        empty_theme_defaults(renamed_prefix.as_bytes())?;
++        Ok(())
++    }
++
++    #[test]
++    fn accepts_locally_declared_and_rebound_extension_prefixes() -> Result<()> {
++        let theme = theme_with_family();
++        let local_list = theme
++            .replace("<a:extLst>", &format!("<p:extLst xmlns:p=\"{DRAWING}\">"))
++            .replace("</a:extLst>", "</p:extLst>");
++        empty_theme_defaults(local_list.as_bytes())?;
++        let local_extension = theme
++            .replace("<a:ext uri=", &format!("<p:ext xmlns:p=\"{DRAWING}\" uri="))
++            .replace("</a:ext>", "</p:ext>");
++        empty_theme_defaults(local_extension.as_bytes())?;
++        let rebound_parent = local_list.replace("<a:theme ", "<a:theme xmlns:p=\"urn:parent\" ");
++        empty_theme_defaults(rebound_parent.as_bytes())?;
++        let malformed = local_extension.replace("</p:ext>", "</p:other>");
++        assert!(empty_theme_defaults(malformed.as_bytes()).is_err());
++        let wrong_namespace =
++            local_extension.replace(&format!("xmlns:p=\"{DRAWING}\""), "xmlns:p=\"urn:foreign\"");
++        assert!(empty_theme_defaults(wrong_namespace.as_bytes()).is_err());
++        Ok(())
++    }
++
++    #[test]
++    fn rejects_theme_family_extensions_and_ambiguous_metadata() {
++        let theme = theme_with_family();
++        let family = theme
++            .split("<t:themeFamily")
++            .nth(1)
++            .unwrap()
++            .split("/>")
++            .next()
++            .unwrap();
++        let empty_family = format!("<t:themeFamily{family}/>");
++        for (old, new) in [
++            (
++                THEME_FAMILY_EXTENSION,
++                "{00000000-0000-0000-0000-000000000000}",
++            ),
++            (THEME_FAMILY, "urn:unknown-theme-family"),
++            ("name=\"Office 2013 - 2022 Theme\"", "name=\"\""),
++            ("name=\"Office 2013 - 2022 Theme\"", "unknown=\"1\""),
++            (
++                "id=\"{62F939B6-93AF-4DB8-9C6B-D6C7DFDC589F}\"",
++                "id=\"not-a-guid\"",
++            ),
++            ("vid=\"{4A3C46E8-61CC-4603-A589-7422A47A8E4A}\"", ""),
++            ("<a:extLst>", "<a:extLst unknown=\"1\">"),
++            ("<a:ext uri=", "<a:ext unknown=\"1\" uri="),
++            (
++                "<t:themeFamily name=",
++                "<t:themeFamily xmlnsEvil=\"1\" name=",
++            ),
++            ("</a:ext>", "text</a:ext>"),
++            ("</a:ext>", "<![CDATA[text]]></a:ext>"),
++            ("</a:extLst>", "<a:ext uri=\"unknown\"/></a:extLst>"),
++            ("</a:theme>", "<a:extraClrSchemeLst/></a:theme>"),
++            (
++                "<a:objectDefaults/>",
++                "<a:objectDefaults><a:spDef/></a:objectDefaults>",
++            ),
++        ] {
++            assert!(
++                empty_theme_defaults(theme.replace(old, new).as_bytes()).is_err(),
++                "Accepted {new}"
++            );
++        }
++        for replacement in [
++            empty_family.repeat(2),
++            empty_family.replace("/>", "><a:extLst/></t:themeFamily>"),
++            empty_family.replace("/>", "></t:themeFamily>"),
++        ] {
++            assert!(
++                empty_theme_defaults(theme.replace(&empty_family, &replacement).as_bytes())
++                    .is_err()
++            );
++        }
++    }
+ 
+     #[test]
+     fn rejects_nonempty_or_extended_theme_defaults() {
+@@ -368,6 +592,14 @@
+     fn reads_recorded_mixed_static_package() -> Result<()> {
+         let path = std::env::var("DELTASIEVE_MIXED_STATIC_WORKBOOK")?;
+         assert_eq!(read(Path::new(&path), "GENESIS-Online")?.len(), 4);
++        Ok(())
++    }
++
++    #[test]
++    #[ignore = "Requires the hash-bound five-object theme-family workbook"]
++    fn reads_recorded_theme_family_package() -> Result<()> {
++        let path = std::env::var("DELTASIEVE_THEME_FAMILY_WORKBOOK")?;
++        assert_eq!(read(Path::new(&path), "GENESIS-Online")?.len(), 5);
+         Ok(())
+     }
+ 
