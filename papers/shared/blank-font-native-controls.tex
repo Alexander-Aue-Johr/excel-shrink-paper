@@ -1,0 +1,33 @@
+\subsection{Controlled blank-cell font inheritance}
+A separate native reference experiment tests whether redundant font references
+can explain conservative captures without weakening the earlier regression
+controls. Fourteen worksheets differ only at \texttt{B2}; their styles and
+all other package payloads are unchanged. Eight equality hypotheses combine
+automatic or fixed row height, row or column inheritance, and absent or
+explicit \texttt{applyFont="1"}. These replace an explicit blank-cell style
+with inheritance whose font definition is identical. Six retention controls
+instead change font size, fill, border, text or number format. An independent
+source audit checks the exact fixture mutations before execution.
+
+An explicit \texttt{A1:D6} reference plan includes neighbouring text and avoids
+relying on the production capture selector to choose the test area. The
+bounded native comparison completes in 24.16 seconds, producing all 28 images
+for the 14 requested areas. Independent decoding finds exact RGBA equality
+for all eight duplicate-font cases. Larger font size under automatic height,
+larger font size under fixed height, fill, border and text yield five visible
+changes. In particular, the fixed-height font control changes pixels without
+changing the reported geometry: equal row height alone cannot justify a
+capture exemption. The blank number-format control is pixel-equal, as
+expected for a blank cell in this fixture, but remains a retention control;
+chart format-source dependencies are not eliminated by this observation.
+
+These are synthetic local rendering observations, not additional corpus
+coverage or a general font-equivalence theorem. The fixed area is exhaustive
+for the fixture's stored cells and immediate neighbours, not for arbitrary
+worksheet dependencies. A production exclusion would additionally require
+source-qualified effective-style equivalence and closure of relevant chart,
+conditional-formatting, extension and other consumers. Until that separate
+rule is established, the real LCIA workbooks retain their capture obligations.
+The local \texttt{blank-font-native-controls-20261216} evidence packet binds
+the fixtures, explicit plan, closed native receipt and independent pixel
+accounting. No researcher-review label is inferred from these controls.

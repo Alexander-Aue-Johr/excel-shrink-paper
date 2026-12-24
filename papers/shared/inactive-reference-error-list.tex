@@ -1,0 +1,39 @@
+\paragraph*{Inactive broken list sources and finite background capture.}
+DeltaSieve also qualifies a narrow standard list-validation form whose
+\texttt{formula1} is the literal \texttt{\#REF!}, optionally preceded by
+\texttt{=}. This does not resolve a list or an external source. Background
+bounding still requires a supported, nonempty set of recorded active cells,
+all outside every validation application area, plus the existing style,
+namespace and object guards. Active or missing selections, unsupported
+attributes, expressions, and named or external sources retain the fallback.
+Validation XML remains unchanged and significant to layout auditing and full
+rebuilds; only the background footprint is qualified, not pixel equality.
+An abridged original-input example is:
+\begin{quote}
+\begin{minipage}[t]{\linewidth}\footnotesize\ttfamily
+\detokenize{<selection activeCell="AH15" .../>}\\
+\detokenize{<dataValidation type="list"}\\
+\detokenize{  sqref="G4:G14" ...>}\\
+\detokenize{  <formula1>#REF!</formula1>}\\
+\detokenize{</dataValidation>}
+\end{minipage}
+\end{quote}
+Omitted attributes must also satisfy the closed recognizer.
+
+In Data.gov's Stove LCI supplementary workbook (filename suffix
+\texttt{b9818e590954.xlsx}), \emph{Dung Cake, Trad, IN} and
+\emph{Firewood, Trad, CN} each previously required 256 worksheet captures per
+partner. The qualified repeat on identical input hashes uses 54 and one,
+respectively; the workbook total falls from 557 to 96 per partner, with zero
+pixel differences in both completed runs. The baseline workflow takes
+264.8\,s including retention and cleanup; the new native and retention jobs
+take 80.1 and 6.0\,s. Storage location and concurrent activity differ, so these
+are observed case times, not an isolated speedup benchmark.
+An equal empty-format fixture retains one matching capture per partner;
+a deliberate visible \texttt{A10} change is still detected in that bounded
+region. Active-list and expression-source counterexamples retain the planner
+fallback. Excel's omission of default selections and unsupported fixture
+metadata are not silently assumed harmless. Exact inputs, native receipts,
+planner negatives and workflow-gate controls are in the local
+\texttt{inactive-reference-error-list} evidence packet (2026-12-08), separately
+from the frozen Top49 study; no researcher review is inferred.

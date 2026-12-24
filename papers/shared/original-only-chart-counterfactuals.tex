@@ -79,3 +79,40 @@ recorded word-order change without SheetShrink. Crops preserve the original
 pixels; complete chart images remain in the evidence packet.}
 \label{fig:original-only-title-control}
 \end{figure}
+
+
+\paragraph*{Large layout differences reproduced in an original-only control.}
+In a later development case, Enron workbook
+\texttt{40edbf02\ldots c146.xlsx}, \emph{Chart1} has substantially different
+plot and multi-level category-label layouts. The reported outer chart geometry
+is equal (719.25 by 444.75 points), but the native images are 959 by 593 and
+976 by 638 pixels. An original-only control, whose ZIP comment differs while
+all OOXML member payloads remain identical, reproduces the complete ordered
+image pair exactly, including both encoded image hashes. A separate repeat
+against the unchanged SheetShrink output reproduces the same pair; both native
+and retention jobs close successfully in each control. Thus SheetShrink is not
+necessary for this observed difference. The precise export or viewport cause
+is not established, and large differences must not be dismissed by a
+pixel-amplitude threshold. The raw finding retains \emph{Visual review required}
+without inferred researcher review. Input bindings, retained images and closed-job
+receipts are in the local \texttt{original-only-chart-layout-control} packet
+(2026-12-06), separately from the frozen Top49 study.
+
+
+\paragraph*{Package and reopen controls for a reproducible chart difference.}
+In Enron workbook \texttt{ca40be52\ldots 76e91.xlsx}, \emph{Chart2}
+repeatedly differs between Original and SheetShrink, although all chart,
+drawing and chartsheet XML payloads are unchanged. A controlled repack of the
+Original, preserving every XML payload, reproduces the same differing image
+pair without deleting cells. Uniformly repacking both inputs with the same
+ZIP metadata and member order still produces the difference. Reopening the
+actual Excel-saved/rebuilt partners instead produces identical chart captures.
+All three paired controls complete with closed native and retention jobs.
+Thus the twenty removed empty cells are not necessary for this specific
+observation; initial package/session/export state must also be considered.
+These controls neither isolate a particular ZIP field nor establish that other
+chart differences are harmless. The production finding remains
+\emph{Visual review required}, without inferred researcher review. Exact input
+identities, payload-preservation checks and native result bindings are retained
+in the local \texttt{chart2-export-context} packet (2026-12-08), separately from
+the frozen Top49 study.

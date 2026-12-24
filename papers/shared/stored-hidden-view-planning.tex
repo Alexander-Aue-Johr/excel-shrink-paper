@@ -1,0 +1,36 @@
+\paragraph*{Stored-view metadata and oversized capture plans.}
+Eight Enron workbooks reached the single-image safety limit on worksheet
+\emph{Counterparty Trading Statuses}. In the representative workbook
+\texttt{227a7fd7\ldots{}1b217307.xlsx}, the selector requested 18,955 logical
+conditional-formatting regions and the entire Excel grid,
+\texttt{A1:XFD1048576}. The native geometry guard rejected that plan before
+partitioning. No completed full-grid capture time is available.
+
+The saved/rebuilt states had no changed cell inputs. Their unapplied
+\texttt{customSheetView} records included \texttt{hiddenColumns="1"},
+outside the closed stored-view catalogue, and independently generated
+\texttt{autoFilter} revision identifiers. Consequently, the conservative
+raw layout fingerprint differed, forcing otherwise unchanged literal
+\texttt{cellIs} rules into capture. Private planning counterfactuals that
+removed either the stored hidden flags or the generated identifiers
+isolated this interaction; they were not used as validation inputs.
+
+The extension recognizes only boolean \texttt{hiddenColumns} and
+\texttt{hiddenRows} attributes on the already supported, unapplied
+\texttt{customSheetView} subtree. It retains all source bytes in the
+stored-metadata digest. Active sheet views, row heights, column widths,
+and active row/column visibility remain independent capture obligations.
+Unknown attributes, wrong nesting, unsupported namespaces and non-boolean
+values retain the fallback. No workbook XML is removed by this rule.
+
+With the extension, the representative unmodified original/current-
+SheetShrink pair completes its native job in 18.03\,s, with no differing
+captured pixels. An equal control remains equal; visible cell-value,
+active-row-hiding and active-column-hiding controls each retain a differing
+region. The qualification includes 48 focused tests and 115 rejected
+workflow/preparation mutations. Read-only replay on all eight saved pairs
+removes the whole-grid layout request; one pair still requires a targeted
+conditional region. This planning replay does not itself constitute eight
+new native comparisons or a measured speedup against a completed baseline.
+The local \texttt{stored-hidden-view-planning} evidence packet
+(2026-12-11) retains these controls separately from the frozen Top49 study.

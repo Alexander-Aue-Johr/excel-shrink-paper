@@ -1,0 +1,53 @@
+\paragraph*{Invalid saved Pivot selections without data repair}
+Six Enron inputs, including \texttt{2358264f\ldots26ef.xlsx}, could not
+open normally in Excel. The same repair prompt occurs for byte-identical
+private originals without taskpane injection. Explicit diagnostic repair logs
+reported a removed ``PivotTable report.'' That message alone does not establish
+that a table definition was deleted. Single-part counterfactuals isolate the
+opening-sensitive state to \texttt{sheet3.xml}; replacing its cell-data subtree
+alone does not fix opening, whereas replacing only the surrounding metadata does.
+
+The decisive minimal intervention removes one saved \texttt{pivotSelection}
+inside \texttt{sheetViews}. In all six inputs it references field~4, item~53.
+Five corresponding Pivot-field item collections are absent; the sixth contains
+nine items. Under the supported view-index interpretation, these references
+are out of range. Microsoft's implementation notes require such references to
+index the Pivot-field item collection unless another indexing mode applies.\footnote{Microsoft,
+\href{https://learn.microsoft.com/en-us/openspecs/office_standards/ms-oi29500/8e92a816-2bb4-4938-9f1c-1a9800714ede}{MS-OI29500, Part 1, Section 18.10.2.1}.}
+The abbreviated XML removal is:
+\begin{quote}\small\ttfamily
+\textcolor{red!70!black}{\detokenize{- <pivotSelection ... r:id="rId1">}}\\
+\textcolor{red!70!black}{\detokenize{-   ... <reference field="4" count="1">}}\\
+\textcolor{red!70!black}{\detokenize{-         <x v="53"/> ...}}\\
+\textcolor{red!70!black}{\detokenize{- </pivotSelection>}}
+\end{quote}
+This removes saved selection state only; it does not remove a Pivot table,
+cache, cell, formula or format. In particular, the existing
+\texttt{horizontalDpi="0"} metadata remains unchanged: its separate schema
+warning was not the opening cause isolated by this experiment.
+
+The normalizer operates only on owned comparison copies. It resolves the
+worksheet through workbook relationships and the selected Pivot table through
+that worksheet's local relationship. A closed selection vocabulary, explicit
+item bounds and finite package/XML inspection budgets are required. Valid
+selections remain byte-identical; unsupported indexing modes, extensions,
+ambiguous ownership and malformed metadata cause no editing. Actual decompressed
+lengths are checked while streaming. The complete removal is recorded with
+source/prepared package hashes, owning parts, field/item bounds and the removed
+XML hash. Independent audits verify the exact lexical removal and every
+other ZIP-part payload. Combined Pivot and sheet-ID, final-flag or name
+normalizations require separate qualification rather than implicit composition.
+
+All six prepared Original/SheetShrink pairs then complete normal opening,
+full native rebuild and visual comparison without pixel differences. Thirty-eight
+preparation controls include valid selections, domain boundaries, unknown
+vocabularies and corrupt ZIP lengths; five typed reporting/transport tests and
+thirteen native workflows preserve the known E4, row-font, changed-value and
+volatile-result findings. Source-bound eligibility rejects forged preparation
+metadata, including coordinated edits to reports and copied metrics.
+These are canonical private-view comparisons, not a rendering claim for the
+malformed saved selection or an Excel repair-mode baseline. Earlier opening
+failures have no completed comparison-time baseline and remain in history.
+The local \texttt{invalid-pivot-selection} evidence packet binds the rule,
+controls and six results. No human-review verdict or corpus-wide completion
+is inferred.

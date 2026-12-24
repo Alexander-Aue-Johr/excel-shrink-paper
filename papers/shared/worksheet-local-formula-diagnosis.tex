@@ -1,0 +1,31 @@
+\paragraph*{Bounded worksheet-local dependency explanations.}
+Optional explanations must not fail merely because unrelated worksheets
+exhaust the diagnostic index. The development implementation retains the
+existing limits of 100,000 indexed cells and 16\,MiB of diagnostic text.
+When the workbook-wide explanation is unavailable, it can instead index
+the captured worksheet, including shared-formula anchors outside the
+capture area. A supported path within that index can explain a changed
+saved value. References to other worksheets remain unresolved; the report
+explicitly labels this narrower scope and retains the original diagnostic
+failure. A missing worksheet is an error, not evidence of unchanged values.
+Neither index selects captures or alters the pixel verdict.
+
+In preserved native working states of Enron workbook
+\texttt{4f228e68\ldots54568.xlsx}, this diagnostic traces all 5,567 changed
+values in \emph{MeanReversionJump}, \texttt{A1101:I2201}, and all 5,460
+changed values in \emph{GBM+jump}, \texttt{A1:I1100}, to random-formula
+dependencies. The historical global explanation had exceeded its cell
+budget. These are recovered-state value explanations, not retroactively
+created capture-state hashes or proof that every differing pixel has that
+cause. The raw images and unresolved visual findings remain intact.
+Synthetic controls retain a shared anchor outside the capture while
+refusing to certify a path through an unindexed worksheet. Twenty focused
+tests pass, followed by two successful bounded diagnostic jobs on the
+preserved working files. Subsequent native controls retained zero differing
+regions for identical inputs, one for an intentionally changed visible value,
+and 20 in a fresh run of the real workbook. Their evidence gate rejected
+45 invalid workflow mutations. The diagnostic was then admitted for local
+comparison blocks; capture selection and pixel verdicts remain unchanged.
+The local \texttt{worksheet-local-formula} evidence packet (2026-12-08)
+records source, test, recovered-state and native-control identities separately
+from the frozen Top49 study; no researcher review is inferred.

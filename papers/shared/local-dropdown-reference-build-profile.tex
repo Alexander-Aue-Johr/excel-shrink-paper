@@ -1,0 +1,63 @@
+\paragraph{Local dropdown controls and build profiles.}
+The remaining Enron workbook \texttt{9632bf8d\ldots{}0191b6.xlsx} passes the
+expanded XML budget but initially fails the Button-only control-property closure.
+A separate candidate accepts one narrower dropdown vocabulary: a childless
+\texttt{x14:formControlPr} leaf with \texttt{objectType="Drop"},
+\texttt{dropStyle="combo"}, bounded unsigned control properties, one absolute
+local-cell link and an ordered absolute single-column source range. These are
+cell and control-local references rather than internal workbook tab IDs
+\cite{formcontrolpropertiestype}. The schematic excerpt omits the mandatory
+numeric properties and namespace declaration:
+\begin{quote}\begin{minipage}{\linewidth}\small\ttfamily
+\detokenize{<formControlPr objectType="Drop" dropStyle="combo"}\\
+\detokenize{  fmlaLink="$B$83" fmlaRange="$A$84:$A$89" .../>}
+\end{minipage}\end{quote}
+Qualified or external names, arbitrary formulas, unknown attributes, children and
+extensions still reject preparation. Five small preservation/idempotence controls,
+34 unchanged-source rejections and a 76\,MiB worksheet composition exercise the
+finite subset. Independent private-copy audits preserve all existing worksheet
+and control payloads. Both builds also detect a deliberate literal change from 1 to 2 at
+\emph{Front!E5}. This source-opening extension does not waive chart captures;
+the chart-dependency selector still conservatively captures all five charts in
+this workbook.
+
+The actual paired comparison selects nine worksheet regions and five charts.
+All worksheet regions agree. One first-run chart capture, \emph{Lower} on
+\emph{Skew3}, differs at exactly two isolated grayscale pixels, each changing
+from 195 to 167 in every RGB channel. All five chart parts are byte-identical
+in the raw and rebuilt pairs; the referenced \emph{Lower} series cells agree.
+A second independently opened/rebuilt comparison changes exactly those two
+pixels in the unchanged Original reference; the candidate captures from the
+two runs are pixel-identical, and the second Original and candidate agree.
+This observes reference-render nonrepeatability instead of inferring it solely
+from a small difference. Both raw runs remain retained. The first finding keeps
+\emph{Visual review required}; it is neither suppressed nor assigned a
+\emph{Researcher reviewed} label.
+
+The second run uses an optimized release binary built from the identical frozen
+source and runtime assets; only the executable differs. The selected worksheet
+ranges and chart inventory are identical. Table~\ref{tab:local-drop-build-profile}
+records this single sequential same-input observation. The recorded inspect-save
+phase falls from 111.503 to 5.762 seconds, whereas capture selection/transport
+remains similar (4.129 versus 3.806 seconds). Native opening time also varies;
+these measurements do not establish a general throughput estimate or an
+algorithmic capture-planning speedup. The local
+\texttt{local-dropdown-build-profile} packet retains source/build identities,
+closed native receipts, raw images and the deliberate single-cell control.
+
+\begin{table}[t]
+\centering
+\caption{One paired workbook observation under two builds of identical source.
+Image comparison is included in native wall time, not an additional phase to sum.}
+\label{tab:local-drop-build-profile}
+\small
+\begin{tabular}{lrr}
+\hline
+Recorded seconds & Development & Release \\
+\hline
+Native comparison wall time & 224.29 & 38.06 \\
+Evidence retention & 10.02 & 2.01 \\
+Image comparison (subset) & 17.82 & 0.46 \\
+\hline
+\end{tabular}
+\end{table}

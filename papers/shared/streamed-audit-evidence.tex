@@ -1,0 +1,54 @@
+\paragraph{Streaming the complete audit}
+The fixed-size cell streams do not by themselves bound the later audit:
+collecting all changed cells as heap objects can recreate a large memory demand.
+The local implementation therefore visits each change, attributes it against the
+original opening/saving control, and immediately writes its compact JSON-lines
+record to gzip. Shared contexts are declared in the archive header. The report
+references the archive only after compression, flushing, synchronization and
+publication have completed. Read or write failures leave the transition
+incomplete; they do not justify skipping a capture.
+
+This removes the audit's complete array of change objects. Original-save
+attribution still retains one SHA-256 key per distinct control change, and
+capture selection can retain its own change array. It is therefore not a
+constant-memory bound for the whole validator. Interleaved comparison,
+attribution and encoding expose one combined measured duration rather than
+invented independent phase times.
+
+Two native controls preserve all 1,116 decoded audit records across ten
+transitions relative to the preceding implementation, including empty
+transitions and the original-save attribution flag. Empty archives may declare
+unused contexts, so identical decoded records need not imply identical gzip
+bytes. This control establishes local evidence preservation, not complete
+corpus coverage or a speedup. Checksums and decoded comparisons are retained in
+the local evidence packet \texttt{streamed-audit-evidence} (2026-12-06).
+
+
+Cell-record scratch can be placed on a separate volume, including volatile
+storage, without moving workbook copies, captures, reports or process-exit
+proofs off persistent storage. Both archive analysis and native-qualified drawing
+reanalysis use the same selected scratch root; invalid roots fail rather than
+silently reverting to the report volume. Three native controls (default
+placement, external placement and a visible negative control) preserve all
+1,674 decoded audit records and their preceding pixel verdicts. Owned scratch
+records disappear after normal closure, while an unrelated file remains intact.
+These controls establish placement and normal cleanup, not crash durability,
+large-workbook completion or multi-day stability. The local
+\texttt{xml-scratch-location} evidence packet records the earlier incomplete
+placement attempt as well as the corrected controls (2026-12-06).
+
+
+A separate raw-input comparison of the Data.gov GLKN vegetation workbook
+(original hash prefix \texttt{91e5cccb33e2}) completed after the earlier audit
+allocation failure. Its original and transformed opening/saving controls
+contained 18,592,418 and 18,592,436 records, respectively. The native job took
+351.038\,s; retention took a further 12.022\,s. Observed peak committed memory
+was 1.14\,GiB for the largest process and 3.45\,GiB for the owned job;
+transient cell records peaked at 4.16\,GiB on the separate volume and were
+removed after closure. The selected rebuilt capture of
+\texttt{Information!A1:K61} was pixel-identical. This is a concrete completed
+case under the recorded selection policy, not exhaustive whole-grid pixel
+coverage, a matched speedup comparison or a constant-memory guarantee.
+The \texttt{glkn-streamed-native-case} packet retains the full filename,
+input identities, closed-job measurements, method qualification and the earlier
+failed-attempt history (2026-12-06).

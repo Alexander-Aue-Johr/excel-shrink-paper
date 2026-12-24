@@ -1,0 +1,59 @@
+\subsection{Typed workbook scope and native observation channels}
+A workbook's declared tabs are not the same collection as
+\texttt{Excel.Workbook.worksheets}. For example, an Enron workbook declared
+seven tabs, but Office.js reported six worksheets at workbook positions
+1--6; the remaining tab, \emph{Chart3}, was a chart sheet at position~0.
+Requiring seven Office.js worksheets would reject a valid observation.
+Our source verifier therefore compares both raw packages' typed tab
+inventories, then verifies worksheet names, positions and visibility against
+the corresponding native collection. Visible chart sheets instead require
+actual paired native exports with the expected identity, visibility, export
+method and positive dimensions. Missing or failed exports fail this gate.
+Hidden worksheets, dialog sheets and unresolved declarations retain separate
+supplemental obligations; presence in an inventory does not establish that
+they are empty or visually unchanged.
+
+Eighteen rejection controls and five compatibility/supplemental-scope
+controls exercise this distinction. Six further real workbooks contained
+very-hidden declarations with explicitly empty relationship IDs; the
+inventory reader represents their absent relationship records as empty
+objects. A separate verifier revision checks the raw declarations as well,
+accepting absent or explicitly empty IDs while rejecting nonempty dangling
+IDs. Fifteen additional controls include all six real native inventories,
+nonempty-relationship rejection and three synthetic raw-declaration cases.
+This inventory gate alone leaves the declarations as unresolved supplemental
+obligations, not capture waivers.
+
+The resulting source audits qualified 39 already completed normal-workbook
+comparisons without reopening Excel or repeating captures. Independent
+accounting checked 717 selected image pairs: 678 were encoded-identical,
+eight satisfied the separately tested opaque white-margin rule, and 31
+retained actual pixel differences. The latter remain \emph{Visual review
+required}; this inventory repair neither explains their cause nor labels
+them harmless. Independent before/after audits checked all 40,600 matrix
+rows for each admission and preserved unrelated producer, Check Performance,
+historical, identity and supplemental-scope fields. These are scoped
+workflow results, not full-sheet or full-corpus equality
+claims~\cite{typednativeinventoryscope}.
+
+A subsequent, separate audit applied the existing paired native-property
+gate to nine such declarations. Both source-qualified Add-ins reported
+\emph{VeryHidden} at the expected tab position, a null used range including
+formatting, and zero shapes and charts. Nine real positive controls, nine
+wrong-source rejection controls and three rehashed report mutations
+(nonempty formatted range, drawing present, wrong visibility) exercised the
+gate. An independent audit verified all 9,788 supplemental ledger rows,
+preserving the other 9,779 exactly. This is native empty-property evidence,
+not a paired-image comparison or a general exemption for unbound tabs.
+
+Failure handling likewise preserves an explicit pending result. One small
+Enron workbook remained in Excel's \emph{Pending} calculation state until
+the unchanged 180-second operation deadline, before any capture. Its closed
+native job, exited owned Excel process and confirmed profile exit permitted
+unrelated work to continue; the workbook itself remained unverified.
+A narrowly scoped batch-continuation check accepts only that observed
+failure family with zero image/checksum activity and complete closure;
+13 rejection controls cover active jobs, live clients, unconfirmed profiles,
+other errors and calculation states, missing observations and capture
+activity. Unknown failures still stop the batch. Neither classification
+relaxes resource guards or claims to fix Excel's calculation failure.

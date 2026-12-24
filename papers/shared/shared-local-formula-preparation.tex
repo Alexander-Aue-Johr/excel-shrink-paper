@@ -1,0 +1,56 @@
+\paragraph{Closing shared-formula name dependencies.}
+A subsequent source-bound extension admits three further Destatis pairs:
+\texttt{bautaetigkeit-}\allowbreak\texttt{2050100217005.xlsx},
+\texttt{bautaetigkeit-}\allowbreak\texttt{2050100227005.xlsx}, and
+\texttt{schnellmeldung-}\allowbreak\texttt{studienberechtigte-}\allowbreak
+\texttt{xlsx-5211001.xlsx}. Empty shared-formula followers cannot be treated as
+constants: their master supplies their expressions. The preparer first groups
+ordinary worksheet formula leaves by an unsigned shared index. Each group must
+have exactly one master accepted by the preceding bounded local-expression reader,
+strict master/follower attributes, and complete unique coverage of one local
+horizontal or vertical range. The master must occupy its first cell; each member's
+cell address must agree with its owning row. Unknown ownership, extra attributes,
+missing/duplicate masters, gaps, foreign references and more than 4,096 shared
+nodes per worksheet retain rejection. Neither formula expansion nor value
+evaluation is performed. The schematic excerpt omits cell/row owners and unrelated
+attributes; these formula records remain unchanged during name preparation:
+\begin{quote}\begin{minipage}{\linewidth}\small\ttfamily
+\detokenize{<f t="shared" si="0"}\\
+\detokenize{  ref="F12:F29">+G12+H12+I12</f>}\\
+\detokenize{<f t="shared" si="0"/>}
+\end{minipage}\end{quote}
+Each Bautaetigkeit Original contains one 18-node group. The Schnellmeldung inputs
+each contain eight groups with 200 nodes. Independent audits verify their concrete
+master expressions, complete member coordinates and local chart references, and
+again reverse only the renamed workbook-name attributes. Every other ZIP member
+payload is preserved. The two Bautaetigkeit candidates have no such aliases and
+remain byte-identical no-ops. Admission binds 14 exact extended sources, including
+the preceding witnesses and a deliberate shared-master control; this does not
+establish unrestricted support for shared formulas or opaque/external bindings.
+
+Thirty-five group controls exercise syntax, ownership, completeness and limits;
+nine opening-evidence Rust tests pass in a separate source-specific build.
+Sixteen preparation witnesses pass the schema check, while 165 mutations fail.
+Seven complete native workflows pass their source-bound checks, rejecting 230
+coordinated evidence forgeries, including a downgrade that hides the shared count
+under the preceding local-formula policy. The three actual comparisons select
+109 worksheet regions plus seven charts, 108 plus seven charts, and eight regions
+without charts, respectively. Their native wall times are 58.09, 60.07 and
+20.04\,s, followed by 6.01, 6.01 and 2.01\,s of retention. Earlier opening failures
+provide no completed-run timing baseline.
+
+The latter two workbooks show no image differences. The 2021 workbook retains one
+finding on \emph{1.1-Graf2}, \emph{Diagramm~17}: one title pixel changes from
+RGB~$(167,167,167)$ to $(195,195,195)$, with equal geometry. Two additional
+reference pairs preserve every Original ZIP-member payload, changing only an
+outer ZIP comment to prevent identical-input omission. All four reference exports
+match the actual candidate chart completely; the unchanged Original itself thus
+exhibits the observed rendering variation. Those diagnostic pairs conservatively
+select charts; the actual deterministic planner also captures all seven because
+an external package relationship retains its chart fallback. The raw finding
+remains \emph{Visual review required}, with rendering suspected, and receives no
+\emph{Researcher reviewed} label. Separately, adding \texttt{+12345} to the
+\emph{D57:AB57} shared master remains detected after FullRebuild, as do the
+error-cell and both known format-regression controls. These opening proofs never
+waive captures. The local \texttt{shared-local-formulas} packet retains the native,
+positive and reference evidence; diagnostic controls add no corpus coverage.

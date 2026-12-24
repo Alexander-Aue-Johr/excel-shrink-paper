@@ -1,0 +1,862 @@
+\paragraph*{Opening conflicts from unused reserved names.}
+Plain worksheet-scoped names \texttt{Print\_Area} and
+\texttt{Print\_Titles} can block an automated Excel opening with a name-conflict
+dialog. These aliases differ from the built-in \texttt{\_xlnm.*} names.
+We do not dismiss the dialog or modify the corpus originals. Instead,
+comparison preparation may rename the plain aliases on disposable copies
+only after a bounded package inspection establishes that they are unused.
+
+The qualified domain contains local range expressions and constant formulas,
+with resolved worksheet names and scopes. Dynamic or reference formulas,
+external workbook bindings, executable or opaque parts, ambiguous paths,
+and unresolved name references reject preparation. XML inspection is limited
+to 8\,MiB per part and 16\,MiB per package; exceeding a limit also rejects it.
+Typed document-property inventories are treated as saved metadata, rather
+than executable name references. Office-style escaped name tokens
+are checked after a single decoding pass. The original alias expressions, built-in print names,
+and every other ZIP payload remain unchanged. Deterministic replacement
+names avoid collisions. Each lane reports the inspection outcome, scoped
+renames, expression digests, and source/prepared package digests.
+
+An independent payload audit checked 44 actual packages against precisely
+these declared edits. Package tests rejected 22 counterexamples. Five native
+controls cover two actual alias families, equality, an intentional visible
+value change, and a poisoned calculation cache. Their respective differing
+region counts are 0, 0, 0, 1, and 0. The value-change control remains visible;
+the cache control retains the incorrect value before Full Rebuild and
+replaces it afterward without changing its formula. Thus opening preparation
+does not substitute cached values for recalculation. Qualification also
+rejects 269 forged workflow or preparation records. These private controls
+establish the bounded preparation mechanism, not whole-corpus coverage or
+an automatic waiver of visual findings. Regular comparisons still use the
+original corpus inputs, prepare their disposable copies, and perform the
+mandatory native Full Rebuild. The local
+\texttt{unused-print-aliases} evidence packet (2026-12-11) records the
+qualification separately from the frozen Top49 study.
+
+\paragraph*{File hyperlinks are not external formula bindings.}
+The Destatis file \texttt{lange-reihen-\allowbreak betriebserhebung-\allowbreak
+bau-ausbaugewerbe-\allowbreak xlsx-5442001.xlsx} initially remains blocked because
+its package contains absolute file-navigation hyperlinks. A separate local
+opening candidate accepts an external relationship only with the ordinary
+hyperlink type and an absolute HTTP(S) or qualified \texttt{file:} URI. File
+URIs with raw fragments or queries remain unsupported, as do relative paths,
+plain DOS paths, other schemes and external-data relationship types. URI
+qualification parses strings without opening their targets. A failing query
+counterexample showed that the .NET file-URI parser alone did not expose every
+raw question mark through its query property; the rule therefore checks the
+raw delimiters as well.
+
+For this exact pair, independent inspection resolves all 14 external hyperlink
+relationships per input to unique ordinary worksheet owners and finds no
+formula nodes. In the Original, one unused alias is renamed; the candidate is
+byte-identical. The workbook XML also gains a UTF-8 byte-order mark and 26
+separately checked serialization-whitespace edits. Every other member payload
+remains equal. This is a semantic alias-only preparation with an explicit
+serialization footprint, not an exact lexical name-only edit. The completed
+native comparison selects 20 worksheet regions and finds no pixel or geometry
+differences. Separate native controls still detect the known E4 number-format
+and row-605 font regressions. Eight real-package URI/type controls, nine
+portable package controls and the existing shared-group tests exercise the
+boundary; forged input and qualification identities are rejected. Admission is
+restricted to separately source-audited workflows. Neither file-navigation
+qualification nor alias preparation waives a visual comparison, proves general
+external-data safety or grants researcher approval. The local
+\texttt{file-hyperlink-opening} packet preserves the qualified case and controls.
+
+
+\paragraph*{Closed foreign caches with no current alias consumers.}
+A further source-bound local extension handles literal external-link caches
+without treating external data as generally safe. It resolves every workbook
+external reference to one uniquely owned, typed cache and its relationship;
+checks cached sheet indices, rows and literal cells; and rejects active cache
+name definitions or unresolved structures. All current XML formula payloads
+must be absent, including formula-bearing attributes such as
+\texttt{cfvo type="formula"}. Workbook name expressions must independently
+resolve to local literal ranges, literal scalar values, reference errors or
+explicitly indexed foreign literal ranges. Unresolved expressions, encoded
+alias consumers and opaque binding parts retain the blocker. Only an exactly
+typed saved document-property name inventory is excluded from consumer
+matching. Cached data and foreign paths remain unchanged; preparation only
+renames the proven-unused, locally scoped plain aliases in a disposable copy.
+The existing 8\,MiB part and 16\,MiB package inspection bounds still apply.
+
+This qualification covers the Destatis Schulgeld workbook
+(\texttt{5731103207005}) and two Realsteuervergleich workbooks
+(\texttt{2141010227005} and \texttt{2141010237005}). All three completed
+mandatory native Full Rebuilds and paired captures with no image differences.
+Every non-workbook member payload is byte-identical across preparation;
+workbook XML is canonically equal after reversing the name attributes.
+This semantic footprint does not claim that every lexical serialization edit
+was enumerated. The source verifier reproduces the reported alias, cache and
+inspection counts and binds the actual prepared package digests.
+
+An adversarial conditional-formatting attribute exposed a gap in the private
+candidate's initial formula-node-only inspection. The hardened candidate
+rejects it while accepting Boolean \texttt{ignoredError@formula} flags, which
+are suppression metadata rather than expressions. Independent package checks
+accept the actual sources and reject 27 counterexamples; additional source
+checks reject 22 forged claims and eight false or missing verifier outcomes.
+Native controls still detect an intentional visible numeric change and the
+established E4 number-format and row-605 font regressions. Admission covers
+only the separately audited source-bound workflows. Cached links remain intact, and no capture waiver or human clearance is
+granted. The source inspector never opens or resolves foreign targets; this
+qualification does not establish native Excel network isolation.
+The local \texttt{inactive-external-cache-opening} evidence packet preserves
+these qualifications separately from the submitted Top49 evaluation.
+
+
+\paragraph*{Rooted relative foreign-cache locators.}
+Four further Destatis Gesamthaushalt pairs
+(\texttt{2140200233225}, \texttt{2140200233235},
+\texttt{2140200233245} and \texttt{2140200243215}) retain a cached
+external-workbook source as a single-root relative path. A separately qualified
+local extension recognizes this unchanged locator only within an owned,
+typed external-book cache. For the rooted relative form, raw queries,
+fragments, backslashes, colons, malformed escapes, control characters and
+encoded UNC roots retain the blocker. This does not extend ordinary hyperlink
+rules, resolve a foreign target or establish native Excel network isolation.
+
+The independent name auditor additionally covers bounded, scope-owned
+whole-row and whole-column A1 ranges, including unions of print-title ranges;
+these forms were already supported by the native preparer. Eight real source
+sides, 16 locator controls and 17 local-reference controls check this boundary.
+The C\# package checks accept three positive fixtures and reject 35 negative
+fixtures. All four actual pairs complete the mandatory native Full Rebuild
+and retained comparisons without image differences. The E4 and row-605
+regression controls remain detectable, and forged source claims and missing
+verifier success remain rejected by the full workflow gate. Cache payloads
+and locator strings remain byte-identical across preparation. No capture is
+waived or researcher-review status inferred. The local
+\texttt{rooted-external-cache-opening} packet records this source-specific
+extension separately from the submitted evaluation.
+
+
+\paragraph*{Workbook-scoped reference-error aliases.}
+Four further Destatis originals contain an unscoped plain
+\texttt{Print\_Area} name whose entire expression is \texttt{\#REF!}:
+Sozialgerichte (\texttt{2100270227005} and \texttt{2100270237005}),
+Verwaltungsgerichte (\texttt{2100240237005}) and
+Zivilgerichte (\texttt{2100210237005}). The worksheet-scoped rule correctly
+rejects these declarations because \texttt{localSheetId} is absent.
+A separate extension accepts this exact global error declaration only after
+the formula-free, owned external-cache inspection above succeeds. Other
+global expressions, additional attributes, duplicate aliases, consumers and
+ambiguous dependencies retain the blocker. Built-in print names remain intact.
+
+The preparation changes only the declaration's name to a collision-checked
+\texttt{\_DSV\_unused\_Print\_Area\_G\_h}, where $h$ is a deterministic
+12-digit hexadecimal digest suffix. It preserves the \texttt{\#REF!}
+expression and the absent worksheet scope. Versioned evidence explicitly
+records \emph{workbook} scope and a null worksheet index; a global name is
+never assigned a fictitious worksheet owner. Existing scoped declarations
+retain their previous rules and transport. All non-workbook member payloads
+remain byte-identical; reversing the name attributes restores canonical
+workbook XML equality. This is a semantic footprint, not a claim of lexical
+XML identity.
+
+Independent checks bind all eight input sides and seven global error aliases.
+All four pairs complete the mandatory native Full Rebuild and retained
+comparisons without image differences. The comparisons still select
+270, 288, 271 and 28 regions, respectively, and take 178.28, 190.16,
+180.23 and 48.06 seconds in the recorded native jobs. These are completed
+measurements, not projections; no capture-planning speedup is claimed.
+Visible-value, E4 number-format and row-605 font controls remain detectable.
+Scope/digest forgeries, altered source identities and missing verifier success
+remain rejected. Admission is source-specific and grants neither a capture
+waiver nor researcher approval. The local \texttt{global-error-alias-opening}
+evidence packet records this extension separately from the submitted study.
+
+
+\paragraph*{Literal navigation and unused filter aliases.}
+The Berufs\-akademien workbook (\texttt{2110480217005}) and
+Promovierendenstatistik (\texttt{5213501217005}) retain ordinary
+\texttt{mailto:} hyperlinks; Gesamthaushalt (\texttt{2140200233215})
+retains relative XLSX-basename hyperlinks. A separately qualified extension
+recognizes bare ASCII mailbox targets and bounded workbook basenames as
+opaque navigation strings. Mail headers, recipient lists, directories,
+control characters, ambiguous escapes and non-navigation relationship types
+retain the blocker. Basenames allow literal spaces or \texttt{\%20}, but no
+other escapes, separators, queries, fragments or double dots. No target is
+resolved or opened by the inspector; this is not native network isolation.
+
+Navigation qualification alone did not open Berufs\-akademien. Its remaining
+name-conflict dialog persisted after renaming 15 unusual question-mark names.
+A separate causal fixture instead renamed only three plain
+\texttt{\_FilterDatabase} declarations after the previously qualified print-name
+preparation. It opened, saved and recalculated with those question-mark names
+and all built-in names intact. That identical-input diagnostic omitted the
+duplicate lane and supplies opening evidence, not paired visual equality.
+
+The qualified rule now handles unused plain \texttt{\_FilterDatabase} only
+within the formula-free, owned-cache domain. Scoped references must retain
+their resolved owner; global declarations must be exactly \texttt{\#REF!}.
+The optional scoped \texttt{hidden="1"} flag is preserved and explicitly
+reported as a string, distinct from a missing flag. Additional or unknown
+attributes and raw or escaped consumers reject preparation. The built-in
+\texttt{\_xlnm.\_FilterDatabase} and worksheet filter records remain unchanged.
+For example, the following schematic attribute diff omits the unchanged
+range expression; $h$ denotes the 12-digit digest suffix:
+\par\smallskip
+\begingroup\footnotesize\ttfamily
+\noindent\textcolor{red!70!black}{\detokenize{- name="_FilterDatabase"}}\\
+\textcolor{green!40!black}{\detokenize{+ name="_DSV_unused__FilterDatabase_S26_h"}}\\
+\detokenize{  localSheetId="26" hidden="1"}\par
+\endgroup\smallskip
+
+An independent audit binds all six actual input sides, six plain filter
+aliases and their exact prepared-package digests. Seven positive package
+fixtures and eleven negative hidden/scope/consumer fixtures exercise the rule;
+21 malformed transport claims and four incorrect hidden-state claims are
+rejected. All three actual pairs complete the mandatory native Full Rebuild
+and retained comparisons without image differences. The visible-value, E4
+format-source and row-605 font controls remain detectable. Full workflow
+checks preserve earlier qualifications and reject altered sources and missing
+verifier success. This is a source-specific opening rule, with no producer
+change, capture waiver or researcher clearance. The local
+\texttt{filter-database-opening} packet records the evidence separately from
+the submitted evaluation.
+
+
+\paragraph*{Owned web-cache locators.}
+The Integrierte Ausbildungsberichterstattung workbook
+(\texttt{5211201217005}) retains nine owned foreign-workbook caches,
+including three HTTPS locators per input. The original preparation remained
+blocked by their unrecognized scheme. A source-bound extension permits
+absolute HTTP(S) locators only within the same typed, formula-free cache
+closure. It rejects user information, escaped authority characters, raw
+whitespace or backslashes, queries, fragments, malformed escapes, invalid
+UTF-8 escapes and raw or decoded control characters. Unicode path characters
+and valid encoded spaces remain supported. The inspector parses but never
+resolves the location; no native Excel network-isolation claim follows.
+
+Twenty-nine URI controls and eighteen package fixtures (four positive,
+fourteen negative) exercise locator syntax and cache ownership. Independent
+inspection and payload checks bind both actual inputs. The cache contents and
+relationship-target bytes remain unchanged; only the proven unused names
+change in disposable copies, with hidden flags and scopes preserved. The
+actual pair completes mandatory native Full Rebuilds and 62 selected regions
+without image differences; its native job takes 78.05 seconds. This is a
+completed measurement, not a speedup against an opening failure. Visible-value,
+E4 format-source and row-605 font controls remain detectable. Complete workflow
+checks retain prior qualifications and reject forged sources and missing
+verifier success. The local \texttt{web-cache-opening} evidence packet records
+this source-specific preparation without a capture waiver or researcher label.
+
+
+\paragraph*{Composing closed literal formulas with cached links.}
+The Zivilgerichte workbook (\texttt{2100210227005}) was still rejected
+because it contains both six owned external caches and two conditional-format
+threshold expressions, \texttt{-0.2} and \texttt{0.2}. Neither expression
+can resolve a defined name. A separately qualified composition retains the
+cache-ownership proof and checks current formula dependencies as well.
+The preparation helper reuses its local, shared and chart recognizers;
+independent admission in this experiment closes only literal numeric
+arithmetic and strings. Cell references, function calls, shared groups and
+chart formulas remain unqualified by that independent gate. Formula-bearing
+attributes, including a \texttt{cfvo} expression assembled through
+\texttt{INDIRECT}, remain rejected rather than being mistaken for literals.
+
+Four positive and nine negative helper fixtures exercise this composition;
+the independent literal-only gate accepts three and rejects ten of the same
+fixtures, additionally withholding the local-cell-reference case. Eighty
+malformed transport claims are rejected, and all 32 earlier alias witnesses
+remain accepted. Both actual preparations change only five unused-name
+attributes in \texttt{workbook.xml}; all expressions, cache payloads,
+relationship targets and other package-member bytes remain intact. The actual
+pair completes mandatory native Full Rebuilds and 28 selected regions without
+image differences in 48.03 seconds. Visible-value, E4 format-source and
+row-605 font controls still report one, two and one differing regions,
+respectively. The full workflow audit preserves 24 earlier qualifications
+and adds these four comparisons. This is measured completion after an opening
+failure, not a capture-speedup estimate or researcher clearance. The local
+\texttt{cache-local-opening} packet records the source-specific evidence.
+
+
+\paragraph*{Primitive name arrays and cached-value whitespace.}
+The Oekologischer Landbau workbook (\texttt{2030221209005}) exposed two
+independent blockers. Its owned external cache contains 228 literal values
+per input, 96 with \texttt{xml:space="preserve"}. Permitting that metadata
+alone still left six defined names unresolved: each stores a rectangular
+array of error values, Booleans and quoted strings. These are primitive
+constants, not evaluated name references. The qualified grammar accepts only
+rectangular literal matrices, bounded to 4,096 values, 1,024 rows or columns
+and 65,536 expression characters. References, function calls, nested or
+ragged arrays and alias-like raw or escaped consumers remain rejected.
+
+Cached \texttt{v} elements may carry only the namespace-qualified
+\texttt{xml:space} labels \texttt{preserve} or \texttt{default}, with no
+nested elements or other attributes. Neither the attribute nor its text is
+removed. For example, the following literal value remains unchanged:
+\par\smallskip
+\begingroup\footnotesize\ttfamily
+\noindent\detokenize{<v xml:space="preserve"> </v>}\par
+\endgroup\smallskip
+
+Two independently implemented array classifiers pass 29 shared controls;
+11 cached-value controls and 14 complete-package fixtures test the structural
+boundary. Independent source checks preserve all ten earlier v8 source
+witnesses. The actual preparations alter only four and one unused-name
+attributes, respectively, retaining every expression and all non-workbook
+member payloads. Both mandatory native Full Rebuilds and 97 selected regions
+complete without image differences in 112.13 seconds. The visible-value,
+E4 format-source and row-605 font controls still report one, two and one
+differing regions. The 36-workflow audit preserves 32 earlier qualifications.
+This extension changes only the preparation helper; the executable and other
+runtime assets are reused by exact hash, without claiming a new Rust build
+or test run. The local \texttt{cache-array-opening} packet records this
+source-specific opening rule, not a capture waiver or researcher clearance.
+
+\paragraph*{Singleton shared formulas.}
+The 2022 Parameterberechnung workbook exposed a narrower structural case:
+cell \texttt{B182} stores a shared-formula master whose range is the single
+address \texttt{B182}, rather than \texttt{B182:B182}. Its expression is
+\texttt{+B166-SUM(B150:B165)}. The earlier group checker required two range
+endpoints and therefore withheld the unused-name preparation. Treating a
+single endpoint as both bounds preserves the remaining checks: exactly one
+master, complete group membership, unique cell ownership and an in-bounds
+range matching the master position. No formula or cached value is rewritten.
+
+An independent source gate admits this singleton only when its expression
+contains bounded local cell or numeric operands and \texttt{SUM} over a
+single local range. Defined-name, sheet-qualified and external references,
+\texttt{INDIRECT}, ambiguous ownership and unsupported group shapes remain
+unqualified. Seven positive and sixteen negative expression controls,
+thirteen structural controls and eleven complete-package fixtures test this
+boundary; all fourteen earlier v8 source audits remain unchanged. The actual
+preparations rename eleven and eight unused aliases, respectively, and alter
+no other workbook content or package-member payload. Both mandatory native
+Full Rebuilds and six selected capture regions complete without image
+differences; the guarded native run takes 22.03 seconds. Visible-value,
+E4 format-source and row-605 font controls still report one, two and one
+differing regions. The 41-workflow audit preserves 37 earlier qualifications.
+Only the preparation helper changes; the executable and Rust build evidence
+are reused by exact identity. The local \texttt{singleton-shared-opening}
+packet records this source-specific dependency proof, not a capture waiver
+or researcher clearance.
+
+\paragraph*{Complete linear shared groups.}
+The Stipendienprogrammgesetz workbook (\texttt{2110460207005}) contains
+eight shared-formula cells in \texttt{D60:K60}, with master expression
+\texttt{D37+D59}, and one ordinary local expression \texttt{C37+C59}.
+The preparation helper already supported this complete one-dimensional
+group; the independent source gate had deliberately withheld it. A further
+source-bound qualification checks a single master at the first position,
+every expected member exactly once, matching row and cell ownership, empty
+followers with only the allowed shared attributes, and at most 4,096 members.
+The bounded local-operand grammar also checks the ordinary cell expression.
+Two-dimensional groups, incomplete or duplicated membership, unknown
+attributes and external or dynamic references remain outside this domain.
+
+Four positive and sixteen negative structural fixtures, plus eleven
+complete-package fixtures, exercise these boundaries. Both inspectors agree
+on the two valid and nine invalid packages; rejected preparations leave
+their fixture bytes unchanged. All sixteen earlier v8 source audits remain
+unchanged. The actual preparations rename five and three unused aliases,
+respectively, while retaining every formula and all other workbook content
+and package-member payloads. Both mandatory native Full Rebuilds and sixteen
+selected capture regions per side complete without image differences;
+the guarded native job takes 30.05 seconds. The 42-workflow audit preserves
+41 earlier qualifications, including the visible-value, E4 format-source
+and row-605 font controls. This extends independent source evidence using
+the unchanged executable and preparation helper; it is not a new binary
+build, capture waiver or researcher clearance. The local
+\texttt{linear-shared-opening} packet records the qualification.
+
+\paragraph*{Error operands and empty shared-range gaps.}
+The Viehbestand workbook (\texttt{2030400177005}) exposed two further
+dependency boundaries. Its local formulas include
+\texttt{SUM(100/B19*B20-100)} and \texttt{SUM(\#REF!)}.
+The error token \texttt{\#REF!} is a literal operand, not an external
+reference or defined-name lookup. A token-boundary check prevents a
+following identifier from being accepted as part of that literal. The
+independent grammar admits only the bounded local arithmetic and single
+outer \texttt{SUM} forms needed here, rather than arbitrary function calls.
+
+Two shared groups, \texttt{K14:K45} and \texttt{L14:L45}, each contain
+29 formula members within a 32-position range. The six gap positions
+\texttt{K24:K26} and \texttt{L24:L26} contain only empty styled cells in
+the original; two are absent in the cleaned input. The qualified rule
+retains the single-master, member-ownership, unique-coordinate and bounded
+one-dimensional-range checks. Every present gap must additionally be an
+ordinary cell with only address and optional numeric style attributes,
+matching row ownership and no child elements or text. Values, formulas,
+inline strings, unknown attributes and duplicate positions reject the
+preparation. This is a dependency proof for private name preparation, not
+permission to remove these cells or skip their visual comparison.
+
+The two independent implementations agree on 24 error-token and twelve
+gap controls. Twelve complete-package fixtures include two valid cases
+and ten rejected cases; rejected preparations preserve their input bytes.
+Both actual source audits cover 102 local formula cells and 714 shared
+formula cells, while preserving all eighteen earlier v8 audits.
+Preparation renames 66 and 56 unused names, respectively, and changes no
+other workbook content or package-member payload. Mandatory native Full
+Rebuilds and 55 selected capture regions per side complete without image
+differences in a guarded native job of 72.09 seconds. The visible-value,
+E4 format-source and row-605 font controls still report one, two and one
+differing regions. The local \texttt{sparse-shared-opening} packet records
+the source-specific qualification; the executable and Rust build evidence
+are reused by exact identity, without researcher clearance or a capture
+waiver.
+
+
+\paragraph*{Bounded rectangular shared groups and Boolean literals.}
+The Hochschulen 2021 workbook (\texttt{2110420217005}) contains two
+rectangular shared groups, \texttt{E175:M177} and \texttt{H15:J19}, with
+masters \texttt{E104+E172} and \texttt{H42+H69}, respectively, plus three
+singleton shared masters. Their 45 formula members can be mapped to
+unique worksheet cells without evaluating the expressions. A source-bound
+extension replaces the earlier one-dimensional restriction with a bounded
+rectangle, retaining the single-master, first-position, row ownership,
+unique-coordinate, 4,096-member and structurally empty-gap checks. It also
+recognizes the exact Boolean literals \texttt{TRUE} and \texttt{FALSE};
+375 conditional-format expressions in this workbook are exactly
+\texttt{TRUE}. Identifier suffixes, sheet-qualified or external expressions,
+dynamic references and unsupported formula shapes remain unqualified.
+
+Seventeen structural group controls and thirteen Boolean-token controls
+agree between the preparation helper and the independent source checker.
+Twelve complete-package fixtures include two accepted and ten rejected
+cases; rejected preparations leave their private copies unchanged. Both
+actual source audits cover 442 expressions each, including the 45 shared
+members, and all twenty earlier v8 source audits reproduce unchanged.
+Preparation renames nine and four unused names, respectively, preserving
+every formula, cached value and other package-member payload. Mandatory
+native Full Rebuilds and 37 selected capture regions per side complete
+without image differences in a guarded native job of 54.08 seconds.
+Visible-value, E4 format-source and row-605 font controls still report one,
+two and one differing regions. The source-bound workflow audit preserves
+46 earlier qualifications and adds these four comparisons; forged source
+metadata and non-true verifier results remain rejected. The local
+\texttt{rectangular-shared-opening} packet records this dependency proof,
+not a capture waiver or researcher clearance. Only the preparation helper
+changes; executable and Rust build evidence are reused by exact identity,
+without claiming a new build or Rust test execution.
+
+
+\paragraph*{Ordinary references to a known worksheet cell.}
+The Familiengerichte 2022 workbook (\texttt{2100220227005}) contains
+ordinary formulas such as \texttt{'24241-02'!B9}, together with shared
+masters such as \texttt{D\$35+1}. An additional admitted formula form is
+exactly one A1 cell on one worksheet from the independently checked workbook
+catalogue. The qualifier retains worksheet-name quoting, handles doubled
+apostrophes and optional absolute row/column markers, and checks coordinate
+limits and a unique sheet match. Ranges, unions, external or unknown sheets,
+3-D references, names and dynamic expressions remain outside this extension.
+The independent local-operand checker separately recognizes absolute markers
+only at complete, valid cell-token boundaries; it never strips arbitrary
+\texttt{\$} characters or rewrites a stored formula.
+
+Twenty-four worksheet-reference and twenty absolute-operand controls agree
+between the helper and independent recognizers. Twelve complete-package
+fixtures contain two accepted and ten rejected cases; rejected preparations
+leave their private input bytes unchanged. The source gate also enforces
+its 8\,MiB workbook-catalogue limit before reading or decoding the payload,
+rejects unsupported XML declarations before parsing, and excludes
+external-looking bracketed sheet tokens even in a forged name catalogue.
+Seven focused controls exercise those pre-read and parsing boundaries.
+All 24 current and earlier v8 source audits reproduce unchanged under the
+hardened checker. Both actual source inventories contain 260 ordinary or
+conditional expressions and 172 shared-formula members. Private preparation
+renames ten and six unused names, respectively, and preserves every formula,
+cached value and other package-member payload.
+
+Mandatory native Full Rebuilds and 267 selected capture regions per side
+complete without image differences in a guarded native job of 166.15 seconds.
+This is measured completion after an opening failure, not a capture-speedup
+claim: 256 regions still cover \texttt{GENESIS-Online} because the initially qualified
+closed object families did not qualify its mixed picture/shape tree.
+Identical drawing bytes alone do not prove equal native geometry and do not
+justify a smaller capture envelope. The visible-value, E4 format-source and
+row-605 font controls still report one, two and one differing regions.
+The source-bound workflow audit preserves 50 earlier qualifications and adds
+these four comparisons; forged source metadata and non-true verifier results
+remain rejected. The local \texttt{worksheet-cell-reference-opening} packet
+records this source-specific opening proof, not a capture waiver or researcher
+clearance. For that opening extension, only the preparation helper changes;
+executable and Rust build evidence are reused by exact identity, without a new build or Rust test claim.
+
+
+\paragraph*{Substring formulas with closed local dependencies.}
+The Destatis workbook \texttt{statistischer-bericht-}\allowbreak
+\texttt{zukunftsvertrag-}\allowbreak\texttt{studium-lehre-}\allowbreak
+\texttt{5213107247005.xlsx} requires a further
+source-bound extension. Its worksheet \emph{Informationen zur Statistik}
+contains two ordinary \texttt{MID} formulas and three shared masters, for
+example \texttt{MID(B193,3,100)} at \texttt{H193}, supplying
+\texttt{H193:H200}. Substring extraction does not interpret its result as a
+name or reference. The bounded local-operand reader therefore admits
+\texttt{MID} with exactly three arguments; an independent source checker
+recognizes the narrower family of one bounded local A1 cell and two integer
+literals. Shared groups retain the preceding ownership, membership, range,
+and attribute checks. Names, indirect evaluation and external operands remain
+unqualified. This proves name-dependency closure, not constant cell values.
+
+The helper passes 38 positive/negative expression controls. Independent
+checks reject unknown names, malformed calls, out-of-bounds cells and shared
+ownership mutations, and reproduce all 24 preceding v8 source audits.
+Both inputs contain ten ordinary local formulas and 94 shared members.
+Preparation renames 16 and 12 unused aliases, respectively, in disposable
+copies. Independent whole-package comparison restores just those name
+attributes and verifies unchanged formulas, cached values, scopes, hidden
+flags, built-in names and all other member payloads. Complete source-bound
+workflow checks accept 63 current/historical observations and reject 26 source
+forgeries, eight false or missing verifier results, and ten audit mutations.
+
+The actual pair completes mandatory native Full Rebuilds and eight ordinary
+capture regions per side with no pixel or geometry differences: 24.03\,s for
+the guarded native job and 2.01\,s for retention under concurrent local work.
+These are observed case times, not an isolated benchmark or a completed-run
+baseline for earlier opening failures. The value-change, E4 number-format and
+row-605 font controls still report one, two and one differing regions.
+The local \texttt{local-mid-opening} packet records this additional opening
+proof; it grants no capture waiver or researcher clearance.
+
+
+\paragraph*{Bounded worksheet inspection and native-launch memory.}
+Resource limits are separate from the preceding dependency policies. The
+extended inspector permits at most 64\,MiB for a canonical
+\texttt{xl/worksheets/sheetN.xml} part, where \texttt{N} is a positive decimal
+integer without leading zeros; all other XML parts retain an 8\,MiB bound,
+and aggregate inspected XML is limited to 512\,MiB. Declared sizes are checked
+before parsing. Exceeding a limit rejects the preparation; it does not waive
+captures or establish equality. Native and independent source validators
+require an exact, separately versioned resource envelope. Evidence without
+that envelope retains its original 16\,MiB aggregate limit. Formula, name,
+external-cache and package-dependency checks are unchanged.
+
+Six source sides from the Destatis Schulden 2021/2022 and Strafverfolgung 2022
+workbooks qualify under these bounds. Whole-package checks prove that private
+preparation changes only the declared unused-name attributes in
+\texttt{workbook.xml}; all other member payloads and XML structure are
+preserved. Boundary controls include acceptance at the worksheet and aggregate
+limits, rejection of oversized metadata and noncanonical worksheet paths,
+and rejection before parsing an oversized ZIP member. The exact helper also
+passes the preceding 38 expression controls. Seventy-one complete
+current/historical workflows pass; 22 additional resource-envelope mutations
+are rejected alongside the preceding source and verifier-composition controls.
+
+The Strafverfolgung workbook
+\texttt{statistischer-bericht-}\allowbreak\texttt{strafverfolgung-}\allowbreak
+\texttt{2100300227005.xlsx} requires 313.65\,MiB of inspected original XML.
+Two native attempts hit the same 12\,GiB owned-job limit after 68.09 and
+70.11\,s, before any captures. Per-process tracing identified the resident
+PowerShell helpers, rather than Excel, as the limiting consumers at that
+point. After preparation returns, a large-inspection launch boundary now
+reclaims unreachable managed objects before starting Excel; the decision
+records managed bytes and collection time. In the actual pair, managed heaps
+of 5.26--5.29\,GiB fall to about 17\,MiB per helper in 3.01--4.31\,s.
+The unchanged 12\,GiB job then completes mandatory native rebuilds and
+294 regions per side without pixel differences: 408.57\,s native execution
+and 12.02\,s retention, with peak job commit of 11.02\,GiB. These concurrent
+case measurements demonstrate bounded completion, not a capture-speedup
+benchmark. In that measurement, \texttt{GENESIS-Online} still required 256 regions
+because its theme extension was not yet qualified. The local
+\texttt{worksheet-inspection-resources} evidence packet distinguishes these
+measured resource effects from capture planning, equality and human review.
+
+
+\paragraph*{A closed theme-family leaf for finite object captures.}
+The same case exposes a distinct capture-planning boundary. Its theme includes
+\texttt{themeFamily}, whose name and GUID attributes identify the applied theme
+and variant; the format also permits future child extensions
+\cite{microsoftthemefamily}. We qualify only a bounded empty leaf with the
+three required attributes, valid GUID syntax, the exact namespace and known
+extension URI. Unknown attributes, children, text, namespaces and other theme
+extensions retain the conservative path. Object defaults and additional color
+schemes must remain empty. Opening and closing XML names must match; lexical
+namespace scopes are respected even when prefixes are declared locally or
+rebound. Recognizing this descriptor neither removes it from the workbook nor
+proves equal rendering.
+
+The closed JPEG/basic-shape family still requires complete package
+relationships and native correspondence, geometry and padded containment in
+all four saved/rebuilt states. Four hash-bound real-state packages pass the
+new recognizer; fourteen whole-package mutations change only the theme and
+are rejected. Prefix controls distinguish local declarations from foreign
+namespaces and mismatched closing names. The targeted Rust selection passes
+438 tests; these package checks are additionally executed as explicit controls.
+
+For the identical original/SheetShrink input pair above, all four native
+inventories qualify with five objects. \texttt{GENESIS-Online} now needs one
+region instead of 256. The other 38 regions retain exactly the same cell
+coordinates and full left/right geometry, reducing the total from 294 to 39
+regions per side, or 588 to 78 images, without pixel differences. A separate
+positive control changes only one source JPEG: the bounded
+\texttt{GENESIS-Online!A1:U22} capture detects the pixel difference with equal
+geometry and no ignored-margin flag. Visible-value, E4 number-format and
+row-605 font controls still report one, two and one differing regions; the
+preceding four-object family remains unchanged. Complete source-bound checks
+accept all six new and 71 preceding workflows; malformed source/resource
+proofs and non-true verifier results remain rejected.
+
+The guarded primary job takes 304.48\,s plus 10.02\,s retention, compared with
+the preceding 408.57\,s plus 12.02\,s measurement. These concurrent case times
+are not an isolated performance benchmark. The local \texttt{theme-family-bounds}
+packet binds the rule, package mutations, native bounds, exact region-plan
+comparison and deliberately changed-image control. These post-submission
+method experiments do not extend the frozen Top49 study or constitute
+researcher review.
+
+\paragraph*{Native chart-sheet export state.}
+Capture preparation must distinguish worksheet views from standalone chart-sheet
+views: the latter do not have a worksheet gridline setting. The development
+validator therefore adds \texttt{showGridLines} only to worksheet views, including
+when it creates missing saved-window records. Strict and transitional fixtures
+check this distinction. Preparing both sides of two real Enron pairs with the old
+and corrected helper changes only this attribute in their two chart-sheet parts;
+all other member payloads remain identical. This correction alone does not resolve
+their separate add-in startup timeouts, which remain open observations.
+
+A synthetic two-sheet workbook exposes an additional native export failure.
+Its add-in starts, but exporting the inactive chart sheet raises
+\texttt{E\_INVALIDARG}. Changing only the output filename to a PNG extension does
+not resolve it. Temporarily activating the visible chart sheet does, after which
+the previously active sheet is restored. Direct export remains the first choice
+to preserve the EGI path that avoids expensive UI transitions. The development
+implementation permits activation recovery only for a visible chart after the
+specific argument failure or exhausted complete-PNG retries. It retains the
+chart's visibility and page-size settings, keeps the complete-PNG check and bounded
+retry loop, and attempts restoration even after activation or export fails. Export
+and cleanup failures are both retained rather than returning a successful capture.
+Hidden charts keep the preceding non-activating route; this test does not establish
+hidden-view coverage.
+
+As a positive control, changing only \texttt{Data!B3} from 20 to 25 leaves the
+chart definition unchanged but changes its rendered bar. The controlled activated
+export detects 32,956 visible pixels in equal-sized $1730\times1131$ images with
+identical native geometry. Alpha-aware comparisons over both white and dark
+backgrounds confirm that these are visible differences. The local
+\texttt{native-chart-sheet-export-v2} packet binds the unchanged inputs, isolated
+filename and activation trials, native receipts and pixel witness. These synthetic
+controls distinguish an infrastructure failure from a visual regression; they add
+no corpus coverage or researcher-review clearance.
+
+
+\paragraph*{PivotTable startup UI state.}
+A separate startup failure requires no change to cell contents or PivotTable
+metadata. In the Enron workbooks identified by the prefixes
+\texttt{c28067fc81e0} and \texttt{4307a22e0532}, the first worksheet,
+\texttt{Totals}, contains a PivotTable. The saved selection in the former is
+\texttt{B56}, inside its \texttt{A6:E1364} body. Read-only inspection of the
+owned native windows shows Excel ready on that worksheet, with its PivotTable
+field list visible, while the add-in page is never requested. A bounded HTTP
+counter distinguishes this state from an Office.js command that starts and then
+runs slowly. The external-data warning is not accepted and its connections are
+not removed.
+
+Changing only the disposable selection to \texttt{F1} lets the first pair finish
+in about 20 seconds, whereas unchanged startup repeatedly reaches the
+180-second timeout. A second controlled experiment leaves both raw input pairs
+unchanged and starts on their existing worksheet \texttt{Test11}, which has no
+PivotTable relationship; both pairs finish in about 20 seconds. The general
+implementation therefore keeps the preferred visible worksheet when it has no
+PivotTable relationship, otherwise choosing an existing visible worksheet without
+one. It inspects only bounded package and relationship metadata, reads no cell
+data for this choice, and preserves the old startup when the inspection is
+ambiguous or exceeds its limits. Hidden worksheets and chart sheets are not
+alternatives; the chart-only startup path is retained.
+
+The selected worksheet, preferred worksheet and decision reason are retained in
+the report. Every requested worksheet, drawing and chart comparison remains
+required: this UI preparation is not a capture exclusion or a proof about
+formulas that depend on the active worksheet. The general selector is checked
+with strict and transitional packages, hidden and chart-sheet alternatives,
+ambiguous relationships and cumulative inspection limits. These development
+controls establish the startup mechanism, not additional corpus coverage or
+multi-day stability. Small chart-label differences in the successful controls
+remain \emph{Visual review required}; neither their size nor their chart location
+is a clearance decision.
+\paragraph*{Bounded row predicates in unused-name preparation.}
+A further private opening extension admits only a closed conditional-formatting
+formula family: literal zero for a \texttt{cellIs} rule, or
+\texttt{MOD(ROW(),bounded-row-range)=0} and its literal reference-error form
+for an \texttt{expression} rule. The verifier checks the actual namespace,
+worksheet owner, rule type, formula attributes and nested content; it rejects
+alias consumers, dynamic expressions, reversed or out-of-range references and
+unresolved owners. This is formula syntax and ownership qualification, not
+formula evaluation, external-data refresh permission or a capture waiver.
+Independent checks retain the existing cache-ownership and opaque-part gates.
+Eight positive and 17 rejection controls exercise the source formula boundary;
+14 further rejection controls exercise native source and preparation claims.
+
+The Destatis workbook \texttt{statistischer-bericht-\allowbreak
+strafvollzug-2100410237005.xlsx} provides one completed real case.
+Each raw input contains seven literal-zero conditional formulas, six admitted
+row predicates and seven owned external-cache sheets. Preparation renames
+five unused plain print aliases in the Original and three in the SheetShrink
+candidate; independent ZIP audits restrict the changes to the declared name
+attributes. All worksheet and style payloads remain unchanged. Mandatory
+native Full Rebuild and the declared 22-worksheet workflow then complete,
+producing 278 paired worksheet captures. Independent decoding finds 21 exact
+RGBA pairs and 257 pairs whose common anchored image is exact and whose only
+extra rows are opaque white. The latter use the separately tested white-margin
+rule: no color threshold, image alignment or resampling is applied. Raw
+extents and captures remain available. These scoped observations establish
+neither unrecorded full-grid equality nor researcher review.
+
+A repeat with the current SheetShrink producer changes ZIP ordering and the
+archive digest but preserves all 97 unambiguous member payloads exactly.
+The existing payload-reuse gate therefore retains the candidate actually used
+by the native comparison; it does not pretend that the reordered archive was
+rendered. An independent admission audit checks all 40,600 matrix rows,
+changing exactly this workbook and preserving the other 40,599 rows exactly,
+including unrelated Check Performance, producer and historical fields.
+The local \texttt{row-modulo-alias-opening-20261216} evidence packet binds the
+source, native workflow, image accounting, producer repeat and admission.
+This opening capability is an isolated experimental extension, not a new
+SheetShrink regression or a completed all-corpus result.
+\paragraph*{Owned foreign-cell references beside closed shared formulas.}
+A further isolated opening extension handles ordinary cell formulas that name
+exactly one A1 cell in a uniquely owned external-workbook cache. It resolves
+the indexed workbook and sheet catalogue, bounds the coordinate, and rejects
+ranges, unions, dynamic expressions, reference errors and unknown or ambiguous
+owners. For example, an actual Familiengerichte source contains the unchanged
+formula \texttt{[8]F14!\$D\$221}. Shared formulas use the separately qualified
+local-expression and group-ownership checks. This closes alias-name lookup
+for these expressions; external refresh remains subject to the unchanged
+opening policy, and native Full Rebuild and comparison remain required.
+
+The Destatis Familiengerichte (\texttt{2100220237005}) and Finanzgerichte
+(\texttt{2100250227005}) pairs contain respectively 61 foreign-cell references
+plus 171 shared formulas, and 304 foreign-cell references plus 176 shared
+formulas per input. Independent audits bind their ten and eight owned cache
+parts, all other dependency classes, and precisely the declared workbook-name
+attribute edits. The corresponding Original/candidate alias rename counts are
+44/23 and 5/4. The private helper initially exposed the new formula counter
+only internally. After adding its conditional serialization, both repeated
+native workflows retain that count on both lanes. A separate strict method
+schema accepts the typed version-eight counter under the existing inspection
+bounds; unknown fields, invalid types and expanded limits are rejected.
+The frozen earlier method contract remains unchanged.
+
+All 279 retained capture pairs in the repeated runs have identical image bytes
+and finding/geometry records to the separately decoded preceding runs. Their
+pixel evidence is therefore reused exactly: 21 raw RGBA pairs are identical
+and 258 satisfy the anchored opaque-white-bottom-margin rule. No color
+threshold, resampling or researcher-review verdict is involved. Both complete
+source workflows pass independent qualification; counter/source mutations,
+forged receipts, binary identities and view bindings are rejected by separate
+controls. Matrix admission additionally checks typed worksheet scope and
+current-producer lineage. These local method experiments do not establish
+unrecorded full-grid equality or discharge hidden and special-tab obligations.
+The \texttt{owned-external-cell-opening-20261217} evidence packet preserves the
+source graphs, telemetry boundary, image-proof reuse and workflow controls.
+
+\paragraph*{Remaining name conflicts are not opening successes.}
+A fresh preflight of 97 remaining historical name-conflict pairs checks all
+194 current input hashes and records each unchanged rejection or exact private
+rename footprint. Embedded OLE, Word, Excel and PDF object declarations remain
+outside the unused-name consumer closure; an icon representation does not
+prove that an embedded consumer cannot refer to a workbook name. One oversized
+worksheet is explicitly excluded from the subsequent metadata inventory.
+Neither inventory nor a rejected preparation earns visual coverage.
+
+The pair \texttt{unfaelle-\allowbreak gewalt-\allowbreak kinder-\allowbreak
+tabellenband-\allowbreak xlsx-\allowbreak 5230001.xlsx}
+contains 258 identical defined-name records on both sides, yet its unchanged
+opening attempt still stops at a native name-conflict dialog without accepting
+it. Eight isolated controls use the two-lane comparison path to distinguish a
+further scope condition:
+\texttt{Database} and \texttt{\_xlnm.Database} reproduce the conflict when they
+share a global or local scope; the tested single-name and separate-scope
+controls open. All non-name package payloads are held constant, and distinct
+ZIP comments prevent identical-input lane reuse. The real pair also contains
+the global collision. This isolates an opening-risk pattern, not a proof that
+renaming either real name is harmless: the fixtures use a constant and
+\texttt{\#REF!}, whereas the real workbook has additional bindings. The pair
+therefore remains pending until its consumers and a safe preparation are
+qualified. Native process closure is verified independently of the driver's
+error classification. The local \texttt{database-name-scope-20261217} packet
+binds the source inventory, controls and observed receipts; no corpus result
+is inferred from these fixtures.
+
+A subsequent real-source counterfactual changes only the global error-name
+attribute in disposable copies of both inputs. Every other uncompressed
+package member, including the embedded object and its activation flags,
+remains byte-identical. Both copies then open, rebuild and complete targeted
+comparison; independent decoding finds all 53 retained pairs exactly equal in
+RGBA. These observations remain explicitly excluded from corpus admission.
+A separate structure-only recognizer binds the Acrobat-registered cached icon,
+its internal persistence and preview relationships, matching compatibility
+branches and disabled automatic loading. Two explicit-false controls pass;
+eleven flag, ownership, namespace and active-control mutations are rejected.
+The binary remains opaque. The documented \texttt{AutoLoad} property controls
+automatic host loading and is ignored by ActiveX controls, so an icon alone
+cannot establish nonactivation.\footnote{Microsoft Excel object-model reference:
+\url{https://learn.microsoft.com/office/vba/api/excel.oleobjects.autoload}.}
+Neither these parser controls nor the successful prepared-copy comparison
+prove runtime nonactivation or close every embedded consumer. That remaining
+obligation is retained rather than converting this experiment into validation
+of the unchanged raw pair.
+
+An exact-PID, process-birth, private-desktop and workbook-bound native probe
+subsequently reads \texttt{AutoLoad=False} for the one embedded object on both
+lanes. It never requests the activating \texttt{Object} property or an object
+verb. The observed cold-start sessions have events enabled and
+\texttt{AutomationSecurity=1}; protection settings in the optional warm-worker
+implementation must not be attributed to this different executed path.
+The repeated prepared-copy run again has 53 independently decoded equal pairs.
+Further source inspection identifies 54 quoted local-worksheet cell ratios
+and two numeric constants per side, plus twelve VML picture-template equations.
+A literal ratio recognizer checks both worksheet owners and coordinate bounds;
+four positive and fourteen rejection controls include injected names, external
+workbooks and dynamic references. A separate context check reuses the twelve
+equations from the frozen Rust picture-template catalogue and rejects nine
+namespace, owner, payload and expression mutations. These checks distinguish
+worksheet calculations from drawing expressions without evaluating either.
+They are components of a prospective source proof, not a completed
+embedded-consumer or opening-method qualification.
+
+A composed source audit now checks all 258 defined-name declarations on each
+side, the 54 cell ratios, two numeric conditional-formatting expressions,
+twelve drawing equations, internal relationships and two inert navigation
+links. Ten source/package boundary mutations are rejected. The remaining
+opaque object has identical compound-file bytes on both sides. A read-only
+container parser finds exactly the \texttt{CompObj}, \texttt{Ole} and
+\texttt{CONTENTS} streams; the last contains a PDF. Strict inspection enumerates
+160 indexed PDF objects without executing or rendering them, finds no
+unresolved object references, and records no occurrences of the inspected
+active-feature keys or action types. This is an inventory result, not a
+general PDF-safety proof. The OLE stream's observed flag value
+\texttt{0x00000008} remains outside the currently qualified metadata domain;
+its meaning is not assumed away. Container interpretation and the complete
+opening-preparation contract therefore remain explicit outstanding work.
+
+
+\paragraph*{A content-view PDF requires a separate source boundary}
+The Destatis workbook \texttt{brauwirtschaft-\allowbreak2140922217005.xlsx}
+uses an embedded PDF content view rather than the earlier cached-icon case.
+Both sources have the same three-stream Acrobat container. Its 20-byte OLE
+header uses the documented embedded flag zero and has no source moniker.
+A bounded parser consumes all component metadata; twenty mutations are
+rejected. Reserved component-header bytes and its reserved label are not
+interpreted as application or workbook references. A separate ownership check
+binds the worksheet declaration, binary, preview and VML shape and requires
+exact agreement of their anchor coordinates; twelve package mutations reject.
+Here, absent \texttt{autoPict} means the schema-default automatic size flag,
+not proof that an embedded server cannot run.
+A composed XML audit checks 193 original and 192 candidate name declarations,
+twelve fixed VML equations and six navigation links, with ten rejection controls.
+The producer has removed one redundant local title-sheet alias.
+Within the embedded PDF, an initially ambiguous \texttt{/A} entry is a bounded
+figure-layout attribute; it is distinguished from seven HTTP navigation actions
+and sixty owned-page destination actions using separate context controls.
+These are source-analysis components, not a complete PDF-content or host-activation
+contract. The raw workbook pair remains pending until the full preparation and
+native comparison are qualified. The local
+\texttt{pdf-content-source-boundary-20261217} evidence packet binds these checks.
+
+An exact error-valued defined name \texttt{\#N/A} is also independent
+of the aliases being renamed, like the previously supported literal
+\texttt{\#REF!}. We preserve its expression and every worksheet payload.
+Package controls accept that one literal and reject eight nonliteral,
+external, differently encoded or differently cased counterexamples. This
+does not generalize to expressions that merely evaluate to an error. On
+two real nursery-statistics workbooks the literal rule removes the first
+name-expression blocker, but both input pairs still fail the independent
+opaque-part gate; no names are changed and no native coverage is credited.
+
+\input{../shared/empty-query-mashup-opening}
+\input{../shared/owned-sheet-cache-opening}

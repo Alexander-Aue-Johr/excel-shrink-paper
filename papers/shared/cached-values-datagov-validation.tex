@@ -1,0 +1,28 @@
+\paragraph*{Stored-state observations with unresolved iterative recalculation}
+Three Data.gov workbooks---\texttt{CBS-Baseline}, \texttt{CBS-MPC}, and
+\texttt{Wave Theories}---retain unresolved Full-Rebuild completion checks.
+They open in Excel, but the iterative calculation observations remain
+\texttt{Pending}. We additionally compare their stored states using an explicit
+cached-values-only reference mode. This mode dispatches no recalculation
+command; its result is separately identified as a cached-state observation and
+does not contribute to successful Full-Rebuild counts.
+
+Before opening Excel, each original/SheetShrink pair has equal stored typed
+values, formula caches, and normalized formulas. Private manual-calculation
+copies are saved immediately before and after the worksheet and chart images.
+An independent audit matches their typed/cached values to the input and both
+native snapshots. Formula expressions also agree; the comparison normalizes
+only quoting of known local worksheet names. Native before/after formula
+metadata remains stable. A control deliberately stores 7 for the formula
+\texttt{1+1}: cached mode preserves that value, detects a changed cached value of
+8, and the ordinary Full-Rebuild control instead calculates both copies to 2.
+
+All three stored-state comparisons complete. All 26 finite visible-worksheet
+image pairs and all 15 native chart-export pairs are exactly equal after RGBA
+decoding, with no observed geometry or rendering difference. The six corpus
+sessions close without a rebuild-completion reply, and the report retains
+\texttt{Full Rebuild verification: unresolved}. These observations establish
+agreement of the sampled stored-state rendering under the stated cache
+stability checks. They do not establish equality after completed iterative
+recalculation, convergence, future formula results, hidden-view transitions,
+printing, or whole-grid visual equivalence.

@@ -1,0 +1,35 @@
+\paragraph{Explicit large-worksheet reference budget.}
+The preceding streaming inspection still rejected packages whose total XML
+exceeded 32\,MiB. A separate version-3 comparison candidate raises this aggregate
+limit to 128\,MiB while retaining the 8\,MiB limit for every DOM-loaded part.
+Only ordinary worksheets use the forward-only inspection. The namespace,
+reference-token, package-ownership and derived-chain obligations remain unchanged;
+unknown contexts still reject preparation. Version-3 receipts explicitly identify
+the inspection mode, both budgets and the actual inspected byte count. Earlier
+completed receipt versions retain their original bounds. A rejected partial
+inspection cannot claim a private edit or fabricated unbound declarations.
+
+For Enron \texttt{454bfe7e\ldots{}b61aa1.xlsx} and
+\texttt{7d3720a5\ldots{}90e276.xlsx}, the Original XML totals are respectively
+45,034,006 and 45,042,446 bytes. Their ordinary worksheet \emph{Skews}
+alone contains 34,008,543 bytes. ID preparation completed in 1.465 and
+1.357 seconds. Independent ZIP-payload and namespace audits verify both inputs
+of each pair: only the listed internal tab-ID mappings and derived-chain
+catalogue entries change; existing worksheet payloads remain byte-identical.
+The paired native comparisons each selected 37 worksheet regions and found
+no differing regions. They took 240.19 and 238.16 seconds,
+plus 20.02 and 22.04 seconds for retaining evidence.
+The former implementation rejected preparation, so these measurements do not
+establish a completed-baseline speedup.
+
+Synthetic controls retain rejection for unknown reference contexts, DTDs,
+malformed XML, oversized DOM parts and a 129\,MiB worksheet. Nine typed tests
+and 100 evidence-contract mutations exercise version separation, budget forgery,
+source identity and no-edit obligations; these are component checks rather than
+additional corpus observations. In that candidate, a third examined large archive passes the size
+guard but still rejects an unsupported dropdown-control vocabulary; a separate
+local-link extension is described next. The larger
+budget therefore neither admits every large file nor establishes complete
+workbook or corpus coverage. Exact identities, closed native receipts and
+qualification records are retained in the local
+\texttt{large-worksheet-reference} evidence packet.

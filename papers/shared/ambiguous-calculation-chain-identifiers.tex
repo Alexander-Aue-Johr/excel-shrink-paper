@@ -1,0 +1,296 @@
+\paragraph*{Preserving ambiguous calculation-chain references}
+Calculation-chain entries identify worksheets by \texttt{sheetId}, not by
+worksheet order~\cite{calculationcellsdk}. When that identifier occurs more than once, cleanup cannot
+safely assign the entry to the last declared worksheet. The development producer
+therefore omits ambiguous identifiers from its cleanup map and retains their
+chain entries; cleanup of uniquely identified sheets remains enabled.
+
+In Enron workbook \texttt{9632bf8d...0191b6.xlsx}, both \emph{Swap} and
+\emph{Front} declare \texttt{sheetId="109"}. The previous output removed 1,119
+chain entries, including \mbox{\texttt{<c r="AO9" i="109"/>}}, although all referenced
+addresses still contain formulas on \emph{Swap} in both inputs. Exact extracted
+Rust functions fail the real-workbook control before the guard and pass it after
+the guard, alongside duplicate-ID and ordinary stale-entry controls. A release
+producer containing only this change reproduced the corrected chain while
+preserving every other ZIP-member payload in this workbook.
+
+A read-only census found 127 such Enron candidates, all already pending visual
+validation. Private regeneration changed only \texttt{calcChain.xml} in 108 outputs;
+the other 19 retained all prior member payloads. Two retained validation attempts
+recorded a repair-required dialog on the candidate side in the concrete workbook.
+That observation does not establish that the chain edits caused the dialog.
+Native restoration and corrected-output controls each still encountered a
+candidate-side repair prompt. A separate byte-identical-input control, which
+launched only the Original, also required repair. The prompt is therefore
+reproducible without cleanup; these experiments neither identify its exact XML
+cause nor establish opening correctness for the private outputs. DeltaSieve's
+opening-blocker detection is distinct from a pixel comparison or an automatic
+explanation of the cause; these private outputs contribute no new validation
+credit~\cite{ambiguoussheetidchain}.
+
+Schema diagnostics also distinguish incomplete processing from format errors.
+The initial SDK check exceeded its $64\cdot2^{20}$-character quota on a 75.4\,MB
+worksheet part; that exception was not an additional workbook defect.
+A read-only control with a finite $96\cdot2^{20}$-character quota completed the checked scope:
+the Original and all three counterfactuals reported the duplicate
+\texttt{sheetId} as their sole semantic error. Valid, invalid-identifier and
+duplicate-identifier fixtures retained their expected outcomes. This narrows
+the structural diagnosis without proving the cause of Excel's repair prompt
+or admitting a visual comparison.
+
+
+\paragraph*{Comparing inspected duplicate-ID packages}
+A later, comparison-only extension handles selected packages whose duplicate
+IDs already prevent the Original from opening. It does not weaken the
+producer's conservative chain-cleanup rule above. Sheet IDs are internal tab
+identifiers; defined-name \texttt{localSheetId} values instead select a local
+scope by tab index, and external-cache \texttt{sheetData.sheetId} values refer
+to the supporting workbook~\cite{sheetinternalidentifier,definednamelocalindex,externalcachesheetindex}.
+These three uses must not be rewritten as though they shared one identifier
+space. A current-cohort inspection covered 128 pending Enron pairs. Both raw
+workbook XML payloads and ordered tab-name/relationship bindings matched in
+all pairs; a bounded inspection admitted 110 pairs and left 18 unresolved.
+Unknown parts, extension vocabularies, binaries, ambiguous bindings and
+inspection-budget failures remain blockers.
+
+The validator works on owned private copies before adding taskpane metadata.
+It assigns IDs in unchanged tab order, retaining every tab name and relationship.
+If a calculation chain exists, the complete derived part, its sole relationship
+and content-type override are removed together; an ambiguous old ID cannot
+safely identify just one chain entry to remap. A full native rebuild and save
+must subsequently complete. Defined-name scope indices, external-cache indices,
+formulas, values, styles and all other ZIP-member payloads remain unchanged.
+The following schematic fragments show two of the seven tab mappings in
+\texttt{00beb8ea4352\ldots{}a744.xlsx}; namespace declarations and other tabs are
+omitted:
+\begin{quote}\begin{minipage}{\linewidth}\small\ttfamily
+\textcolor{red!70!black}{\detokenize{- <sheet name="Bloomfield" sheetId="3" r:id="rId4"/>}}\\
+\textcolor{green!40!black}{\detokenize{+ <sheet name="Bloomfield" sheetId="4" r:id="rId4"/>}}\\
+\textcolor{red!70!black}{\detokenize{- <sheet name="Gallup" sheetId="3" r:id="rId5"/>}}\\
+\textcolor{green!40!black}{\detokenize{+ <sheet name="Gallup" sheetId="5" r:id="rId5"/>}}
+\end{minipage}\end{quote}
+The inspected package is limited to 4,096 parts, 8\,MiB per XML part,
+32\,MiB of XML in total and 512\,MiB uncompressed. Duplicate relationship
+targets and unknown attributes on the removed catalogue entries are rejected.
+The report retains the ordered old/new ID map, raw workbook-XML hash,
+source/prepared hashes, inspection counts and exact changed-part inventory.
+An independent audit checks the private copies' payloads, XML trees and
+namespace declarations. The admission requires both normalized sides to have
+identical raw workbook XML and matching ordered mappings; it does not claim
+to support every malformed workbook.
+
+The actual raw Original/current-output pair for this example then completed
+its native comparison in 24.04 seconds, with six worksheet regions and five
+charts per side and no pixel differences. Seven paired native controls include
+a changed value detected on \emph{Bisti} and its dependent \emph{TW Nom} sheet,
+a stale SUM cache recomputed to 190997.96399999998 without pixel differences,
+and a fresh volatile RAND result that remained detectable. The E4 and row-605
+negative controls still produced two and one differing regions, respectively.
+Thirteen rejected-package fixtures and 322 ID-provenance mutations supplement
+the existing workflow and preparation controls. A separate byte-identical-input
+control completed with only the Original lane; the new paired admission does
+not yet admit that branch. These observations distinguish inspected private
+preparation from a completed visual comparison: neither metadata normalization
+nor a small chart-pixel difference grants an equivalence or human-review label.
+The local \texttt{ambiguous-calculation-chain-identifiers} evidence packet
+retains this extension separately from the earlier producer experiments.
+
+
+\paragraph*{Chart-local shape identifiers}
+A subsequent extension closes a further, explicitly bounded vocabulary:
+chart-local drawings in \texttt{xl/drawings/drawingN.xml}, rooted at
+\texttt{c:userShapes}. Their shape anchors and nonvisual object identifiers
+belong to the chart drawing, not the workbook's tab-ID space~\cite{chartrelativeanchor,chartnonvisualproperties}.
+The inspector accepts only the examined element/parent combinations and
+unqualified attributes; the complete drawing payload, including
+\texttt{cdr:cNvPr.id}, remains byte-identical. Unknown elements, attributes,
+parts and binding contexts still reject preparation. In particular, declaring
+a familiar namespace does not authorize an attribute on another element:
+an adversarial \texttt{cdr:tabPointer} on a worksheet exposed this distinction
+before admission and is rejected by the stricter rule. Twenty-one rejected
+package fixtures supplement the native workflow and provenance controls.
+
+Five additional raw Enron pairs subsequently completed their native comparisons
+without pixel differences. This does not erase earlier observations: the
+\texttt{01a5d07b5604\ldots{}5667.xlsx} pair initially showed 97 differing pixels
+across nine charts, with 2--54 pixels per chart and a maximum channel delta
+of 36. All eleven saved chart-XML parts were byte-identical. A repeat actually
+recaptured all eleven charts and found them pixel-identical; a second pair's
+earlier four-pixel chart difference likewise disappeared on recapture.
+The earlier images and \emph{Visual review required} labels are retained.
+These observations support a rendering-variation suspicion, not an automatic
+causal proof or a \emph{Researcher reviewed} verdict. The additional
+\texttt{private-chart-shape-20261211} packet retains the source, controls and
+historical evidence separately from the producer experiments.
+
+
+\paragraph*{Pivot-layout defaults are not tab references}
+The same distinction applies to the documented
+\texttt{pivotTableDefinition16} extension: its three optional attributes are
+Boolean defaults for subtotals and blank rows, not worksheet
+identifiers~\cite{pivotdefaultlayouttype,pivotdefaultlayoutowner}.
+The comparison inspector admits this leaf only in its documented
+\texttt{pivotTableDefinition/extLst/ext} owner, with the exact extension URI,
+known unqualified Boolean attributes and no nested data. It preserves the
+entire PivotTable and cache payloads. Unknown elements, attributes, owner
+contexts and namespace-qualified attributes elsewhere remain blockers;
+recognizing a namespace alone is insufficient.
+
+For Enron workbook \texttt{d2bdcac7467a\ldots{}\allowbreak9800fab.xlsx}, nine such leaves
+previously blocked private ID inspection. Both raw input archives are
+byte-identical. With the bounded extension, only \texttt{workbook.xml}
+changes in the private copy; all 45 PivotTable/cache parts remain byte-identical.
+Both independently prepared lanes opened normally in Excel. The actual
+identity workflow subsequently opened and fully rebuilt only the Original,
+explicitly omitting the duplicate lane. This is an exact-input identity
+observation, not a paired pixel result. A separate counterfactual changed
+only the numeric literal in \texttt{NY-P!B5}; its actual paired native
+comparison retained one differing region. Four Boolean-preservation fixtures,
+34 rejected-package fixtures and 14 complete paired native controls support
+the bounded rule. These controls alone grant neither corpus-wide validation
+nor a human-review label. The local \texttt{private-pivot-default-layout}
+evidence packet retains the source, private-payload audits, identity observation,
+contrast and workflow-provenance checks separately.
+
+
+\paragraph*{Inspected Button-property parts}
+A further closed context comprises \texttt{xl/ctrlProps/ctrlPropN.xml}
+parts rooted at \texttt{x14:formControlPr}. The admitted subset has
+\texttt{objectType="Button"} and an optional Boolean \texttt{lockText};
+these describe the control type and text protection, without a workbook
+sheet-ID reference~\cite{formcontrolpropertiestype,formcontrolobjecttype}.
+The inspector preserves each complete part and rejects other attributes,
+control types, nested content and namespace-qualified attributes.
+This bounds the inspection to a known leaf instead of authorizing every
+part under a familiar namespace.
+
+Enron workbook \texttt{7542048c3de1\ldots{}689316d4.xlsx} contains 54 such
+parts, all unchanged in the independent private-copy audit. Its actual
+Original/current-output comparison completed without pixel differences
+after the tab-ID preparation; two additional raw Enron pairs likewise
+completed their native comparisons without differences. A separate
+counterfactual changed only the numeric literal \texttt{A!A18} in the
+first workbook and retained seven differing regions in its native comparison.
+The counterfactual contributes no corpus coverage. Four additional
+Boolean-preservation/idempotence fixtures, 45 rejected-package fixtures,
+18 complete paired native controls and an independently audited set of
+33 source packages support this extension. All previous failed attempts
+remain in the coverage history. The local \texttt{private-button-properties}
+evidence packet separates the source-bound raw pairs, contrast, private
+payload audits and workflow checks; it grants no human-review verdict or
+claim of whole-corpus completion.
+
+
+\paragraph*{Unbound declarations and streamed inspection}
+Enron workbook \texttt{632d959be36f\ldots{}27b5ac0d.xlsx} contains 34 tab
+declarations: 31 are bound to worksheet parts, while \emph{Module1--3} are
+\texttt{veryHidden} declarations with explicitly empty \texttt{r:id} values.
+\emph{Module2} also repeats the internal ID of \emph{U.Reserve}.
+Both raw inputs fail ordinary opening. In isolated controls, correcting only
+the duplicate ID enables ordinary opening in both inputs; adding empty
+worksheet relationships alone does not. This is a source-opening problem,
+not evidence that cleanup introduced a visual regression.
+
+The comparison-only extension retains these declarations and their empty
+relationships. It accepts only the examined name, ID, visibility and relationship
+attributes, with no children or additional data. The usual reference-closure
+inspection and derived-chain treatment still apply. The private preparation
+neither invents worksheets nor changes any formula, value, style or existing
+worksheet payload. The following schematic excerpt shows one of the ordered
+ID mappings; the shared second line is unchanged:
+\begin{quote}\begin{minipage}{\linewidth}\small\ttfamily
+\textcolor{red!70!black}{\detokenize{- <sheet name="Module2" sheetId="30092"}}\\
+\textcolor{green!40!black}{\detokenize{+ <sheet name="Module2" sheetId="33"}}\\
+\detokenize{         state="veryHidden" r:id=""/>}
+\end{minipage}\end{quote}
+A versioned preparation receipt lists the zero-based positions of unbound
+declarations separately from internal IDs; the verifier requires these positions
+to match exactly the empty relationships. Before saving, native Office.js
+observations confirm in both inputs that the three objects are very-hidden
+worksheets, with null format-inclusive used ranges and no shapes or charts.
+The saved XML independently confirms empty materialization. These are native
+property and XML observations, not missing pixel comparisons silently declared
+equal or researcher-review labels.
+
+The Original also contains a 13,967,315-byte worksheet part, exceeding the
+previous 8\,MiB DOM quota, while its total XML size of 31,799,595 bytes remains
+within the 32\,MiB aggregate budget. Oversized ordinary worksheet parts are
+therefore inspected with a forward-only XML reader under that unchanged
+aggregate limit. Unknown vocabularies, ID-like element or attribute names,
+unsupported owner contexts and DTDs retain rejection. Other XML parts retain
+their previous quota. This changes inspection strategy rather than silently
+raising the package budget.
+
+The actual paired comparison completed in 214.28 seconds, excluding 40.06 seconds
+for retaining its evidence, with 46 worksheet regions per side and no pixel
+differences. An additional control changed only the visible
+\emph{A.Summary!C2} date formula by one day; its native comparison detected one
+differing region. Twenty complete paired controls preserve the earlier E4,
+row-605 and value contrasts. Independent audits cover 37 distinct source
+archives, including unchanged existing worksheet payloads. Closed-declaration
+and large-XML counterexamples retain rejection. The local
+\texttt{private-unbound-streaming} packet records the source, typed receipts,
+controls and native empty-sheet observations. A separate append-only shared-string
+control is described below; neither experiment establishes whole-corpus completion.
+
+
+\paragraph*{Typed extension metadata without local tab IDs}
+Three further Enron pairs were blocked by extension vocabularies that the
+closed-ID inspection did not yet recognize:
+\texttt{5c9b7341\ldots{}cf2f89.xlsx},
+\texttt{6a9aaac6\ldots{}dfd39a2.xlsx}, and
+\texttt{91a19444\ldots{}b08557f.xlsx}.
+The 2021 external-link extension describes alternate workbook URLs using
+external-resource relationship identifiers; these are not local worksheet
+IDs~\cite{msexternalalternateurls2021}.
+The 2012 chart extension's \texttt{showLeaderLines} field is a Boolean
+presentation option~\cite{mschartleaderlines2012}.
+The comparison preparation now recognizes only these typed elements in their
+examined owner contexts. It checks allowed attributes, child ordering and
+Boolean values; it does not whitelist either namespace generally. Unknown
+vocabularies and ID-bearing or misplaced fields retain rejection. External
+relationship targets are inspected as metadata, never opened by this check.
+
+Independent package audits verify that the preparation changes only ordered
+local tab IDs and the derived calculation-chain catalogue. Every worksheet,
+chart and external-link payload remains byte-identical. The usual native full
+rebuild and complete planned comparisons remain required; this extension
+neither skips chart captures nor declares their rendering unchanged.
+All three actual paired workflows completed in 24--28 seconds, excluding
+evidence retention. Two had no pixel differences. The third retained seven
+chart findings, affecting between one and 25 visible pixels each; all remain
+\emph{Visual review required}. Equal saved chart/theme XML and small pixel
+counts alone do not establish full value and effective-format dependency
+closure. Three additional positive fixtures and 20 new rejection fixtures
+extend the existing ID-copy tests; a separate source verifier checks all six
+inputs and rejects 12 independently mutated packages. The local
+\texttt{typed-tab-id-metadata} evidence packet preserves these source,
+workflow and counterexample checks. These results establish this specific
+opening preparation, not whole-corpus completion or researcher review.
+
+
+\paragraph*{Chartsheet tabs and unlinked checkable controls}
+The same preparation initially rejected Enron workbook
+\texttt{ae9146a5\ldots{}b986b067.xlsx}, whose eleven bound tabs comprise five
+worksheets and six chartsheets and reuse four local tab IDs. We extended the
+closed binding check to chartsheet relationships only when their part paths,
+content types and XML roots agree. Radio-button and checkbox property parts
+are accepted only for an examined attribute vocabulary: selected state and
+Boolean presentation flags. The specification distinguishes these properties
+from cell-link formulas; the latter remain outside this extension's accepted
+shape~\cite{msformcontrolproperties,mscheckedstate}.
+Unknown properties, bindings, child content, mismatched tab targets and
+unsupported sheet types retain rejection. Neither namespace is generally
+whitelisted, and neither chart nor control payload is rewritten.
+
+Independent package audits verify that only ordered tab identifiers and the
+derived calculation-chain catalogue change. Both prepared source sides open
+normally in fresh native Excel processes. The complete actual paired workflow,
+including the mandatory native rebuild, then completes in 22.04 seconds,
+excluding 2.01 seconds for evidence retention, with no differing capture regions.
+Four additional positive fixtures and nineteen new negative fixtures extend
+the ID-copy suite to 95 rejected packages. A separate verifier checks both
+actual sources and rejects sixteen mutated packages. The local
+\texttt{chartsheet-control-tab-ids} packet preserves these checks. This is a
+qualification of this exact opening preparation and its planned comparisons;
+it establishes neither whole-corpus completion nor a researcher review.

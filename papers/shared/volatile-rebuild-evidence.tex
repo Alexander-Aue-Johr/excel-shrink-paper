@@ -1,0 +1,29 @@
+\subsection{Recalculation evidence is not a pixel verdict}
+Independent rebuilds can change a worksheet substantially even when the
+transformation preserves every saved value and formula. In Data.gov's
+\texttt{Treatment Wetlands LRV Database\_0bdbc8585046.xlsx}, two captures of
+\emph{Figure 2} contained 580,357 and 491,172 differing pixels. A complete
+saved-cell comparison found no content differences between the prepared
+inputs, but found 7,770 changed values between the independently rebuilt
+states. The changed cells retained identical formulas. The regional
+dependency diagnostic exhausted its bounded search before examining all
+changed cells; an incomplete explanation is not evidence of non-volatility.
+
+We therefore ran the existing offline cell auditor on the retained rebuilt
+states, examining every changed cell with its own bounded dependency search.
+All 7,770 cells had a path to \texttt{RAND()}. A separate check expanded shared
+formulas from the saved XML, checked each path node against the actual saved
+formula and value, verified 3,885 literal cell/range dependency edges, and
+confirmed zero-argument \texttt{RAND()} calls at the terminals. Nine controls
+included quoted formula text, indirect string references, foreign-sheet
+references and out-of-range cells. The offline rebuilt-state audit took
+4.33 seconds in this single run; this is a measured diagnostic duration,
+not a repeated-run performance comparison~\cite{volatilerebuildevidence}.
+
+These results establish syntactic volatile dependencies, not exclusive visual
+causation. Conditional evaluation and unrelated formatting defects require
+separate reasoning. Both native image findings remain retained with
+\emph{Visual review required}; neither the dependency paths nor the amount of
+pixel change clears a finding or confers a researcher-review label. This
+distinction also applies to small chart-label differences: equal saved values
+and formulas alone do not prove equal formatting or rendering.

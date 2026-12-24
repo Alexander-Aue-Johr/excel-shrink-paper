@@ -1,0 +1,50 @@
+\paragraph*{Capturing charts inside drawing groups.}
+An embedded chart can be present in Excel's native chart collection while
+absent from the Office.js chart collection. For three Data.gov workbooks,
+the existing native chart export also failed to produce a complete PNG.
+We recover the rendered evidence through the chart's complete parent group,
+rather than declaring the chart non-rendering or supplying an empty image.
+
+The native host resolves the exact chart in its owned Excel process and
+follows its shape ancestry to a root group. Qualification requires between
+two and sixteen distinct shape records: a chart followed by groups, all
+visible, unrotated, and of finite positive size. The chain must terminate
+at a root. Office.js then resolves that root by name and checks its group
+type, rotation, and geometry before requesting its PNG. A tolerance of
+0.01 points accommodates the native single-precision coordinates when
+checking them against Office.js coordinates; it is not a tolerance for
+pixel differences between workbooks. A 30,000-pixel edge limit and a
+32-million-pixel area limit bound the requested image. Unsupported ancestry
+does not authorize group capture; an inconsistent live root or an
+unsuccessful group image remains a failure.
+
+The retained image explicitly covers the \emph{whole parent group}, including
+other group members. Its report records the requested chart, full native
+ancestry, measured root frame, and process ownership. Geometry comparison
+excludes only the process identifier and process birth time; the raw report
+retains both. Neither these identifiers nor a successful image upload are
+evidence of visual equality. Pixel differences and changes in ancestry or
+measured geometry remain reportable. The same authenticated, session-owned
+image-publication path handles direct and parent-group chart captures.
+
+Six completed native controls include three real grouped-chart pairs, an
+intentional grouped-chart fill change, the known E4 number-format-source
+deletion, and the known row-605 font-promotion mechanism. The three real
+pairs are equal in that run; the three intentional negatives remain visible.
+The row control must combine the cleaned cell representation with the
+unsafe promotion: adding the same row style to the uncleaned original
+alone is normalized by Excel to the same saved representation and is an
+insufficient negative control. Independent tests reject 616 damaged group
+provenance records and 258 incomplete or altered workflow records. A further
+21 counterexamples check the two actual receipt encodings used to bound
+Excel process birth, without inventing native-phase timing measurements.
+
+Subsequent regular comparisons of the original Anderson Lake, Arden, and
+isoprene nitrate inputs all complete with qualified retained evidence.
+This recovers failed observations; it establishes neither a general chart
+equivalence rule nor a multi-day stability result. An earlier isoprene
+probe's two three-pixel findings remain retained for visual review even
+though later captures are equal. A later equality does not retroactively
+waive an earlier finding. The local \texttt{grouped-chart-capture} evidence
+packet (2026-12-11) binds the input hashes, controls, failed attempts, and
+regular observations separately from the frozen Top49 study.

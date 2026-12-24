@@ -1,0 +1,26 @@
+\paragraph{Bounded reconstruction of large worksheets}
+Producer reprocessing exposed a separate memory boundary, rather than a
+visual finding: Data.gov workbook \texttt{267709dfe4a3} contains a
+3,332,860,902-byte worksheet. Earlier attempts failed a 6,665,721,580-byte
+allocation under a 12\,GiB job budget; failed jobs remained pending after
+owned-process exit. A focused control found an incorrect interpretation of
+\texttt{reserve\_exact}: its additional size is relative to vector length,
+not existing capacity. Correcting this reduced a test append from 96 to
+56\,MiB capacity for the same 56\,MiB content, but did not by itself complete
+the real workbook. Final assembly also retained obsolete source cell XML
+and could geometrically double its output buffer to append closing metadata.
+Releasing that source copy and reserving the complete assembled length
+removed these overlapping allocations without changing XML bytes.
+
+The corrected producer passes 344 core tests, with no failures and one
+pre-existing ignored test. The actual large-workbook job then completed in
+134.60\,s, reporting 11.20\,GiB peak committed job memory within the unchanged
+12\,GiB budget. A second Data.gov workbook, \texttt{PoroTomo\_8\_7\_DTSv\_Processed}
+(\texttt{1239473637fa}), completed in 52.10\,s. Both used one Rayon thread,
+one writer and 1\,MiB read chunks; both outputs were byte-identical to their
+originals and payload-identical to their prior candidates. These are
+producer-side controls, not additional paired pixel comparisons or a
+full-corpus claim for the new allocation implementation. Source identities,
+failed and successful job records, buffer controls and build checksums are
+retained in the local evidence packet
+\texttt{large-worksheet-reconstruction} (2026-12-08).

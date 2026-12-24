@@ -1,0 +1,62 @@
+\paragraph*{Owner-bound registration recovery}
+Temporary Office developer add-in registrations also require lifecycle
+management: a retained manifest file does not establish that its old capture
+session is still running. In a local audit, 47 old registrations remained
+alongside four active worker registrations. Exact installation journals and
+confirmed native-job exits allowed two previous states to be restored. For
+30 further journal-bound entries, recorded process births preceded a verified
+Windows reboot; their journals likewise recorded previous absence. Fifteen
+older entries lacked journals. Their own generated capture-app identities,
+pre-reboot temporary manifests, and inactive localhost source ports identified
+expired capture registrations. All values were durably backed up before
+exact-value checks and removal or restoration. Current worker registrations,
+source files, profiles, and user processes were preserved. The 15 unjournaled
+removals are not presented as restoration of a known previous registry state.
+
+This exposed a coupling in the fallback cleanup: registration journals were
+visited only when profile leases could also be recovered. The local
+implementation candidate instead assigns each targeted launcher a fresh owner
+token inherited by its child processes and persisted in their installation
+journals before registry mutation. After confirmed termination of its entire
+owned job, a cold launcher attempts restoration only for journals carrying its
+exact token. The journal's compare-and-restore preserves later registrations;
+foreign-owner and legacy untagged journals are not adopted. Reparse-point
+traversal is rejected. Warm workbook pools retain their separate cleanup
+boundary because their Excel processes outlive a resident helper job.
+
+Focused local tests cover missing termination evidence, invalid or foreign
+tokens, restoration without a profile lease, repeated recovery, later-value
+protection, and junction refusal. A deliberately failing executable exercised
+the actual private-desktop launcher and owned-job termination path without
+starting Excel or WebView; its registration was recovered despite having no
+profile lease. These checks do not yet qualify the candidate for real Excel
+corpus runs, forced-launcher-crash recovery, or multi-day stability. The running
+corpus workers retain their previously admitted assets. The local
+\texttt{registration-owner-recovery} packet records the audit, backups,
+implementation identities, focused checks, and these outstanding obligations.
+
+\paragraph*{Journal path bounds}
+A later native attempt exposes a separate durability constraint: Windows
+PowerShell~5.1 cannot create its recovery journal at a 260-character path,
+although the parent directory exists. An isolated file test accepts lengths
+255 and 259 and rejects 260 and 261. Using a shorter owned comparison root
+allows the same workbook pair to complete its native comparison. This is an
+infrastructure correction, not evidence that a visual finding is harmless.
+The maintained registration helper now rejects an oversized journal path
+before registry access or registration cleanup. Focused owned-GUID tests
+verify successful journal creation and restoration at 259 characters,
+refusal at 260 without creating the recovery directory, and preservation of
+the previous registry value. Existing frozen workers are not modified; this
+local preflight test does not establish deployment or multi-day stability.
+The local \texttt{registration-path-guard-20261217} evidence packet binds the
+failed attempt, isolated file controls, implementation and focused tests.
+
+A separate pinned runtime changes only this registration helper. Native
+equal and intentional-value controls retain respectively zero and one
+differing region; independent decoding finds zero and 479 changed pixels.
+An actual launcher test at the 260-character journal boundary returns the
+explicit preflight refusal and closes its owned job with no remaining
+processes, while preserving profile quarantine. These controlled results
+qualify the tested paths, not deployment to running corpus workers or
+multi-day operation. The local \texttt{registration-path-native-20261217}
+packet binds the runtime, native receipts and independent pixel checks.

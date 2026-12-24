@@ -1,0 +1,494 @@
+\paragraph{Hidden worksheets require a separate view contract.}
+Workbook observations must not be interpreted as pixel coverage of every stored
+worksheet. A metadata and direct-part audit of snapshot R171 inventories 174 hidden normal
+worksheet entries in 107 workbooks with no paired pixel observation. Their direct
+worksheet payloads are identical in 100 cases and different in 74; 73 of the
+different parts contain value or formula nodes on both sides. These counts do not
+establish a regression or visual equality: unchanged worksheet bytes can still
+depend on global styles, while removed empty cells can change the XML without
+changing the rendered view. Dialog sheets and verified empty materializations
+are recorded separately. This audit grants no additional validation credit.
+
+A synthetic native control distinguishes API support from image equality.
+Its visible, hidden and very-hidden worksheets initially contain the same
+constant cells, styles and geometry. Two titles are deliberately changed only
+in the candidate's hidden worksheets. With the stored visibility states intact,
+the explicit reference path compares the visible baseline successfully but
+fails on the hidden worksheet with \texttt{InvalidReference}; a separate
+very-hidden-only reference fails with the same code. Neither failure is counted
+as an unchanged capture.
+
+Fresh private fixture copies remove only the two visibility attributes in
+\texttt{xl/workbook.xml}; every other ZIP-member payload remains identical.
+The following schematic extract describes this experimental preparation, not
+a SheetShrink transformation:
+\begin{quote}\begin{minipage}{\linewidth}\small\ttfamily
+Stored: \detokenize{<sheet name="Hidden" state="hidden" .../>}\\
+Private view: \detokenize{<sheet name="Hidden" .../>}
+\end{minipage}\end{quote}
+Native reference captures then have identical geometry, and the three original
+images are byte-identical. Both deliberately changed titles are detected
+(Figure~\ref{fig:hidden-view-fixture}). The source fixtures remain unchanged and
+all owned processes close. This qualifies only the synthetic constant-cell
+control. It does not admit visibility preparation for arbitrary workbooks,
+visibility-sensitive formulas, macros, dialog sheets or drawing objects.
+Hidden-view scope remains open until those dependencies and native preparation
+semantics have their own source-bound evidence. The local
+\texttt{hidden-view-scope} packet retains both failed references, the successful
+private-view control, source identities, receipts and original images.
+
+\paragraph{Source-bound observation views.}
+A subsequent experimental pipeline makes the observation context explicit:
+a request binds one hidden or very-hidden worksheet to both raw input hashes.
+Only owned working copies are shown; the original workbook inventory and raw
+source identity remain unchanged. The report records separate prepared hashes,
+the visibility change and the requested native worksheet's name and position.
+A visibility mismatch between inputs is rejected rather than normalized away.
+Eleven focused contract tests and two native positive controls retain the
+intentional hidden-title differences. In one real Enron observation, worksheet
+\emph{Sensitivities} has an identical paired image in this declared context;
+a separate \emph{CCFMODEL} finding is retained with mixed file-context and
+volatile-formula dependencies, without claiming an exclusive visual cause.
+These observations do not establish that visibility is semantically inert,
+clear the remaining hidden-view scope, or grant corpus coverage. Admission
+is restricted to separately audited opening inputs; further hidden views and
+explicit Atlas context presentation remain pending.
+The local \texttt{hidden-view-source-bound} packet preserves these limited
+claims and their source, image and closed-process evidence.
+
+\paragraph{Preserving raw and observation identities.}
+The source-bound gate checks the actual pre-save packages, not only reported
+hashes: exactly one stored visibility value changes, and all other ZIP-member
+payloads must remain equal. The raw workbook inventory retains the corpus
+identity. A separate opening-input record describes the prepared bytes supplied
+to Excel and is checked through the existing opening, Pivot, chart and
+shared-string evidence obligations. A view-aware shared-string census adds
+only the requested worksheet after the request, preparation and both native
+inventories agree. It does not silently reinterpret the raw inventory.
+A retained view result must carry its explicit observation context; otherwise
+it is rejected as a stored-default observation. Five complete native control
+workflows retain both hidden-title controls and the known number-format and
+row-font regressions. Independent negative controls reject forged identity
+mappings, native receipts and view inventories. A negative source-audit result
+also rejects the workflow. The local \texttt{hidden-view-context-admission}
+packet binds this limited admission; it does not clear unaudited input
+compositions or grant coverage of the remaining corpus.
+
+The private Atlas prototype carries this declared context in its compact
+observation summaries and in each retained capture, including observations for
+which no image pair was selected. A visible notice identifies the explicitly
+shown worksheet and its stored visibility. Capture grouping distinguishes a
+stored-default observation from an explicit view and also requires the same
+prepared Original identity, in addition to the existing pixel, range, native
+state, geometry and validation-signature checks. The stored workbook inventory
+is not rewritten. These are presentation controls, not additional pixel
+evidence; local HTTP identity checks do not constitute a browser-interaction
+test. The local \texttt{atlas-observation-view-context} packet preserves the
+source, transport tests and separate diagnostic-preview bindings.
+
+\paragraph{Completed ordinary hidden-view observations.}
+The subsequent source-bound run completes all 174 planned ordinary hidden
+worksheet contexts in 107 workbooks. A sealed catalogue binds 412 independently
+audited opening-source witnesses and all native workflows. Of these contexts,
+108 select no target capture; this is a planning result, not measured pixel
+equality. The other 66 contexts contain 75 target image pairs. Three target
+findings remain open: two unchanged \texttt{CELL("filename")} formulas display
+different private working paths, and \emph{Power Curves} has a 28.5\,pt image-height
+difference after removal of empty tail rows 504--522. In the last case, the entire
+common image rectangle is exactly equal; the additional bottom strip is gray
+apart from a one-pixel image edge. A private full-row restoration removes the
+finding, whereas height attributes alone do not. This does not establish a
+general harmless-tail rule or a changed-content regression. All three retain
+\emph{Visual review required}; none is researcher approved. These explicit
+contexts supplement, but do not replace, stored-default workbook coverage and
+do not clear dialog-sheet or other excluded contexts. The local
+\texttt{hidden-view-completed-contexts} packet preserves the separate ledger,
+qualification and counterexperiment bindings.
+
+
+
+\paragraph{All-corpus visibility inventory.}
+The 174-context result above is a completed planned subset. A subsequent census
+reads visibility declarations directly from the raw workbook catalogues for all
+40,106 supported Original/output pairs, instead of relying on visibility fields
+present in earlier inventory rows. The 40,600-workbook universe retains 494 cases
+without supported SheetShrink outputs; one of these has a Strict-format Original
+outside this census reader's accepted namespace. There are 7,749 ordinary hidden
+or very-hidden worksheet declarations. Of these, 174 match the earlier qualified
+contexts, two have new source-qualified observations pending catalogue admission,
+410 are whole-input-identity evidence candidates, and 15 belong to workbooks with
+pending primary observations. The remaining 7,148 require additional explicit
+worksheet views. Identity candidates still require current source binding; these
+counts do not waive a capture or grant rendered equality. Hidden chartsheets,
+dialog sheets and unresolved declarations retain separate scope categories.
+A subsequent whole-file SHA-256 check binds all 422 identity candidates across
+tab types in 209 workbooks, including these 410 ordinary sheets. This confirms
+identical input bytes, not a new native render or formula comparison.
+No supported pair has different parsed tab names, visibility states, relationship
+types or targets. This does not establish equality of worksheet content or styles.
+The local \texttt{all-corpus-hidden-scope} packet retains the census and its
+reconciliation. Workbook coverage must not be reported as completion of these
+additional view contexts.
+
+Two newly identified Destatis contexts illustrate the distinction. The explicit
+\texttt{A3\_2\_TOP10} view in
+\texttt{asylbewerber-2130700177005.xlsx} has one equal target image pair. The
+\emph{4.3} view in \texttt{integrationsindikatoren-5122122217005.xlsx} selects no
+target capture, a planning outcome rather than measured target-image equality.
+Both complete their native rebuilds and planned comparisons without differing
+regions. These are additional worksheet observations, not two new workbook
+coverage entries or researcher reviews.
+
+\paragraph{Startup evidence for prepared views.}
+Startup selection is inspected on the exact pre-open observation package.
+The actual native command still binds the raw Original/output files, so comparing
+its hashes directly with the visibility-adjusted opening hashes would reject a
+valid view. The view-aware audit first rechecks the actual command, both raw
+identities and the exact raw-to-view ZIP footprint. It then applies the unchanged
+visibility, worksheet-type and Pivot invariants to the preserved pre-open view;
+final saved files are not substituted for those bytes. Raw and prepared identities
+remain separately recorded. Two actual contexts pass, ten forged identity or
+context variants are rejected, and an ordinary no-view observation retains the
+unchanged audit path. This adds an identity binding, not a capture exclusion or a
+claim that visibility is semantically inert.
+
+\paragraph{Source-bound groups of hidden worksheets.}
+The 7,148 additional ordinary worksheet views occur in 1,442 workbooks.
+Copying each compressed input pair separately would repeat 15,878,641,980 bytes;
+one pair per workbook accounts for 1,744,501,400 bytes. These are measured input
+sizes, not a bound on retained evidence or a measured runtime speedup.
+The grouped preparation therefore shows a declared set of hidden worksheets
+together in each private copy and shares opening and Full Rebuild across that
+set. Before rewriting either copy, it checks both complete source hashes and
+each target's stored visibility, tab order, ordinary-worksheet relationship,
+content type and XML root. Only the declared visibility values in
+\texttt{xl/workbook.xml} may change; all other ZIP-member payloads are preserved.
+A bounded root-owner probe accepts large worksheet bodies without loading them
+as metadata: 34 of the 14,296 target parts in both lanes exceed 8\,MiB, and the
+largest is 252,314,318 bytes. This probe checks the root owner, not validity of
+the entire worksheet document; copying still reads the preserved ZIP payloads.
+
+Capture selection covers only the declared worksheet set. Dependency analysis
+still considers the full workbook, and both lanes still perform Full Rebuild.
+Excluded candidates and charts receive explicit outside-scope counters; they
+are neither measured-equal captures nor counterfactual runtime savings.
+The report records the full target set, request identity, raw and prepared
+identities and complete native target inventories. A group is a particular
+observation context, not the stored default or every visibility combination.
+
+Six complete native development controls exercise this implementation. A real
+two-target Destatis view has two equal target image pairs. A deliberate text
+change in the second target remains detectable; a change confined to an
+unobserved sheet does not create a target finding. Crucially, changing an
+outside precedent from 100 to 200 is detected in a target whose unchanged
+formula is \texttt{Outside!B2}; the rebuilt caches independently contain 100 and
+200. The known E4 number-format and row-605 font contrasts remain detectable,
+with two and one differing regions, respectively. These are controlled
+counterexamples, not newly discovered SheetShrink regressions. Independent
+audits bind all six native workflows to their actual prepared sources and
+startup invariants. Separate controls reject 24 forged capture-scope claims
+and 24 forged startup contexts. The earlier single-view and no-view audit
+paths retain their previous results. These controls do not complete the
+remaining corpus views or establish long-term stability of a new runtime.
+
+The local Atlas model labels grouped observations as targets shown together
+with target-only captures. Its grouping key includes the full target list,
+request hash and prepared Original identity, so different contexts cannot
+silently collapse into a default-view capture. This presentation change has
+37 passing model tests. A separately frozen complete interface passes 50
+tests. A four-workbook diagnostic preview verifies the actual HTTP catalogue,
+details and retained images, but not browser clicks or WebGL interaction; it
+does not replace the complete offline Atlas. Both compact summaries and full
+details preserve the same source-bound observation context. This prevents a
+target-only grouped view from being presented as the stored default view.
+
+The first 41 independently source-qualified corpus groups cover 74 declared
+target views. Only six target views have actual paired pixel comparisons,
+all equal; the other 68 have no selected pixel comparison and must not be
+counted as measured image equality. The complete-workbook rebuild and source
+checks still precede target-only capture selection. The local
+\texttt{grouped-hidden-view-controls} packet preserves the method sources,
+separate control bindings and these explicitly limited presentation checks.
+
+Additional observations require a source-bound review. Matching only a candidate
+hash and worksheet name would transfer an earlier report's classification to a
+different stored-default or explicit visibility context. Categories, review
+labels and explanatory notes therefore follow the reports contributing the
+selected recorded differences. A further report can be ignored for this
+classification only when its identity is known and its worksheet summary records
+zero differences; this does not declare its uncaptured regions or other contexts
+reviewed. Unknown counts or additional differing sources retain
+\emph{Visual review required}. A clicked comparison uses the source identities
+attached to its matched retained captures, rather than inheriting the entire
+worksheet overview's review. Other differing contexts remain separately open.
+Synthetic source-scope counterexamples first fail on the preceding presentation
+and pass after correction. The current interface suite passes 60 tests; its
+synthetic researcher labels are test data, not corpus-review decisions. These
+model and transport checks do not establish browser interaction.
+
+The same binding preserves observation-specific explanations and secondary
+suspected indicators without granting researcher approval. For example,
+workbook \texttt{9290ce4a\ldots.xlsx}, \emph{InterestExp}, range
+\texttt{A1:AI95}, combines unchanged \texttt{CELL("FILENAME")} text that changes
+with the private session path and five missing opaque-white bottom scanlines.
+Empty rows 90--94, after the last value/formula row 73, lose their
+\texttt{ht="12.75"} metadata and use the 12-point default. Common pixels outside
+the filename-formula band are exactly equal. This is observed row-metadata
+removal plus a filename-context difference, not an attribution of both effects
+to rendering; general row and print-layout semantics remain unproved. Both
+suspected indicators and \emph{Visual review required} remain recorded. The local
+\texttt{source-bound-assessment-notes} and
+\texttt{source-scoped-review-categories} packets preserve the source changes,
+controls and limited observation-specific witnesses.
+
+A presentation-only correction can reuse an already derived catalogue rather
+than regenerate observations. One such update changes two interface assets and
+the overview HTML while preserving the catalogue's exact bytes, all 56,262
+cached detail/page identities and review bytes. Independent evidence and HTTP
+checks still apply. This is reuse of unchanged presentation inputs, not an
+additional native comparison, researcher decision or measured browser speedup.
+
+Presentation size can also be reduced without discarding observations. Compact
+separators in generated JSON are accepted only after the complete parsed value
+roundtrips unchanged and the existing 256-MiB client bound is checked. On one fixed
+40,600-book, 27,888-observation catalogue, this changes the uncompressed UTF-8 size
+from 251,159,806 to 234,073,854 bytes. This is a serialization-byte measurement,
+not a measured capture-time or browser-speed improvement. Native reports,
+retained images, contexts and review decisions are preserved.
+
+
+An incremental Atlas preserves each imported observation's original validation
+signature independently of the current snapshot's coverage identity. Updating
+that identity must not relabel an earlier observation. Before local serving,
+the builder checks inherited evidence hashes and equality between each new
+detail report and its raw native report. Separate HTTP checks verify actual
+image and XML-archive responses; the shipped client model checks observation
+contexts and source-bound review labels. These transport and provenance checks
+do not establish browser-click or WebGL correctness.
+
+The experimental corpus dispatcher distinguishes a completed observation from
+its controller progress file. After a restart, it can reuse an existing case
+only after checking its exact input hashes, observation request and runtime/plan
+binding, both command lines, successful native and retention receipts, zero
+remaining job processes, and the retained evidence bundle. An operating-system
+file lock excludes a second controller for the same epoch. A read-only control
+reconstructs one real closed comparison; nine negative controls reject failed,
+active, missing, or mismatched evidence. Separate-process checks confirm lock
+exclusion and release after a controller exits without cleanup. These controls
+do not establish end-to-end recovery of an interrupted native job: uncertain
+closure remains a stop, and profile quarantine rules remain unchanged.
+
+A stopped epoch can retain its successfully closed, independently source-qualified
+prefix while recording failed observation contexts separately. One development
+epoch qualified 125 completed workbook comparisons before an Original-side
+Full Rebuild failed to reply within 180 seconds. A second workbook failed at
+the same boundary. Both failed jobs exited with zero remaining owned processes
+and had produced no captures. Their four requested worksheet views remain
+explicitly rebuild-pending; they are neither completed views nor unsupported
+inputs. A fresh queue contains only 129 proven-unstarted, disjoint cases. Its
+preflight binds the prior states, plans and failure receipts, verifies process
+closure, and excludes both failures and the successful prefix. This is
+continuation at a closed execution boundary, not recovery or qualification of
+the failed computation; Full Rebuild remains mandatory.
+
+The two Originals, with filenames beginning \texttt{239178e9} and
+\texttt{cbc37dff}, already contain six shared \texttt{QUADRATIC}/\texttt{QUADRATIC2}
+formula masters with cached \texttt{\#NAME?} and \texttt{ca="1"}. These same records
+remain in the native-prepared Originals. The existing scalar-only hint
+preparation clears none of them. This is a diagnostic lead, not a causal proof
+or a safe shared-formula rewrite rule. Earlier stored-context observations do
+not discharge these new explicit-view failures. The local
+\texttt{partial-epoch-rebuild} packet binds the successful-prefix qualification,
+failed-job receipts, source metadata and pending-view ledger. No formula,
+producer output, failed observation or researcher-review status is changed.
+
+Minimal synthetic controls show why those flags alone are not a sufficient
+causal explanation. Two 95-shared-cell fixtures retain six shared function
+masters, cached \texttt{\#NAME?} and \texttt{ca="1"}. Both finish the native
+Full Rebuild steps and yield two equal captured target pairs each, including
+when startup selects \texttt{CDS\_curves} and one fixture includes a 95-entry
+calculation chain. These controls use forced-load calculation flags and
+simplified inputs. An extended inventory of six pending workbooks finds
+148 formula cells in each:
+95 shared cells, five dependent \texttt{EXP} formulas and 48 cross-sheet
+arithmetic formulas. Their worksheet payloads and calculation chains are
+byte-identical between the raw Originals and actual native before-save
+inputs. This narrows the diagnostic gap; it does not explain the timeouts or
+validate the six real cases. The local \texttt{shared-error-graph-controls}
+packet binds the controls, decoded image checks and source inventories.
+
+Two further controls retain all 148 formula/cache records, their numeric and
+error-valued direct inputs, and the original 148-entry calculation chain.
+One uses only the source calculation identifier; the other adds forced-load
+calculation flags. Both complete native Full Rebuild and produce equal target
+captures. Independent package and complete source-binding checks pass for both.
+These are still reduced controls: they omit the source styles, chart drawings
+and form controls. The first pending Original contains ten charts and seven
+VML button macro references; its 22 defined names are direct cell references.
+Thus the complete ordinary-cell formula graph alone does not reproduce this
+failure, while object dependencies remain under investigation. Neither result
+validates any of the six pending real workbooks. The local
+\texttt{full148-graph-controls} packet retains the complete-control plans,
+native observations, source qualifications and dependency inventories.
+
+A local dispatcher prototype distinguishes a narrowly recognized, isolated rebuild
+failure from an unknown failure. It may continue with another independent workbook
+only after the exact input and command bindings, a native 180-second rebuild-error
+response, zero captures, zero remaining owned job processes, exact process-identity
+absence and absence of an owned profile lease have been verified. The failed
+context remains open; neither the rebuild nor its evidence is waived. Two real
+closed failures satisfy this predicate, while thirteen mutated controls and a
+third real failure without a native response are rejected. Unknown failures and
+three consecutive recognized timeouts still stop the queue. This is a bounded
+continuation policy, not a proof of the timeout's cause or recovery of the failed
+computation. The local \texttt{drained-rebuild-timeout} packet preserves the frozen
+predicate and its controls; it does not change the qualified capture runtime.
+
+
+A subsequent failure exposes competing deadlines: the host's overall
+180-second command budget starts before dispatch, while the add-in's separate
+180-second calculation wait starts later. In one source-derived chart control,
+the inner deadline falls 50\,ms after the host deadline and no native response
+is retained. A revised private runtime preserves the requested calculation
+budget and gives the host 15 additional seconds for response delivery. All six
+native positive/negative controls and their independent source, startup and
+capture-scope checks pass. Repeating the chart control still fails calculation,
+but its structured failure response arrives at 180.06\,s, about 14.93\,s before
+the host deadline; both owned Excel identities and their leases are closed.
+This repairs diagnostic delivery for the observed control, not the underlying
+pending calculation. The failed workbook receives no validation credit, and
+the unchanged earlier continuation predicate does not silently admit the new
+structured host error. The local \texttt{rebuild-response-budget} evidence
+packet binds the before/after timing witnesses and native qualifications.
+
+
+
+
+\paragraph{Recovering registrations after an external job abort.}
+Normal launcher cleanup does not execute when the outer resource guard terminates
+its entire job. We therefore persist the launcher's PID, process birth time,
+random ownership token, source hash and exact output path before native startup.
+The record is created exclusively and durably beside the output directory;
+the comparison binary retains ownership of creating that directory. Recovery
+requires a fresh, command-bound proof that the owned job has drained, confirms
+that the exact launcher identity is absent, and binds each registration journal
+to the same token, staged manifest XML identifier and host session. Unknown or
+changed ownership stops recovery. Restoration compares the current registry
+value with the journaled value, preserving later changes by another session.
+
+Six native grouped-view controls and their source checks pass. An independent
+contract suite accepts its synthetic baseline and rejects 18 mutated ownership
+records. A real Excel comparison is then intentionally terminated by the outer
+90-second budget: both owned Excel identities and all sampled owned processes
+are absent, and two registrations return to their previous absence. The next
+successful native comparison reuses exactly the two profiles certified by that
+closed job and closes normally. The aborted comparison remains a failed attempt
+without a success receipt. These controls demonstrate the exercised recovery
+and reuse boundaries, not completed corpus coverage or multi-day stability of
+the entire revised runtime. The local \texttt{external-registration-recovery}
+packet binds the tests, process checks and actual profile-reuse observation.
+
+\paragraph{Repeated-original variation is not a pixel-threshold waiver.}
+An experimental comparison of the workbook with filename ending
+\texttt{811742c0ca71.xlsx} (\emph{DoublingBy2020--ProjectDatabase--public final})
+illustrates why high-contrast pixels alone do not identify a transformation
+regression. On \emph{C\&G for report}, range \texttt{A1:L80}, a small position
+variation of the ``60,0'' chart label changes 193 pixels, with maximum
+per-channel difference 255 and a largest eight-connected component of 115
+pixels. Thus this example is not merely low-amplitude antialiasing noise.
+Both prepared input packages are byte-identical across the two observations,
+and the captured range geometries agree. The earlier Original, earlier
+candidate and repeated candidate images have exactly equal complete RGBA
+pixels; only the repeated Original differs. The Original-repeat delta therefore
+exactly reproduces the current pair's delta (Figure~\ref{fig:original-repeat-label}).
+
+This witness establishes variation of the Original-side observation for these
+retained pixels. It does not prove a general harmlessness rule, exclusive
+renderer causality, or absence of other transformation regressions. The
+inspection is LLM-assisted; the report retains \emph{Visual review required},
+without a \emph{Researcher reviewed} verdict. The local
+\texttt{original-repeat-layout} packet binds both reports, both prepared
+packages, all four image hashes and the exact diagnostic crops.
+
+The observation arose while testing an isolated finite-sort-state planning
+candidate. Across the same 21 requested worksheet views, its reference run
+uses 73 worksheet image pairs rather than 187, plus eight chart pairs in both
+runs. Measured complete native-workflow times are 48.068\,s and 94.118\,s,
+respectively; these are single observations including opening and Full Rebuild,
+not an isolated capture benchmark or a general speedup claim. The reference's
+zero-difference assertion fails and remains recorded. A separate fill-only
+\texttt{B2} contrast, with unchanged cell values and formulas, is detected on
+\emph{Master by Ownership}. This prototype remains unadmitted for corpus
+comparisons; the corpus continues with its previously qualified policy.
+
+\begin{figure}[t]
+  \centering
+  \begin{minipage}[t]{0.48\linewidth}
+    \centering\small Original, earlier observation\par\smallskip
+    \includegraphics[width=\linewidth]
+      {../shared/evidence/original-repeat-layout-20261214/original-earlier.png}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\linewidth}
+    \centering\small Original, repeated observation\par\smallskip
+    \includegraphics[width=\linewidth]
+      {../shared/evidence/original-repeat-layout-20261214/original-repeated.png}
+  \end{minipage}
+  \caption{Exact retained Original pixels, enlarged sixfold with nearest-neighbor
+  sampling. The small label-position variation produces high-contrast
+  differences despite an unchanged prepared Original package. The candidate
+  image is unchanged across the two runs. This is diagnostic evidence with
+  review pending, not an automatically cleared regression.}
+  \label{fig:original-repeat-label}
+\end{figure}
+
+\paragraph{Recovering hidden-chart export scope.}
+Hidden chartsheets need a separate check from ordinary hidden worksheets.
+An audit of 141 such declarations in 93 workbooks finds an existing paired
+native chart-sheet export for every declaration. Each pair compares the rebuilt
+Original and candidate, reports both images as captured, and identifies the
+target as a chart sheet rather than a worksheet grid. The audit verifies the
+report and image hashes and decodes the retained images; pairs reported equal
+have identical decoded RGBA pixels. It then verifies the current Original's
+whole-file identity, the historical optimized input named in the closed native
+receipt, and exact equality of every ZIP-member payload between that input and
+the current optimized file. A different container hash alone does not invalidate
+this reuse. Current tab names, order, stored visibility, relationship types and
+chart-sheet roots are checked independently. Both historical native and
+retention jobs must have exited successfully without remaining owned processes.
+
+This recovers existing native chart-export observations without a new native
+run; it does not add new pixel evidence or cover worksheet grids or every
+visibility combination. Eleven contexts retain existing pixel findings. Their
+findings and bound reviews are preserved, not reclassified or counted as newly
+discovered regressions. Eight further hidden chartsheets have whole-input
+identity evidence and remain a separate category without additional rendering.
+The local \texttt{hidden-chart-export-scope-reuse} packet binds the current
+inputs, payload comparisons, retained exports and this limited scope claim.
+
+The same exact-payload binding recovers 167 existing native property observations
+for unresolved declarations in 129 workbooks. Both complete pre-save worksheet
+inventories identify the target uniquely, at the expected tab position, as very
+hidden, with a null format-inclusive used range and zero charts and shapes.
+Only the metadata audit uses the historically observed candidate identity;
+current raw identities remain separate and are checked against the exact payload
+bridge. A changed or ambiguous property is rejected. These are pre-save property
+observations, not new paired images or an additional Full Rebuild of the target.
+Eight declarations in seven workbooks remain pending with their existing
+workbook-processing attempts. The local \texttt{native-empty-property-input-reuse}
+packet preserves the separate evidence and these limits.
+\begin{figure}[t]
+  \centering
+  \begin{minipage}{\linewidth}
+    \small Original fixture, private visible view\par
+    \includegraphics[width=0.94\linewidth]
+      {../shared/evidence/hidden-view-scope/images/original.png}
+    \par\smallskip
+    \small Deliberate title-change control\par
+    \includegraphics[width=0.94\linewidth]
+      {../shared/evidence/hidden-view-scope/images/control.png}
+  \end{minipage}
+  \caption{Native exports from a synthetic visibility-only preparation detect
+  the deliberate hidden-sheet title change. This is a positive control,
+  not a SheetShrink regression or proof of general hidden-view support.}
+  \label{fig:hidden-view-fixture}
+\end{figure}

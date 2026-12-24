@@ -39,6 +39,7 @@
 Cell hashes use resolved style identities. \textsc{Next} reads one complete
 record, returns $\bot$ at end of stream and rejects truncated records.
 Nested cells and invalid coordinates also fail analysis. The merge retains
-only its current records; emitted changes are collected separately.}
+only its current records. The audit streams emitted changes; capture selection
+can collect them separately.}
 \label{fig:cell-record}
 \end{figure}

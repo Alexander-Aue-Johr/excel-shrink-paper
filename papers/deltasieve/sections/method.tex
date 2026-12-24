@@ -70,6 +70,8 @@ contract permits a two-way merge without a separate sorting pass for supported
 ordered worksheets.
 \input{figures/cell-stream-algorithm}
 
+\input{../shared/streamed-audit-evidence}
+
 The fingerprint preserves distinctions that the model has not justified merging.
 Unsupported serialization can therefore produce conservative extra work rather
 than a semantic-equivalence claim. Canonicalizing style-table references is a
@@ -181,6 +183,12 @@ Chart sources are inspected beyond the worksheet capture envelope. Missing
 partners, ambiguous names, user-shape dependencies and unsupported references
 retain chart capture. A conservative mode exports every chart.
 
+\input{../shared/deterministic-chart-export-boundary}
+\input{../shared/immutable-atlas-snapshot-reuse}
+\input{../shared/invalid-pivot-selection}
+\input{../shared/row-break-span-preparation}
+\input{../shared/passive-word-sheet-id-boundary}
+
 Capture selection, pixel detection and causal explanation supply different
 evidence. Two confirmed SheetShrink regressions illustrate the distinction.
 An empty E4 in the Enron \texttt{f12f0da6\ldots b35fc.xlsx} workbook supplied
@@ -206,6 +214,7 @@ by those controls.
 Figures~\ref{fig:chart-format-regression-native} and
 \ref{fig:row-font-regression-native} show the visual details.
 \input{../shared/figures/regression-native}
+\input{../shared/empty-row-fill-override}
 
 A further producer regression involved a stored empty row on a worksheet with
 \texttt{zeroHeight="1"}, which makes unstored rows hidden by
@@ -274,6 +283,7 @@ conditional regions remain in the envelope with following context. Full-grid
 or unresolved application areas retain the conservative path.
 
 \input{../shared/pli-tail-height-control}
+\input{../shared/snowshoe-painted-tail-height}
 
 An entirely cell-free trailing row can carry font and automatic-height hints
 without adding ink to a known uniform solid background. On default-visible
@@ -457,6 +467,9 @@ native object census, and matching identity and geometry. Its padded object
 envelope is still captured. Zero height alone is insufficient: overflow remains
 a visible counterexample~\cite{boundedfullgriddevelopment}.
 
+\input{../shared/six-point-line-capture-control}
+\input{../shared/rebuild-state-telemetry}
+
 An empty column-width tail can be excluded from a mixed-fill background
 extent only when the default style is unpainted and no inherited row or column
 border is present. The extent still includes every explicit cell, finite
@@ -494,6 +507,8 @@ comparison group. Active and quarantined slots both consume this budget;
 unconfirmed exits cannot silently create replacement caches up to the former
 128-slot ceiling. Invalid capacity settings stop the affected queue rather than
 becoming repeated workbook failures~\cite{webviewcapacitybound}.
+
+\input{../shared/native-control-abort-recovery}
 
 Closing uses the configured command deadline, including owned-job termination,
 process-exit confirmation and bounded archive cleanup. A separate 15-second
@@ -560,6 +575,11 @@ Its opening monitor permits replacement while a snapshot is read and bounds
 retries of transient access denial; persistent denial remains an infrastructure
 error. This transport handling neither repairs a workbook nor relaxes a native
 comparison~\cite{openingmonitorcontrols}.
+
+\input{../shared/desktop-health-status-sharing}
+
+\input{../shared/concurrent-original-profile-controls}
+\input{../shared/stored-view-gridlines}
 
 \paragraph{Bounded evidence retention}
 Evidence packaging prepares at most two images concurrently, then publishes
@@ -631,10 +651,25 @@ review~\cite{untransformedchartcontrols}.
 \input{../shared/color-scale-display-footprints}
 
 \input{../shared/inactive-error-cf-tail}
+\input{../shared/inactive-reference-error-list}
+\input{../shared/worksheet-local-formula-diagnosis}
+\input{../shared/xll-recalculation-preparation}
+\input{../shared/mixed-object-fallback-limitation}
+\input{../shared/stored-hidden-view-planning}
+\input{../shared/unused-print-aliases}
+\input{../shared/dialogsheet-api-boundary}
+\input{../shared/marked-final-private-copies}
+\input{../shared/external-range-opening-notice}
+\input{../shared/arithmetic-error-rebuild-preparation}
+\input{../shared/registration-owner-recovery}
+\input{../shared/grouped-chart-capture}
+\input{../shared/native-chart-sheet-export}
 
 \input{../shared/log-chart-warning-recovery}
 
 \input{../shared/contained-merge-color-scale}
+
+\input{../shared/large-worksheet-reconstruction}
 
 \subsection{Native image qualification}
 Native images use bounded batches of Office.js \texttt{Range.getImage()}

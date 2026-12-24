@@ -1,0 +1,9 @@
+Desktop-health supervision retains a bounded last-readable controller snapshot
+through transient status-file access or JSON failures. Each poll still verifies
+the live PID, process birth and exact launcher; a cached snapshot is not proof
+of life. Read failures remain explicit, and 30 seconds of persistent
+unavailability requests a stop at the current workbook boundary. Six unit tests
+and isolated execution of the actual watcher branches check sharing failures,
+recovery, identity rejection and the stop threshold. These execution controls
+neither add visual-preservation evidence nor establish uninterrupted multi-day
+operation; the earlier monitoring gap remains recorded~\cite{desktophealthsharing}.

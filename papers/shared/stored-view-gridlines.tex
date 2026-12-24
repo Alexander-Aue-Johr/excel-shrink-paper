@@ -1,0 +1,27 @@
+\par
+A post-submission contact-list case exposes an interaction between conservative
+metadata handling and inherited paint. In Enron workbook
+\texttt{2de80603\ldots}, worksheet \texttt{Imed Contacts}, an unchanged border
+on row~426 spans the sheet width. An unapplied custom view contained
+\texttt{<printOptions gridLines="1"/>}; the closed stored-view catalogue did
+not recognize that option, so the existing background-band rule could not bound
+the inherited pattern. The completed reference compared 1,536 regions per side
+in 674.10\,s, without differences. A private candidate recognizes this boolean
+only in its known stored-view scope, retains the metadata fingerprint, and
+leaves active views and source XML unchanged. Unknown options, invalid values
+and nesting retain conservative bounds. Fifteen focused parser tests, four
+actual saved/rebuilt states, and full-planner negative controls support this
+qualification. Native comparison of the same actual source pair then selected
+two changed-cell regions per side and completed, including packaging, in
+24.09\,s without differences. These are single sequential observations, not
+benchmark medians or extrapolations; neither the unchanged border nor the
+entire sheet is claimed as a candidate pixel observation. The private rule
+does not establish completed corpus validation or researcher review. The local
+evidence record retains the full workbook identifier and both closed-job
+receipts~\cite{storedgridlinescontrol}.
+A subsequent negative control replaces only the A1 label with longer text:
+Excel increases the first row from 22.5 to 33.75 points. The validator retains
+both the changed pixels and geometry in the first region and the position shift
+of the second region, whose pixels are identical. Thirty altered workflow
+controls are rejected before this scoped rule is admitted to local production;
+earlier evidence remains subject to its original method gate.

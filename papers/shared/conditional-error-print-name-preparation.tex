@@ -1,0 +1,102 @@
+\paragraph{Conditional error predicates do not imply arbitrary name lookup.}
+The Destatis workbook \texttt{vermoegensbilanzen-}\allowbreak\texttt{xlsx-5816103.xlsx}
+previously stopped at an opening name-conflict dialog: its private unused-print-name
+preparer required constant formulas. Its 223 conditional-formatting formulas instead
+have the precise form \texttt{ISERROR(C5)} under
+\texttt{cfRule type="containsErrors"}. An unrestricted \texttt{ISERROR} argument can
+itself be a name; accepting the function name alone would therefore be insufficient
+\cite{microsoftisfunctions,conditionalformatvaluestype}.
+The added rule accepts only an attribute-free, childless spreadsheet formula leaf
+under this specific rule/worksheet context, with exactly one syntactic local A1 cell
+within Excel's row/column bounds. Named arguments, \texttt{INDIRECT}, qualified or
+external references, extra arguments, unknown contexts and extensions remain rejected.
+All other package expressions must still meet the existing closure rules; opaque
+embedded objects and external bindings remain blockers. This proves independence
+from the unused aliases, not constancy of the referenced cell or of its formatting.
+Current admission also binds the three exact input hashes audited here; other
+sources require a new independent package audit before an extended-policy
+observation can count as coverage.
+
+The following schematic excerpts omit unrelated attributes and abbreviate the
+deterministic replacement-name suffix. The conditional formula is retained unchanged;
+only the unused custom name changes, while builtin print definitions remain intact.
+\begin{quote}\begin{minipage}{\linewidth}\small\ttfamily
+\detokenize{<cfRule type="containsErrors">}\\
+\detokenize{  <formula>ISERROR(C5)</formula>}\\
+\detokenize{</cfRule>}\\[2pt]
+\detokenize{- name="Print_Area"}\\
+\detokenize{+ name="_DSV_unused_Print_Area_S2_..."}\\
+\detokenize{  localSheetId="2"}\\
+\detokenize{  Inhalt!$A$1:$B$45}
+\end{minipage}\end{quote}
+
+Twenty-five predicate controls exercise syntax, ownership, namespace, bounds and
+name-bearing counterexamples. Independent ZIP/XML audits of the Original, current
+SheetShrink and deliberate error-cell control preserve every member payload except
+\texttt{xl/workbook.xml}; reversing only the witnessed name attributes makes that XML
+structurally equal. Nine Original aliases and six candidate aliases are renamed;
+all 223 conditional predicates remain exact. A versioned preparation record binds the
+new count and rule, rejecting legacy-policy downgrades rather than relabelling these
+formulas as constants. Four complete native workflow controls pass; 108 coordinated
+report/metrics mutations are rejected.
+
+The actual Original-resaved versus SheetShrink-resaved comparison selects seven
+regions and finds no differences: native wall time is 18.03\,s, followed by 2.01\,s of
+evidence retention. The earlier attempt stopped before comparison, so no completed-run
+speedup ratio is claimed. A deliberate change of \emph{S~14 + S~15!C5} to
+\texttt{\#DIV/0!} remains detected as one differing region. The two known chart-format
+and row-baseline regression controls remain detected as well. This opening-method
+extension does not waive captures or establish a general absence of visual regression.
+The local \texttt{conditional-error-print-names} packet preserves the bound method,
+raw comparisons and positive control; no researcher-review label is inferred.
+
+\paragraph{Bounded local expressions extend the same opening proof.}
+Three further Destatis pairs were blocked by the same unused-name dialog despite
+having only local formula dependencies: \texttt{aenderung-}\allowbreak
+\texttt{realsteuerhebesatz-}\allowbreak\texttt{5712301227005.xlsx},
+\texttt{baugenehmigungen-}\allowbreak\texttt{baufertigstellungen-}\allowbreak
+\texttt{xlsx-5311101.xlsx}, and
+\texttt{zusammen-}\allowbreak\texttt{eheschliessungen-}\allowbreak
+\texttt{geborene-}\allowbreak\texttt{gestorbene-}\allowbreak
+\texttt{5126102217005.xlsx}. A bounded reader recognizes local A1 cells/ranges,
+numeric and quoted string literals, arithmetic/comparison operators, and an explicit
+function vocabulary (\texttt{SUM}, \texttt{ROUND}, \texttt{IF}, \texttt{LEFT},
+\texttt{ISERROR}) with checked argument counts. It proves only the absence of
+name lookup; it neither evaluates a value nor infers visual equality. The reader
+limits expression length to 65,536 characters, tokens to 4,096 and nesting to 64.
+Shared-formula attributes, named or qualified references, unknown functions,
+dynamic lookup, external bindings and opaque objects remain outside this extension.
+Formula leaves must also have the expected worksheet/cell or conditional-formatting
+ownership, namespace and attributes.
+
+Independent, narrower witnesses audit the six exact Original/candidate sources:
+their formula counts are respectively 1/1, 53/53 and 9/9. Every ZIP member except
+\texttt{xl/workbook.xml} remains byte-identical after private preparation, and
+reversing only the recorded name attributes restores structural equality of that
+part. Eighteen positive and 47 negative parser controls, 24 ownership controls,
+and the 22 existing package counterexamples pass. Six complete native workflows
+remain valid, while 200 coordinated report/metrics forgeries are rejected. The
+three actual comparisons capture 19, 28 and 262 regions, respectively, and find
+no differences; native wall times are 26.04, 26.04 and 126.18\,s, followed by
+2.01, 2.01 and 4.01\,s of retention. The deliberate error-cell change and both
+known format regressions remain detected. Admission is source-hash-bound to
+these six sources plus the preceding three error-predicate witnesses; it does
+not admit arbitrary workbooks through this vocabulary. Captures, raw findings
+and outstanding human-review requirements remain unchanged. The local
+\texttt{closed-local-expressions} evidence packet retains these controls.
+
+\paragraph{Checking the origin of a frozen-source build.}
+Source-package hashes alone do not prove which sources produced an executable.
+A local Windows control with Cargo~1.96.0 used two different, identically named
+minimal crates whose source timestamps preceded compilation. With a shared target
+directory, requesting the second manifest still executed the first crate's test.
+Separate source-specific target directories correctly selected the requested tests
+in the sequence first/second/first. Subsequent frozen-source builds therefore use
+isolated target directories and retain their own closed compiler receipts.
+For the local-expression runtime above, a full fresh build from the 664 hashed
+source files differs from the retained executable in only 24 bytes. A PE-structure
+audit locates every difference within the COFF/debug timestamps or the CodeView
+PDB identifier; every other image byte is identical. The eight opening-preparation
+tests also pass in that isolated build. This corroborates this particular runtime
+image, rather than retrospectively certifying every archived build. The local
+\texttt{build-source-provenance} packet retains the minimal controls and image audit.

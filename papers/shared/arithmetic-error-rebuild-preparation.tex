@@ -1,0 +1,123 @@
+\paragraph*{Preparing arithmetic error cells for a full rebuild}
+Some legacy workbooks open and save successfully but remain in Excel's
+\texttt{Pending} calculation state after an explicit Full Rebuild. This is not
+a completed calculation or evidence of visual equivalence. In the Enron input
+\texttt{01d683c460e6\ldots8b5d.xlsx}, the taskpane remained responsive:
+4,044 state observations over approximately 176 seconds still reported
+\texttt{Pending}, with synchronization taking at most 34 milliseconds.
+The comparison timed out at 180 seconds before capturing images.
+
+Controlled private-copy experiments isolated a preparation that permits this
+case to complete. Removing 1,925 \texttt{ca="1"} attributes from cached-error
+EURO calls alone did not resolve the timeout. Removing only 68 such attributes
+from dependent scalar-arithmetic error formulas did; the EURO formulas and
+their attributes remained unchanged. For example, the following complete
+formula-node fragment occurs at \emph{Sheet2}!N2:
+\begin{quote}\small\ttfamily
+\textcolor{red!70!black}{\detokenize{- <f ca="1">K2-L2+0.01</f>}}\\
+\textcolor{green!40!black}{\detokenize{+ <f>K2-L2+0.01</f>}}
+\end{quote}
+The surrounding cell, its cached \texttt{\#NAME?} value, and all other
+attributes remain present. This changes only disposable comparison copies,
+not the corpus input or SheetShrink output.
+
+The implemented recognizer accepts only finite local A1 references, optional
+known local worksheet qualifiers, numeric literals, parentheses, and scalar
+\texttt{+}, \texttt{-}, \texttt{*}, and \texttt{/} expressions. A candidate
+must be an ordinary cached \texttt{\#NAME?} formula whose sole formula
+attribute is \texttt{ca="1"}. Function calls, ranges, names, external or
+unknown worksheet references, shared or array candidate attributes, unfamiliar
+markup, and excessive expression nesting or token counts are rejected.
+Inspection is bounded to 1 MiB per worksheet and 16 MiB per workbook;
+oversized parts retain their original treatment. Recognizing an expression's
+own arithmetic does not establish that its dependencies are nonvolatile or
+explain an unavailable UDF. The full native rebuild, successful completion,
+subsequent save, XML controls, and selected visual comparisons remain required.
+
+The final integrated original/current-output comparison completed its native
+job in 16.0 seconds, comparing one worksheet region and seven charts per side
+without pixel differences. The earlier timeout is a censored failure, not a
+completed 180-second baseline. Deliberately changed chart titles and input
+values remained detectable. A stale numeric cache of 999999 was rebuilt to
+0.19; changing its input yielded 8.99. Additional RAND witnesses with their
+own calculation attributes retained were also rebuilt from stale caches to
+fresh values. These controls demonstrate the observed preparation, not
+whole-workbook dependency purity or universal removal of calculation timeouts.
+
+Reports separately identify arithmetic preparation and known-XLL preparation.
+Qualification binds the raw inputs, current producer generation, exact runtime
+assets, session metadata, owned-process exits, and complete retained workflow.
+Five native controls, package fixtures, and 305 falsified workflow or provenance
+variants support this local method revision. A successful result is counted
+only after these bindings pass; no pixel waiver or researcher-review label
+follows from the preparation. The local \texttt{arithmetic-error-rebuild}
+evidence packet records the full input identity, counterfactuals, controls,
+method qualification and limitations. These experiments do not extend the
+frozen Top49 evaluation or establish the requested multi-day stability result.
+
+\paragraph*{A bounded extension for legacy date errors}
+Another Enron workbook, \texttt{07d5fc4eb7b1\ldots9c71.xlsx}, still timed out
+after arithmetic preparation alone. A separate recognizer handles only
+\texttt{\detokenize{_xludf.EOMONTH(A1,0)+1}} and
+\texttt{\detokenize{_xludf.EOMONTH(A1,0)-A1+1}}, with a bounded local
+reference substituted for A1 and, in the second form, the same reference
+repeated. Optional absolute-reference markers are allowed. The ordinary-cell,
+cached-error, attribute and inspection-budget restrictions above still apply.
+Only \texttt{ca="1"} is removed from private copies: the function text and
+cached error remain. This does not restore an unavailable legacy function.
+For example, \emph{Exposure}!A38 contains
+\texttt{\detokenize{_xludf.EOMONTH(B38,0)-B38+1}}.
+
+In this case, preparing 543 arithmetic hints alone, or those hints plus nine
+ordinary SUM/AVERAGE hints, still reached the 180-second timeout. Preparing
+the arithmetic hints and 181 exact legacy-date hints instead allowed the final
+integrated native comparison to finish in 24.05 seconds, with three worksheet
+regions and two charts per side and no pixel differences. The earlier
+18.03-second private-copy experiment is a separate measurement; neither timing
+turns the censored timeout into a completed baseline. A negative control changed
+\emph{Exposure}!C6's formula while retaining its old cache: the rebuild produced
+1321312.5 and the comparison detected a differing region. Error-cache and
+volatile controls also recomputed their stale values, and the known E4 and
+row-605 regression controls remained detectable. Seven native controls,
+33 arithmetic and 21 date fixtures, existing XLL tests, and 567 rejected
+workflow or provenance mutations qualify this local extension. Reports bind
+its separate preparation metadata to the actual session records. Successful
+corpus coverage additionally requires unchanged source identities, a current
+producer binding, complete workflow evidence, and confirmed owned-job exit;
+the rule itself grants neither equivalence nor a human-review label.
+
+\paragraph*{Distinguishing a blocked rebuild from expensive capture planning}
+In Enron workbook \texttt{0ee33ebc3899\ldots{}a05f.xlsx}, a 180-second
+recalculation timeout occurred before any capture. The retained accessibility
+snapshot revealed Excel's complete informational warning about a problem with
+formula references, followed by one OK button. The initial dialog inspector
+observed an owned modal window but incomplete text, so this notice was not
+recognized. It was not a large capture-plan bottleneck.
+
+The local extension acknowledges only this exact complete English notice in
+the owned Excel process, during recalculation, at most once per lane. A bounded
+accessibility probe rechecks process identity and birth, private desktop,
+modal window class, a single complete text element and one enabled OK button;
+editable fields, password inputs, progress dialogs and other messages are
+rejected. Repair, security, authentication and external-link decisions retain
+their existing precedence. This acknowledges information without repairing
+references, refreshing connections or updating links. Repeated notices remain
+blockers. The subsequent full rebuild, save and comparison must still complete.
+
+With the previously qualified private-copy preparations retained, the actual
+raw original/current-output pair completed in 32.05 seconds, comparing seven
+worksheet regions and two charts per side without pixel differences. The
+earlier 180-second attempt is censored. A private candidate changing
+\emph{Collar}!C10 from 1000 to 2000 still produced two differing regions.
+Eleven native comparison workflows also rechecked the earlier date, stale-cache,
+volatile, E4, row-605 and external-range-notice controls. The latter's unchanged
+and deliberately changed pairs yielded zero and one differing region,
+respectively. Actual rebuilt files retain the expected changed values and
+fresh volatile result. The admission checks rejected 1,168 falsified workflow,
+preparation, acknowledgement or provenance variants. Both the bounded probe's
+action record and the resident's acknowledgement are bound to their original
+session files, process identity and completed recalculation request. These
+records explain a completed comparison; they neither resolve the workbook's
+reference errors nor imply a human-reviewed verdict. The local
+\texttt{legacy-date-rebuild} evidence packet records the extension and its
+controls separately from the earlier preparation rule.

@@ -1,0 +1,47 @@
+\subsection{Cost of retaining row fill overrides}
+We isolated the row-fill preservation predicate in the same memory-bounded
+producer implementation, reverting only that predicate for the comparison.
+Both variants processed all 40,106 supported originals. Shard order alternated
+between before--after and after--before, with identical per-shard thread and
+chunk settings and one active workbook. An independent audit bound all 80,212
+recorded conversions to 4,642 successfully closed, non-overlapping jobs and
+the frozen input assignments. Table~\ref{tab:row-fill-corpus-cost} reports sums
+of converter-reported per-workbook times. These exclude input staging,
+verification, build setup, Excel opening and process-launch overhead.
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\hline
+Corpus & Workbooks & Before (s) & After (s) & Change \\
+\hline
+Enron & 30,301 & 683.348 & 684.661 & $+0.19\%$ \\
+Destatis & 1,182 & 446.154 & 451.229 & $+1.14\%$ \\
+Data.gov & 8,623 & 5,033.198 & 4,994.318 & $-0.77\%$ \\
+All & 40,106 & 6,162.700 & 6,130.208 & $-0.53\%$ \\
+\hline
+\end{tabular}
+\caption{One paired pass isolating the row-fill predicate. Times measure
+conversion only, not end-to-end validation. No confidence interval or
+statistically established speedup is claimed.}
+\label{tab:row-fill-corpus-cost}
+\end{table}
+
+Median workbook conversion time was 10\,ms in both variants. Total output size
+increased from 27,848,047,445 to 27,850,599,898 bytes: 2,552,453 additional bytes,
+or approximately 0.0092\%. There were 220 larger and five smaller packages;
+the largest absolute increase was 325,393 bytes. Individual increases can be
+substantial relative to an unsafe output: the confirmed \emph{Govt Aff Dump}
+case grows from 569,944 to 889,663 bytes while preserving the original row
+overrides. Package hashes and compressed sizes are not visual verdicts or
+proofs of changed XML payloads. A separate complete output replay established
+39,881 unchanged ZIP payload sets and 225 changed packages relative to the
+previous candidates. Independent lineage reconciliation retained 39,724 prior
+results as eligible for reuse in their original capture scopes, preserved 157
+previously pending cases and required current-candidate follow-up for the 225
+changed packages. These counts do not establish exhaustive worksheet coverage
+or resolve hidden contexts and visual reviews. The local
+\texttt{row-fill-corpus-cost-20261216} evidence packet retains the paired
+ledger, isolated predicate diff, build identities and independent receipt audit.

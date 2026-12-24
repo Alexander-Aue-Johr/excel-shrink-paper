@@ -1,0 +1,65 @@
+\paragraph{Empty row formats can mask column fills.}
+A further confirmed regression occurs in Enron workbook
+\texttt{d25e4c14\ldots 71d53d.xlsx}, on the hidden worksheet
+\emph{Govt Aff Dump}. Colored column formats remain unchanged, but deleting
+64,391 empty tail rows exposes their yellow fill. The original rows specify
+\texttt{customFormat="1"} without an explicit style index: their default XF0
+has no fill and no \texttt{applyFill} flag. In this native case, that explicit
+row format clears the inherited column fill. The preservation rule now keeps
+such no-fill row overrides even without \texttt{applyFill}; the separate
+cell-level override predicate is unchanged.
+
+Restoring only the missing row headers, without their empty child cells,
+recovers 257 byte-identical paired captures in a declared one-sheet control.
+The actual corrected producer output changes only this worksheet payload
+relative to the unsafe output and retains all 64,391 original tail row records,
+with identical styles and column definitions. Its native comparison in the
+original eight-worksheet context has no remaining fill finding. The separate
+\emph{Sort by IO} filename-context finding remains \emph{Visual review required};
+a saved-state dependency explanation does not assign researcher review or an
+exclusive pixel cause. Figure~\ref{fig:empty-row-fill-mask} shows the controlled
+mechanism. The local \texttt{row-fill-mask-20261214} evidence packet binds the
+inputs, generated output, independent source checks and native captures.
+
+The completed eight-worksheet jobs contain 260 paired native regions before
+correction and four afterward, with observed native-job times of 140.20\,s
+and 22.02\,s. These are single completed jobs, including opening, saving and
+rebuild, rather than repeated throughput benchmarks. The reduction reflects
+the corrected producer retaining previously altered tail records, allowing
+unchanged source regions to avoid capture; it is not a new pixel-difference
+waiver or a whole-corpus equality claim. Corpus-wide regeneration and checks
+of genuinely changed outputs remain separate.
+
+\begin{figure*}[t]
+\centering
+\begin{minipage}[t]{0.50\textwidth}
+\textbf{Default row format masks a colored column}\par\smallskip
+\begingroup\footnotesize\ttfamily
+\begin{tabular}{@{}l@{}}
+\normalfont Original column and row excerpts\\
+\detokenize{<col min="1" max="1" style="46"/>}\\
+\normalfont Column XF 46 uses yellow fill 4.\\[3pt]
+\textcolor{green!40!black}{\detokenize{<row r="10089" customFormat="1">}}\\
+\detokenize{  <c r="H10089" s="68"/>}\\
+\detokenize{</row>}\\[3pt]
+\normalfont Unsafe deletion removes the override\\
+\textcolor{red!70!black}{\detokenize{- <row ...> ... </row>}}\\[3pt]
+\normalfont Header-only restoration also recovers equality\\
+\textcolor{green!40!black}{\detokenize{+ <row r="10089" customFormat="1"/>}}
+\end{tabular}
+\endgroup
+\end{minipage}\hfill
+\begin{minipage}[t]{0.46\textwidth}
+\vspace{0pt}
+\includegraphics[width=0.92\linewidth]
+{../shared/evidence/row-fill-mask-20261214/images/native-crops.png}
+\end{minipage}
+\caption{Actual common upper-left native excerpts from the row 10089--10340
+capture band. The original comparison extends through column R and the
+header-only control through P; the pictured common crop is inside both.
+The last panel is the controlled row-header restoration, not a fabricated
+capture of the generated producer output. XML excerpts omit spans and
+unrelated attributes; the unsafe deletion is schematic. The actual corrected
+producer is independently source-checked and natively compared in the text.}
+\label{fig:empty-row-fill-mask}
+\end{figure*}

@@ -20,3 +20,41 @@ native comparisons or researcher reviews. Random/time and mixed dependency
 records have separate adapter tests; the native display examples here concern
 filenames. The local \texttt{formula-dependency-atlas} evidence packet binds
 the reports, closed execution receipts, adapter controls and browser screenshot.
+
+\paragraph{Complete saved-state follow-up.}
+In Data.gov workbook \texttt{Treatment Wetlands LRV Database}
+(input-hash prefix \texttt{0bdbc8585046}), worksheet \texttt{Figure 2}, two
+worksheet captures differed after full recalculation. A separate strict
+cell-content audit found no differences between the raw original and
+SheetShrink output, nor between their ordinarily saved states. The exact
+captured rebuilt states contained 7,770 changed-cell records; all 7,770 had
+resolved random/time dependencies, including
+\texttt{\_xlfn.NORM.INV(RAND(),\ldots)}.
+This establishes saved-value dependency coverage, not an exclusive explanation
+of every changed pixel or a researcher waiver. The native findings remain
+\emph{Visual review required}.
+The initial region diagnostic exhausted its search budget after 25 of 3,990
+changed cells because its column-ordered map interval visited unrelated rows
+in intermediate columns. The local diagnostic implementation now bounds the
+map lookup separately within each referenced column. Positive and negative
+tests cover dense unrelated rows and volatility outside the referenced range;
+capture selection, pixel verdicts and unresolved outcomes are unchanged.
+The \texttt{wetlands-random-time-cell-proof-2971} packet binds the exact
+three state pairs and their closed audit job. The live comparison workers
+continue to use their previously frozen runtime; this follow-up does not
+retroactively modify their reports.
+
+\paragraph{Unchanged-payload rendering control.}
+For Enron workbook \texttt{6763ea34\ldots}, worksheet \texttt{source},
+an independent reference comparison rebuilt and rendered \texttt{A1:L38}
+from two copies of the original with identical decompressed ZIP parts and
+distinct container bytes; no SheetShrink transformation was applied.
+Their equally sized $1089\times980$ captures differed in 33,629 pixels,
+including visibly different broken-link messages and image placeholders,
+despite equal native range geometry. This counterexample establishes that
+substantial differences can occur without a SheetShrink transformation.
+It does not establish the exclusive cause of the earlier optimized-pair
+differences or justify waiving other workbooks with linked images.
+Those findings remain \emph{Visual review required}; no researcher review
+is inferred. The \texttt{linked-image-original-control-proof-3075} packet
+binds both inputs, native images and the closed owned-job receipt.

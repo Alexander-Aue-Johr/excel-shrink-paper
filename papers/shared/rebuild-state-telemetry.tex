@@ -1,0 +1,260 @@
+\paragraph{Diagnosing waits before capture.}
+The executor retains the latest observed calculation state, observation
+count, elapsed calculation-wait time, and latest and maximum state-query
+synchronization durations. It updates these bounded facts on state
+transitions and periodically during a continuing wait. Repeated
+\texttt{Pending} observations distinguish an observed calculation wait from
+an absence of returning state queries; a heartbeat alone establishes
+neither calculation completion nor visual equivalence. A query still in
+flight cannot supply a fresh observation, and the final periodic sample
+need not describe the exact terminal state.
+
+For example, the original of Enron workbook \texttt{70efdcdc\ldots}
+remained unverified at the unchanged 180-second command deadline, before
+captures. The final periodic sample of a native integration control reported
+\texttt{Pending} after 4,082 state observations over 170.498 seconds, with a
+maximum returning state-query synchronization of 83\,ms at that sample. This
+identifies an observed pre-capture wait, not its formula-level cause.
+Equality and visible-difference controls preserve their outcomes after
+the diagnostic extension. Timeouts remain failures requiring
+investigation; these measurements do not waive a rebuild or remove any
+planned capture.
+
+
+\paragraph*{Calculated cells do not certify a completed workbook}
+An inert worksheet/chart control demonstrates the limit of the global state.
+During an active rebuild wait, a read-only native observation found the
+original's \texttt{TODAY()} cell and its dependent date cell both equal to
+46,373 (17 December 2026), while Excel still reported \texttt{Pending}.
+The preceding periodic sample had observed that wait for 35.150 seconds.
+The candidate had not yet received its rebuild command and still had empty
+formula results; this observation is not a paired equivalence result.
+An owned COM full rebuild did not clear the state. In a separate control,
+holding automatic calculation for eight seconds after the COM call also
+left both instances pending; their prior manual mode was restored.
+The native attempts closed as calculation failures. Known cell results do
+not certify the complete dependency graph or chart freshness, and the
+completion guard remains unchanged. The local
+\texttt{calculation-state-boundaries-20261217} packet records the actual
+command phases, owner identities and closed-job evidence.
+
+\paragraph*{Unchanged stored chart sources are additional evidence, not clearance}
+A later Enron comparison, \texttt{93275d43\ldots{}69efc63e.xlsx}, retained
+11 chart findings involving one to 67 changed pixels and channel differences
+up to 36. At the raw, prepared-before-save and rebuilt stages, all 13 chart
+XML payloads, the typed value/formula/cache facts of 4,022 cells, and the
+shared-string and theme payloads matched. Expanded declared cell-format
+components for those cells also matched. A separate direct-reference audit
+covered 367 coordinates from the chart formulas, including empty or absent
+referenced cells and their stored row/column contexts. There were 44
+context differences before saving, all confined to row \texttt{spans}; none
+remained in the rebuilt pair. An existing \texttt{Assumptions!\#REF!}
+expression was recorded separately, not assigned a finite range.
+These checks constrain plausible explanations but do not establish complete
+transitive rendering dependency closure. They did not alter capture planning
+or clear any finding: all 11 retain \emph{Visual review required}.
+
+\paragraph*{Isolating a volatile-date completion limitation}
+A later inert worksheet-and-chart control changes only the root formula
+\texttt{TODAY()} to \texttt{DATE(2026,12,17)} on both sides, retaining the
+same dependent date formula and the intentional input change
+\texttt{C1:0}$\rightarrow$\texttt{1}. Under the same private runtime,
+the constant-date variant returns successful rebuild/save replies after
+87.2 and 93.7\,ms. Its saved formula values match the expected dates;
+one worksheet capture and one chart capture detect the intended difference.
+The original volatile variant still does not reach completion in a separate
+30-second observation; its last progress record reports \emph{Pending}
+after 603 observations and 25.1 seconds. The nonvolatile experiment has a
+180-second deadline but finishes in under 100\,ms. These are command timings
+and an explicitly truncated failure observation, not an end-to-end speedup
+benchmark. They isolate a volatility-sensitive completion limitation in this
+fixture, not the cause of every corpus-level Pending error.
+
+A separate pure expected-value prototype handles one local
+\texttt{TODAY()} root and direct \texttt{DATE}/\texttt{YEAR}/\texttt{MONTH}/
+\texttt{DAY} dependents with explicit integer-cell offsets in the 1900 date
+system, restricted to dates from 1901 onwards. It covers the eight formulas
+in Enron workbook \texttt{de243e9208e2\ldots1a569a.xlsx}, retains its
+\texttt{ca="1"} scheduling flags as a separate observation, and passes
+23 rejection controls plus three calendar-overflow controls. The native
+constant-date results independently check its two-cell arithmetic. This
+prototype supplies expected values only: package completeness, the actual
+local-day interval, fresh values for every volatile formula and chart
+freshness remain separate obligations. It does not replace the global
+completion check or grant corpus coverage. The local
+\texttt{today-pending-counterfactuals-20261217} packet retains these controls.
+
+\paragraph*{Actual original-side date readouts}
+A follow-up read-only observation in that real Enron workbook verifies all
+eight native formula texts and current-day values while the global state
+remains Pending before and after the read. All eight results differ from
+the stale source caches. A second observation also obtains both seven-point
+series from each of its two charts: the chart-sheet and embedded-chart
+readouts match the expected current-day dates and source numeric values.
+Eight rejection controls cover a stale date, changed series value, missing
+series, different binding or formula, incomplete acquisition and a day-boundary
+crossing. These witnesses bind the exact process, birth time, private desktop
+and workbook path. A diagram getter can resolve linked source values; these
+readouts therefore do not by themselves certify a fresh rendered bitmap.
+Neither observation completes a paired SheetShrink comparison or changes the
+default completion guard. The local
+\texttt{real-date-native-readouts-20261217} packet retains the evidence.
+
+\paragraph*{A rendered reference for the real date case}
+The same single root-formula substitution also lets the full native workflow
+finish on the real workbook. All other ZIP-member payloads remain unchanged,
+including the eight input \texttt{ca="1"} flags. A paired reference uses two
+constant-date copies with identical member payloads and different ZIP comments,
+so the identical-input shortcut does not omit the second lane. Both explicit
+rebuilds finish; all eight saved formula values match the expected current-day
+dates. The two retained chart comparisons, at $968\times590$ and
+$467\times251$ pixels, are exactly equal after independent RGBA decoding.
+The constant-date formula flags remain present after the opening/save control
+and disappear after explicit rebuild/save; this is an observed scheduling-marker
+transition, not a proof of their causal role. The local
+\texttt{real-date-render-reference-20261217} packet retains the images and
+source checks. These fixed-date references are the baseline for the unmodified
+\texttt{TODAY()} captures described below. No corpus case is admitted from
+this counterfactual alone.
+
+\paragraph*{Observe completion in the calculation batch}
+A simpler executor change resolves the observed status wait without replacing
+formulas or accepting Pending. The executor queues the full-rebuild call and
+then the calculation-state load before the same synchronization. If that reply
+contains Done, it records the observation and proceeds to saving. Initial
+Pending, Calculating or unknown states still use the bounded polling path;
+only a later actual Done can complete it. The response retains whether Done
+was observed in the calculation batch or in a subsequent poll. The first
+state counts as an observation, while dispatch duration is not misreported
+as a separate state-query timing.
+
+The unchanged volatile fixture now returns Done in both lanes, with rebuild
+replies of 58.5 and 59.4\,ms, preserves the expected current-day values and
+retains its 112-pixel worksheet and 10,490-pixel chart differences. Its four
+images exactly match the earlier nonvolatile controls. The real Enron
+workbook also completes without replacing \texttt{TODAY()}: both lanes
+report Done, all eight saved values match the expected date, and both chart
+images exactly match the fixed-date reference after RGBA decoding. Its
+rebuild replies take 51.7 and 52.5\,ms. These are command observations,
+not an end-to-end or population-wide speedup claim. All 22 focused tests
+pass, including persistent Pending, Calculating and unknown states that
+never save, the fallback to a later Done, and calculate/load/synchronize
+ordering. The expected-date prototype remains a diagnostic oracle; it is
+not needed as a production completion exception.
+
+A separate run against this workbook's actual current SheetShrink output
+then confirms exact input-byte identity and a native Original rebuild; the
+duplicate is intentionally omitted. Its primary report contains no paired
+pixel observations, and it is recorded under the existing identity category.
+The local \texttt{calculate-batch-state-20261217} packet binds the source,
+tests, native values, rendered controls and identity-admission audit.
+The lifecycle observation used its unchanged frozen runtime; it later
+stopped at Office onboarding dialogs after 128 successful cycles, before
+48 hours. Neither that interrupted run nor these executor controls establish
+a 48-hour observation of this new executor variant.
+
+
+\paragraph*{Closed corpus replays after the observation fix}
+Twenty previously timed-out Enron workbooks subsequently complete the full
+paired workflow under the corrected observer. All 40 native rebuild replies
+report Done in the calculation batch and successful saving; reply times range
+from 72.4 to 484.4\,ms. These are command timings, not a population-wide
+throughput comparison with the earlier failed attempts. Independent checks
+bind the raw inputs, current-producer ZIP-member payloads, complete workflow,
+typed worksheet scope and retained image pairs. Eleven reports have no
+recorded pixel differences; nine contain 32 findings that remain
+\emph{Visual review required}. Completion of a rebuild is therefore kept
+separate from visual equality or a causal explanation of a difference.
+No whole-grid equality, supplementary hidden-sheet coverage or researcher
+review is inferred. The local \texttt{dispatch-timeout-replays-20261217}
+packet binds the closed replies and the five independently audited admission
+groups. The remaining corpus cases and the 48-hour lifecycle observation
+are separate outstanding obligations.
+
+
+\paragraph*{Diagnostic repair does not validate the source.}
+For Enron workbook \texttt{d9f6ee7d\ldots8d43d.xlsx}, a separately isolated,
+source-pinned experiment explicitly requests Excel's repair loading mode
+without Full Rebuild. Both the original and the current SheetShrink copy
+produce repair logs removing a worksheet formula and calculation-chain
+records. Their saved diagnostic snapshots each remove exactly the array
+formula at \texttt{G9}, whose expression begins with \texttt{CALL(}; the
+other 36 serialized formula definitions remain identical to their respective
+inputs. This is an opening difficulty already present in the original,
+not evidence of a SheetShrink-induced regression. The experiment retains
+the repair logs and altered copies, leaves raw sources unchanged and grants
+no validation credit. It neither establishes that repair preserves workbook
+semantics nor permits automatic repair in the normal comparison path.
+
+\paragraph*{Calculation settings constrain recovery.}
+A diagnostic native round trip of Data.gov workbook
+\texttt{CBS-MPC\_e64a3be11fa5.xlsx} illustrates a separate admission boundary.
+An ordinary read-only Excel open and SaveCopy, performed before loading the
+add-in, omitted the source's \texttt{calcPr iterate="1"} setting in both the
+original and current SheetShrink snapshots. The original snapshot retained
+all 473 cached formula values, types and formula attributes, including its
+\texttt{ca} flags. A subsequent paired workflow completed both full rebuilds
+and produced eight pixel-identical image pairs. Nevertheless, omission of
+\texttt{iterate} disables iterative calculation by default, so these
+observations do not establish equivalence to the raw inputs' calculation
+configuration. We reject this experimental recovery and leave the corpus
+case open. Equality of caches and selected pixels cannot replace this
+source-setting obligation. A subsequent controlled test used two independent
+native-helper sessions with the same raw source and seeds differing only in
+\texttt{iterate="0"} versus \texttt{iterate="1"}. Read-only queries of
+Excel's application settings before and after opening the source, and after
+SaveCopy, followed the seed's iteration flag in both sessions; the saved
+workbooks followed that flag as well. The iteration limit and convergence
+threshold remained 100 and 0.001. This identifies seed-dependent application
+state in this warm native helper, rather than a change made by SheetShrink.
+A separate full-rebuild attempt with iteration preserved did not complete,
+so the source case remains open. This helper-specific result does not
+establish that the main Office.js workflow inherited the same state, and
+no automatic preprocessing rule is admitted from these experiments.
+The local \texttt{native-save-iteration-20261217} packet records the rejected
+source bridge and the distinct snapshot-only image evidence.
+
+\paragraph*{Circular references explain this completion boundary.}
+A further native diagnosis retains iteration with the same limit of 100
+and threshold of 0.001. After Full Rebuild returns, 61 observations over
+15 seconds all report Pending for the raw CBS-MPC input; an empty control
+with the same settings reports Done. A local dependency graph identifies
+197 two-cell cycles and one self-reference already in the original.
+Direct XML witnesses include \texttt{D54} referring to \texttt{E54}, its
+shared-formula counterpart referring back to \texttt{D54}, and a self-reference
+at \texttt{C32} on \emph{(2) - Soft Cost Calcs}.
+
+Private controls distinguish three package effects. Removing only the
+calculation chain still leaves Pending, as does expanding all shared formulas
+into scalar form. Replacing only the 395 intra-cycle references with their
+original numeric cache literals instead produces Done in 15\,ms, while
+retaining all 473 formula records, their calculation attributes, the cached
+cell values and the enabled iteration settings relative to the scalar
+control. Independent package and owned-process audits bind these results.
+This controlled change implicates the cyclic dependencies in the observed
+completion boundary; it is deliberately not a semantics-preserving source
+preparation. It neither permits removing the original formulas nor turns
+Pending into successful completion. The unchanged corpus case remains open.
+The local \texttt{native-recovery-cycles-20261219} packet records the controls
+and their limitations.
+
+
+\paragraph*{Pending does not distinguish iterative outcomes.}
+A private automatic-mode control preserves the raw CBS-MPC input's iteration
+settings but still observes Pending in all 61 samples over 15 seconds;
+the original manual mode is restored afterwards. Synthetic controls then
+separate calculation activity from convergence. With iteration enabled at
+100 steps and a threshold of 0.001, an acyclic stale-cache control changes
+its two values from 999 to 2 and 4 and reports Done. A converging self-reference,
+\texttt{A1=(A1+2)/2}, changes from 0 to 1.99951171875 but remains Pending.
+A diverging self-reference, \texttt{A1=A1+1}, changes from 0 to 200 and also
+remains Pending. The latter value follows the combined automatic-mode
+transition and explicit Full Rebuild, not a claim of 200 iterations in one
+100-step rebuild. Fixed-point and reversible two-cell controls likewise
+remain Pending. Independent audits bind all five owned, closed sessions,
+unchanged inputs and formulas, observed values and restored calculation mode.
+Thus Pending can coexist with recomputed values, including both convergent
+and divergent examples. These diagnostics do not supply a general completion
+certificate or relax the production guard. The local
+\texttt{iterative-pending-fixtures-20261219} packet retains the evidence;
+the raw CBS-MPC comparison remains open.

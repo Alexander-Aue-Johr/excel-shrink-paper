@@ -1,0 +1,42 @@
+\paragraph*{Duplicate tab identifiers with an opaque embedded document}
+Enron workbook \texttt{48fddd00\ldots353e2.xlsx} has four worksheet identifiers
+\texttt{1,2,3,1}. Both Original and SheetShrink contain this pre-existing
+schema violation. Under one frozen native runtime, the raw Original still
+requests repair; the prompt is not accepted. Disposable Original and
+SheetShrink prototypes change only the \texttt{CoverPage} identifier:
+\begin{quote}\small\ttfamily
+\textcolor{red!70!black}{\detokenize{- <sheet name="CoverPage" sheetId="1" .../>}}\\
+\textcolor{green!40!black}{\detokenize{+ <sheet name="CoverPage" sheetId="4" .../>}}
+\end{quote}
+The ellipses omit unchanged attributes. Every other member payload remains
+byte-identical, including an embedded Word document. Both prototypes open,
+rebuild and complete comparison; three retained image pairs independently
+decode to equal RGBA pixels. This is a controlled opening-cause result,
+not a SheetShrink regression or a rendering claim for the malformed source.
+
+A separate grid-preparation API now binds supported \texttt{Word.Document.8}
+metadata to its worksheet relationship and retained opaque-payload hash.
+Explicit loading, linked objects, unfamiliar attributes, ambiguous owners
+and ActiveX remain unqualified. The record explicitly leaves embedded-document
+activation unverified. AutoLoad describes whether opening the workbook calls
+the embedded object's host application; it does not establish that the object
+itself is static.\footnote{Microsoft,
+\href{https://learn.microsoft.com/office/vba/api/excel.oleobjects.autoload}{OLEObjects.AutoLoad}.}
+Nineteen metadata controls and the existing identifier fixtures pass; twelve
+isolated report-contract tests include rejection of forged owner/payload
+records and attempts to remove the unresolved-behavior limitation.
+File-only checks of the complete preparation show the identifier change plus
+the existing removal of the derived calculation chain and its two catalogue
+references; all other payloads remain unchanged. The full product build and native report transport subsequently passed.
+A raw-input repetition with the complete preparation retained the actual
+private packages before and after the edit; their hashes match the
+independently audited footprint. All three recorded image pairs are equal,
+and the complete source and lifecycle gates pass. Twenty-five composed
+negative controls reject altered receipt, source, scope and opaque-payload
+records. A fresh current-producer repetition preserves all 26 ZIP member
+payloads of the compared SheetShrink output.
+This admits only the canonical grid observation: the fourth worksheet has
+no recorded image pair, and embedded-document activation remains an explicit
+open obligation. The legacy API still rejects the opaque binary, no general
+binary predicate is relaxed, and neither whole-workbook completion nor
+researcher review is inferred.

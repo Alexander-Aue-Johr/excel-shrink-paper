@@ -1,0 +1,61 @@
+\paragraph*{A dependency proof for a height-sensitive chart export}
+The Data.gov workbook \emph{Clogging dynamic Science hub data}
+(\texttt{ee48deaebe7a.xlsx}) contains \emph{Chart 22} on
+\emph{Tipping bucket rain gauges}. Its two-cell anchor ends at row 39963;
+both rebuilt inputs report a height of $599{,}385.4375$ points and a width
+of approximately $21.6$ points. Office.js image export fails with an internal
+error, and the native COM export reports an invalid parameter. In a private
+counterfactual, changing only the anchor's end row to 36 reduces the measured
+height to approximately $479.4$ points. All five chart captures and 38 worksheet
+regions per side then compare equal. This identifies a height-sensitive export
+failure; the counterfactual does not validate the original chart layout.
+Range-image probes that omitted the expected chart depiction were rejected as
+coverage despite returning PNG files successfully.
+
+The full-sized pair admits a more precise dependency proof. A change to a
+creation UUID in a separate chart-user-shape container belongs to
+\emph{Chart 2} on the same worksheet. The planner binds each chart to its entire
+owning worksheet drawing and its chart-user-shape relationships. A chart with
+user shapes still requires a native capture because additional shape text or
+field dependencies remain unresolved. Its complete payload is preserved;
+its UUID is not erased. Other charts are independent of this container.
+Unreferenced drawing parts and unresolved package features remain conservative.
+
+The rebuilt SheetShrink variant also lacks two cell-format catalogue records
+used on another worksheet. The chart proof retains the shared/default format context and checks
+the resolved styles of the actual referenced cells, inherited column formats,
+source rows and worksheet defaults. A catalogue change outside those sources
+therefore does not alone invalidate the proof. Shared strings, theme and other
+package dependencies remain bound; unknown format semantics retain capture.
+Ordinary legacy comments have a closed supported vocabulary and remain fully
+byte-hashed. Unsupported comment extensions retain fallback.
+
+The chart's unchanged source XML includes the valid range
+\texttt{A2:A39956} and an existing sheet-qualified \texttt{\#REF!} token.
+An exact supported same-workbook error token has no resolvable cell source;
+the complete chart XML and cached values must still match. Expressions
+containing errors, external or ambiguous references remain unsupported.
+An error-only or literal-only chart continues to require capture.
+Every resolvable source is still checked for value, formula, style, layout,
+visibility and conditional-formatting changes, with complete equal live chart
+geometry required independently.
+
+The actual full-sized raw Original/SheetShrink pair subsequently completed in
+$72.10$ seconds: 38 worksheet regions and three chart images per side showed
+no pixel differences. \emph{Chart 18} and \emph{Chart 22} were excluded by
+their explicit dependency proofs. The user-shape-owning chart and the two
+unsupported literal/error-only charts were captured. Thus the result combines
+native pixel comparisons with semantic exclusions; no rendered full-image
+comparison of the enormous chart is claimed. The producer bytes are unchanged.
+
+Twelve unit tests include changed source formats, values, cached data, geometry,
+unknown comment vocabulary and drawing ownership counterexamples. Fifteen native
+controls retain detection of the E4 number-format and row-605 font regressions,
+changed values and volatile results. The E4 workbook still uses a conservative
+chart-sheet fallback, so its successful detection does not establish automatic
+causal explanation by the new graph. Source-bound report checks reject changed
+chart decisions, absent or duplicate mode arguments and numeric type coercions.
+The local \texttt{deterministic-chart-export-boundary} evidence packet retains
+the method, input identities, controlled diagnoses and closed native receipts.
+These are local development controls, separate from the frozen Top49 evaluation
+and from any human-review verdict.

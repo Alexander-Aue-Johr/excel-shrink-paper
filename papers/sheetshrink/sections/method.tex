@@ -88,6 +88,7 @@ empty first series cells. Required records can therefore extend beyond the last
 nonempty value.
 
 \input{../shared/pli-tail-height-control}
+\input{../shared/snowshoe-painted-tail-height}
 
 A confirmed Enron regression makes the number-format dependency concrete.
 In workbook \texttt{f12f0da6\ldots b35fc.xlsx}, worksheet
@@ -105,6 +106,8 @@ Figure~\ref{fig:fill-override-native} shows an Enron counterexample in which
 Check Performance's smaller output exposes a different inherited fill. The
 observation concerns the pictured rebuilt region.
 \input{figures/xml-methods/fill-override}
+
+\input{../shared/empty-row-fill-override}
 
 \subsection{Guarded promotion and tail pruning}
 SheetShrink can replace repeated cell styles with an existing cell style applied
@@ -348,6 +351,8 @@ while the assembled output continues to grow. Workbook contexts, output buffers
 and deferred candidates also consume memory. Thread, active-workbook and writer
 counts are separate experimental parameters.
 
+\input{../shared/large-worksheet-reconstruction}
+
 Workers compress changed worksheet members in parallel. One writer updates each
 workbook's ZIP archive and publishes the completed temporary file after successful
 processing. Unchanged members can reuse their compressed bytes. If every member
@@ -358,3 +363,16 @@ SheetShrink preserves existing style and shared-string indices. This avoids
 rewriting unaffected ZIP members, whose compressed bytes can be copied directly.
 Further reduction through global table compaction or saving in Excel is outside
 the cleanup evaluated here.
+
+\input{../shared/ambiguous-calculation-chain-identifiers}
+\input{../shared/large-worksheet-reference-budget}
+\input{../shared/local-dropdown-reference-build-profile}
+\input{../shared/conditional-error-print-name-preparation}
+\input{../shared/shared-local-formula-preparation}
+\input{../shared/append-only-shared-string-layout}
+\input{../shared/hidden-worksheet-view-scope}
+\input{../shared/deterministic-chart-export-boundary}
+\input{../shared/immutable-atlas-snapshot-reuse}
+\input{../shared/invalid-pivot-selection}
+\input{../shared/row-break-span-preparation}
+\input{../shared/passive-word-sheet-id-boundary}

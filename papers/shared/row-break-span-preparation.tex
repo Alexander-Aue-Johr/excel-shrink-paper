@@ -1,0 +1,58 @@
+\paragraph*{Completing Excel-rejected row-break spans}
+Enron workbook \texttt{9f205b7e\ldots611b3.xlsx} fails normal native opening
+even without add-in preparation. Both its original and SheetShrink output
+pass the Open XML SDK~3.5.1 schema diagnostic; an intentionally invalid
+row-zero control is detected. Schema acceptance therefore does not establish
+native opening. A controlled repair of a disposable original removes manual
+break~37 from \texttt{Sheet1}, \texttt{Sheet2}, and \texttt{Sheet3}, preserving
+every other worksheet node, including all cells. Each affected break has
+\texttt{min="73"} and omits \texttt{max}. An earlier intervention on
+\texttt{Sheet1} alone leaves the other two affected sheets unchanged and
+still fails opening; it does not refute the complete intervention.
+
+The minimal workbook-wide intervention adds the missing maximum on all three
+sheets, retaining each break and its other attributes:
+\begin{quote}\small\ttfamily
+\textcolor{red!70!black}{\detokenize{- <brk id="37" min="73" man="1"/>}}\\
+\textcolor{green!40!black}{\detokenize{+ <brk id="37" min="73" man="1" max="16383"/>}}
+\end{quote}
+The intervention preserves every other ZIP-member payload byte. Microsoft's
+implementation notes describe Office's whole-line treatment of these
+spans.\footnote{Microsoft,
+\href{https://learn.microsoft.com/en-us/openspecs/office_standards/ms-oi29500/77730f13-7af9-42e0-96c7-0b349853617e}{MS-OI29500, break attributes}.}
+Native opening, full rebuild and comparison then complete for both the
+intervened prototype and the raw pair passed through the new private-copy
+preparation. Each run retains one exactly equal RGBA pair on
+\texttt{Sheet1}; the two empty sheets yield no additional image pair.
+
+The implementation completes qualifying manual row-break spans during the
+existing streaming preparation of owned grid-capture copies. It requires a
+missing maximum, a positive minimum within the column grid, a supported break
+identifier and no active Pivot-break flag. Existing maxima, automatic breaks,
+column breaks, unsupported shapes and namespaces remain unchanged. Twenty
+file controls cover these boundaries, idempotency, unchanged cells, legacy
+call behavior and atomic refusal at the decision budget. The report contract
+retains the policy, part, break identifier, span and private source/prepared
+hashes. Source-bound admission additionally requires the native transport and
+retained report to preserve those decisions. Actual private before/after
+packages independently match the reported hashes. Relative to the previously
+qualified capture preparation, exactly three added attributes per input remain;
+all other member payloads are byte-identical. The native unchanged and
+changed-value controls retain zero and 479 changed pixels, respectively;
+25 composed source/lifecycle corruption controls reject altered evidence.
+These are canonical grid-view
+comparisons; print-layout equivalence and rendering of the unrepaired source
+are outside this result. The local \texttt{row-break-span} evidence packet
+preserves the repair log, counterfactuals and independently decoded images.
+
+
+Preparation retries must also preserve evidence: once a span was completed,
+repeating preparation returns no new span edits. The resident retains the
+first nonempty transition rather than replacing it with that no-op; a second
+nonempty transition is rejected instead of silently overwriting its provenance.
+An isolated native fault-injection control fails immediately after the first
+successful preparation in both lanes. The subsequent attempt completes with
+all three original decisions and hashes retained consistently in resident
+metrics, telemetry and the report, and one exactly equal RGBA pair. This
+control demonstrates retry evidence retention, not additional corpus coverage
+or a new long-duration stability result.

@@ -1,0 +1,48 @@
+\paragraph*{Preparing final-marked comparison copies}
+Excel's \emph{Mark as Final} setting makes a workbook read-only and disables
+editing commands~\cite{microsoftMarkAsFinal}. In two Data.gov inputs this
+blocked the mandatory comparison Save with \texttt{AccessDenied}; it was not
+evidence of a producer regression. We may clear the sole typed
+\texttt{\_MarkAsFinal} Boolean in a disposable copy before taskpane injection.
+The corpus originals retain their bytes and final status. This prepares an
+editable comparison state; it does not test preservation of the editing restriction.
+
+Preparation requires a closed package and dependency model: recognized plain
+workbook parts, content types and relationships; finite literal built-in print
+and filter names; and supported local-reference formulas using a small pure
+function catalogue. Passive HTTP(S) hyperlinks are distinguished from external
+calculation links. All worksheet formula constructs are streamed, including
+conditional-formatting and validation expressions. Shared followers must resolve
+to a unique qualified master whose finite range contains them. Unknown names,
+formula forms, executable or opaque parts, and unsupported extensions reject
+preparation. Inspection is limited to 2\,GiB of worksheet XML and 64\,MiB of
+metadata, with an 8\,MiB metadata-part limit. Passwords, signatures and worksheet
+protection are not removed.
+
+Only \texttt{docProps/custom.xml} changes. The value inside the named property
+changes as follows; its enclosing element and namespace declarations are omitted:
+\begin{quote}\small\ttfamily
+\textcolor{red!70!black}{\detokenize{- <vt:bool>true</vt:bool>}}\\
+\textcolor{green!40!black}{\detokenize{+ <vt:bool>false</vt:bool>}}
+\end{quote}
+Each lane reports status, reason, inspection and formula counts, source/prepared
+digests and the changed part. The host checks this evidence; an independent
+workflow gate also binds the transition to the actual input digest. Native Save,
+Full Rebuild and the ordinary comparison obligations remain mandatory.
+
+Seven complete native controls include an equal-valued constant fixture,
+the actual \emph{Virus data final} original/current-output pair, an intentional
+visible cell change, the E4 and row~605 counterexamples, and direct/grouped
+chart controls. The two new positive cases reported no differences; the visible
+cell change and the earlier regression controls remained detectable. Only after
+independent workflow qualification and current input/producer binding was the
+actual Virus observation counted as covered. A subsequent regular comparison of
+\emph{Data\_PubMed\_Submission} also completed without reported differences;
+its native job took 388.5 seconds and peaked at 3.9\,GiB of committed job
+memory. No pixel regions were selected after deterministic analysis; the
+shared save-inspection phase accounted for 220.7 seconds, recorded on both
+lanes as one shared interval rather than two additive measurements. The result
+was separately bound to the current corpus and producer before coverage integration. Preparation grants neither a visual waiver nor a
+researcher-review label. The local
+\texttt{marked-final-private-copies} evidence packet records these additional
+method experiments separately from the frozen Top49 study.

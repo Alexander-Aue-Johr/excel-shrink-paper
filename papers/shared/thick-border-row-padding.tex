@@ -26,8 +26,9 @@ preserve the stored layout conservatively. This guard feeds both the initial
 range split and subsequent tail trimming. The newly generated output changed
 only the nineteen affected worksheet parts relative to the prior producer.
 Its native repetition had nineteen unchanged height checks and nineteen exactly
-equal RGBA image pairs. This qualifies the concrete case; full-corpus
-regeneration and qualification of affected outputs remain outstanding.
+equal RGBA image pairs. This qualifies the concrete case. A later full-corpus replay retains this
+case's no-difference result through verified ZIP-payload equivalence;
+corpus-wide visual qualification remains incomplete.
 The local \texttt{row-padding-controls} evidence packet binds the complete
 workbook identity, private controls, source changes and producer/output hashes.
 No researcher-review label is inferred from these automated tests.

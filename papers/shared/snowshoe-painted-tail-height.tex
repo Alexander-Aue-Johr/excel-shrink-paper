@@ -1,0 +1,35 @@
+\paragraph{Fixed heights in painted empty tails.}
+Two Data.gov Snowshoe ecology workbooks (identifiers
+\texttt{2c485f369b77} and \texttt{7018a4c2b785}) expose a related boundary.
+SheetShrink removed cell-free rows 242--277 on worksheet \texttt{1998}
+and rows 83--326 on \texttt{2010}. Each had a fixed 15-point height;
+the unchanged sheet default was 13 points. Excel measured the omitted rows
+as 12.75 points after saving and rebuilding. A representative deletion was:
+\begin{quote}\small\ttfamily
+\textcolor{red!70!black}{\detokenize{- <row r="242" ht="15" customHeight="1"/>}}\\
+\textcolor{green!40!black}{\detokenize{+ <row r="242" ht="15" customHeight="1"/>}}
+\end{quote}
+The snippet omits the original span hint. The correction retains these
+height-bearing headers during initial range selection and final tail trimming
+when effective columns have borders or nonuniform fills. Uniform full-width
+fill redundancy remains governed by its existing rule; unrelated empty cells
+are still eligible for removal.
+
+DeltaSieve reported three pixel/geometry findings per workbook. Follow-up
+analysis found identical pixels in the shared-origin image rectangles and
+identical ordered scanline profiles: only the length of one repeated
+white/green background band differed in each region. Thus these observations
+are changed empty-row geometry, not chart antialiasing or lost data labels.
+They remain recorded rather than being waived by a small-pixel threshold.
+Restoring only the 280 missing headers in a private candidate removed all
+three findings. The actual corrected producer outputs were then independently
+compared against their originals: the first used 12 worksheet regions and
+25 charts per side, the second 13 regions and 25 charts, both with zero
+pixel or geometry findings and no measured row-height differences.
+
+Two new range/output tests fail on the preceding producer; the corrected
+core passes 341 tests with one pre-existing ignored test. These controls
+establish the concrete correction, not full-corpus revalidation or researcher
+review. Input identities, XML changes, exact scanline measurements, native job
+receipts and output checksums are retained in the local evidence packet
+\texttt{snowshoe-painted-tail-height} (2026-12-07).

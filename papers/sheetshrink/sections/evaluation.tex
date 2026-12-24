@@ -24,6 +24,14 @@ comparisons, differences, failures, unsupported formats and unfinished work.
 Retries are counted separately. Identical packages can bypass visual comparison.
 Failed captures cannot establish equality.
 
+\input{../shared/producer-xml-support-boundary}
+
+\input{../shared/repair-conditioned-enron-validation}
+
+\input{../shared/cached-values-datagov-validation}
+
+\input{../shared/check-performance-minimum50}
+
 \input{../shared/capture-png-integrity}
 \input{../shared/unpainted-tail-time-control}
 
@@ -34,7 +42,7 @@ file bytes fell by 15.48\%, 5.27\%, and 18.87\%, respectively.
 The smaller, equal-size, and larger output counts were
 1,045/30/107 for Destatis, 4,755/3,522/346 for Data.gov, and
 21,565/8,415/321 for Enron. Hash checks confirmed byte identity for all
-equal-size outputs in these runs. Data.gov also had 494 unsupported-namespace
+equal-size outputs in these runs. Data.gov also had 494 parser-support
 skips. With sixteen workbook slots and sixteen Rayon threads, elapsed times
 were 119.7, 1,134.5, and 181.6\,s, respectively, including analysis statistics
 and full replay events alongside concurrent native validation~\cite{corpusdistributions}.
@@ -168,6 +176,11 @@ Already attempted reserve exits require separate input- and failure-bound retry
 authorization; their failed receipts remain retained. Byte-identical inputs use
 the original-only control route, with no paired pixel result inferred.
 
+\input{../shared/desktop-health-status-sharing}
+
+\input{../shared/concurrent-original-profile-controls}
+\input{../shared/stored-view-gridlines}
+
 Subsequent validator controls collect format-inclusive used-range and object
 properties from already-open Office.js sessions. Empty, format-only and
 object-bearing very-hidden sheets are distinguished; the painted-blank negative
@@ -195,12 +208,26 @@ history and do not count as current coverage. A 40,600-row audit preserves all
 \input{../shared/materialized-empty-scope}
 
 \input{../shared/native-profile-reuse-controls}
+\input{../shared/native-control-abort-recovery}
 
 \input{../shared/original-only-chart-counterfactuals}
 
 \input{../shared/color-scale-display-footprints}
 
 \input{../shared/inactive-error-cf-tail}
+\input{../shared/inactive-reference-error-list}
+\input{../shared/worksheet-local-formula-diagnosis}
+\input{../shared/xll-recalculation-preparation}
+\input{../shared/mixed-object-fallback-limitation}
+\input{../shared/stored-hidden-view-planning}
+\input{../shared/unused-print-aliases}
+\input{../shared/dialogsheet-api-boundary}
+\input{../shared/marked-final-private-copies}
+\input{../shared/external-range-opening-notice}
+\input{../shared/arithmetic-error-rebuild-preparation}
+\input{../shared/registration-owner-recovery}
+\input{../shared/grouped-chart-capture}
+\input{../shared/native-chart-sheet-export}
 
 \input{../shared/log-chart-warning-recovery}
 
@@ -213,6 +240,10 @@ history and do not count as current coverage. A 40,600-row audit preserves all
 \input{../shared/foreign-taskpane-preservation}
 
 \input{../shared/formula-dependency-atlas}
+
+\input{../shared/six-point-line-capture-control}
+\input{../shared/rebuild-state-telemetry}
+\input{../shared/streamed-audit-evidence}
 
 \paragraph{Validation boundaries.}
 In Wanderungen, excluding an empty trailing context row removed a spurious height
@@ -252,10 +283,20 @@ chart findings of 2--26 changed pixels with equal image dimensions and no
 reported geometry change. The missing Enron workbook required repair
 when opened in Excel, including after a separate legacy reconversion.
 
+\input{../shared/lifecycle-control-oracles}
+
+\input{../shared/row-fill-corpus-cost}
+
+\input{../shared/producer-revision-source-controls}
+
+\input{../shared/volatile-rebuild-evidence}
+\input{../shared/typed-native-inventory-scope}
+\input{../shared/blank-font-native-controls}
+
 \subsection{Evidence boundary}
 The selected controls demonstrate concrete preservation conditions and recorded
 failures. They do not estimate corpus-wide defect prevalence. Reduction results
 cover the frozen XLSX inventories. Matched cleanup-plus-opening measurements and
 independent native references cover selected cases. Broader reference coverage
-and matched whole-corpus cost remain open. Detailed development attempts, input hashes, native images and
+and matched cleanup-plus-opening cost remain open. Detailed development attempts, input hashes, native images and
 producer versions remain in the source-linked artifact.

@@ -1,0 +1,43 @@
+\paragraph*{Chart-sheet export without UI transitions}
+Chart sheets can incur substantial redraw work when an isolated Excel desktop
+activates them or restores a previous window and active sheet after export.
+In controlled experiments with the Data.gov EGI workbooks identified by the
+source-hash prefixes \texttt{bd2d5d553300} and \texttt{b08bcab9668c}, regular
+chart commands exceeded a 180-second deadline. Instrumented native controls
+separated image export from subsequent UI restoration: a PNG could already
+exist while the command remained blocked in a view transition. Hiding Excel
+alone did not remove the delay.
+
+Our normal direct capture path, implemented by both the warm native worker and the
+owned PowerShell fallback, obtains each chart sheet through the owned workbook's
+\texttt{Charts} collection and exports that reference directly. It does not
+activate the sheet or modify its window, zoom, visibility,
+\texttt{SizeWithWindow}, or page chart size. The retained image keeps its native
+pixel dimensions. Reported geometry describes the native \texttt{ChartArea};
+visibility, page-size metadata, and the export-method identifier remain part of
+the evidence. This replaces fixed-window normalization for this capture path;
+it does not establish equality to images rendered at the old normalized size.
+Process ownership, complete-PNG verification, geometry comparison, and exact
+pixel comparison remain required. An export failure does not become an
+unchanged or reviewed result.
+The post-submission controls describe a bounded activation-recovery exception;
+successful direct exports retain the transition-free route described here.
+
+\paragraph*{Native counterexamples}
+Source-bound controls compared both EGI originals with their current
+SheetShrink outputs, covering three chart sheets per workbook. All six positive
+image comparisons were equal. Six native cases produced 36 exports, including
+repeated exports in the same sessions; their repeat images and reported geometry
+were equal. A deliberate change to a numeric source cell of the first workbook's
+\texttt{Chart3} produced 13,447 changed pixels, and a change to that chart's axis
+number format produced 11,027. The direct original exports were also byte-identical
+to independent native controls on the ordinary desktop. A separate eight-case full-pipeline qualification retained both real input
+pairs, the two deliberate chart changes, the known E4 number-format and row~605
+font regressions, and positive/negative grouped-chart controls. Both real EGI
+pairs completed without differences; each full native comparison job took
+approximately 36.1 seconds. All intentional negatives remained detectable.
+The earlier 180-second chart failures were aborted attempts, not completed
+baseline renderings; we do not infer their eventual completion time or claim
+a complete-run speedup from that deadline. The two real observations were
+then bound to the frozen corpus and current producer identities before being
+counted as covered.

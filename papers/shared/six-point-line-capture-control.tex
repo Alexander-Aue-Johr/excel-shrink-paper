@@ -1,0 +1,31 @@
+\paragraph{Stroke-aware line bounds.}
+A private validator extension accepts effect-free horizontal lines up to six
+points only within the existing closed drawing template. It reconciles XML
+and native object positions and captures their union with a margin of half
+the stroke width plus two points. Arrows, effects, unsupported geometry and
+wider strokes retain the conservative path; the line itself is not omitted.
+
+In Enron workbook \texttt{b192f008\ldots}, worksheet \emph{Energy Operations},
+the six-point stroke is encoded as \texttt{<a:ln w="76200">} in
+\texttt{xl/drawings/drawing1.xml}. The previous one-point limit left this
+object unbounded and prevented a finite background bound for inherited row
+borders. With identical original and SheetShrink input hashes, the extension
+reduced captures from 258 to six per compared state, with no pixel differences.
+The same report phase, capture selection and transport, fell from 103.195 to
+3.053 seconds. These are single-case observations, not a general benchmark.
+The earlier complete case took 122.407 seconds including retention; the new
+native job took 22.036 seconds without that retention phase, so those totals
+are not used as a matched speedup ratio.
+
+A synthetic seven-point stroke retained the 258-region fallback and produced
+a detected difference. A six-point red-line mutation remained bounded and
+produced 2,919 changed pixels; an independent forced-range native reference
+on \texttt{A1:AB12}, using the previous validator, found exactly the same
+changed-pixel count and bounding box. The first RGB-only mutation was not an
+effective counterexample: Excel restored black because its legacy indexed-color
+attribute remained. The corrected control removes that conflicting attribute
+and verifies the saved red stroke. These controls demonstrate the importance
+of checking rendered and saved effects rather than assuming that every XML
+mutation changes the image. The local \texttt{six-point-line-native}
+qualification packet binds the source, unit tests, closed native jobs and
+reference images. Production admission remains separate from this experiment.

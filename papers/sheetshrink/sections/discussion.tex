@@ -12,6 +12,22 @@ CRC/length identity shortcut is collision-prone, and the selected verification
 mode must accompany measurements. The built-in-name predicate also lacks a
 formula-body equivalence check.
 
+\paragraph{Future work: cost-aware inversion of inherited formatting.}
+Repeated row or cell overrides can mask a column fill or border rather than
+introduce a new appearance. An alternative representation could remove that
+inherited format and retain explicit exceptions only where its appearance is
+actually required. A cost model should compare the compressed package sizes
+of the existing masks, a compact row-header representation, and an inverted
+representation, including any newly required exception cells. Selection must
+preserve effective formatting throughout the worksheet, including blank and
+hidden regions, and account for row geometry, conditional formats, and chart
+format sources. The \emph{Govt Aff Dump} header-restoration control motivates
+this investigation; it is not an implemented general inversion rule.
+Apparently accidental distant formatting could instead be removed in a
+separate, explicitly requested repair mode. Distance from data or hidden
+visibility alone does not establish user intent or justify changing the
+default preservation contract.
+
 \section{Conclusion}
 SheetShrink addresses spreadsheet redundancy through effect-aware removal and
 compact preservation. Its implementation and evaluation distinguish compressed

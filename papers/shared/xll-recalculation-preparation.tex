@@ -1,0 +1,47 @@
+\paragraph*{Bounded recovery of a pending XLL rebuild.}
+Some unavailable XLL calls can prevent the native rebuild from completing.
+In Enron workbook \texttt{2aeb3d78\ldots{}b6c2fc.xlsx}, the worksheets
+\emph{Premium}, \emph{Delta}, and \emph{Gamma} each contain 655 cached
+\texttt{\#NAME?} results of \texttt{\_xll.COD} or \texttt{\_xll.CODPREM} calls.
+Their formula records carry \texttt{ca="1"}. The original comparison reaches
+its 180\,s rebuild timeout; removing only the calculation chain does not
+resolve it. Removing formulas is a diagnostic counterfactual, never an
+equivalent validation input.
+
+The qualified preparation removes only this hint from disposable,
+manual-calculation comparison copies. It recognizes ordinary error cells
+with the cached \texttt{\#NAME?} result, a sole \texttt{ca="1"} formula
+attribute, and the observed nine-argument COD or seven-argument CODPREM
+forms with local A1 references. Shared or array formulas, other expressions,
+unknown cell metadata and other cached types remain unchanged. Formula text,
+cached values, the calculation chain and the corpus inputs are preserved.
+The following abbreviated example illustrates only the private-copy edit:
+\begin{quote}
+\begin{minipage}[t]{\linewidth}\footnotesize\ttfamily
+\detokenize{<f ca="1">_xll.CODPREM(...)</f>}\\
+\normalfont becomes\ttfamily\\
+\detokenize{<f>_xll.CODPREM(...)</f>}\\
+\detokenize{<v>#NAME?</v>}\quad\normalfont remains unchanged.
+\end{minipage}
+\end{quote}
+The optional inspection is bounded to 1\,MiB per worksheet and 16\,MiB per
+workbook; larger parts retain their hints. A no-op does not rewrite the
+package. The report records cleared hints, inspected worksheets and budget
+skips separately for each input session. Explicit full rebuild and its
+completion checks remain mandatory.
+
+The actual original/current-SheetShrink pair then completes its native job
+in 22.0\,s with no differing captured pixels, after clearing exactly 1,965 hints in
+each private copy. The baseline did not complete, so this is not a measured
+speedup against a completed run. Equal-input and visible-value controls
+produce zero and one differing region, respectively. In a separate negative
+control, a deliberately wrong cached value of 777 survives ordinary
+opening/save and is corrected to \texttt{\#NAME?} only by the explicit full
+rebuild; its formula remains unchanged and Excel restores the hint.
+Four closed native controls, two actual Rust contract tests, package
+counterexamples and 92 rejected workflow/preparation mutations precede local
+admission. This supports the closed preparation family in the tested Excel
+environment, not all XLL functions or an automatic waiver of visual findings.
+The local \texttt{xll-recalculation-preparation} evidence packet
+(2026-12-08) is separate from the frozen Top49 study; no researcher review
+is inferred.

@@ -1,0 +1,102 @@
+\paragraph*{Measured boundary for mixed drawing objects.}
+In the local development run, Destatis workbook
+\texttt{finanzen-private-}\allowbreak\texttt{hochschulen-}\allowbreak\texttt{5213702207005.xlsx}
+required 134.577\,s for the native workflow and 286 worksheet captures per
+rebuilt input. Worksheet \emph{Anhang 3} accounted for 256 paired captures,
+all pixel-identical with matching capture geometry. Its three requested
+candidates expanded to 1,024 grid tiles and 256 capture regions because
+the planner retained a full-grid content envelope. This does not mean that
+the entire worksheet was captured.
+
+The unresolved object family combines a rectangle, two text boxes, a hidden
+DrawingML compatibility shape, and a VML PDF preview. The existing closed
+PDF-icon rule rejects the additional DrawingML shapes; the line and note
+rules do not cover the combination either. Although the drawing, VML,
+preview-image and embedded-object payloads are byte-identical across the
+inputs, their complete native rendering bounds were not qualified.
+The worksheet's stored \texttt{A1:G58} dimension and two valued cells
+therefore do not justify clipping captures to that rectangle. A future
+extension must establish correspondence and bounds for every visible
+object, including text overflow and drawing effects. No such shortcut or
+speedup is claimed here. The local \texttt{mixed-object-fallback} evidence
+packet (2026-12-08) preserves the measured completed baseline and the exact
+qualification rejections separately from the frozen Top49 study.
+
+
+\paragraph*{JPEG-only mutation as a selector counterexample.}
+A separate local negative control used worksheet \emph{GENESIS-Online} in
+Destatis workbook \texttt{statistischer-bericht-}\allowbreak
+\texttt{familiengerichte-}\allowbreak\texttt{2100220227005.xlsx}.
+Only the embedded JPEG payload was replaced; all other OOXML member payloads,
+including the worksheet and DrawingML, remained identical.
+The ordinary selector produced zero regions and therefore no pixel finding.
+Separate, explicitly requested native captures of \texttt{A1:P25} in the
+saved/full-rebuilt partners had matching dimensions of $1684\times815$ pixels
+but differed in 134,678 RGB pixels (Figure~\ref{fig:jpeg-only-control}).
+This is a demonstrated selector sensitivity gap, not an observed SheetShrink
+transformation regression or an estimate of its frequency in the corpora.
+Diagnostic captures do not retroactively grant ordinary-selector coverage.
+
+The prototype now fingerprints worksheet-owned package dependencies, including
+binary media, independently of cell XML. It follows internal relationships,
+keeps unknown relationship types conservative, and never fetches external
+resources. External graphics retain a capture obligation. Navigation and
+printer-setting links do not paint the compared cell-range image. Binary
+payloads are hashed as bytes with a 32\,KiB buffer, without text decoding;
+related-part size mismatches and duplicate relevant parts fail closed. The
+traversal is limited to 4,096 parts and queued targets, depth 32, 1\,GiB of
+related payloads, and 1\,MiB per relationship document.
+
+A separate closed family bounds static JPEG pictures, clipped rectangles and
+clipped up-arrows. It rejects unsupported geometry, actions, text overflow,
+autofit and active effects. Source transforms must correspond one-to-one with
+the complete native object inventory at integer-EMU resolution, with matching
+names, kinds and zero rotation. Padding includes rasterization context and a
+conservative stroke allowance. The initial \texttt{A1:J16} range was too small;
+remeasurement after expanding its insufficient column extent established
+\texttt{A1:T16}. No fixed point-to-cell conversion or hardcoded row height is
+used. Final capture selection includes the padded objects and cell content.
+
+The native controls each selected one ordinary region: the container-only
+control retained zero differing RGBA pixels, the JPEG-only change retained
+134,678, and a literal text change retained 1,697, with matching geometry.
+All four native states qualified the complete four-object inventory.
+For the real original/current-SheetShrink Familiengerichte pair, the
+\emph{GENESIS-Online} selection falls from 256 paired regions to one;
+the other eleven worksheet regions are unchanged. Total selection falls
+from 267 to twelve, with zero differing captured pixels. Completed native
+workflow times were 166.15\,s before and 42.05\,s after. These are observed
+case times under concurrent local work, not an isolated throughput benchmark;
+the earlier selected tiles did not render the entire Excel grid.
+
+The family remains deliberately limited. A PNG-only mutation on worksheet
+\emph{Titel}, outside this closed family, changes 117,612 RGB pixels in explicit
+native diagnostic captures. The dependency-aware selector now requests a
+full-sheet comparison, which explicitly fails its single-image budget guard,
+instead of returning a successful empty comparison. This case is not counted
+as visually validated. Existing numeric, chart-format and row-font regression
+controls remain detectable. These local prototype observations do not grant
+whole-corpus validation, a general drawing grammar, or researcher review.
+
+
+A separate read-only audit rehashed both input archives for all 40,106
+supported original/current-SheetShrink pairs: 8,623 Data.gov, 30,301 Enron
+and 1,182 Destatis pairs. The selected package parts under
+\texttt{xl/media/}, \texttt{xl/embeddings/} and \texttt{xl/activeX/}
+were byte-identical in every pair. This comprises 26,224 member pairs in
+5,286 workbooks; the remaining workbooks had no parts in these locations.
+No audit errors occurred. The result excludes a raw-payload mutation in
+these audited parts for this output set; it does not compare drawing XML,
+cell values, native resaves or rendered pixels, and grants no additional
+visual coverage or researcher review.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.48\linewidth]{../shared/evidence/jpeg-only-capture-control/jpeg-control-before.png}\hfill
+\includegraphics[width=.48\linewidth]{../shared/evidence/jpeg-only-capture-control/jpeg-control-after.png}
+\caption{Native diagnostic crops before (left) and after (right) a controlled
+replacement of an embedded JPEG. The earlier selector missed the visible
+change despite unchanged worksheet and drawing XML. Crops preserve the
+original resolution; the worksheet data were not modified.}
+\label{fig:jpeg-only-control}
+\end{figure}

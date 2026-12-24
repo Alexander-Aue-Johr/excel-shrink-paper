@@ -11,6 +11,17 @@ Current reports incompletely record whole-sheet fallback scope and
 per-candidate direct or indirect XML provenance. Attribution requires separate
 review where this information is unavailable.
 
+\paragraph{Future work: validating alternative formatting representations.}
+A cost-aware transformer could replace many row or cell masks with a changed
+column default and fewer exceptions. DeltaSieve could test such inversions
+using effective-format dependencies, targeted native comparisons, and
+counterexamples covering blank tails, hidden sheets, geometry, conditional
+formatting, and chart format sources. This is future work, not an existing
+equivalence guarantee. An optional repair that removes apparently accidental
+distant formatting would require a distinct declared transformation contract;
+its intended visual changes must remain reportable rather than be waived as
+rendering noise.
+
 \section{Conclusion}
 DeltaSieve combines dependency-aware region selection with native rendering
 and inspectable evidence. The bounded experiments demonstrate concrete

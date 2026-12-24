@@ -1,0 +1,61 @@
+\paragraph*{Direct cleanup and repair-conditioned comparisons}
+SheetShrink processes the prepared XLSX inputs directly, before the native
+validation stage opens them in Excel; we do not first repair or resave these
+inputs in Excel as part of cleanup. Earlier conversion of legacy XLS files is
+a separate preparation step. Unsupported cleanup inputs and unsuccessful native
+comparisons remain explicit outcomes rather than evidence of preservation.
+
+For twelve Enron cases in which an opening failure blocked the regular
+unrepaired native comparison, we additionally construct a repair-conditioned
+cohort. Let
+$O$ denote the frozen prepared original, $S$ SheetShrink, and $R$ Excel's explicit
+\texttt{xlRepairFile} recovery followed by saving a separate copy. We retain
+$O$ and its previously generated $S(O)$ unchanged, independently recover both,
+and also run SheetShrink afresh on $R(O)$. The two comparison paths are therefore
+$R(O)$ versus $R(S(O))$ and $R(O)$ versus $S(R(O))$. Exact source, recovered-copy
+and producer identities bind each path; repair and cleanup changes are recorded
+separately. Previously recorded repairs are reused only when their input and
+output hashes and closed native execution receipts match.
+
+This experiment measures preservation relative to an Excel-repaired reference.
+It does not establish that repair preserves the unrepaired workbook, that
+repair and cleanup commute, or that the original failed native comparison has
+succeeded. In particular, Excel removed 55 legacy-function formulas across the
+twelve original repairs. Those changes belong to recovery, not to SheetShrink.
+Visual outcomes for the two derived paths must be reported separately from the
+unrepaired population and from unresolved recalculation or dialog-sheet scopes.
+
+\paragraph*{Repair-conditioned outcomes}
+Both paths completed for all twelve workbooks, yielding 24 derived comparisons.
+Independent checks of the supplementary reference runs confirmed 48 completed
+native rebuild sessions and the termination of their owned Excel processes.
+Explicit finite views covered
+the stored cell content of all visible worksheets: all 566 supplementary image
+pairs, spanning 74 worksheet instances across the two paths, were exactly equal
+after RGBA decoding. The ordinary selector additionally produced 191 observed
+worksheet-region or chart image pairs. Of these, 189 were exactly equal and two
+chart exports differed. Thus, 23 comparison paths had no observed pixel or
+geometry difference; one retained two visual findings.
+
+The two findings occur on the \texttt{results} worksheet of Enron workbook
+\texttt{32fab56074227b8d\ldots.xlsx}, in the $R(O)$ versus $R(S(O))$ path.
+The exports of \texttt{Chart 10} and \texttt{Chart 7} differ at 12 and 2 pixels,
+with maximum per-channel differences of 19 and 15
+on the 0--255 scale. Chart XML was canonically equal, preserving text whitespace,
+both before and after the native rebuild; rebuilt typed/cached cell values and
+normalized formulas also agreed. The researcher subsequently inspected both
+before/after image pairs and explicitly classified each as
+\emph{Researcher reviewed --- rendering variation; no visual regression}.
+This is a human assessment, not an automatic harmlessness inference from pixel
+counts. Both measured pixel differences remain in the report. Following this
+review, no visual regression was identified in the observed scope of the 24
+derived comparisons, and no visual finding in this cohort remains unresolved.
+The $R(O)$ versus $S(R(O))$ path had no observed differences in any of its twelve
+comparisons. The fresh cleanup of the repaired originals changed no stored
+typed/cached values or normalized formulas in the independent cell audit.
+
+These are finite current-grid observations, not whole-grid or printing proofs.
+Six very-hidden \texttt{Module1} worksheets contained no stored cell values or
+formulas; unhide transitions and their hidden-view rendering were not tested.
+The results do not retroactively close the failed unrepaired comparisons or the
+separate iterative-recalculation cases.

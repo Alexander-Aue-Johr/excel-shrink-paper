@@ -1,0 +1,74 @@
+\paragraph{Append-only shared-string context.}
+A changed shared-string catalogue can conservatively select the content envelope
+of every visible worksheet even when the changed text is local. A separately
+versioned comparison candidate qualifies a narrower case: the complete existing
+\texttt{si} prefix must remain byte-identical, including rich-text formatting,
+and appended entries must contain only supported plain text. A bounded forward
+scan checks ordinary cell ownership, every shared-string index and the catalogue
+reference counts. Unknown cell metadata, nonliteral indices and unsupported
+contexts retain the fallback.
+
+This prefix test is not a sufficient rendering proof. The candidate also requires
+an equal normalized global stylesheet context, closed package relationships and
+unchanged independent dependencies. Each selected worksheet must separately close
+its non-cell metadata and drawing consumers. The examined static DrawingML subset
+rejects cell-linked text, actions, generated fields, unknown extension owners and
+unresolved relationships; its adjustment guides are literal integer constants.
+Legacy note and control families remain conservative in this experiment.
+Only the global shared-string layout cause is waived for qualified worksheets.
+Changed cells, local defaults, rows, columns, measured heights, conditional
+formatting and chart dependencies retain their own selection rules. The original
+snapshot contexts used by the latter checks are not overwritten. The report
+records qualified and conservative worksheet decisions with their reasons.
+
+The controlled Enron \texttt{632d959b\ldots27b5ac0d.xlsx} pair changes only
+\emph{A.Summary!B1} relative to the cleaned input. Native saving appends one plain
+string, preserving all 1,513 existing entries and 3,873 cell references. The
+following schematic extract omits style attributes and unchanged catalogue data;
+the cell indices are those observed in the saved control:
+\begin{quote}\begin{minipage}{\linewidth}\small\ttfamily
+\textcolor{red!70!black}{\detokenize{- <c r="B1" t="s"><v>1170</v></c>}}\\
+\textcolor{green!40!black}{\detokenize{+ <c r="B1" t="s"><v>1513</v></c>}}\\
+\textcolor{red!70!black}{\detokenize{- <sst uniqueCount="1513" ...>}}\\
+\textcolor{green!40!black}{\detokenize{+ <sst uniqueCount="1514" ...>}}\\
+\detokenize{  ... unchanged si[0..1512] ...}\\
+\textcolor{green!40!black}{\detokenize{+ <si><t>VISIBLE CONTROL LABEL ...</t></si>}}
+\end{minipage}\end{quote}
+
+The native capture model includes 30 visible worksheets, of which 28 qualify;
+\emph{C.Input} and \emph{G.Peso Financials} retain their legacy-object fallback.
+All 34 serialized worksheet parts participate in catalogue/reference inspection,
+but the four hidden worksheets do not receive pixel comparisons in this
+default-view experiment. In particular, hidden \emph{CFMACROS} is not an empty
+declaration. Hidden dependency inspection must not be reported as hidden-view
+pixel validation.
+
+The completed control selects 940 regions per side instead of the earlier
+5,801-region plan, an 83.8\% reduction, and retains exactly one differing region
+covering the visible label change (Figure~\ref{fig:sst-append-control}). Native
+comparison takes 697.04 seconds and evidence retention another 62.09 seconds.
+The earlier run was stopped after 434.54 seconds; 1,152 images had been recorded
+at the stop request. An observed 342-image, 86.39-second window projected another
+2,639.83 seconds for the remaining work. This is an interrupted-run projection,
+not a measured completed baseline or a measured speedup ratio. The isolated
+control does not establish a whole-corpus improvement, general DrawingML support
+or whole-grid pixel coverage. The local \texttt{shared-string-layout} evidence
+packet preserves the source and runtime identities, closed job receipts,
+independent archive audit and original captures.
+
+\begin{figure}[t]
+  \centering
+  \begin{minipage}{\linewidth}
+    \small Original\par
+    \includegraphics[width=\linewidth,trim=0bp 540bp 1235bp 0bp,clip]
+      {../shared/evidence/shared-string-layout/original-summary.png}
+    \par\smallskip
+    \small Deliberate label control\par
+    \includegraphics[width=\linewidth,trim=0bp 540bp 1235bp 0bp,clip]
+      {../shared/evidence/shared-string-layout/label-control-summary.png}
+  \end{minipage}
+  \caption{Native capture excerpts retain the deliberate first-line label change
+  after qualifying append-only shared-string context. This is a positive control,
+  not a SheetShrink regression. The original image files are retained unchanged.}
+  \label{fig:sst-append-control}
+\end{figure}
