@@ -1,0 +1,73 @@
+\subsection{Following up grouped visual findings}
+We retained 186 SheetShrink comparison views in eight review families;
+these views are not 186 independent regressions. A researcher cleared four
+families containing 125 views. A separate, explicitly conditional researcher
+decision required fixed-value controls for the 55 views associated with
+time, random values or workbook filenames. Six larger chart-layout findings
+required individual investigation. The original images and findings remain
+available alongside the follow-up evidence~\cite{groupedreviewfollowup}.
+
+For the formula cases, a complete saved-cell audit examined 325 changed cells
+across 27 retained state pairs from 19 workbooks. Each had a recorded path to
+a volatile or environment-dependent formula. We then constructed private XML
+copies with identical typed cached values on both sides, materializing the
+witnessed cells, dependency-path cells and required shared-formula members
+(340 selected cell positions, materialized on both sides of their state-pair
+controls). Each variant retained its own
+cell styles and non-target worksheet content. Manual-calculation captures
+performed neither a rebuild nor a save. Of the 55 regions, 54 had exact
+unscaled RGBA, image-dimension and native-geometry equality. These 54 satisfy
+the researcher's conditional clearance. The remaining region, \emph{Condensed
+Three Statement} in Enron workbook \texttt{881fd954\ldots.xlsx}, had identical
+common pixels but a two-pixel opaque-white bottom strip and a 1.5-point native
+height difference; it remains unresolved. Three deliberately different
+path, date and numeric-value controls still produced 4,771, 157 and 302 changed
+RGBA pixels, respectively. Equalizing several dependency values jointly is
+a counterfactual test, not exclusive attribution to each individual formula
+root or proof of general recalculation equivalence.
+
+\begin{figure*}[t]
+\centering
+\begin{tabular}{cc}
+Original, independently rebuilt & SheetShrink, independently rebuilt \\
+\includegraphics[width=.47\textwidth,trim=374.95bp 0bp 723.66bp 584.93bp,clip]{../shared/evidence/grouped-review-followup-20261225/formula-original-before.png} &
+\includegraphics[width=.47\textwidth,trim=374.95bp 0bp 723.66bp 584.93bp,clip]{../shared/evidence/grouped-review-followup-20261225/formula-sheetshrink-before.png} \\
+Original, fixed cached values & SheetShrink, same fixed cached values \\
+\includegraphics[width=.47\textwidth,trim=374.95bp 0bp 723.66bp 584.93bp,clip]{../shared/evidence/grouped-review-followup-20261225/formula-original-fixed.png} &
+\includegraphics[width=.47\textwidth,trim=374.95bp 0bp 723.66bp 584.93bp,clip]{../shared/evidence/grouped-review-followup-20261225/formula-sheetshrink-fixed.png}
+\end{tabular}
+\caption{Magnified footer fragments from \emph{Without EPSC} in Enron workbook
+\texttt{15f56f87\ldots.xlsx}. Independent rebuilds expose different temporary
+workbook paths through \texttt{CELL("filename")}. After equal cached values
+are substituted in both private XML copies, the entire captured region
+\texttt{A1:AT48}, not merely these fragments, is pixel- and geometry-identical
+without recalculation. The differing originals remain retained as a detection
+showcase. The figure clips unmodified source PNGs; it does not resample the
+images used for comparison.}
+\label{fig:fixed-value-followup}
+\end{figure*}
+
+All six chart-layout suspects were identical in source-view-preserving native
+exports, both read-only and after Full Rebuild and SaveCopy; repeated original
+exports were also identical. This did not require a SheetShrink change or
+regeneration of producer outputs. The historical capture method itself could
+change layout: on the unchanged \emph{Power Top 10 Chart}, its view-setting
+operations changed the export from $960\times594$ to $959\times593$ pixels
+and changed 21,256 common RGBA pixels. A separate startup-selection control
+reproduced the collapse of two \emph{Chart10} exports to $70\times70$ pixels.
+Those collapsed captures are not accepted as adequate revalidation; the
+source-view-preserving exports provide the full-sized comparisons. These
+controls demonstrate capture-context effects, but do not establish the
+exclusive cause of every historical chart difference. The Atlas therefore
+labels these six observations \emph{Not reproduced in controlled revalidation},
+distinct from \emph{Researcher reviewed}.
+
+The saved-state control also exposed one measurement/capture context mismatch
+on \emph{Cash Schedule}: first activation changed the measured geometry.
+The reference path now establishes the gridline-free capture view before
+measurement and retains its exact geometry-drift rejection. A fresh control
+then completed successfully. In total, the 186 retained views comprise
+179 researcher clearances (125 direct group decisions and 54 conditional
+decisions), six controlled non-reproductions and one unresolved extent.
+These scoped outcomes neither erase the raw differences nor establish
+full-workbook or full-corpus visual equivalence.
