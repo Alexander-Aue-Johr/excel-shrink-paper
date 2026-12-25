@@ -1,0 +1,4557 @@
+[
+  {
+    "index": 0,
+    "book": "15f56f87ece9d36c3f40a657bd317ff4b8156772ca530a819f6c6aa9f3521fc5.xlsx",
+    "observation": "513d52f510ad151792ecae9fcf8a9a2075c08f732a797e9488c7d1da198fffd2",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\case-014025\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\case-014025\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "ef4a43bc03c014569fb405c90b677e162c271690b2177e0bad04a965ff555371",
+    "right_sha256": "1194ad510e5554bf945b40a09f7e1d901132679f9e760e35431588f974b26ac3",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\case-014025\\retained\\report.json",
+    "source_report_sha256": "d48980999bb4d93b42d94ddf6561e69566b2f3b6ad372eb4259838b7895f2fe6",
+    "findings": [
+      {
+        "id": "513d52f510ad151792ecae9fcf8a9a2075c08f732a797e9488c7d1da198fffd2:OR:SDR:findings:0",
+        "sheet": "Without EPSC",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A31",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\temp\\es-office-capture-99e0a6d0452b4136b5dd14395c4ccbde\\[one.xlsx]Without EPSC",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\temp\\es-office-capture-2e3564182c804c23aa12b260ced0e69c\\[one.xlsx]Without EPSC",
+                  "shared_anchor": null,
+                  "sheet": "Without EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\temp\\es-office-capture-99e0a6d0452b4136b5dd14395c4ccbde\\[one.xlsx]Without EPSC",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\temp\\es-office-capture-2e3564182c804c23aa12b260ced0e69c\\[one.xlsx]Without EPSC",
+                  "shared_anchor": null,
+                  "sheet": "Without EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46358.475769907411",
+                  "right_value": "46358.475772800928",
+                  "shared_anchor": null,
+                  "sheet": "Without EPSC",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "Without EPSC",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "book": "15f56f87ece9d36c3f40a657bd317ff4b8156772ca530a819f6c6aa9f3521fc5.xlsx",
+    "observation": "30003aceb506e9e4c03ec6f709a5c102d6ba5bfdbc8fd11492714d754edc6969",
+    "left": "F:\\deltasieve-work\\post-icde2027\\gc2614-29019c4d0846bd6675d5\\comparison\\OR-rebuilt.xlsx",
+    "right": "F:\\deltasieve-work\\post-icde2027\\gc2614-29019c4d0846bd6675d5\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "827393d2c9903be5fb26e74483c2aa512f0472a18023c777d8150d31150b1fb4",
+    "right_sha256": "5c65d6cb150aa696a7112bb8b294d8eb6c9d7ef9d8944b5b6c34508b1592ff1d",
+    "source_report": "F:\\deltasieve-work\\post-icde2027\\gc2614-29019c4d0846bd6675d5\\retained\\report.json",
+    "source_report_sha256": "6071ff3b176eea42b0948fead2e6c284a0b0cf3268c8624b41fe6df5ff83e1aa",
+    "findings": [
+      {
+        "id": "30003aceb506e9e4c03ec6f709a5c102d6ba5bfdbc8fd11492714d754edc6969:OR:SDR:findings:0",
+        "sheet": "2001 Normalized for EPSC",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A31",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-29019c4d0846bd6675d5\\temp\\es-office-capture-9fee0600a41243719067842ea61f23a2\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-29019c4d0846bd6675d5\\temp\\es-office-capture-931fad9ae52e4639ac33d32aafb5c4f9\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "2001 Normalized for EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-29019c4d0846bd6675d5\\temp\\es-office-capture-9fee0600a41243719067842ea61f23a2\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-29019c4d0846bd6675d5\\temp\\es-office-capture-931fad9ae52e4639ac33d32aafb5c4f9\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "2001 Normalized for EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.085267013892",
+                  "right_value": "46370.085270023148",
+                  "shared_anchor": null,
+                  "sheet": "2001 Normalized for EPSC",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "2001 Normalized for EPSC",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "30003aceb506e9e4c03ec6f709a5c102d6ba5bfdbc8fd11492714d754edc6969:OR:SDR:findings:1",
+        "sheet": "With EPSC",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A31",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-29019c4d0846bd6675d5\\temp\\es-office-capture-9fee0600a41243719067842ea61f23a2\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-29019c4d0846bd6675d5\\temp\\es-office-capture-931fad9ae52e4639ac33d32aafb5c4f9\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "With EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-29019c4d0846bd6675d5\\temp\\es-office-capture-9fee0600a41243719067842ea61f23a2\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-29019c4d0846bd6675d5\\temp\\es-office-capture-931fad9ae52e4639ac33d32aafb5c4f9\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "With EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.085267013892",
+                  "right_value": "46370.085270023148",
+                  "shared_anchor": null,
+                  "sheet": "With EPSC",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "With EPSC",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "book": "446820d7eda8cf54af824916e7c07de94b7cbd11e9c9ccf9dc76cafa66a91562.xlsx",
+    "observation": "de1c0ad63e1af1fcf86d845ad3881ee259d582716444d8756349a391122865d6",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\case-014345\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\case-014345\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "f02deface2a66ec923158531182e4bb077f2adebb5513e9209a03e437ace3285",
+    "right_sha256": "2c9f851aa307f4bce84c199e64e99892b319744e5c68d208f0cdb28cff8638ec",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\case-014345\\retained\\report.json",
+    "source_report_sha256": "dbdeab043847922e882ad0e286eb18907884ffa398283befd14aa6a8c4fea5d5",
+    "findings": [
+      {
+        "id": "de1c0ad63e1af1fcf86d845ad3881ee259d582716444d8756349a391122865d6:OR:SDR:findings:0",
+        "sheet": " Normalized for O&E",
+        "range": "A1:AV49",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A29",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-fc66e5768f504daebe7a107e3eb31b38\\[one.xlsx] Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-b1b0ac1e3d8d46a0b80189d84f2b3ae7\\[one.xlsx] Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-fc66e5768f504daebe7a107e3eb31b38\\[one.xlsx] Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-b1b0ac1e3d8d46a0b80189d84f2b3ae7\\[one.xlsx] Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46358.482875694448",
+                  "right_value": "46358.482878587965",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AV49",
+          "sheet": " Normalized for O&E",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "de1c0ad63e1af1fcf86d845ad3881ee259d582716444d8756349a391122865d6:OR:SDR:findings:1",
+        "sheet": " Normalized for O&E & SAN",
+        "range": "A1:AV49",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A29",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-fc66e5768f504daebe7a107e3eb31b38\\[one.xlsx] Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-b1b0ac1e3d8d46a0b80189d84f2b3ae7\\[one.xlsx] Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E & SAN",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-fc66e5768f504daebe7a107e3eb31b38\\[one.xlsx] Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-b1b0ac1e3d8d46a0b80189d84f2b3ae7\\[one.xlsx] Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E & SAN",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46358.482875694448",
+                  "right_value": "46358.482878587965",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E & SAN",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AV49",
+          "sheet": " Normalized for O&E & SAN",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "de1c0ad63e1af1fcf86d845ad3881ee259d582716444d8756349a391122865d6:OR:SDR:findings:2",
+        "sheet": "Not Normalized for O&E",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A29",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-fc66e5768f504daebe7a107e3eb31b38\\[one.xlsx] Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-b1b0ac1e3d8d46a0b80189d84f2b3ae7\\[one.xlsx] Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": "Not Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-fc66e5768f504daebe7a107e3eb31b38\\[one.xlsx] Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-b1b0ac1e3d8d46a0b80189d84f2b3ae7\\[one.xlsx] Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": "Not Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46358.482875694448",
+                  "right_value": "46358.482878587965",
+                  "shared_anchor": null,
+                  "sheet": "Not Normalized for O&E",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "Not Normalized for O&E",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "de1c0ad63e1af1fcf86d845ad3881ee259d582716444d8756349a391122865d6:OR:SDR:findings:3",
+        "sheet": "Variance to C.E.",
+        "range": "A1:F20",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A20",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-fc66e5768f504daebe7a107e3eb31b38\\[one.xlsx] Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-b1b0ac1e3d8d46a0b80189d84f2b3ae7\\[one.xlsx] Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": "Variance to C.E.",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:F20",
+          "sheet": "Variance to C.E.",
+          "value_change_classification": "filename_environment_dependency",
+          "version": 1,
+          "volatile_paths": 0
+        }
+      },
+      {
+        "id": "de1c0ad63e1af1fcf86d845ad3881ee259d582716444d8756349a391122865d6:OR:SDR:findings:4",
+        "sheet": "Variance to Plan",
+        "range": "A1:F20",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A20",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-fc66e5768f504daebe7a107e3eb31b38\\[one.xlsx] Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-b1b0ac1e3d8d46a0b80189d84f2b3ae7\\[one.xlsx] Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": "Variance to Plan",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:F20",
+          "sheet": "Variance to Plan",
+          "value_change_classification": "filename_environment_dependency",
+          "version": 1,
+          "volatile_paths": 0
+        }
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "book": "446820d7eda8cf54af824916e7c07de94b7cbd11e9c9ccf9dc76cafa66a91562.xlsx",
+    "observation": "b28a2d0e959800d2b5f8b5bf4112445830587c6ded9298a78d73763c9b5fc920",
+    "left": "C:\\deltasieve-work\\post-icde2027\\gc2687-c993f0f29d55bf8b3f57\\comparison\\OR-rebuilt.xlsx",
+    "right": "C:\\deltasieve-work\\post-icde2027\\gc2687-c993f0f29d55bf8b3f57\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "80ed288f09503d2807d0c4ae1191e7265f0c6148ee3b66fb75eaca1e53f77210",
+    "right_sha256": "38e93afde056ddc194456534a41263d55377888c53d9cd74ff7bc1210cc545ba",
+    "source_report": "C:\\deltasieve-work\\post-icde2027\\gc2687-c993f0f29d55bf8b3f57\\retained\\report.json",
+    "source_report_sha256": "0cdadda5c8d50da9213c992d9869516a80a3922a47fa78a1e559746241aa257c",
+    "findings": [
+      {
+        "id": "b28a2d0e959800d2b5f8b5bf4112445830587c6ded9298a78d73763c9b5fc920:OR:SDR:findings:0",
+        "sheet": "With NBP",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 2,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 2,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "C:\\deltasieve-work\\post-icde2027\\gc2687-c993f0f29d55bf8b3f57\\temp\\es-office-capture-0c2d9e3bfaad453b9c64a08fb3f2a4c1\\[one.xlsx]With NBP",
+                  "right_value": "C:\\deltasieve-work\\post-icde2027\\gc2687-c993f0f29d55bf8b3f57\\temp\\es-office-capture-b1d4d8a0b99f407cbe374a519ed1b568\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": "With NBP",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.147889930558",
+                  "right_value": "46370.147893634261",
+                  "shared_anchor": null,
+                  "sheet": "With NBP",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "With NBP",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "book": "479d404630b2b5f134d7ea9fd4cb8af2a679d41fd02ba4a58567b34d36ac6e2b.xlsx",
+    "observation": "eb7a343b83a4528790fed051fe8ce432b9d540a4ff28ded60a51113ab98fb453",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker2-20261201\\case-000247\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker2-20261201\\case-000247\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "4b3e2a9ac014d7dbf14444f4183ed1fc5d3d23b6ced103cbc8eb33322309b0ed",
+    "right_sha256": "83be758d56e82e00bd1dc8faea01733f4f0ced5d044d67ccc91ab269d26cf14d",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker2-20261201\\case-000247\\retained\\report.json",
+    "source_report_sha256": "973c7822970837ab83625191339829ebb94ecfe6972d1d2b93746526f6448577",
+    "findings": [
+      {
+        "id": "eb7a343b83a4528790fed051fe8ce432b9d540a4ff28ded60a51113ab98fb453:OR:SDR:findings:0",
+        "sheet": "CORP DPR Summary",
+        "range": "A3:U168",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 2,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 2,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A82",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"Filename\")",
+                  "left_formula": "CELL(\"Filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker2-20261201\\temp\\es-office-capture-5777bc529cc7426a8b03fe4ff3a548b5\\[one.xlsx]CORP DPR Summary",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker2-20261201\\temp\\es-office-capture-1ddec2ee45e84e568186a8a33b1d1b4a\\[one.xlsx]CORP DPR Summary",
+                  "shared_anchor": null,
+                  "sheet": "CORP DPR Summary",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "T82",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46357.143171643518",
+                  "right_value": "46357.143178009261",
+                  "shared_anchor": null,
+                  "sheet": "CORP DPR Summary",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A3:U168",
+          "sheet": "CORP DPR Summary",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "book": "498d9771dbb2974b7d4aa73f838676234d3bda9a3a572b7ea668815c16577875.xlsx",
+    "observation": "bfbfe44cedbb15555f57431f0cfb7327d5258f7e47183b56c2914475d3cf2ef3",
+    "left": "V:\\deltasieve-work\\post-icde2027\\production-v97-worker1-batch0004-next300-20261204\\case-009966\\comparison\\OR-rebuilt.xlsx",
+    "right": "V:\\deltasieve-work\\post-icde2027\\production-v97-worker1-batch0004-next300-20261204\\case-009966\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "e66da6f1eee752a66ddfabe510d993f57d325010f99f0e2499c6d9d2a1f8b10a",
+    "right_sha256": "2e8e26c6da7070d71f87f65e555be695babca4ebbf7287ecb62dd74a8bad9a2b",
+    "source_report": "V:\\deltasieve-work\\post-icde2027\\production-v97-worker1-batch0004-next300-20261204\\case-009966\\retained\\report.json",
+    "source_report_sha256": "ff4fd5cf25d1c148178197568d760dcdfd54936e1e51ec9fea766953b9f44163",
+    "findings": [
+      {
+        "id": "bfbfe44cedbb15555f57431f0cfb7327d5258f7e47183b56c2914475d3cf2ef3:OR:SDR:findings:0",
+        "sheet": "Not Normalized for O&E",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A29",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "V:\\deltasieve-work\\post-icde2027\\production-v97-worker1-batch0004-next300-20261204\\temp\\es-office-capture-7d6d2efc01df460d8ee237eb1d838664\\[one.xlsx]Not Normalized for O&E",
+                  "right_value": "V:\\deltasieve-work\\post-icde2027\\production-v97-worker1-batch0004-next300-20261204\\temp\\es-office-capture-259e463ea5f946568d872a910630d713\\[one.xlsx]Not Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": "Not Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "V:\\deltasieve-work\\post-icde2027\\production-v97-worker1-batch0004-next300-20261204\\temp\\es-office-capture-7d6d2efc01df460d8ee237eb1d838664\\[one.xlsx]Not Normalized for O&E",
+                  "right_value": "V:\\deltasieve-work\\post-icde2027\\production-v97-worker1-batch0004-next300-20261204\\temp\\es-office-capture-259e463ea5f946568d872a910630d713\\[one.xlsx]Not Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": "Not Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46360.136709722225",
+                  "right_value": "46360.136712615742",
+                  "shared_anchor": null,
+                  "sheet": "Not Normalized for O&E",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "Not Normalized for O&E",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "book": "498d9771dbb2974b7d4aa73f838676234d3bda9a3a572b7ea668815c16577875.xlsx",
+    "observation": "a380027d30d911e01af487accb7223b4a96a5dbe5f8203aa07552b41d3541688",
+    "left": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\comparison\\OR-rebuilt.xlsx",
+    "right": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "7cf923fd666ebc0d9013c99e6c5a8094099fff6133b026d2fafe4505ac735138",
+    "right_sha256": "c5c07a4dd2c6e423dd0f6752b34de9f044eec45151b7853aef9e1dffc18bddbe",
+    "source_report": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\retained\\report.json",
+    "source_report_sha256": "57f0995b8e8bbd82c58376637756b55d675db84585fe86a0a3de21c97cce9ad4",
+    "findings": [
+      {
+        "id": "a380027d30d911e01af487accb7223b4a96a5dbe5f8203aa07552b41d3541688:OR:SDR:findings:0",
+        "sheet": " Normalized for O&E",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A29",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-9d536f8ab70843ae82d6df370e52f7ae\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-440eeb0b3dd241f0bae92e29d0d3a116\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-9d536f8ab70843ae82d6df370e52f7ae\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-440eeb0b3dd241f0bae92e29d0d3a116\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.13842974537",
+                  "right_value": "46370.138432291664",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": " Normalized for O&E",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "a380027d30d911e01af487accb7223b4a96a5dbe5f8203aa07552b41d3541688:OR:SDR:findings:1",
+        "sheet": " Normalized for O&E & SAN",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A29",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-9d536f8ab70843ae82d6df370e52f7ae\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-440eeb0b3dd241f0bae92e29d0d3a116\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E & SAN",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-9d536f8ab70843ae82d6df370e52f7ae\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-440eeb0b3dd241f0bae92e29d0d3a116\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E & SAN",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.13842974537",
+                  "right_value": "46370.138432291664",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E & SAN",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": " Normalized for O&E & SAN",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "a380027d30d911e01af487accb7223b4a96a5dbe5f8203aa07552b41d3541688:OR:SDR:findings:2",
+        "sheet": "Variance to C.E.",
+        "range": "A1:F19",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A19",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-9d536f8ab70843ae82d6df370e52f7ae\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-440eeb0b3dd241f0bae92e29d0d3a116\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": "Variance to C.E.",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:F19",
+          "sheet": "Variance to C.E.",
+          "value_change_classification": "filename_environment_dependency",
+          "version": 1,
+          "volatile_paths": 0
+        }
+      },
+      {
+        "id": "a380027d30d911e01af487accb7223b4a96a5dbe5f8203aa07552b41d3541688:OR:SDR:findings:3",
+        "sheet": "Variance to Plan",
+        "range": "A1:F19",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A19",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-9d536f8ab70843ae82d6df370e52f7ae\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-440eeb0b3dd241f0bae92e29d0d3a116\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": "Variance to Plan",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:F19",
+          "sheet": "Variance to Plan",
+          "value_change_classification": "filename_environment_dependency",
+          "version": 1,
+          "volatile_paths": 0
+        }
+      },
+      {
+        "id": "a380027d30d911e01af487accb7223b4a96a5dbe5f8203aa07552b41d3541688:OR:SDR:findings:4",
+        "sheet": "With NBP",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 2,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 2,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-9d536f8ab70843ae82d6df370e52f7ae\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-95115acbe588d30946a6\\temp\\es-office-capture-440eeb0b3dd241f0bae92e29d0d3a116\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": "With NBP",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.13842974537",
+                  "right_value": "46370.138432291664",
+                  "shared_anchor": null,
+                  "sheet": "With NBP",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "With NBP",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "book": "56247f4d724545738abe12d848d7c1d7af48d94d53b134186e9f91a317b92a8b.xlsx",
+    "observation": "f9d730dc3cebf71b117c10f3e7993e34f9190cc959b79e7abba2f12f272ad553",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0005-next200-20261201\\case-015827\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0005-next200-20261201\\case-015827\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "22cefd078348b0d9b37e01c08da815817598de3859580da590aadc257c37490d",
+    "right_sha256": "4bef1e25a589d0ad32ea21fc55e56f28c971799cbad8961fcf0ea52be8051de7",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0005-next200-20261201\\case-015827\\retained\\report.json",
+    "source_report_sha256": "bf4e01f6ad143d44ebd0c81d4864c022804c4cbdbb13f121e5325dcbe4f6fd99",
+    "findings": [
+      {
+        "id": "f9d730dc3cebf71b117c10f3e7993e34f9190cc959b79e7abba2f12f272ad553:OR:SDR:findings:4",
+        "sheet": "MonteCarlo",
+        "range": "A1:AV238",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 53,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 53,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "B25",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "0.37096755970716727",
+                  "right_value": "5.5231404768915769E-2",
+                  "shared_anchor": null,
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "B26",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "0.35592274844830146",
+                  "right_value": "0.18854039156948843",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "C25",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-1.262805558724782",
+                  "right_value": "0.19841929815292714",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "C26",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "0.9145660200117558",
+                  "right_value": "0.26366533756693483",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "D25",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "0.67359818941782768",
+                  "right_value": "1.5473133880308081",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "D26",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-0.13394501711903797",
+                  "right_value": "0.75475386829310398",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "E25",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "0.52311465772047472",
+                  "right_value": "-0.41551729939751852",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "E26",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-0.85087242180329514",
+                  "right_value": "0.33543042945417084",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "F25",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "1.0730013225009127",
+                  "right_value": "5.6416685453524011E-2",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "F26",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-0.9745043024609179",
+                  "right_value": "-1.0269372111562602",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "G25",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-6.0559190615603969E-2",
+                  "right_value": "-1.6128207780726915",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "G26",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-1.2763479184477504",
+                  "right_value": "0.14982764693693601",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "H25",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-0.37548752792376827",
+                  "right_value": "-2.3411184904135327",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "H26",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-1.3674709376983296",
+                  "right_value": "1.6694824009944673",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "J19",
+                  "environment_span": null,
+                  "formula": "STDEV(J25:J85)",
+                  "left_formula": "STDEV(J25:J85)",
+                  "left_value": "1.0638288062815733E-2",
+                  "right_value": "9.4263688559792835E-2",
+                  "shared_anchor": null,
+                  "sheet": "MonteCarlo",
+                  "volatile_span": null
+                },
+                {
+                  "cell": "J25",
+                  "environment_span": null,
+                  "formula": "B25",
+                  "left_formula": "B25",
+                  "left_value": "0.37096755970716727",
+                  "right_value": "5.5231404768915769E-2",
+                  "shared_anchor": null,
+                  "sheet": "MonteCarlo",
+                  "volatile_span": null
+                },
+                {
+                  "cell": "B25",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "0.37096755970716727",
+                  "right_value": "5.5231404768915769E-2",
+                  "shared_anchor": null,
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "J21",
+                  "environment_span": null,
+                  "formula": "CORREL(J25:J64,K25:K64)",
+                  "left_formula": "CORREL(J25:J64,K25:K64)",
+                  "left_value": "-1",
+                  "right_value": "0.99999999999999989",
+                  "shared_anchor": null,
+                  "sheet": "MonteCarlo",
+                  "volatile_span": null
+                },
+                {
+                  "cell": "J25",
+                  "environment_span": null,
+                  "formula": "B25",
+                  "left_formula": "B25",
+                  "left_value": "0.37096755970716727",
+                  "right_value": "5.5231404768915769E-2",
+                  "shared_anchor": null,
+                  "sheet": "MonteCarlo",
+                  "volatile_span": null
+                },
+                {
+                  "cell": "B25",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "0.37096755970716727",
+                  "right_value": "5.5231404768915769E-2",
+                  "shared_anchor": null,
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "J25",
+                  "environment_span": null,
+                  "formula": "B25",
+                  "left_formula": "B25",
+                  "left_value": "0.37096755970716727",
+                  "right_value": "5.5231404768915769E-2",
+                  "shared_anchor": null,
+                  "sheet": "MonteCarlo",
+                  "volatile_span": null
+                },
+                {
+                  "cell": "B25",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "0.37096755970716727",
+                  "right_value": "5.5231404768915769E-2",
+                  "shared_anchor": null,
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "J26",
+                  "environment_span": null,
+                  "formula": "B26",
+                  "left_formula": "B26",
+                  "left_value": "0.35592274844830146",
+                  "right_value": "0.18854039156948843",
+                  "shared_anchor": null,
+                  "sheet": "MonteCarlo",
+                  "volatile_span": null
+                },
+                {
+                  "cell": "B26",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "0.35592274844830146",
+                  "right_value": "0.18854039156948843",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "K19",
+                  "environment_span": null,
+                  "formula": "STDEV(K25:K85)",
+                  "left_formula": "STDEV(K25:K85)",
+                  "left_value": "1.5063996229186933",
+                  "right_value": "6.4056519815039792E-2",
+                  "shared_anchor": "J19",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": null
+                },
+                {
+                  "cell": "K25",
+                  "environment_span": null,
+                  "formula": "B$21*J25+B$22*C25",
+                  "left_formula": "B$21*J25+B$22*C25",
+                  "left_value": "-1.1630981933489399",
+                  "right_value": "0.20545669519211604",
+                  "shared_anchor": null,
+                  "sheet": "MonteCarlo",
+                  "volatile_span": null
+                },
+                {
+                  "cell": "C25",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-1.262805558724782",
+                  "right_value": "0.19841929815292714",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "K25",
+                  "environment_span": null,
+                  "formula": "B$21*J25+B$22*C25",
+                  "left_formula": "B$21*J25+B$22*C25",
+                  "left_value": "-1.1630981933489399",
+                  "right_value": "0.20545669519211604",
+                  "shared_anchor": null,
+                  "sheet": "MonteCarlo",
+                  "volatile_span": null
+                },
+                {
+                  "cell": "C25",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-1.262805558724782",
+                  "right_value": "0.19841929815292714",
+                  "shared_anchor": "B25",
+                  "sheet": "MonteCarlo",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AV238",
+          "sheet": "MonteCarlo",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 53
+        }
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "book": "56247f4d724545738abe12d848d7c1d7af48d94d53b134186e9f91a317b92a8b.xlsx",
+    "observation": "82094671dd1e60dc7cc1f99fe514d3f266c42fdcb4ec1778487029b25580a8fc",
+    "left": "V:\\deltasieve-work\\post-icde2027\\gv3328-03fa120569c5389a64a7\\comparison\\OR-rebuilt.xlsx",
+    "right": "V:\\deltasieve-work\\post-icde2027\\gv3328-03fa120569c5389a64a7\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "bd60501d7376af4ec3dacb38d44b77221a717e6dda6c1e2050bf0e231e41e621",
+    "right_sha256": "6e7c27d7c71c89ee80c968764fbb23b6b67d8ce492d9903d89bd83edc9c4c935",
+    "source_report": "V:\\deltasieve-work\\post-icde2027\\gv3328-03fa120569c5389a64a7\\retained\\report.json",
+    "source_report_sha256": "3067cdbd674fdcacf4ca3bd76487e19fd3294242d8af23992d8fdcd62408338e",
+    "findings": [
+      {
+        "id": "82094671dd1e60dc7cc1f99fe514d3f266c42fdcb4ec1778487029b25580a8fc:OR:SDR:findings:0",
+        "sheet": "Sheet1",
+        "range": "A3:BJ38",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 12,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 12,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "B33",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-0.60747611769631349",
+                  "right_value": "0.6447564555663623",
+                  "shared_anchor": null,
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "C33",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-0.10661823377637625",
+                  "right_value": "-0.73268196700217147",
+                  "shared_anchor": "B33",
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "D33",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "0.29647248802088871",
+                  "right_value": "-0.77339979860866814",
+                  "shared_anchor": "B33",
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "E33",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "0.54849475700207517",
+                  "right_value": "0.33450379929550167",
+                  "shared_anchor": "B33",
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "F33",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-0.76844471599918829",
+                  "right_value": "-1.0445402845227045",
+                  "shared_anchor": "B33",
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "G33",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "1.4121414219735611",
+                  "right_value": "-0.80060781049424834",
+                  "shared_anchor": "B33",
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "H33",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-1.8807241453196593",
+                  "right_value": "-0.74198334059924154",
+                  "shared_anchor": "B33",
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "I33",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "0.61448308534320528",
+                  "right_value": "0.8871675150569579",
+                  "shared_anchor": "B33",
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "J33",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "1.4198970006626839",
+                  "right_value": "0.3837990631839957",
+                  "shared_anchor": "B33",
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "K33",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-1.1354948946826535",
+                  "right_value": "0.95986205651982048",
+                  "shared_anchor": "B33",
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "L33",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-0.35547985091393197",
+                  "right_value": "1.3747093312128267",
+                  "shared_anchor": "B33",
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "M33",
+                  "environment_span": null,
+                  "formula": "NORMSINV(RAND())",
+                  "left_formula": "NORMSINV(RAND())",
+                  "left_value": "-0.64842987065425794",
+                  "right_value": "0.10321007012060468",
+                  "shared_anchor": "B33",
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    9,
+                    15
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A3:BJ38",
+          "sheet": "Sheet1",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 12
+        }
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "book": "5ef5e904fb70800c7a0e87098d41c03ef6aafa8424d68b31bb61a574e13d7277.xlsx",
+    "observation": "73a2bc24117413347bec32d73dad59b50b855d5bfd5b5281ccf7ad95c4ab8907",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\case-014340\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\case-014340\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "c635c2ef1429840c55f0fe63a191ba4f2caf59bbc3f5922dd91da0b75d6ba421",
+    "right_sha256": "78c3d9e1964021568f82c328b05bede79d447e2b7e25e990298339e943f7cfed",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\case-014340\\retained\\report.json",
+    "source_report_sha256": "8ec4a46533bfff69b17a8282a2b9be66960158019e903180966534a1402e59ef",
+    "findings": [
+      {
+        "id": "73a2bc24117413347bec32d73dad59b50b855d5bfd5b5281ccf7ad95c4ab8907:OR:SDR:findings:0",
+        "sheet": " Normalized for O&E",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A29",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-25b2b04f713849a28c99da44d32bf02a\\[one.xlsx] Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-7bd9a787f257440f865b5e9d175fa60a\\[one.xlsx] Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-25b2b04f713849a28c99da44d32bf02a\\[one.xlsx] Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-7bd9a787f257440f865b5e9d175fa60a\\[one.xlsx] Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46358.480755555553",
+                  "right_value": "46358.480758796293",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": " Normalized for O&E",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "book": "5ef5e904fb70800c7a0e87098d41c03ef6aafa8424d68b31bb61a574e13d7277.xlsx",
+    "observation": "3bd3df35bc626a7bed1c5d7049ce714a15f85c92daba7ed250dc53dc699b93b0",
+    "left": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\comparison\\OR-rebuilt.xlsx",
+    "right": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "93f912ed5dbbeaae95cb0fc2cf350260a7975a35438981d8316ce3627a3a1790",
+    "right_sha256": "7b64ecc95ed7978e7884e8bdd87a45f0f2ba851e991fd1fd9d18268e3226c0a1",
+    "source_report": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\retained\\report.json",
+    "source_report_sha256": "b0955a1b81a37fcdebe1f4d7a632bb3baaaf9bca73e2cbb1b00e34e30db98d71",
+    "findings": [
+      {
+        "id": "3bd3df35bc626a7bed1c5d7049ce714a15f85c92daba7ed250dc53dc699b93b0:OR:SDR:findings:0",
+        "sheet": " Normalized for O&E & SAN",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A29",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-18bdf2b4dafb4f05a8b181349902cfdf\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-a3b043bb0f5e489dabd21ba8246c4623\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E & SAN",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-18bdf2b4dafb4f05a8b181349902cfdf\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-a3b043bb0f5e489dabd21ba8246c4623\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E & SAN",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.137842939817",
+                  "right_value": "46370.137845833335",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E & SAN",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": " Normalized for O&E & SAN",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "3bd3df35bc626a7bed1c5d7049ce714a15f85c92daba7ed250dc53dc699b93b0:OR:SDR:findings:1",
+        "sheet": "Not Normalized for O&E",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A29",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-18bdf2b4dafb4f05a8b181349902cfdf\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-a3b043bb0f5e489dabd21ba8246c4623\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": "Not Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-18bdf2b4dafb4f05a8b181349902cfdf\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-a3b043bb0f5e489dabd21ba8246c4623\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": "Not Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.137842939817",
+                  "right_value": "46370.137845833335",
+                  "shared_anchor": null,
+                  "sheet": "Not Normalized for O&E",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "Not Normalized for O&E",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "3bd3df35bc626a7bed1c5d7049ce714a15f85c92daba7ed250dc53dc699b93b0:OR:SDR:findings:2",
+        "sheet": "Variance to C.E.",
+        "range": "A1:E19",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A19",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-18bdf2b4dafb4f05a8b181349902cfdf\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-a3b043bb0f5e489dabd21ba8246c4623\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": "Variance to C.E.",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:E19",
+          "sheet": "Variance to C.E.",
+          "value_change_classification": "filename_environment_dependency",
+          "version": 1,
+          "volatile_paths": 0
+        }
+      },
+      {
+        "id": "3bd3df35bc626a7bed1c5d7049ce714a15f85c92daba7ed250dc53dc699b93b0:OR:SDR:findings:3",
+        "sheet": "Variance to Plan",
+        "range": "A1:E19",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A19",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-18bdf2b4dafb4f05a8b181349902cfdf\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-a3b043bb0f5e489dabd21ba8246c4623\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": "Variance to Plan",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:E19",
+          "sheet": "Variance to Plan",
+          "value_change_classification": "filename_environment_dependency",
+          "version": 1,
+          "volatile_paths": 0
+        }
+      },
+      {
+        "id": "3bd3df35bc626a7bed1c5d7049ce714a15f85c92daba7ed250dc53dc699b93b0:OR:SDR:findings:4",
+        "sheet": "With NBP",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 2,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 2,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-18bdf2b4dafb4f05a8b181349902cfdf\\[one.xlsx]With NBP",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-7f2d4bde1379e3f6c9b2\\temp\\es-office-capture-a3b043bb0f5e489dabd21ba8246c4623\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": "With NBP",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.137842939817",
+                  "right_value": "46370.137845833335",
+                  "shared_anchor": null,
+                  "sheet": "With NBP",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "With NBP",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "book": "6c3bf628ff88b2557cd3f1b59eedd5e44c307c2317f96aa29e9d591f6503276a.xlsx",
+    "observation": "4c3f92097ef9be6a2a444442ee2413b80a801d505d1ec4177306e6d72fa39c7c",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v122-worker2-resume-g-20261209-002\\case-014036\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v122-worker2-resume-g-20261209-002\\case-014036\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "f0056999e9c0290d636d4d043805e26932c459b5b2b782f0d6b24b1864289a73",
+    "right_sha256": "5218294b1195e0ae19d1758accff79ff5b7dd5fcf1a362695f9294fa4b442b89",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v122-worker2-resume-g-20261209-002\\case-014036\\retained\\report.json",
+    "source_report_sha256": "28d835084c89de8f76b5883c4d0eb9eb55f5b5994f69802b26ba98ce5fee1eca",
+    "findings": [
+      {
+        "id": "4c3f92097ef9be6a2a444442ee2413b80a801d505d1ec4177306e6d72fa39c7c:OR:SDR:findings:45",
+        "sheet": "by type_area",
+        "range": "A1:L123",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 2,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 2,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "K3",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46365.277077430554",
+                  "right_value": "46365.277082291665",
+                  "shared_anchor": null,
+                  "sheet": "by type_area",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "K50",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46365.277077430554",
+                  "right_value": "46365.277082291665",
+                  "shared_anchor": null,
+                  "sheet": "by type_area",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:L123",
+          "sheet": "by type_area",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 2
+        }
+      },
+      {
+        "id": "4c3f92097ef9be6a2a444442ee2413b80a801d505d1ec4177306e6d72fa39c7c:OR:SDR:findings:50",
+        "sheet": "summary",
+        "range": "A1:P55",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "I3",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46365.277077430554",
+                  "right_value": "46365.277082291665",
+                  "shared_anchor": null,
+                  "sheet": "summary",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:P55",
+          "sheet": "summary",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "book": "843fbf5324e166ae0d31cea6e5ef3b13581c81120fe0c15e25af6bff049cb178.xlsx",
+    "observation": "c73132444feaa3d82bdf3e4db0f604d4b048c91aa605e90e9b9a4035ca04d9e6",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\case-014343\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\case-014343\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "fba2b238b31133e4f47bb80296aed04c65192efe1544a1424e4018f3ec9df36e",
+    "right_sha256": "f93b103579216c4269446d483630199d3d21cc523789f34f8d70caaf9dbd2ce1",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\case-014343\\retained\\report.json",
+    "source_report_sha256": "be8ada105a3a6e5b1cbef22ec8e68ff21fdeee251bcd3984fbea603458741534",
+    "findings": [
+      {
+        "id": "c73132444feaa3d82bdf3e4db0f604d4b048c91aa605e90e9b9a4035ca04d9e6:OR:SDR:findings:0",
+        "sheet": "Not Normalized for O&E",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A29",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-4f48c56aabfe42ff93439f3dc0c00523\\[one.xlsx]Not Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-7de1b5adb34b487980c361f57e80d4c9\\[one.xlsx]Not Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": "Not Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-4f48c56aabfe42ff93439f3dc0c00523\\[one.xlsx]Not Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-7de1b5adb34b487980c361f57e80d4c9\\[one.xlsx]Not Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": "Not Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46358.482040625",
+                  "right_value": "46358.482057407404",
+                  "shared_anchor": null,
+                  "sheet": "Not Normalized for O&E",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "Not Normalized for O&E",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "c73132444feaa3d82bdf3e4db0f604d4b048c91aa605e90e9b9a4035ca04d9e6:OR:SDR:findings:1",
+        "sheet": "Variance to C.E.",
+        "range": "A1:F24",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A24",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-4f48c56aabfe42ff93439f3dc0c00523\\[one.xlsx]Not Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-7de1b5adb34b487980c361f57e80d4c9\\[one.xlsx]Not Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": "Variance to C.E.",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:F24",
+          "sheet": "Variance to C.E.",
+          "value_change_classification": "filename_environment_dependency",
+          "version": 1,
+          "volatile_paths": 0
+        }
+      },
+      {
+        "id": "c73132444feaa3d82bdf3e4db0f604d4b048c91aa605e90e9b9a4035ca04d9e6:OR:SDR:findings:2",
+        "sheet": "Variance to Plan",
+        "range": "A1:F23",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A23",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-4f48c56aabfe42ff93439f3dc0c00523\\[one.xlsx]Not Normalized for O&E",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker6-batch0004-next200-20261201\\temp\\es-office-capture-7de1b5adb34b487980c361f57e80d4c9\\[one.xlsx]Not Normalized for O&E",
+                  "shared_anchor": null,
+                  "sheet": "Variance to Plan",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:F23",
+          "sheet": "Variance to Plan",
+          "value_change_classification": "filename_environment_dependency",
+          "version": 1,
+          "volatile_paths": 0
+        }
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "book": "843fbf5324e166ae0d31cea6e5ef3b13581c81120fe0c15e25af6bff049cb178.xlsx",
+    "observation": "52ad8c15b9287bdfb821348ab695c4afef0bff0da38495cd32775e1b52d232b7",
+    "left": "C:\\deltasieve-work\\post-icde2027\\gc2687-26462265848ced0bf7b2\\comparison\\OR-rebuilt.xlsx",
+    "right": "C:\\deltasieve-work\\post-icde2027\\gc2687-26462265848ced0bf7b2\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "459ffb44c553781f274d11164261b17e8bac65376f5a61376adfa566455504d4",
+    "right_sha256": "c854313696007377615b40b67a438e3777510945b3096bc33327682aa69ed23b",
+    "source_report": "C:\\deltasieve-work\\post-icde2027\\gc2687-26462265848ced0bf7b2\\retained\\report.json",
+    "source_report_sha256": "a451da8423e96ae6b6ab9ede6cb0a62466936126e98690fcd1a9e158fde9f943",
+    "findings": [
+      {
+        "id": "52ad8c15b9287bdfb821348ab695c4afef0bff0da38495cd32775e1b52d232b7:OR:SDR:findings:0",
+        "sheet": " Normalized for O&E",
+        "range": "A1:AV49",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A29",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "C:\\deltasieve-work\\post-icde2027\\gc2687-26462265848ced0bf7b2\\temp\\es-office-capture-2452e9617b3c41f0af01f05c305dcd23\\[one.xlsx]With NBP",
+                  "right_value": "C:\\deltasieve-work\\post-icde2027\\gc2687-26462265848ced0bf7b2\\temp\\es-office-capture-c43b2a4b392a4fe784333da6bcc962f8\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "C:\\deltasieve-work\\post-icde2027\\gc2687-26462265848ced0bf7b2\\temp\\es-office-capture-2452e9617b3c41f0af01f05c305dcd23\\[one.xlsx]With NBP",
+                  "right_value": "C:\\deltasieve-work\\post-icde2027\\gc2687-26462265848ced0bf7b2\\temp\\es-office-capture-c43b2a4b392a4fe784333da6bcc962f8\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.152491782406",
+                  "right_value": "46370.152495023147",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AV49",
+          "sheet": " Normalized for O&E",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "52ad8c15b9287bdfb821348ab695c4afef0bff0da38495cd32775e1b52d232b7:OR:SDR:findings:1",
+        "sheet": " Normalized for O&E & SAN",
+        "range": "A1:AV49",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A29",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"FILENAME\")",
+                  "left_formula": "CELL(\"FILENAME\")",
+                  "left_value": "C:\\deltasieve-work\\post-icde2027\\gc2687-26462265848ced0bf7b2\\temp\\es-office-capture-2452e9617b3c41f0af01f05c305dcd23\\[one.xlsx]With NBP",
+                  "right_value": "C:\\deltasieve-work\\post-icde2027\\gc2687-26462265848ced0bf7b2\\temp\\es-office-capture-c43b2a4b392a4fe784333da6bcc962f8\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E & SAN",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "C:\\deltasieve-work\\post-icde2027\\gc2687-26462265848ced0bf7b2\\temp\\es-office-capture-2452e9617b3c41f0af01f05c305dcd23\\[one.xlsx]With NBP",
+                  "right_value": "C:\\deltasieve-work\\post-icde2027\\gc2687-26462265848ced0bf7b2\\temp\\es-office-capture-c43b2a4b392a4fe784333da6bcc962f8\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E & SAN",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.152491782406",
+                  "right_value": "46370.152495023147",
+                  "shared_anchor": null,
+                  "sheet": " Normalized for O&E & SAN",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AV49",
+          "sheet": " Normalized for O&E & SAN",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "52ad8c15b9287bdfb821348ab695c4afef0bff0da38495cd32775e1b52d232b7:OR:SDR:findings:2",
+        "sheet": "With NBP",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 2,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 2,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "C:\\deltasieve-work\\post-icde2027\\gc2687-26462265848ced0bf7b2\\temp\\es-office-capture-2452e9617b3c41f0af01f05c305dcd23\\[one.xlsx]With NBP",
+                  "right_value": "C:\\deltasieve-work\\post-icde2027\\gc2687-26462265848ced0bf7b2\\temp\\es-office-capture-c43b2a4b392a4fe784333da6bcc962f8\\[one.xlsx]With NBP",
+                  "shared_anchor": null,
+                  "sheet": "With NBP",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.152491782406",
+                  "right_value": "46370.152495023147",
+                  "shared_anchor": null,
+                  "sheet": "With NBP",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "With NBP",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "book": "8648cd80fe033345e14ed713bdbdf3992aad8fde70d0e93d8424599fbcc3b163.xlsx",
+    "observation": "2159e605a525487d405f32b45890476c5d9f1d73f4655ecabd902a4d2359221e",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker6-next200-20261201\\case-010824\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker6-next200-20261201\\case-010824\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "34f17ea37d355320c67672a8f1c6f2afcb61cb68695855a310c90bb136956277",
+    "right_sha256": "f4131f13257b99c7f3e50bbc01356f305ff1b61f7246d7953600a15828003787",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker6-next200-20261201\\case-010824\\retained\\report.json",
+    "source_report_sha256": "33b5d3c5e6207c7cc7f8a9c8aa0bd5b5970e5feb44a91db43d1d217da86239cf",
+    "findings": [
+      {
+        "id": "2159e605a525487d405f32b45890476c5d9f1d73f4655ecabd902a4d2359221e:OR:SDR:findings:0",
+        "sheet": "Sheet1",
+        "range": "A1:I509",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A2",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46358.037490393515",
+                  "right_value": "46358.03749490741",
+                  "shared_anchor": null,
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:I509",
+          "sheet": "Sheet1",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "book": "881fd9549b43d3b7f5a82dbc6bdf23eb4b1c4f588b579fb4eeb0156621c5f54a.xlsx",
+    "observation": "8123c640eec295bc111ec6f2267801fbf9e8d64495217b8abce50da89e8ef1b7",
+    "left": "D:\\DSV2\\recovered-native-20261203\\production-v94-worker2-batch0017-next208-20261203\\case-017230\\comparison\\OR-rebuilt.xlsx",
+    "right": "D:\\DSV2\\recovered-native-20261203\\production-v94-worker2-batch0017-next208-20261203\\case-017230\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "0a7f30affac6ce976befb745e0bfa765af29ba6847275acff32f50c9605ad92e",
+    "right_sha256": "3636dc2a87b71ea4faae9a471a71195bb090b44e6ff57ec4ec245b216c0aaa48",
+    "source_report": "D:\\DSV2\\recovered-native-20261203\\production-v94-worker2-batch0017-next208-20261203\\case-017230\\retained\\report.json",
+    "source_report_sha256": "5cf7357d53f0a368bc3ad8f2274f038b4868fe4f26ca06b43d3caec479cdda44",
+    "findings": [
+      {
+        "id": "8123c640eec295bc111ec6f2267801fbf9e8d64495217b8abce50da89e8ef1b7:OR:SDR:findings:0",
+        "sheet": "Assumptions",
+        "range": "A1:AF256",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A4",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46359.509019212965",
+                  "right_value": "46359.50904409722",
+                  "shared_anchor": null,
+                  "sheet": "Assumptions",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AF256",
+          "sheet": "Assumptions",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "8123c640eec295bc111ec6f2267801fbf9e8d64495217b8abce50da89e8ef1b7:OR:SDR:findings:3",
+        "sheet": "Balance Sheet",
+        "range": "A1:AK128",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "B4",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46359.509019212965",
+                  "right_value": "46359.50904409722",
+                  "shared_anchor": null,
+                  "sheet": "Balance Sheet",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AK128",
+          "sheet": "Balance Sheet",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "8123c640eec295bc111ec6f2267801fbf9e8d64495217b8abce50da89e8ef1b7:OR:SDR:findings:7",
+        "sheet": "Cash Flow",
+        "range": "A1:BN82",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 2,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 2,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A4",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46359.509019212965",
+                  "right_value": "46359.50904409722",
+                  "shared_anchor": null,
+                  "sheet": "Cash Flow",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46359.509019212965",
+                  "right_value": "46359.50904409722",
+                  "shared_anchor": null,
+                  "sheet": "Cash Flow",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:BN82",
+          "sheet": "Cash Flow",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 2
+        }
+      },
+      {
+        "id": "8123c640eec295bc111ec6f2267801fbf9e8d64495217b8abce50da89e8ef1b7:OR:SDR:findings:8",
+        "sheet": "Condensed Three Statement",
+        "range": "A1:Q114",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "B4",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46359.509019212965",
+                  "right_value": "46359.50904409722",
+                  "shared_anchor": null,
+                  "sheet": "Condensed Three Statement",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:Q114",
+          "sheet": "Condensed Three Statement",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "8123c640eec295bc111ec6f2267801fbf9e8d64495217b8abce50da89e8ef1b7:OR:SDR:findings:10",
+        "sheet": "Income Statement",
+        "range": "A1:AI301",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 2,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 2,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "C4",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46359.509019212965",
+                  "right_value": "46359.50904409722",
+                  "shared_anchor": null,
+                  "sheet": "Income Statement",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "C159",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46359.509019212965",
+                  "right_value": "46359.50904409722",
+                  "shared_anchor": null,
+                  "sheet": "Income Statement",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AI301",
+          "sheet": "Income Statement",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 2
+        }
+      },
+      {
+        "id": "8123c640eec295bc111ec6f2267801fbf9e8d64495217b8abce50da89e8ef1b7:OR:SDR:findings:12",
+        "sheet": "Pro Forma Cash Flow Detail",
+        "range": "A1:O256",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "B4",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46359.509019212965",
+                  "right_value": "46359.50904409722",
+                  "shared_anchor": null,
+                  "sheet": "Pro Forma Cash Flow Detail",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:O256",
+          "sheet": "Pro Forma Cash Flow Detail",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "book": "8add22bb00ce6c6fd9d3a718dafbf92cd85051a650246db3bd8a7ca474d2dcb3.xlsx",
+    "observation": "bd0045b5785ff0dc1e9ca461bf9fb15c5723df1bc068e19117d1fe4cbf05ad4e",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker3-next200-20261201\\case-011031\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker3-next200-20261201\\case-011031\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "c335d6370bc1644a73a90db505f06e1bb8fde208a7e2f3ce799db27f24c77848",
+    "right_sha256": "58fedcc5218a69d15bd67831ef0635de230cde22681270e723762dc33557e92a",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker3-next200-20261201\\case-011031\\retained\\report.json",
+    "source_report_sha256": "4b1d65d550d490d71c92bf4fd26dfd0a7f7c5649dcee8a66bbe1a333eb3557e3",
+    "findings": [
+      {
+        "id": "bd0045b5785ff0dc1e9ca461bf9fb15c5723df1bc068e19117d1fe4cbf05ad4e:OR:SDR:findings:0",
+        "sheet": "Without EPSC",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A31",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker3-next200-20261201\\temp\\es-office-capture-a796feb06b1848efa3215dc04c8db364\\[one.xlsx]Without EPSC",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker3-next200-20261201\\temp\\es-office-capture-e2b69e70d7a244388f4d879fabfa8390\\[one.xlsx]Without EPSC",
+                  "shared_anchor": null,
+                  "sheet": "Without EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker3-next200-20261201\\temp\\es-office-capture-a796feb06b1848efa3215dc04c8db364\\[one.xlsx]Without EPSC",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker3-next200-20261201\\temp\\es-office-capture-e2b69e70d7a244388f4d879fabfa8390\\[one.xlsx]Without EPSC",
+                  "shared_anchor": null,
+                  "sheet": "Without EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46358.064395254631",
+                  "right_value": "46358.064399768518",
+                  "shared_anchor": null,
+                  "sheet": "Without EPSC",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "Without EPSC",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "book": "8add22bb00ce6c6fd9d3a718dafbf92cd85051a650246db3bd8a7ca474d2dcb3.xlsx",
+    "observation": "9a8b22479efc57592f194c2b97db9e52f09d6f70c10c9584ae0663e9c8c118d2",
+    "left": "F:\\deltasieve-work\\post-icde2027\\gc2614-615bc9fb3ba7ac1c107d\\comparison\\OR-rebuilt.xlsx",
+    "right": "F:\\deltasieve-work\\post-icde2027\\gc2614-615bc9fb3ba7ac1c107d\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "560c296873262b655c416dce4694c89d9279b158785c40bffeef6c7ed3670173",
+    "right_sha256": "77b26fce722ea6f3fd354cf3c72e56722dc9789c48831749d165e375f6bc8672",
+    "source_report": "F:\\deltasieve-work\\post-icde2027\\gc2614-615bc9fb3ba7ac1c107d\\retained\\report.json",
+    "source_report_sha256": "b095e326ae5069856af4e283eec00420231bbd6214c2da85f528f6ca93c036dc",
+    "findings": [
+      {
+        "id": "9a8b22479efc57592f194c2b97db9e52f09d6f70c10c9584ae0663e9c8c118d2:OR:SDR:findings:0",
+        "sheet": "2001 Normalized for EPSC",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A31",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-615bc9fb3ba7ac1c107d\\temp\\es-office-capture-adfa6333103243329c33098d49e60912\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-615bc9fb3ba7ac1c107d\\temp\\es-office-capture-9421a6ff3a7e4ffbb3e014c16deea83f\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "2001 Normalized for EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-615bc9fb3ba7ac1c107d\\temp\\es-office-capture-adfa6333103243329c33098d49e60912\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-615bc9fb3ba7ac1c107d\\temp\\es-office-capture-9421a6ff3a7e4ffbb3e014c16deea83f\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "2001 Normalized for EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.086962384259",
+                  "right_value": "46370.086965277776",
+                  "shared_anchor": null,
+                  "sheet": "2001 Normalized for EPSC",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "2001 Normalized for EPSC",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "9a8b22479efc57592f194c2b97db9e52f09d6f70c10c9584ae0663e9c8c118d2:OR:SDR:findings:1",
+        "sheet": "With EPSC",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A31",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-615bc9fb3ba7ac1c107d\\temp\\es-office-capture-adfa6333103243329c33098d49e60912\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-615bc9fb3ba7ac1c107d\\temp\\es-office-capture-9421a6ff3a7e4ffbb3e014c16deea83f\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "With EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-615bc9fb3ba7ac1c107d\\temp\\es-office-capture-adfa6333103243329c33098d49e60912\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-615bc9fb3ba7ac1c107d\\temp\\es-office-capture-9421a6ff3a7e4ffbb3e014c16deea83f\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "With EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.086962384259",
+                  "right_value": "46370.086965277776",
+                  "shared_anchor": null,
+                  "sheet": "With EPSC",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "With EPSC",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "book": "8fa35a0c949cf564c7c97a533e6587c5d946967a528bf261a3cb32c6bfa7b67e.xlsx",
+    "observation": "8a60b17811535d317b06a464ca57c9a1c84be12e452ec691c74d7ee3b6bb385f",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v122-worker2-resume-g-20261209-002\\case-018095\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v122-worker2-resume-g-20261209-002\\case-018095\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "c98e095b74e3a5c54aafffcd4508bd8e49019f093488525e016e19f2e3b83f7e",
+    "right_sha256": "a34fa41f452aee7bf305866e9a9cd0a5a7f830bb28e3ecce9735c1d0e2cb6b83",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v122-worker2-resume-g-20261209-002\\case-018095\\retained\\report.json",
+    "source_report_sha256": "53c2b699afdb51b74507759316e87966c9a2ccf3f01a5bd233fd27a3a7b81f5c",
+    "findings": [
+      {
+        "id": "8a60b17811535d317b06a464ca57c9a1c84be12e452ec691c74d7ee3b6bb385f:OR:SDR:findings:50",
+        "sheet": "by type_area",
+        "range": "A1:J130",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 2,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 2,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "H3",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46365.33818796296",
+                  "right_value": "46365.338194097225",
+                  "shared_anchor": null,
+                  "sheet": "by type_area",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "H59",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46365.33818796296",
+                  "right_value": "46365.338194097225",
+                  "shared_anchor": null,
+                  "sheet": "by type_area",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:J130",
+          "sheet": "by type_area",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 2
+        }
+      },
+      {
+        "id": "8a60b17811535d317b06a464ca57c9a1c84be12e452ec691c74d7ee3b6bb385f:OR:SDR:findings:55",
+        "sheet": "summary",
+        "range": "A1:Q148",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "J3",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46365.33818796296",
+                  "right_value": "46365.338194097225",
+                  "shared_anchor": null,
+                  "sheet": "summary",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:Q148",
+          "sheet": "summary",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "book": "a1e5017e5a1f11072a1346304385c7eb358abbee1dcf5a9b011f70e84a8f0c51.xlsx",
+    "observation": "1e5a70dd84b2751e5297cab88918eddd770a65d9d70ce3455bc8eaa902bcd2e2",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker2-20261201\\case-000249\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker2-20261201\\case-000249\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "03a95c27654617016498e8ce202d330c1600082d4e82bbd195f805a6f5f5a9f7",
+    "right_sha256": "ca410670b0501bfee190cec4acc4cf442243b0c356c20769a4353a3d1f4019a1",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker2-20261201\\case-000249\\retained\\report.json",
+    "source_report_sha256": "26112699c07cc7aa030427563b63be2d1f9e1c2f03ed5252da5d714d9eb80ddc",
+    "findings": [
+      {
+        "id": "1e5a70dd84b2751e5297cab88918eddd770a65d9d70ce3455bc8eaa902bcd2e2:OR:SDR:findings:0",
+        "sheet": "CORP DPR Summary",
+        "range": "A3:Z165",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 2,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 2,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A79",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"Filename\")",
+                  "left_formula": "CELL(\"Filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker2-20261201\\temp\\es-office-capture-8c031f0310074861aaaf7a333fb5e393\\[one.xlsx]CORP DPR Summary",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker2-20261201\\temp\\es-office-capture-d2a8715926e24aa28e0235ddf9f6716f\\[one.xlsx]CORP DPR Summary",
+                  "shared_anchor": null,
+                  "sheet": "CORP DPR Summary",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "T79",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46357.143352430554",
+                  "right_value": "46357.143354745371",
+                  "shared_anchor": null,
+                  "sheet": "CORP DPR Summary",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A3:Z165",
+          "sheet": "CORP DPR Summary",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 20,
+    "book": "a834788b698228d7f56bd0f1175751103b8888fbd4e226690b21a64547b23eef.xlsx",
+    "observation": "437bda43e4560b3dd2979d066ff660121241720a9b245f4267771509d568431e",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v122-worker1-resume-g-20261209-002\\case-021022\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v122-worker1-resume-g-20261209-002\\case-021022\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "a542810179822a0523d74e3f9b93eea8f74b55b9abf12cb5fe563ada9fd11be1",
+    "right_sha256": "a59e7f1135d9747d69441358aebfd049e57a17f268d7431a2a4b66e302a1bb83",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v122-worker1-resume-g-20261209-002\\case-021022\\retained\\report.json",
+    "source_report_sha256": "5482299a5b99c1203c2f848311d904ad2ac93d8c60b5c761ec52ff82ad37c59c",
+    "findings": [
+      {
+        "id": "437bda43e4560b3dd2979d066ff660121241720a9b245f4267771509d568431e:OR:SDR:findings:50",
+        "sheet": "by type_area",
+        "range": "A1:J128",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 2,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 2,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "H3",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46365.408322916664",
+                  "right_value": "46365.408328356483",
+                  "shared_anchor": null,
+                  "sheet": "by type_area",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "H57",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46365.408322916664",
+                  "right_value": "46365.408328356483",
+                  "shared_anchor": null,
+                  "sheet": "by type_area",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:J128",
+          "sheet": "by type_area",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 2
+        }
+      },
+      {
+        "id": "437bda43e4560b3dd2979d066ff660121241720a9b245f4267771509d568431e:OR:SDR:findings:55",
+        "sheet": "summary",
+        "range": "A1:Q95",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "J3",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46365.408322916664",
+                  "right_value": "46365.408328356483",
+                  "shared_anchor": null,
+                  "sheet": "summary",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:Q95",
+          "sheet": "summary",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 21,
+    "book": "aaa8e8b634e7f5b71228087d7cf623f1790a691ed6943f4808d841484d911926.xlsx",
+    "observation": "570e6c66ed602dc46da22610aef2930845c5989c4635b8a6ffed1a0803040ea9",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker6-next200-20261201\\case-010901\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker6-next200-20261201\\case-010901\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "25fb61a2e8677bd7405671dbfc9db6f3ac79d53149708b6bbc5847bf84e2ba3a",
+    "right_sha256": "57920c6a58834ee7b08691263fa432bd5f2ab200e063b9d260c8fb1e956335d2",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker6-next200-20261201\\case-010901\\retained\\report.json",
+    "source_report_sha256": "e3e378d8314b5401aeb64eb0be82e1be62b02fdb0054f16b5b601519adfdf29e",
+    "findings": [
+      {
+        "id": "570e6c66ed602dc46da22610aef2930845c5989c4635b8a6ffed1a0803040ea9:OR:SDR:findings:0",
+        "sheet": "Sheet1",
+        "range": "A1:I511",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A2",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46358.065267592596",
+                  "right_value": "46358.065272453707",
+                  "shared_anchor": null,
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:I511",
+          "sheet": "Sheet1",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "book": "ddb2c8c758bf6724838304cbfba19613c44ed57a06c69268dcdeed18125277bc.xlsx",
+    "observation": "f9cd242a01ab8712577b9402307364006c71748cc1a0ba600e6989a2170b44fc",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\case-014024\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\case-014024\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "774817d772809b39baa74f72da8dfae3a4e0a6ccbc601b723b54d45e6223a47c",
+    "right_sha256": "d4fa7f95df122fda196da47b48cc216d93c5d17ce30ce9a7556a820a256d3aac",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\case-014024\\retained\\report.json",
+    "source_report_sha256": "5b95457c3138884525be8a25d47f6cfa03e8fc857634d5a0452d2205bfc2da98",
+    "findings": [
+      {
+        "id": "f9cd242a01ab8712577b9402307364006c71748cc1a0ba600e6989a2170b44fc:OR:SDR:findings:0",
+        "sheet": "Without EPSC",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A31",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\temp\\es-office-capture-4d449c2ced104c94883ef4b49a94b4a4\\[one.xlsx]Without EPSC",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\temp\\es-office-capture-14d6161a96d744c391740ef67199616d\\[one.xlsx]Without EPSC",
+                  "shared_anchor": null,
+                  "sheet": "Without EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\temp\\es-office-capture-4d449c2ced104c94883ef4b49a94b4a4\\[one.xlsx]Without EPSC",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v74-worker2-batch0002-next200-20261201\\temp\\es-office-capture-14d6161a96d744c391740ef67199616d\\[one.xlsx]Without EPSC",
+                  "shared_anchor": null,
+                  "sheet": "Without EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46358.475506944444",
+                  "right_value": "46358.475509953707",
+                  "shared_anchor": null,
+                  "sheet": "Without EPSC",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "Without EPSC",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "book": "ddb2c8c758bf6724838304cbfba19613c44ed57a06c69268dcdeed18125277bc.xlsx",
+    "observation": "e83d859a03bef56ef28f6d7862c03c09131a9d9fd1c5f482337d46d3b9319200",
+    "left": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\comparison\\OR-rebuilt.xlsx",
+    "right": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "480e00ac3ed817bc2dd54c4f7a79a06a48c088515348f90400cbe6c28864cafd",
+    "right_sha256": "32a18fae5daac7096b74b34a6dd2b1abb18bf73e3b0067f506450f66b6760bc3",
+    "source_report": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\retained\\report.json",
+    "source_report_sha256": "c1f1f096bc88b2cc3bd2ba2b5e9d867a927acdebe304057aece69daa7cd36f09",
+    "findings": [
+      {
+        "id": "e83d859a03bef56ef28f6d7862c03c09131a9d9fd1c5f482337d46d3b9319200:OR:SDR:findings:0",
+        "sheet": "2001 Normalized for EPSC",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A31",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\temp\\es-office-capture-de607fb9396a4781986a9a14e02719c5\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\temp\\es-office-capture-ee1e43d21e064bc9a2e9b53f8cd5b437\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "2001 Normalized for EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\temp\\es-office-capture-de607fb9396a4781986a9a14e02719c5\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\temp\\es-office-capture-ee1e43d21e064bc9a2e9b53f8cd5b437\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "2001 Normalized for EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.130354629633",
+                  "right_value": "46370.130357175927",
+                  "shared_anchor": null,
+                  "sheet": "2001 Normalized for EPSC",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "2001 Normalized for EPSC",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "e83d859a03bef56ef28f6d7862c03c09131a9d9fd1c5f482337d46d3b9319200:OR:SDR:findings:1",
+        "sheet": "With EPSC",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A31",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\temp\\es-office-capture-de607fb9396a4781986a9a14e02719c5\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\temp\\es-office-capture-ee1e43d21e064bc9a2e9b53f8cd5b437\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "With EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\temp\\es-office-capture-de607fb9396a4781986a9a14e02719c5\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\temp\\es-office-capture-ee1e43d21e064bc9a2e9b53f8cd5b437\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "With EPSC",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.130354629633",
+                  "right_value": "46370.130357175927",
+                  "shared_anchor": null,
+                  "sheet": "With EPSC",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "With EPSC",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      },
+      {
+        "id": "e83d859a03bef56ef28f6d7862c03c09131a9d9fd1c5f482337d46d3b9319200:OR:SDR:findings:2",
+        "sheet": "variance",
+        "range": "A1:AT48",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 3,
+          "coverage_complete": true,
+          "environment_paths": 2,
+          "evidence": "saved_compared_states",
+          "examined_cells": 3,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A31",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\temp\\es-office-capture-de607fb9396a4781986a9a14e02719c5\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\temp\\es-office-capture-ee1e43d21e064bc9a2e9b53f8cd5b437\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "variance",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A47",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\temp\\es-office-capture-de607fb9396a4781986a9a14e02719c5\\[one.xlsx]With EPSC",
+                  "right_value": "F:\\deltasieve-work\\post-icde2027\\gc2614-1425bbfa28c4237b79a6\\temp\\es-office-capture-ee1e43d21e064bc9a2e9b53f8cd5b437\\[one.xlsx]With EPSC",
+                  "shared_anchor": null,
+                  "sheet": "variance",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A48",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46370.130354629633",
+                  "right_value": "46370.130357175927",
+                  "shared_anchor": null,
+                  "sheet": "variance",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:AT48",
+          "sheet": "variance",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "book": "e31227e8550b4803c1c8137fc8892085d8f48396c12398ab3101ea8723ca567f.xlsx",
+    "observation": "fa0bf36b837cd49f63cb8ebf218a10ea54208b59255c58379f8320c1266454c7",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker6-next200-20261201\\case-010915\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker6-next200-20261201\\case-010915\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "70bddb2f2c093e52d2c48d8616cfa77dcd7b830da668bff22d0b619f444b1193",
+    "right_sha256": "810b6687913ccb9fa5ab0868b086ba14d0969d657ad325a93192a057d52882e4",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v65-worker6-next200-20261201\\case-010915\\retained\\report.json",
+    "source_report_sha256": "5e8a5f8264437498c744d0b3d01c07406df3d40e0ea412df5d8740929e263379",
+    "findings": [
+      {
+        "id": "fa0bf36b837cd49f63cb8ebf218a10ea54208b59255c58379f8320c1266454c7:OR:SDR:findings:0",
+        "sheet": "Sheet1",
+        "range": "A1:I511",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": true,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 1,
+          "coverage_complete": true,
+          "environment_paths": 0,
+          "evidence": "saved_compared_states",
+          "examined_cells": 1,
+          "examples": [
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "A2",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46358.070120023149",
+                  "right_value": "46358.07013738426",
+                  "shared_anchor": null,
+                  "sheet": "Sheet1",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:I511",
+          "sheet": "Sheet1",
+          "value_change_classification": "random_time_dependency",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 25,
+    "book": "f50327703f5605422309554fa6e09cf00a0eac143722a496eae7d952b5137e37.xlsx",
+    "observation": "3ce1296ed14bb30b35a862ec845f6cda247e0cee74994d85d92ba626e4b0801c",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v61-worker6-batch0002-next200-20261201\\case-009841\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v61-worker6-batch0002-next200-20261201\\case-009841\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "1eccec2cc2660ed045088e35c8634ecef5eb5a70e6b46a1e188e50cb80ff4772",
+    "right_sha256": "cbc3e03c2b3391d0b6c675682dae2de0751883f85e9daa13d88969a0b643d11b",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v61-worker6-batch0002-next200-20261201\\case-009841\\retained\\report.json",
+    "source_report_sha256": "26ddb4ef58a756118da5acccea4ab591fc21fdd71c7126bacd96c27d58a5fb63",
+    "findings": [
+      {
+        "id": "3ce1296ed14bb30b35a862ec845f6cda247e0cee74994d85d92ba626e4b0801c:OR:SDR:findings:0",
+        "sheet": "Cash Schedule",
+        "range": "A1:L52",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 2,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 2,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A52",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"filename\")",
+                  "left_formula": "CELL(\"filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v61-worker6-batch0002-next200-20261201\\temp\\es-office-capture-192620d097e24669ac8283c23912c054\\[one.xlsx]MONTHLY REPORT",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v61-worker6-batch0002-next200-20261201\\temp\\es-office-capture-ad5db66a6a534e73ae1d030a91c85938\\[one.xlsx]MONTHLY REPORT",
+                  "shared_anchor": null,
+                  "sheet": "Cash Schedule",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "K1",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46357.938106597219",
+                  "right_value": "46357.938129282411",
+                  "shared_anchor": null,
+                  "sheet": "Cash Schedule",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A1:L52",
+          "sheet": "Cash Schedule",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "book": "fbe7048573c498a20e829e98656ba822659f071dca2404bdb139fab6fc6fac3d.xlsx",
+    "observation": "e7f2e59251513a907f94a1a615af7b3d797bb5462edcc7d6f33037adde99acbf",
+    "left": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker1-20261201\\case-000248\\comparison\\OR-rebuilt.xlsx",
+    "right": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker1-20261201\\case-000248\\comparison\\SDR-rebuilt.xlsx",
+    "left_sha256": "edd09f53c55d2e98631ee4c66836756fb8735ef2fa3e4c972cbcdc272c9d8508",
+    "right_sha256": "a67497c866b2cf0015e3f9a9bc1372a0a801eb86de578a2464f662758110d1f3",
+    "source_report": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker1-20261201\\case-000248\\retained\\report.json",
+    "source_report_sha256": "937662895cfddd47f3c43e1d2f00c6296372c3eeddcab287c2725419c919ceb5",
+    "findings": [
+      {
+        "id": "e7f2e59251513a907f94a1a615af7b3d797bb5462edcc7d6f33037adde99acbf:OR:SDR:findings:0",
+        "sheet": "CORP DPR Summary",
+        "range": "A3:U169",
+        "diagnosis": {
+          "all_changed_values_have_volatile_dependency": false,
+          "all_changed_values_have_volatile_or_environment_dependency": true,
+          "changed_value_cells": 2,
+          "coverage_complete": true,
+          "environment_paths": 1,
+          "evidence": "saved_compared_states",
+          "examined_cells": 2,
+          "examples": [
+            {
+              "dependency_kind": "environment",
+              "path": [
+                {
+                  "cell": "A83",
+                  "environment_span": [
+                    0,
+                    16
+                  ],
+                  "formula": "CELL(\"Filename\")",
+                  "left_formula": "CELL(\"Filename\")",
+                  "left_value": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker1-20261201\\temp\\es-office-capture-9fd8d7df88734500ba3983b35f5203be\\[one.xlsx]CORP DPR Summary",
+                  "right_value": "G:\\deltasieve-work\\post-icde2027\\production-v43-worker1-20261201\\temp\\es-office-capture-0a2035e7b6684a7ca1cb7b2a8fee927e\\[one.xlsx]CORP DPR Summary",
+                  "shared_anchor": null,
+                  "sheet": "CORP DPR Summary",
+                  "volatile_span": null
+                }
+              ],
+              "status": "path_found"
+            },
+            {
+              "dependency_kind": "random_time",
+              "path": [
+                {
+                  "cell": "T83",
+                  "environment_span": null,
+                  "formula": "NOW()",
+                  "left_formula": "NOW()",
+                  "left_value": "46357.133662615743",
+                  "right_value": "46357.133665162037",
+                  "shared_anchor": null,
+                  "sheet": "CORP DPR Summary",
+                  "volatile_span": [
+                    0,
+                    5
+                  ]
+                }
+              ],
+              "status": "path_found"
+            }
+          ],
+          "exclusive_cause_proven": false,
+          "note": "A formula dependency is not proof that all visual differences have this cause.",
+          "range": "A3:U169",
+          "sheet": "CORP DPR Summary",
+          "value_change_classification": "mixed_environment_random_time_dependencies",
+          "version": 1,
+          "volatile_paths": 1
+        }
+      }
+    ]
+  }
+]
